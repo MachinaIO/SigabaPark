@@ -1,0 +1,37 @@
+{
+ "comparison_ids": [],
+ "contract_ids": [
+  "sha256:6dd1bd0a6e98490689b438d4ecdbfd1fb9cab05d386ab93b59be597950f72dd2"
+ ],
+ "curriculum": {
+  "kind": "exploration",
+  "mixture": [
+   {
+    "family_id": "avoid-word",
+    "generator_id": "seed-word",
+    "level": 0,
+    "version": 1,
+    "weight": [
+     1,
+     2
+    ]
+   },
+   {
+    "family_id": "avoid-word",
+    "generator_id": "seed-word",
+    "level": 1,
+    "version": 1,
+    "weight": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "epoch_id": "epoch-0001",
+ "notebook_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "policy_id": "policy-0003",
+ "role": "design",
+ "schema": "sigaba.learning.active.v1",
+ "updated_at": "2026-11-28T18:17:37Z"
+}
