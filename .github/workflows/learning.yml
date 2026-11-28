@@ -535,6 +535,16 @@ jobs:
           fi
           unset CODEX_AUTH_JSON
           [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
+          # A token has no whitespace: a copy from a wrapped terminal line often has a newline.
+          # Strip it, and say (without the value) when it does not look like a setup-token token.
+          if [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]; then
+            CLAUDE_CODE_OAUTH_TOKEN=$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')
+            export CLAUDE_CODE_OAUTH_TOKEN
+            case "$CLAUDE_CODE_OAUTH_TOKEN" in
+              sk-ant-oat*) echo "CLAUDE_CODE_OAUTH_TOKEN: a setup-token token, ${#CLAUDE_CODE_OAUTH_TOKEN} characters" ;;
+              *) echo "::warning::CLAUDE_CODE_OAUTH_TOKEN does not start like a token of claude setup-token (sk-ant-oat...); re-create the secret with the token alone" ;;
+            esac
+          fi
           python3 -m ci.learning.cli cycle --candidates ../candidates/candidates.json --base . \
             --records ../learning-records --publish --actions ../actions "${args[@]}" \
             --out ../cycle.json
@@ -726,6 +736,16 @@ jobs:
           fi
           unset CODEX_AUTH_JSON
           [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
+          # A token has no whitespace: a copy from a wrapped terminal line often has a newline.
+          # Strip it, and say (without the value) when it does not look like a setup-token token.
+          if [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]; then
+            CLAUDE_CODE_OAUTH_TOKEN=$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')
+            export CLAUDE_CODE_OAUTH_TOKEN
+            case "$CLAUDE_CODE_OAUTH_TOKEN" in
+              sk-ant-oat*) echo "CLAUDE_CODE_OAUTH_TOKEN: a setup-token token, ${#CLAUDE_CODE_OAUTH_TOKEN} characters" ;;
+              *) echo "::warning::CLAUDE_CODE_OAUTH_TOKEN does not start like a token of claude setup-token (sk-ant-oat...); re-create the secret with the token alone" ;;
+            esac
+          fi
           case "$ACTION" in
             calibrate) python3 -m ci.learning.cli calibrate --role "$ROLE" --base . --records ../learning-records --publish "${args[@]}" --out ../assess.json ;;
             anchor)
