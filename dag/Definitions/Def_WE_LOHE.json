@@ -1,0 +1,6 @@
+{
+  "name": "WE_LOHE",
+  "title": "q-ary GapSVP and Zero-Free Zero-Testable Lattice LOHE Witness Encryption",
+  "description": "Defines Params, l1Norm, InDualLattice, IsGapSVPNo, loheEnc, loheLinearEval, IsSmallMod, and zeroTest in namespace AdvancedEncryption.WE.LOHE for post-quantum witness encryption from q-ary dual-lattice GapSVP and Zero-Free Zero-Testable Lattice LOHE.",
+  "tags": ["witness-encryption", "lattice", "gapsvp", "lohe"]
+}
