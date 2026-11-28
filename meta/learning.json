@@ -1,6 +1,6 @@
 {
  "schema": "sigaba.learning.policy.v1",
- "policy_id": "policy-0002",
+ "policy_id": "policy-0003",
  "epoch": {
   "id": "epoch-0001",
   "dag_snapshot": "fa3fa31397be4e5c1fab73bf4454a7a109a39778",
@@ -84,10 +84,47 @@
   "delta_ni": "0.05",
   "app_login": "sigaba-park-gate[bot]"
  },
- "profiles": [],
+ "profiles": [
+  {
+   "profile_id": "design-claude-codex-0001",
+   "role": "design",
+   "provider": "local-cli",
+   "model": "mixed-claude-code-codex",
+   "settings": {
+    "solvers": "claude-code,codex",
+    "effort": "low",
+    "max_budget_usd": 0.25
+   },
+   "budget": {
+    "max_model_calls": 5,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 50000,
+    "wall_seconds": 240,
+    "lean_seconds": 600
+   }
+  },
+  {
+   "profile_id": "cryptanalysis-claude-codex-0001",
+   "role": "cryptanalysis",
+   "provider": "local-cli",
+   "model": "mixed-claude-code-codex",
+   "settings": {
+    "solvers": "claude-code,codex",
+    "effort": "low",
+    "max_budget_usd": 0.25
+   },
+   "budget": {
+    "max_model_calls": 5,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 50000,
+    "wall_seconds": 240,
+    "lean_seconds": 600
+   }
+  }
+ ],
  "evaluator": {
-  "enabled": false,
-  "provider": null,
-  "max_trials_per_run": 0
+  "enabled": true,
+  "provider": "local-cli",
+  "max_trials_per_run": 400
  }
 }
