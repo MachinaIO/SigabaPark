@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_FiniteLogDefectExpansion", "title": "Finite coefficient expansion of a formal logarithm around a normalized baseline.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.FiniteLogDefectExpansion on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

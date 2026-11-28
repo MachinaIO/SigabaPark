@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_QuadrupleInputFiberCount", "title": "Candidate quadruples over distinct inputs form a product of input fibers.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.QuadrupleInputFiberCount on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}
