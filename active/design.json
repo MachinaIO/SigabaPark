@@ -1,7 +1,9 @@
 {
- "comparison_ids": [],
+ "comparison_ids": [
+  "sha256:55e69e9cb1379ad7578a31bd0ef2eadc9579ab92c72da7e76e86660891d1b170"
+ ],
  "contract_ids": [
-  "sha256:6dd1bd0a6e98490689b438d4ecdbfd1fb9cab05d386ab93b59be597950f72dd2"
+  "sha256:1dc1a2c9bcb03c4608b1834b1b0016a8e4e1400ac2b94360d87917426587e0a2"
  ],
  "curriculum": {
   "kind": "exploration",
@@ -29,9 +31,9 @@
   ]
  },
  "epoch_id": "epoch-0001",
- "notebook_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
- "policy_id": "policy-0003",
+ "notebook_sha256": "sha256:7865ed5be2c61289cc8b93a001ddb61a875c4bc6e9026091c503ceca5a4d3dfc",
+ "policy_id": "policy-0004",
  "role": "design",
  "schema": "sigaba.learning.active.v1",
- "updated_at": "2026-11-28T18:17:37Z"
+ "updated_at": "2026-11-28T21:36:58Z"
 }
