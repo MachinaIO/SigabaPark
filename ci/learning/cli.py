@@ -10,7 +10,9 @@ the records are part of the JSON output. Run `<command> --help` for the flags.
 Precheck and PR check (trusted, no pull request code):
     fetch, route, decide (alias decide-generator), labels, publish
 Sandbox (inside the environment image, no network):
-    certify
+    certify, lean-worker (the evaluator's Lean, a file queue: ci/learning/leanworker.py)
+Lean worker container (on the evaluator's runner):
+    lean-worker-command, lean-worker-start, lean-worker-stop
 Trusted evaluator (maintainer-authorized runner):
     evaluate, calibrate, anchor
 Selection cycle (scheduled):
@@ -155,6 +157,61 @@ def cmd_certify(a) -> int:
     return 0 if res["status"] == "certified" else 1
 
 
+def cmd_lean_worker(a) -> int:
+    from .leanworker import main_worker
+    n = main_worker(Path(a.io), Path(a.base), Path(a.core), Path(a.workdir), a.timeout)
+    emit({"ok": True, "served": n})
+    return 0
+
+
+def _worker_argv(a) -> list[str]:
+    from .leanworker import docker_argv
+    return docker_argv(a.image, Path(a.base), Path(a.io), a.name, a.timeout, a.memory, a.cpus)
+
+
+def cmd_lean_worker_command(a) -> int:
+    emit({"ok": True, "argv": _worker_argv(a)}, a.out)
+    return 0
+
+
+def cmd_lean_worker_start(a) -> int:
+    """Create the io directory, start the worker container detached, wait for a ping."""
+    import subprocess
+    from .leanworker import Client, WorkerError, prepare_io
+    prepare_io(Path(a.io))
+    argv = _worker_argv(a)
+    r = subprocess.run(argv, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    if r.returncode != 0:
+        raise CliError(f"docker run failed: {r.stderr.strip()[-2000:]}")
+    try:
+        Client(Path(a.io), stale=a.wait).ping(a.wait)
+    except WorkerError as e:
+        raise CliError(f"the Lean worker did not answer a ping: {e}") from None
+    emit({"ok": True, "container": a.name, "io": str(Path(a.io).resolve())}, a.out)
+    return 0
+
+
+def cmd_lean_worker_stop(a) -> int:
+    """Ask the worker to stop, save its log, remove the container (each step best effort)."""
+    import subprocess
+    from .leanworker import Client, WorkerError
+    out = {"ok": True, "stopped": False, "log": None}
+    try:
+        out["stopped"] = Client(Path(a.io)).stop(a.wait)
+    except (WorkerError, OSError, ValueError) as e:
+        out["stop_error"] = str(e)[:500]
+    if a.log:
+        with open(a.log, "wb") as f:
+            r = subprocess.run(["docker", "logs", a.name], stdout=f, stderr=subprocess.STDOUT,
+                               stdin=subprocess.DEVNULL)
+        out["log"] = a.log if r.returncode == 0 else None
+    r = subprocess.run(["docker", "rm", "-f", a.name], capture_output=True, text=True,
+                       stdin=subprocess.DEVNULL)
+    out["removed"] = r.returncode == 0
+    emit(out, a.out)
+    return 0
+
+
 # -- evaluator -------------------------------------------------------------------------------------
 
 
@@ -186,8 +243,15 @@ def _evaluator(a, pol: dict, role: str):
     provider, note = EV.provider_for(pol, profile, False)
     if provider is None:
         return pol, None, note, None, None
+    lw = getattr(a, "lean_worker", None)
+    if lw and (a.core or a.workdir):
+        raise CliError("give either --lean-worker or --core/--workdir, not both")
+    if lw:
+        from .leanworker import ContainerSampler, ContainerVerifier
+        return pol, provider, note, ContainerSampler(Path(lw)), ContainerVerifier(Path(lw))
     if not a.core or not a.workdir:
-        raise CliError("--core and --workdir are needed to sample and verify with Lean")
+        raise CliError("--lean-worker DIR, or --core and --workdir, are needed to sample and "
+                       "verify with Lean")
     work = Path(a.workdir)
     counter = iter(range(10 ** 9))
     sampler = EV.LeanSampler(lambda ns: LI.Workspace(work / "generators" / ns, Path(a.core)),
@@ -195,6 +259,14 @@ def _evaluator(a, pol: dict, role: str):
     verifier = EV.LeanTaskVerifier(lambda: LI.Workspace(work / f"answer-{next(counter):06d}",
                                                         Path(a.core), libs=("Answers",)))
     return pol, provider, note, sampler, verifier
+
+
+def _provider_errors(res: dict) -> None:
+    """Which solver's trials ended in provider errors, and of which kind (an expired login or a
+    used-up subscription shows here; no secret in it)."""
+    from .providers import PROVIDER_ERRORS
+    res["provider_errors"] = EV.provider_errors(res.get("records", []))
+    res["provider_error_kinds"] = {k: dict(v) for k, v in sorted(PROVIDER_ERRORS.items())}
 
 
 def _as_of(a) -> float | None:
@@ -214,6 +286,7 @@ def cmd_evaluate(a) -> int:
                                candidate=cand.read_bytes(), provider=provider,
                                provider_note=note, sampler=sampler, verifier=verifier,
                                as_of=_as_of(a))
+    _provider_errors(res)
     res["dry_run"] = a.dry_run
     res["published"] = publish(store, res["records"], a.publish and not a.dry_run)
     emit(res, a.out)
@@ -227,6 +300,7 @@ def cmd_calibrate(a) -> int:
     res = EV.calibrate(store=store, base=base, pol=pol, role=a.role, provider=provider,
                        provider_note=note, sampler=sampler, verifier=verifier, budget=a.budget,
                        as_of=_as_of(a))
+    _provider_errors(res)
     res["dry_run"] = a.dry_run
     res["published"] = publish(store, res["records"], a.publish and not a.dry_run)
     emit(res, a.out)
@@ -240,6 +314,7 @@ def cmd_anchor(a) -> int:
     res = EV.anchor(store=store, base=base, pol=pol, role=a.role, anchor_epoch=a.epoch,
                     provider=provider, provider_note=note, sampler=sampler, verifier=verifier,
                     as_of=_as_of(a), pairs=a.pairs)
+    _provider_errors(res)
     res["dry_run"] = a.dry_run
     res["published"] = publish(store, res["records"], a.publish and not a.dry_run)
     emit(res, a.out)
@@ -288,6 +363,7 @@ def cmd_cycle(a) -> int:
     out["designations"] = [{k: v for k, v in d.items() if k != "files"} | {
         "files": sorted(d["files"])} for d in res["designations"]]
     out["actions"] = bool(acts and (acts["designations"] or acts["comments"]))
+    _provider_errors(out)
     emit(out, a.out)
     return 0
 
@@ -529,13 +605,44 @@ def parser() -> argparse.ArgumentParser:
     s.add_argument("--smoke-seeds", type=int, default=2)
     s.add_argument("--timeout", type=float, default=1800)
 
+    s = add("lean-worker", cmd_lean_worker, "serve the evaluator's Lean requests from a file "
+            "queue (inside the environment image; ci/learning/leanworker.py)")
+    s.add_argument("--io", required=True)
+    s.add_argument("--base", default=".")
+    s.add_argument("--core", default="/core")
+    s.add_argument("--workdir", required=True)
+    s.add_argument("--timeout", type=float, default=1000, help="seconds per sampling Lean step")
+
+    def worker_flags(s, start: bool):
+        s.add_argument("--io", required=True, help="the host's io directory")
+        s.add_argument("--name", required=True, help="the container's name")
+        if start:
+            s.add_argument("--image", required=True, help="the environment image, by digest")
+            s.add_argument("--base", required=True, help="the base checkout (mounted read only)")
+            s.add_argument("--timeout", type=float, default=1000)
+            s.add_argument("--memory", default="12g")
+            s.add_argument("--cpus", default="4")
+        s.add_argument("--wait", type=float, default=300)
+
+    s = add("lean-worker-command", cmd_lean_worker_command, "the worker's `docker run` argv")
+    worker_flags(s, True)
+    s = add("lean-worker-start", cmd_lean_worker_start, "create the io directory, start the "
+            "worker container and wait for its ping")
+    worker_flags(s, True)
+    s = add("lean-worker-stop", cmd_lean_worker_stop, "stop the worker, save its log, remove "
+            "the container")
+    worker_flags(s, False)
+    s.add_argument("--log", help="file for the container's log")
+
     def evaluator_flags(s):
         s.add_argument("--base", required=True)
         s.add_argument("--records", required=True)
         s.add_argument("--dry-run", action="store_true")
         s.add_argument("--publish", action="store_true")
-        s.add_argument("--core")
+        s.add_argument("--core", help="a built core on this machine (with --workdir)")
         s.add_argument("--workdir")
+        s.add_argument("--lean-worker", help="the io directory of a running Lean worker "
+                       "container (instead of --core/--workdir)")
         s.add_argument("--as-of")
 
     s = add("evaluate", cmd_evaluate, "screen and confirm a notebook pull request")

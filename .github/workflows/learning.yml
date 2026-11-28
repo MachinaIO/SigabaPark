@@ -426,7 +426,11 @@ jobs:
 
   # The paid part, with a fixed budget per cycle: cycle.tasks x (roles + candidates) trials at
   # most. Maintainers give the `learning-evaluator` Environment the provider configuration; for
-  # the cycle to run unattended it must not require reviewers (a maintainer setting).
+  # the cycle to run unattended it must not require reviewers (a maintainer setting). By default
+  # it runs on a GitHub-hosted runner: Lean in a hardened container of the environment image
+  # (the Lean worker), the model CLIs pinned, the subscriptions' credentials
+  # (`CLAUDE_CODE_OAUTH_TOKEN`, `CODEX_AUTH_JSON`) in the cycle step only. A self-hosted runner
+  # with a built core (`LEARNING_EVALUATOR_CORE`) runs Lean directly instead.
   cycle:
     needs: cycle-candidates
     runs-on: ${{ vars.LEARNING_EVALUATOR_RUNNER || 'ubuntu-latest' }}
@@ -452,19 +456,103 @@ jobs:
         with:
           name: learning-candidates
           path: candidates
+      - name: Plan the evaluator
+        id: plan
+        env:
+          AUTHORIZED: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED }}
+          SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+        # mode: none (the evaluator is off or unauthorized: nothing to install, the run records
+        # `awaiting_evaluator`), core (a self-hosted runner with a built core) or worker (the
+        # default: Lean in the environment image, ci/learning/leanworker.py). The model CLIs are
+        # installed only for the solvers the policy's profiles name.
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          pol = json.load(open("base/meta/learning.json"))
+          e = next(e for e in json.load(open("base/env/environments.json"))["environments"]
+                   if e["state"] == "default")
+          assert re.fullmatch(r"[\w./:-]+@sha256:[0-9a-f]{64}", e["image"]), "pin the image by digest"
+          on = os.environ.get("AUTHORIZED") == "true" and pol["evaluator"]["enabled"] is True
+          mode = "none" if not on else ("core" if os.environ.get("SIGABA_CORE") else "worker")
+          names = set()
+          for p in pol["profiles"]:
+              s = p.get("settings") or {}
+              names |= {x.strip() for x in str(s.get("solvers") or s.get("solver") or "").split(",")}
+          print(f"mode={mode}\nimage={e['image']}")
+          print(f"claude={str(on and 'claude-code' in names).lower()}")
+          print(f"codex={str(on and 'codex' in names).lower()}")
+          PY
+      - name: Start the Lean worker (environment image; no network, no token, no secret)
+        if: steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          IMAGE: ${{ steps.plan.outputs.image }}
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        # The certify job's sandbox, long-lived: `docker run -d` of the base branch's
+        # `ci.learning.cli lean-worker` (argv: `ci.learning.cli lean-worker-command`), base
+        # checkout read only at /base, the queue directory at /io; then a ping. No secret is in
+        # this step's environment, and the command passes only fixed variables.
+        run: |
+          docker pull "$IMAGE"
+          python3 -m ci.learning.cli lean-worker-start --image "$IMAGE" --base . \
+            --io "$RUNNER_TEMP/lean-io" --name "$NAME" --wait 300
+      - name: Install the model CLIs (pinned)
+        if: steps.plan.outputs.claude == 'true' || steps.plan.outputs.codex == 'true'
+        env:
+          CLAUDE: ${{ steps.plan.outputs.claude }}
+          CODEX: ${{ steps.plan.outputs.codex }}
+        # Exact versions (checked: the flags ci/learning/solvers/ use exist in both).
+        run: |
+          pkgs=()
+          [ "$CLAUDE" = true ] && pkgs+=("@anthropic-ai/claude-code@2.1.325")
+          [ "$CODEX" = true ] && pkgs+=("@openai/codex@0.169.0")
+          npm install --prefix "$RUNNER_TEMP/model-clis" --no-fund --no-audit "${pkgs[@]}"
+          echo "$RUNNER_TEMP/model-clis/node_modules/.bin" >> "$GITHUB_PATH"
       - name: Run the selection cycle
         id: cycle
         working-directory: base
         env:
           SIGABA_LEARNING_EVALUATOR: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED == 'true' && 'authorized' || '' }}
           SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+          MODE: ${{ steps.plan.outputs.mode }}
+          # Only this step sees the subscriptions' credentials (never the Lean worker).
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CODEX_AUTH_JSON: ${{ secrets.CODEX_AUTH_JSON }}
         run: |
           args=()
-          [ -n "$SIGABA_CORE" ] && args+=(--core "$SIGABA_CORE" --workdir "$RUNNER_TEMP/learning-cycle")
+          case "$MODE" in
+            core) args+=(--core "$SIGABA_CORE" --workdir "$RUNNER_TEMP/learning-cycle") ;;
+            worker) args+=(--lean-worker "$RUNNER_TEMP/lean-io") ;;
+          esac
+          # The Codex login goes to a private file (never into an environment); each codex
+          # trial copies it into its fresh HOME. The Claude token stays in this process's
+          # environment, which the provider passes to the claude-code solver only.
+          auth_dir=$(umask 077 && mktemp -d "$RUNNER_TEMP/codex-auth.XXXXXX")
+          trap 'rm -rf "$auth_dir"' EXIT
+          if [ -n "$CODEX_AUTH_JSON" ]; then
+            (umask 077 && printf '%s' "$CODEX_AUTH_JSON" > "$auth_dir/auth.json")
+            export SIGABA_CODEX_AUTH_FILE="$auth_dir/auth.json"
+          fi
+          unset CODEX_AUTH_JSON
+          [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
           python3 -m ci.learning.cli cycle --candidates ../candidates/candidates.json --base . \
             --records ../learning-records --publish --actions ../actions "${args[@]}" \
             --out ../cycle.json
-          python3 -c 'import json; d = json.load(open("../cycle.json")); print("status: " + d["status"]); print(json.dumps(d["roles"], indent=1, sort_keys=True)[:20000])'
+          python3 -c 'import json; d = json.load(open("../cycle.json")); print("status: " + d["status"]); print(json.dumps(d["roles"], indent=1, sort_keys=True)[:20000]); print("provider errors: " + json.dumps(d.get("provider_errors"), sort_keys=True) + " " + json.dumps(d.get("provider_error_kinds"), sort_keys=True))'
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open("../cycle.json"))
+          kinds = d.get("provider_error_kinds") or {}
+          for solver, n in sorted((d.get("provider_errors") or {}).items()):
+              k = kinds.get(solver, {})
+              need = k.get("auth", 0) or k.get("rate_limit", 0) or k.get("cli_missing", 0)
+              msg = (f"solver {solver}: {n} trial(s) ended in provider errors {k}"
+                     + ("; renew its credentials (expired login) or wait for its usage limit"
+                        if need else ""))
+              print(f"::warning::{msg}")
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                  f.write(f"- {msg}\n")
+          PY
           python3 -c 'import json; print("act=" + ("true" if json.load(open("../cycle.json")).get("actions") else "false"))' >> "$GITHUB_OUTPUT"
       - name: Publish the records
         working-directory: learning-records
@@ -473,6 +561,21 @@ jobs:
           git config user.email "learning@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || { git commit -q -m "Selection cycle records" && git push -q; }
+      - name: Stop the Lean worker
+        if: always() && steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python3 -m ci.learning.cli lean-worker-stop --io "$RUNNER_TEMP/lean-io" --name "$NAME" \
+            --wait 60 --log "$RUNNER_TEMP/lean-worker.log" || docker rm -f "$NAME" || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always() && steps.plan.outputs.mode == 'worker'
+        with:
+          name: learning-cycle-lean-worker
+          path: ${{ runner.temp }}/lean-worker.log
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: steps.cycle.outputs.act == 'true'
         with:
@@ -541,6 +644,58 @@ jobs:
         with:
           ref: learning-records
           path: learning-records
+      - name: Plan the evaluator
+        id: plan
+        env:
+          AUTHORIZED: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED }}
+          SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+        # mode: none (the evaluator is off or unauthorized: nothing to install, the run records
+        # `awaiting_evaluator`), core (a self-hosted runner with a built core) or worker (the
+        # default: Lean in the environment image, ci/learning/leanworker.py). The model CLIs are
+        # installed only for the solvers the policy's profiles name.
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          pol = json.load(open("base/meta/learning.json"))
+          e = next(e for e in json.load(open("base/env/environments.json"))["environments"]
+                   if e["state"] == "default")
+          assert re.fullmatch(r"[\w./:-]+@sha256:[0-9a-f]{64}", e["image"]), "pin the image by digest"
+          on = os.environ.get("AUTHORIZED") == "true" and pol["evaluator"]["enabled"] is True
+          mode = "none" if not on else ("core" if os.environ.get("SIGABA_CORE") else "worker")
+          names = set()
+          for p in pol["profiles"]:
+              s = p.get("settings") or {}
+              names |= {x.strip() for x in str(s.get("solvers") or s.get("solver") or "").split(",")}
+          print(f"mode={mode}\nimage={e['image']}")
+          print(f"claude={str(on and 'claude-code' in names).lower()}")
+          print(f"codex={str(on and 'codex' in names).lower()}")
+          PY
+      - name: Start the Lean worker (environment image; no network, no token, no secret)
+        if: steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          IMAGE: ${{ steps.plan.outputs.image }}
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        # The certify job's sandbox, long-lived: `docker run -d` of the base branch's
+        # `ci.learning.cli lean-worker` (argv: `ci.learning.cli lean-worker-command`), base
+        # checkout read only at /base, the queue directory at /io; then a ping. No secret is in
+        # this step's environment, and the command passes only fixed variables.
+        run: |
+          docker pull "$IMAGE"
+          python3 -m ci.learning.cli lean-worker-start --image "$IMAGE" --base . \
+            --io "$RUNNER_TEMP/lean-io" --name "$NAME" --wait 300
+      - name: Install the model CLIs (pinned)
+        if: steps.plan.outputs.claude == 'true' || steps.plan.outputs.codex == 'true'
+        env:
+          CLAUDE: ${{ steps.plan.outputs.claude }}
+          CODEX: ${{ steps.plan.outputs.codex }}
+        # Exact versions (checked: the flags ci/learning/solvers/ use exist in both).
+        run: |
+          pkgs=()
+          [ "$CLAUDE" = true ] && pkgs+=("@anthropic-ai/claude-code@2.1.325")
+          [ "$CODEX" = true ] && pkgs+=("@openai/codex@0.169.0")
+          npm install --prefix "$RUNNER_TEMP/model-clis" --no-fund --no-audit "${pkgs[@]}"
+          echo "$RUNNER_TEMP/model-clis/node_modules/.bin" >> "$GITHUB_PATH"
       - name: Calibrate or assess
         working-directory: base
         env:
@@ -549,17 +704,49 @@ jobs:
           EPOCH: ${{ inputs.epoch }}
           SIGABA_LEARNING_EVALUATOR: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED == 'true' && 'authorized' || '' }}
           SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+          MODE: ${{ steps.plan.outputs.mode }}
+          # Only this step sees the subscriptions' credentials (never the Lean worker).
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CODEX_AUTH_JSON: ${{ secrets.CODEX_AUTH_JSON }}
         run: |
           case "$ROLE" in design|cryptanalysis) ;; *) echo "role: design | cryptanalysis"; exit 2 ;; esac
           args=()
-          [ -n "$SIGABA_CORE" ] && args+=(--core "$SIGABA_CORE" --workdir "$RUNNER_TEMP/learning-assess")
+          case "$MODE" in
+            core) args+=(--core "$SIGABA_CORE" --workdir "$RUNNER_TEMP/learning-assess") ;;
+            worker) args+=(--lean-worker "$RUNNER_TEMP/lean-io") ;;
+          esac
+          # The Codex login goes to a private file (never into an environment); each codex
+          # trial copies it into its fresh HOME. The Claude token stays in this process's
+          # environment, which the provider passes to the claude-code solver only.
+          auth_dir=$(umask 077 && mktemp -d "$RUNNER_TEMP/codex-auth.XXXXXX")
+          trap 'rm -rf "$auth_dir"' EXIT
+          if [ -n "$CODEX_AUTH_JSON" ]; then
+            (umask 077 && printf '%s' "$CODEX_AUTH_JSON" > "$auth_dir/auth.json")
+            export SIGABA_CODEX_AUTH_FILE="$auth_dir/auth.json"
+          fi
+          unset CODEX_AUTH_JSON
+          [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
           case "$ACTION" in
-            calibrate) python3 -m ci.learning.cli calibrate --role "$ROLE" --base . --records ../learning-records --publish "${args[@]}" ;;
+            calibrate) python3 -m ci.learning.cli calibrate --role "$ROLE" --base . --records ../learning-records --publish "${args[@]}" --out ../assess.json ;;
             anchor)
               [[ "$EPOCH" =~ ^[A-Za-z0-9._-]{1,64}$ ]] || { echo "bad epoch"; exit 2; }
-              python3 -m ci.learning.cli anchor --role "$ROLE" --epoch "$EPOCH" --base . --records ../learning-records --publish "${args[@]}" ;;
+              python3 -m ci.learning.cli anchor --role "$ROLE" --epoch "$EPOCH" --base . --records ../learning-records --publish "${args[@]}" --out ../assess.json ;;
             *) echo "unknown action $ACTION"; exit 2 ;;
           esac
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open("../assess.json"))
+          kinds = d.get("provider_error_kinds") or {}
+          for solver, n in sorted((d.get("provider_errors") or {}).items()):
+              k = kinds.get(solver, {})
+              need = k.get("auth", 0) or k.get("rate_limit", 0) or k.get("cli_missing", 0)
+              msg = (f"solver {solver}: {n} trial(s) ended in provider errors {k}"
+                     + ("; renew its credentials (expired login) or wait for its usage limit"
+                        if need else ""))
+              print(f"::warning::{msg}")
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                  f.write(f"- {msg}\n")
+          PY
       - name: Publish the records
         working-directory: learning-records
         run: |
@@ -567,6 +754,21 @@ jobs:
           git config user.email "learning@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || { git commit -q -m "Assessment records" && git push -q; }
+      - name: Stop the Lean worker
+        if: always() && steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python3 -m ci.learning.cli lean-worker-stop --io "$RUNNER_TEMP/lean-io" --name "$NAME" \
+            --wait 60 --log "$RUNNER_TEMP/lean-worker.log" || docker rm -f "$NAME" || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always() && steps.plan.outputs.mode == 'worker'
+        with:
+          name: learning-assess-lean-worker
+          path: ${{ runner.temp }}/lean-worker.log
+          if-no-files-found: ignore
+          retention-days: 14
 
   # On `main`: what was merged becomes a record. A generator version is certified again in the
   # sandbox at the merge commit (its record is about exactly what is on main); a changed notebook

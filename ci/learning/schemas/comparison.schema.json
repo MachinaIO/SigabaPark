@@ -229,6 +229,43 @@
    "type": "integer",
    "minimum": 1,
    "maximum": 100
+  },
+  "by_solver": {
+   "type": "object",
+   "maxProperties": 8,
+   "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "n",
+     "w",
+     "l",
+     "incumbent_successes",
+     "candidate_successes"
+    ],
+    "properties": {
+     "n": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "w": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "l": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "incumbent_successes": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "candidate_successes": {
+      "type": "integer",
+      "minimum": 0
+     }
+    }
+   }
   }
  },
  "$defs": {

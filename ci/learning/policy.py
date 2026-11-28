@@ -130,6 +130,17 @@ def profile(p: dict, role: str) -> dict | None:
     return next((pf for pf in p["profiles"] if pf["role"] == role), None)
 
 
+def solvers(profile: dict | None) -> list[str]:
+    """The profile's solvers in order: `settings.solvers` (comma-separated, e.g.
+    `"claude-code,codex"`) or `settings.solver`; [] when it names none (a mock profile)."""
+    s = (profile or {}).get("settings", {}) or {}
+    if isinstance(s.get("solvers"), str) and s["solvers"].strip():
+        return [x.strip() for x in s["solvers"].split(",")]
+    if isinstance(s.get("solver"), str) and s["solver"]:
+        return [s["solver"]]
+    return []
+
+
 def is_bootstrap_generator(p: dict, family_id: str, generator_id: str, version: int) -> bool:
     return {"family_id": family_id, "generator_id": generator_id, "version": version} in \
         p["bootstrap_generators"]

@@ -32,7 +32,8 @@ def build(*, stage: str, role: str, scope: str, provisional: bool, arms: list[di
     """The contract body. A `cycle` contract (one role's share of a selection cycle) carries
     `cycle` (`cycle_id`, `tasks`, `candidates`, `bonferroni_m`, `curriculum`), lists the
     incumbent and every candidate in `arms`, and takes its statistics from the policy's
-    `cycle` settings instead of `promotion`."""
+    `cycle` settings instead of `promotion`. With a profile naming solvers, `solvers` fixes the
+    assignment of task i to `solvers[i mod len]` (`evaluate.solver_for`)."""
     if stage not in STAGES:
         raise ValueError(f"unknown stage {stage}")
     if (stage == "cycle") != (cycle is not None):
@@ -41,6 +42,12 @@ def build(*, stage: str, role: str, scope: str, provisional: bool, arms: list[di
         raise ValueError("only a cycle contract has more than two arms")
     pr = POL.cycle(pol) if stage == "cycle" else pol["promotion"]
     extra = {"cycle": dict(cycle)} if cycle is not None else {}
+    # The task -> solver assignment, fixed before any model runs: task i goes to
+    # solvers[i mod len] for every arm (absent when the profile names no solver).
+    if names := POL.solvers(profile):
+        if len(set(names)) != len(names) or len(names) > 8:
+            raise ValueError("a profile's solvers must be distinct (at most 8)")
+        extra["solvers"] = names
     return {**extra, "schema": "sigaba.learning.contract.v1", "stage": stage, "role": role,
             "scope": scope, "provisional": provisional, "arms": arms, "mixture": mixture,
             "excluded_families": sorted(set(excluded_families)),

@@ -136,6 +136,9 @@ A `cycle` contract lists the incumbent first and then every candidate (`arm: "ca
 its `pr` and `head`; at most 101 arms; other stages have at most two), its `trials_planned` is
 `tasks x (1 + candidates)`, and it carries `cycle`: `{"cycle_id": "cycle-<32 hex>", "tasks",
 "candidates", "bonferroni_m", "curriculum": "calibrated" | "exploration"}`.
+`solvers` (optional: present when the profile names solvers): the task -> solver assignment,
+fixed before any model runs; task i (the pair or cycle task index, or the calibration trial's
+index) goes to `solvers[i mod len]`, for every arm.
 
 ### `sigaba.learning.trial.v1`
 `run_id`, `contract_id`, `stage`, `pair_id` (int index within the contract, or null for
@@ -148,7 +151,7 @@ provider_error | generation_error | verification_infra_error | canceled`), `chec
 (`{"verdict", "theorem_sha256"}` or null), `usage` (`{"model_calls", "input_tokens",
 "output_tokens", "reasoning_tokens", "cached_tokens", "wall_seconds", "lean_seconds"}`, each int or
 null when unavailable), `retries` (int), `certified_value` (`{"kind": "N"|"c", "value": int}` or
-null).
+null), `solver` (optional: the contract's solver for this task, or null).
 
 ### `sigaba.learning.calibration.v1`
 `role`, `family_id`, `generator_id`, `version`, `level`, `profile_id`, `reference_notebook_sha256`,
@@ -167,7 +170,9 @@ the cycle; `lower_bound` is then at `alpha / m`, Bonferroni), `notebook` (`{"inc
 "candidate_tokens", "cap_tokens", "tokenizer"}`), `usage` (`{"incumbent": {...},
 "candidate": {...}}`), `verdict` (`pass_performance | pass_compression | fail | inconclusive |
 awaiting_evaluator | stale | infra_error`), `reason`, `policy_id`, `epoch_id`, `anchor_epoch`
-(string or null; set for stage `anchor`).
+(string or null; set for stage `anchor`), `by_solver` (optional: `{solver: {"n", "w", "l",
+"incumbent_successes", "candidate_successes"}}` over the same pairs, summing to the pooled
+counts; a breakdown only, the pooled counts decide).
 
 ### `sigaba.learning.activation.v1`
 `role`, `predecessor_sha256`, `successor_sha256`, `pr`, `head`, `merge_commit`,
@@ -270,3 +275,21 @@ Decided by the maintainer:
 - **Unattended runs.** For the 5-hourly cycle to run without a person, the required reviewers of
   the `learning-evaluator` Environment must be removed (a maintainer setting); the Environment
   still holds the provider configuration and is limited to `main`.
+- **Hosted evaluator.** The evaluator runs on a GitHub-hosted runner. Lean runs in a long-lived
+  container of the environment image (`ci/learning/leanworker.py`) with `certify`'s hardening and
+  no secret; the evaluator talks to it only through a file queue. Lean (uid 1000) cannot write the
+  queue: the runner's user owns `/io` and `/io/requests` (mode 0755; the worker refuses to start
+  if Lean's uid owns them or could write them), `/io/responses` becomes root's at start (root
+  without CAP_DAC_OVERRIDE writes responses, mode 0644, only after every Lean process of the
+  request was killed), and the worker validates every request strictly (sizes capped, a solution
+  at most 1 MiB). A timeout, a dead worker or a malformed response is an infrastructure error
+  (retried on the same frozen task, never resampled), never a score. The subscriptions'
+  credentials (`CLAUDE_CODE_OAUTH_TOKEN`; `CODEX_AUTH_JSON`, written to a private file and copied
+  into each codex trial's fresh HOME with mode 0600) are given to the cycle step only, each
+  solver receives only its own, and no Lean process receives any (`lean_iface.lean_env` drops
+  credential-like variables even on a self-hosted runner).
+- **Two models, one notebook per role.** A profile may name several solvers
+  (`settings.solvers`); task i of a contract goes to `solvers[i mod len]` for every arm (frozen in
+  the contract's `solvers`, recorded per trial as `solver`), and the decision uses the pooled
+  paired counts; `by_solver` in a comparison is a breakdown only. An expired login or a used-up
+  subscription is a provider error (infrastructure), never `unsolved`.
