@@ -1,0 +1,12 @@
+{
+  "name": "WE_GapSVPTrapdoor",
+  "title": "GapSVP witness encryption with gadget-trapdoor LWE decryption",
+  "description": "Defines the parameter tuple, GapSVP-structured ciphertext components (ct1, ct2), honest trapdoor decryption residual (decResidual), and witnessless decryption attack (witnesslessAttack) when a public gadget trapdoor R is exposed.",
+  "tags": [
+    "witness-encryption",
+    "lattice",
+    "gapsvp",
+    "lwe",
+    "trapdoor"
+  ]
+}
