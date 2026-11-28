@@ -223,7 +223,12 @@ jobs:
     needs: route
     # Only when meta/learning.json enables the evaluator: otherwise nothing waits for the
     # Environment's approval and the decision is `awaiting_evaluator`.
-    if: needs.route.outputs.route == 'notebook' && needs.route.outputs.evaluate == 'true'
+    # Pull requests only: a merge group reuses the trusted comparison already recorded for the
+    # candidate's exact bytes against the same incumbent and epoch (`learning-decide` checks it),
+    # instead of paying for a second evaluation.
+    if: >-
+      github.event_name == 'pull_request_target' &&
+      needs.route.outputs.route == 'notebook' && needs.route.outputs.evaluate == 'true'
     # The evaluator needs the pinned core built (Lean) and the model's CLI: a runner the
     # maintainers provide (variable LEARNING_EVALUATOR_RUNNER, e.g. a self-hosted runner label).
     # Maintainers protect this Environment (required reviewers, `main` only) and set in it
