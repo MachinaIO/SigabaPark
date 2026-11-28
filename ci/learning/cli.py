@@ -13,6 +13,9 @@ Sandbox (inside the environment image, no network):
     certify
 Trusted evaluator (maintainer-authorized runner):
     evaluate, calibrate, anchor
+Selection cycle (scheduled):
+    cycle-candidates (read-only GitHub access), cycle (the evaluator),
+    cycle-apply (the gate's App: designation pull requests, comments, closing)
 On push to main:
     activate
 Read only:
@@ -27,9 +30,9 @@ import json
 import sys
 from pathlib import Path
 
-from . import activation as A, canon, curriculum as CU, decide as DE, evaluate as EV, \
-    lean_iface as LI, notebooks as NB, policy as POL, records as RS, registry, route as RT, \
-    schema, sources
+from . import activation as A, canon, curriculum as CU, cycle as CY, decide as DE, \
+    evaluate as EV, lean_iface as LI, notebooks as NB, policy as POL, records as RS, registry, \
+    route as RT, schema, sources
 
 
 class CliError(Exception):
@@ -243,6 +246,57 @@ def cmd_anchor(a) -> int:
     return 0
 
 
+# -- selection cycle -------------------------------------------------------------------------------
+
+
+def cmd_cycle_candidates(a) -> int:
+    base = Path(a.base)
+    pol = POL.load_base(base)
+    man = CY.collect(CY.GitHub(), a.repo, base, a.main, Path(a.dir), pol,
+                     Path(a.dag_records) if a.dag_records else None)
+    emit({"ok": True, "candidates": [c["pr"] for c in man["candidates"]],
+          "pending_designations": man["pending_designations"],
+          "skipped": man["skipped"], "deferred": man["deferred"]}, a.out)
+    return 0
+
+
+def cmd_cycle(a) -> int:
+    base, store = Path(a.base), store_of(a.records)
+    pol = POL.load_base(base)
+    if a.candidates:
+        man, cands = CY.load_candidates(Path(a.candidates))
+        pending = man.get("pending_designations", [])
+    else:
+        cands, pending = [], []
+    # A dry run gives a role without a profile a mock one (as `evaluate --dry-run`).
+    eff = pol
+    if a.dry_run:
+        for role in NB.ROLES:
+            eff = _evaluator(a, eff, role)[0]
+
+    def evaluator(role):
+        _, provider, note, sampler, verifier = _evaluator(a, eff, role)
+        return provider, note, sampler, verifier
+    res = CY.run_cycle(store=store, base=base, pol=eff, candidates=cands,
+                       evaluator=evaluator, pending_roles=pending, as_of=_as_of(a))
+    res["dry_run"] = a.dry_run
+    res["published"] = publish(store, res["records"], a.publish and not a.dry_run)
+    acts = None
+    if a.actions and not a.dry_run and res["status"] != "awaiting_evaluator":
+        acts = CY.write_actions(res, Path(a.actions))
+    out = {k: v for k, v in res.items() if k not in ("designations",)}
+    out["designations"] = [{k: v for k, v in d.items() if k != "files"} | {
+        "files": sorted(d["files"])} for d in res["designations"]]
+    out["actions"] = bool(acts and (acts["designations"] or acts["comments"]))
+    emit(out, a.out)
+    return 0
+
+
+def cmd_cycle_apply(a) -> int:
+    emit({"ok": True, **CY.apply_actions(CY.GitHub(), a.repo, Path(a.actions))}, a.out)
+    return 0
+
+
 # -- activation ------------------------------------------------------------------------------------
 
 
@@ -293,6 +347,9 @@ def cmd_status(a) -> int:
             sel = CU.select(registry.usable(store, base, pol, role), arms, pol)
         out["roles"][role] = {
             "notebook": cons[role],
+            "pointer": {"path": f"active/{role}.json",
+                        "present": (base / "active" / f"{role}.json").exists(),
+                        "problems": CY.pointer_problems(base, role)},
             "generators": {s: sum(1 for g in gens if g["state"] == s)
                            for s in sorted({g["state"] for g in gens})},
             "curriculum": sel,
@@ -366,6 +423,8 @@ def cmd_doctor(a) -> int:
         checks["evaluator"] = {"ok": True, "enabled": ev["enabled"], "provider": ev["provider"],
                                "roles": prov}
         for r in NB.ROLES:
+            pp = CY.pointer_problems(base, r)
+            checks[f"pointer:{r}"] = {"ok": not pp, "problems": pp}
             data = NB.read_active_file(base, r)
             checks[f"notebook:{r}"] = {"ok": not NB.problems(data, pol),
                                        "problems": NB.problems(data, pol),
@@ -495,6 +554,25 @@ def parser() -> argparse.ArgumentParser:
     s.add_argument("--pairs", type=int)
     evaluator_flags(s)
 
+    s = add("cycle-candidates", cmd_cycle_candidates, "list, re-route and fetch the ready "
+            "notebook pull requests of the next selection cycle (GitHub API, read only)")
+    s.add_argument("--repo", required=True)
+    s.add_argument("--base", required=True, help="checkout of main")
+    s.add_argument("--main", required=True, help="main's commit (full SHA)")
+    s.add_argument("--dir", required=True, help="output directory (candidates.json, pr-N/)")
+    s.add_argument("--dag-records", help="checkout of the DAG's `records` branch")
+
+    s = add("cycle", cmd_cycle, "run one selection cycle (both roles) with a fixed budget")
+    s.add_argument("--candidates", help="candidates.json of cycle-candidates (none: "
+                   "calibration-only cycles)")
+    s.add_argument("--actions", help="directory for actions.json and the designation files")
+    evaluator_flags(s)
+
+    s = add("cycle-apply", cmd_cycle_apply, "open the designation pull requests and comment on "
+            "and close the evaluated candidates (the gate's App token in GH_TOKEN)")
+    s.add_argument("--repo", required=True)
+    s.add_argument("--actions", required=True, help="directory written by `cycle --actions`")
+
     s = add("activate", cmd_activate, "record the activation of a merged notebook")
     s.add_argument("--role", default="auto", choices=NB.ROLES + ("auto",))
     s.add_argument("--base", required=True, help="checkout of main at the merge commit")
@@ -555,7 +633,8 @@ def main(argv: list[str] | None = None) -> int:
     a = parser().parse_args(argv)
     try:
         return a.fn(a)
-    except (CliError, POL.PolicyError, RS.RecordError, A.ActivationError, OSError,
+    except (CliError, CY.CycleError, CY.HttpError, POL.PolicyError, RS.RecordError,
+            A.ActivationError, OSError,
             ValueError, KeyError, json.JSONDecodeError) as e:
         emit({"error": f"{type(e).__name__}: {e}"[:4000]})
         return 2

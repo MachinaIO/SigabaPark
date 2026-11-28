@@ -77,6 +77,13 @@
   "provisional_within_family": false,
   "require_family_disjoint": true
  },
+ "cycle": {
+  "tasks": 10,
+  "max_candidates": 30,
+  "alpha": "0.05",
+  "delta_ni": "0.05",
+  "app_login": "sigaba-park-gate[bot]"
+ },
  "profiles": [],
  "evaluator": {
   "enabled": false,

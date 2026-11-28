@@ -614,8 +614,20 @@ def calibrate(*, store: Store, base: Path, pol: dict, role: str, provider: Provi
                    eng.now(), pol)
     eng.new.append(con)
     res = eng.run_calibration(con, gens, plan, ref)
+    t_now = clock() if as_of is None else as_of
+    calibration_rows(eng, store, gens, pol, role, profile, ref_sha, con, res["trials"], t_now)
+    return {"status": "done", "reason": "", "records": eng.new,
+            "generation_failures": eng.generation_failures}
+
+
+def calibration_rows(eng: Engine, store: Store, gens: dict, pol: dict, role: str, profile: dict,
+                     ref_sha: str, con: dict, trials: list[dict], t_now: float) -> list[dict]:
+    """One calibration record per arm (generator version x level) of `trials` (the reference
+    notebook's trials of contract `con`), sealed into `eng`. Infrastructure errors are counted
+    apart, never as failures. `selected` and `eligibility` are derived after adding the batch to
+    the compatible calibrations already stored (same role, profile and reference notebook)."""
     batch: dict[tuple, list[dict]] = {}
-    for t in res["trials"]:
+    for t in trials:
         batch.setdefault((t["family_id"], t["generator_id"], t["version"], t["level"]),
                          []).append(t)
     rows = []
@@ -636,23 +648,21 @@ def calibrate(*, store: Store, base: Path, pol: dict, role: str, provider: Provi
                      "p_hat": s / n if n else None,
                      "ci": {"method": "wilson-95", "low": ci[0], "high": ci[1]} if ci else None,
                      "usage": sum_usage([t["usage"] for t in ts]), "state": "fresh"})
-    # Selection and eligibility after adding this batch (derived, recorded for the report).
-    t_now = clock() if as_of is None else as_of
     fake = [dict(r, created_at=canon.now(lambda: t_now), record_id="x") for r in rows]
     merged = CU.aggregate(store.read("calibration") + fake, role, profile["profile_id"], ref_sha,
                           pol["curriculum"]["stale_after_days"], t_now)
     sel = {(s["family_id"], s["generator_id"], s["version"]): s
            for s in CU.select(list(gens.values()), merged, pol)}
+    out = []
     for r in rows:
-        s = sel[(r["family_id"], r["generator_id"], r["version"])]
-        r["selected"] = s["level"] == r["level"]
+        s = sel.get((r["family_id"], r["generator_id"], r["version"]))
+        r["selected"] = s is not None and s["level"] == r["level"]
         r["eligibility"] = s["eligibility"] if r["selected"] else (
             "uncalibrated" if merged[(r["family_id"], r["generator_id"], r["version"],
                                       r["level"])]["n"] < pol["curriculum"]["min_samples"]
             else "low_priority")
-        eng.seal(r)
-    return {"status": "done", "reason": "", "records": eng.new,
-            "generation_failures": eng.generation_failures}
+        out.append(eng.seal(r))
+    return out
 
 
 def anchor(*, store: Store, base: Path, pol: dict, role: str, anchor_epoch: str,

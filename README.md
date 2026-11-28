@@ -25,7 +25,8 @@ runs the trusted `#sigaba_neo_check`.
 | `meta/assumptions.json`, `meta/promotions.json` | claim metadata, nodes promoted to std | maintainers |
 | branch `records` | verification records, `<env>.jsonl` | CI |
 | `generators/<role>/<family>/<id>/v<NNNN>/` | certified problem generators (`manifest.json`, `Generate.lean`, `Certificate.lean`), added only | learning pull requests |
-| `notebooks/design.md`, `notebooks/cryptanalysis.md` | the active role notebooks | evaluated notebook pull requests |
+| `notebooks/design.md`, `notebooks/cryptanalysis.md` | the active role notebooks | designation pull requests of the selection cycle (notebook pull requests are candidates) |
+| `active/design.json`, `active/cryptanalysis.json` | the current-best pointers (notebook hash, curriculum, evidence) | designation pull requests (the gate's App only) |
 | `meta/learning.json` | learning policy: approved families, profiles, limits, epoch, evaluator | maintainers |
 | `ci/learning/`, `.github/workflows/` | the CI code of this repository | administrators (bypass only) |
 | branches `learning-records`, `learning-report` | learning records (JSONL) and the generated report | the `learning` workflow |
@@ -49,43 +50,75 @@ improve Design AI and Cryptanalysis AI by two kinds of pull request, published w
   `SigabaNeo.Benchmark.Certified <family> L k h <generate>` (the family's exact solvability and
   semantic-diversity predicates for every level and seed; `k` and `h` come from
   `meta/learning.json`, never from the manifest), and smoke-samples seeds through the
-  kernel-linked runtime bridge.
-- **Notebook**: exactly one of `notebooks/<role>.md`. The trusted evaluator (paired fresh-seed
-  screen, then an independent confirmation against the active notebook; `ci/learning/stats.py`)
-  decides. With `evaluator.enabled = false` (the default) it is `awaiting_evaluator`; nothing is
-  run and nothing is invented.
+  kernel-linked runtime bridge. A certified generator of a writer or of an `automerge` author
+  (`meta/trusted.json`, the gate's rule) is queued for merging automatically by the gate's App;
+  others wait for a maintainer.
+- **Notebook**: exactly one of `notebooks/<role>.md`. It is a **candidate** only: nothing is
+  evaluated at pull request time, and `learning-decide` fails with `learning:queued` so that it is
+  never merged by hand. The periodic selection cycle decides.
+
+**The selection cycle** (every 5 hours, or `workflow_dispatch` action `cycle`) has a fixed budget
+that does not grow with the number of pull requests. It takes the open, ready notebook pull
+requests first come first served (by when they last became ready for review), re-routes each
+from its head, and keeps at most `cycle.max_candidates` (30) over both roles. Per role it freezes
+one contract and draws `cycle.tasks` (10) fresh tasks once; the active notebook and every
+candidate get one trial on each of the same tasks, so a cycle costs at most
+`tasks x (1 + candidates)` trials per role (310 with 30 candidates). Each candidate's paired
+result gets a Clopper-Pearson union lower bound at `alpha / m` (Bonferroni over the role's `m`
+candidates); the passing candidate with the largest bound wins (ties: shorter, then earlier).
+The active notebook's trials double as calibration data, so the curriculum (the level of each
+generator nearest the target success rate, family-balanced) improves every cycle; a role without
+candidates still gets a calibration-only cycle.
+
+**The current best on `main`**: `active/<role>.json` names the active notebook's hash, the
+curriculum and the evidence. When a cycle has a winner or a changed curriculum, the gate's App
+opens a **designation pull request** changing exactly `active/<role>.json` (and the winner's
+`notebooks/<role>.md`), enables auto-merge, and comments on and closes every evaluated
+candidate. `learning-decide` passes a designation only if it says exactly what the trusted
+records on `learning-records` say (the cycle record names the pointer's digest; the notebook is
+the winner of a valid comparison against the current active notebook; policy and epoch
+unchanged). After the merge, `learning` records the activation (compare-and-swap on the active
+notebook) and publishes the report (`index.html`, `LEARNING.md`, CSV, JSON) to the branch
+`learning-report`, which also checks every `active/<role>.json` against `notebooks/<role>.md`.
+The records format, the cycle in detail and the deviations from the specification (automatic
+merging, ten shared tasks per candidate, calibration from the cycle, unattended runs) are in
+`ci/learning/RECORDS.md`.
 
 Mixed pull requests, and any change to `ci/`, `.github/`, `meta/` or `env/`, fail both `gate` and
-`learning`: only an administrator's bypass merges them. Learning pull requests are never merged
-automatically; a passing check is not permission to merge. After a merge, `learning` records the
-certification or the notebook's activation (compare-and-swap on the active notebook) on the
-branch `learning-records`, and publishes the report (`index.html`, `LEARNING.md`, CSV, JSON) to
-the branch `learning-report`. The records format is `ci/learning/RECORDS.md`.
+`learning`: only an administrator's bypass merges them. Nobody but the gate's App changes
+`active/`.
 
 Maintainers' setup:
 
 1. Require `learning-decide` next to the gate's `decide` in the ruleset of `main`, with the merge
    queue (one pull request per merge group). Protect `learning-records` and `learning-report`
    (no force push, no deletion, writes by the `learning` workflow and administrators only).
-2. Create the Environment `learning-evaluator` (required reviewers, `main` only). Evaluation
-   needs a runner with the pinned core built and the model's CLI: set the repository variable
-   `LEARNING_EVALUATOR_RUNNER` (e.g. a self-hosted runner label) and, in the Environment,
-   `LEARNING_EVALUATOR_AUTHORIZED = true` and `LEARNING_EVALUATOR_CORE` (the core checkout on that
-   runner). Then add a profile (`provider: local-cli`, `settings.solver: claude-code`, a budget)
-   and enable `evaluator` in `meta/learning.json` — only when a paid evaluation budget is
-   authorized. Solvers are programs in `ci/learning/solvers/` chosen by name
-   (`ci/learning/providers.py`); `scripted-fixture` is a model-free pipeline test for the
-   bootstrap families. A maintainer may instead run the same evaluator on their own machine
-   (`SIGABA_LEARNING_EVALUATOR=authorized python3 -m ci.learning.cli evaluate ... --core <core>
-   --workdir <dir> --publish`) and push the records to `learning-records`.
-3. Certification needs an environment whose core has the benchmark commands
+2. The gate's GitHub App (`GATE_APP_ID`, `GATE_APP_KEY` in the Environment `gate`, `main` only)
+   also opens designation pull requests and comments on and closes notebook pull requests: it
+   needs contents, pull requests and issues write. Its bot login is `cycle.app_login` in
+   `meta/learning.json` (default `sigaba-park-gate[bot]`).
+3. Create the Environment `learning-evaluator` (`main` only). For the 5-hourly cycle to run
+   unattended it must **not** require reviewers. The cycle needs a runner with the pinned core
+   built and the model's CLI: set the repository variable `LEARNING_EVALUATOR_RUNNER` (e.g. a
+   self-hosted runner label) and, in the Environment, `LEARNING_EVALUATOR_AUTHORIZED = true` and
+   `LEARNING_EVALUATOR_CORE` (the core checkout on that runner). Then add a profile
+   (`provider: local-cli`, `settings.solver: claude-code`, a budget), enable `evaluator` and set
+   `promotion.provisional_within_family = true` (the cycle's evidence is within-family) in
+   `meta/learning.json` — only when a paid evaluation budget is authorized. Solvers are programs
+   in `ci/learning/solvers/` chosen by name (`ci/learning/providers.py`); `scripted-fixture` is a
+   model-free pipeline test for the bootstrap families. A maintainer may instead run a cycle on
+   their own machine (`SIGABA_LEARNING_EVALUATOR=authorized python3 -m ci.learning.cli cycle
+   --candidates <dir>/candidates.json ... --core <core> --workdir <dir> --publish`) and push the
+   records to `learning-records`.
+4. Certification needs an environment whose core has the benchmark commands
    (`SigabaNeo.Trusted.GeneratorCheck`): add it to `env/environments.json` as for any core
    release.
-4. Approve families (`families` in `meta/learning.json`: the Lean adapter's module and name,
+5. Approve families (`families` in `meta/learning.json`: the Lean adapter's module and name,
    its source digest, `seed_bits`, `entropy_bits`, `max_levels`, group and assessment split)
    after reviewing the adapter for vacuity and meaning. A family is approved before any
    generator uses it.
 
 Run locally (no model calls): `python3 -m ci.learning.cli status --base .`,
-`python3 -m ci.learning.cli report --records <learning-records checkout> --out report/`, and
-`python3 -m unittest discover -s ci/learning/tests -t .`.
+`python3 -m ci.learning.cli cycle --base . --records <learning-records checkout> --dry-run`,
+`python3 -m ci.learning.cli report --records <learning-records checkout> --out report/ --base .`,
+and `python3 -m unittest discover -s ci/learning/tests -t .`.

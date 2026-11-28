@@ -15,8 +15,18 @@ Comparison verdicts (method `cp-union-v1`, `LB = CP_lower(w,n,a/2) - CP_upper(l,
 * a passing confirm verdict whose evidence is provisional within-family (`fresh_seed`) becomes
   `inconclusive` unless the policy authorizes provisional activation.
 
-The pull request check (`decide`) never merges: learning pull requests are never auto-merged; a
-passing generator or notebook gets `learning:needs-maintainer` for the normal review.
+The pull request check (`decide`):
+
+* generator: passes when certified; `automerge` is set when the author is a writer or on
+  `meta/trusted.json`'s `automerge` list (the gate's rule), and the workflow's `merge` job then
+  queues it with the gate's App token; otherwise `learning:needs-maintainer`;
+* notebook: always fails with `learning:queued`: a notebook pull request is a candidate of the
+  next periodic selection cycle (`cycle.py`), which comments its result and closes it; it is
+  never merged by hand;
+* designation (the gate App's pull request from a cycle): passes only when the pointer equals
+  the one a trusted cycle record names, the notebook bytes (if any) are the winner of a valid
+  passing `cycle` comparison against the current active notebook, and the policy and epoch are
+  unchanged.
 """
 
 from __future__ import annotations
@@ -25,12 +35,13 @@ import json
 from fractions import Fraction
 from pathlib import Path
 
-from . import activation as A, contract as C, policy as POL, records as RS, sampling, schema, \
-    stats
+from . import activation as A, canon, contract as C, policy as POL, records as RS, sampling, \
+    schema, stats
 from .records import Store
 
 LABELS = ("learning:not-accepted", "learning:rejected", "learning:needs-maintainer",
-          "learning:awaiting-evaluator", "learning:inconclusive")
+          "learning:awaiting-evaluator", "learning:inconclusive", "learning:queued",
+          "learning:designation")
 
 
 def shorter(nb: dict) -> bool:
@@ -41,10 +52,17 @@ def shorter(nb: dict) -> bool:
 
 
 def comparison_verdict(stage: str, counts: dict, planned: int, complete: bool, nb: dict,
-                       pol: dict, scope: str, provisional: bool) -> tuple[str, str, dict]:
-    """(verdict, reason, bounds)."""
+                       pol: dict, scope: str, provisional: bool, family_size: int = 1) \
+        -> tuple[str, str, dict]:
+    """(verdict, reason, bounds). A `cycle` comparison uses the policy's `cycle` alpha and
+    delta_NI, the bound at `alpha / family_size` (Bonferroni over the candidates of the role
+    in that cycle), and otherwise the confirm rules."""
     pr = pol["promotion"]
-    alpha, delta = POL.prob(pr["alpha"]), POL.prob(pr["delta_ni"])
+    if stage == "cycle":
+        cy = POL.cycle(pol)
+        alpha, delta = POL.prob(cy["alpha"]) / max(1, family_size), POL.prob(cy["delta_ni"])
+    else:
+        alpha, delta = POL.prob(pr["alpha"]), POL.prob(pr["delta_ni"])
     n = counts["n"]
     bounds = stats.cp_union(counts["w"], counts["l"], n, alpha)
     if not complete or n != planned:
@@ -70,7 +88,7 @@ def comparison_verdict(stage: str, counts: dict, planned: int, complete: bool, n
         return "inconclusive", (f"LB = {lb:.4f}, UB = {ub:.4f}" +
                                 ("" if short else "; a note that is not shorter needs LB > 0")), \
             bounds
-    if stage == "confirm" and provisional and not pr["provisional_within_family"]:
+    if stage in ("confirm", "cycle") and provisional and not pr["provisional_within_family"]:
         return "inconclusive", (why + "; the evidence is within-family (fresh_seed) and the "
                                 "policy does not authorize provisional activation"), bounds
     if stage == "anchor":
@@ -127,7 +145,24 @@ def decide(route: dict, *, certify: dict | None = None, exit_code: int | None = 
         return _decision("success", [], "Mathematical nodes only: the gate decides.", quiet=True)
     if r == "generator":
         return decide_generator(route, certify, exit_code, env, base, base_sha, created_at)
+    if r == "designation":
+        return decide_designation(route, store, base)
     return decide_notebook(route, store, base)
+
+
+def automerge_author(base: Path | None, route: dict) -> bool:
+    """The gate's rule (`dag_tools.precheck`): a writer in `collaborators` mode, or a login on
+    `meta/trusted.json`'s `automerge` list."""
+    if base is None:
+        return False
+    p = Path(base) / "meta" / "trusted.json"
+    try:
+        trusted = json.loads(p.read_text()) if p.exists() else {}
+    except (OSError, json.JSONDecodeError):
+        return False
+    from .route import WRITERS
+    writer = trusted.get("mode") == "collaborators" and route.get("permission") in WRITERS
+    return bool(writer or route.get("author") in trusted.get("automerge", []))
 
 
 def decide_generator(route: dict, result: dict | None, exit_code: int | None, env: str | None,
@@ -197,12 +232,19 @@ def decide_generator(route: dict, result: dict | None, exit_code: int | None, en
              f"- Smoke samples: {sum(1 for s in result['smoke'] if s['status'] == 'ok')} ok of "
              f"{len(result['smoke'])} (runtime sanity only; never a source of entropy)"]
     lines += [f"- {p}" for p in (result["lean_result"]["problems"] + result["problems"])[:50]]
-    if certified:
-        lines.append("\nCertified. Learning pull requests are never merged automatically: a "
+    automerge = certified and automerge_author(base, route)
+    if certified and automerge:
+        lines.append(f"\nCertified. @{route['author']} may merge automatically (a writer or on "
+                     "the automerge list): the gate's App queues this commit for the merge "
+                     "queue.")
+    elif certified:
+        lines.append(f"\nCertified. @{route['author']} is not on the automerge list, so a "
                      "maintainer reviews and merges it.")
-    return _decision("success" if certified else "failure",
-                     ["learning:needs-maintainer"] if certified else ["learning:rejected"],
-                     "\n".join(lines), records)
+    labels = ([] if automerge else ["learning:needs-maintainer"]) if certified \
+        else ["learning:rejected"]
+    out = _decision("success" if certified else "failure", labels, "\n".join(lines), records)
+    out["automerge"] = automerge
+    return out
 
 
 def _smoke_ctx(g: dict, revision: str | None) -> str:
@@ -211,46 +253,94 @@ def _smoke_ctx(g: dict, revision: str | None) -> str:
 
 
 def decide_notebook(route: dict, store: Store | None, base: Path | None) -> dict:
+    """A notebook pull request is a candidate only: it is queued for the next selection cycle
+    and this check fails, so that it is never merged by hand (the cycle's designation pull
+    request brings a winner to main)."""
     nb = route["notebook"]
-    head = None if route["event"] == "merge_group" else route["revision"]
-    try:
-        pol = POL.load_base(base)
-        state = A.active(store, nb["role"])
-    except (POL.PolicyError, A.ActivationError, RS.RecordError, TypeError) as e:
-        return _decision("failure", ["learning:needs-maintainer"],
-                         f"### Notebook `{nb['path']}`\n\nThe learning state is not usable: {e}")
-    if state["active"] != nb["incumbent_sha256"]:
-        return _decision("failure", ["learning:needs-maintainer"],
-                         f"### Notebook `{nb['path']}`\n\nThe notebook on main "
-                         f"({nb['incumbent_sha256']}) is not the replayed active notebook "
-                         f"({state['active']}); a maintainer must reconcile them.")
-    comp, why = A.find_valid(store, pol, nb["role"], nb["sha256"], nb["incumbent_sha256"], head)
     size = (f"{nb['bytes']} bytes, {nb['tokens']} tokens ({nb['tokenizer']['kind']} proxy); "
             f"active notebook {nb['incumbent_bytes']} bytes, {nb['incumbent_tokens']} tokens")
-    if comp is not None:
-        return _decision("success", ["learning:needs-maintainer"], "\n".join([
-            f"### Notebook `{nb['path']}`: `{comp['verdict']}`", "",
-            f"- Scope: `{comp['scope']}`" + (" (provisional)" if comp["provisional"] else ""),
-            f"- Pairs: {comp['n']}, wins {comp['w']}, losses {comp['l']}, "
-            f"delta_hat {comp['delta_hat']:.4f}, LB {comp['lower_bound']:.4f} "
-            f"({comp['method']}, alpha {comp['alpha']})",
-            f"- Size: {size}", f"- Comparison: `{comp['record_id']}`", "",
-            "A passing verdict is not permission to merge: a maintainer merges it, and the "
-            "activation re-checks the incumbent (compare-and-swap)."]),
-            comparison_id=comp["record_id"])
-    pending = [c for c in store.read("comparison") if c["role"] == nb["role"] and
-               c["candidate_sha256"] == nb["sha256"]]
-    label = "learning:awaiting-evaluator"
-    if pending and pending[-1]["verdict"] in ("fail", "inconclusive", "infra_error") and \
-            pending[-1]["incumbent_sha256"] == nb["incumbent_sha256"]:
-        label = "learning:inconclusive" if pending[-1]["verdict"] != "fail" else \
-            "learning:rejected"
-    return _decision("failure", [label], "\n".join(
-        [f"### Notebook `{nb['path']}`: no valid passing comparison", "", f"- Size: {size}"] +
-        [f"- {w}" for w in why[:10]] +
-        ["", "The trusted evaluator compares it with the active notebook (screen, then an "
-         "independent confirmation). Until a valid confirm verdict exists for this exact head "
-         "and incumbent, this check fails."]))
+    return _decision("failure", ["learning:queued"], "\n".join([
+        f"### Notebook `{nb['path']}`: queued for the next selection cycle", "",
+        f"- Candidate: `{nb['sha256']}`", f"- Size: {size}", "",
+        "Notebook pull requests are candidates only, and this check stays failing so that "
+        "nobody merges one by hand. The periodic selection cycle (every 5 hours) evaluates the "
+        "ready candidates first-come against the active notebook on the same fresh tasks, "
+        "comments the result here and closes this pull request; a winner reaches main through "
+        "the cycle's designation pull request. Pushing new commits keeps the pull request in "
+        "the queue (its head is re-read by the cycle)."]))
+
+
+def _cycle_record(store: Store, role: str, digest: str) -> dict | None:
+    return next((c for c in reversed(store.read("cycle"))
+                 if c["role"] == role and c["pointer_sha256"] == digest), None)
+
+
+def decide_designation(route: dict, store: Store | None, base: Path | None) -> dict:
+    d = route["designation"]
+    role = d["role"]
+    head = f"### Designation of `{role}`"
+
+    def fail(why: str) -> dict:
+        return _decision("failure", ["learning:rejected"], f"{head}: not valid\n\n- {why}\n\n"
+                         "A designation pull request must say exactly what the trusted cycle "
+                         "records say; it is never repaired by hand.")
+    try:
+        pol = POL.load_base(base)
+        state = A.active(store, role)
+        cyc = _cycle_record(store, role, d["active_sha256"])
+        contracts = {c["contract_id"]: c for c in store.read("contract")}
+    except (POL.PolicyError, A.ActivationError, RS.RecordError, TypeError) as e:
+        return fail(f"the learning state is not usable: {e}")
+    ptr = d["active"]
+    if state["active"] != d["incumbent_sha256"]:
+        return fail(f"the notebook on main ({d['incumbent_sha256']}) is not the replayed active "
+                    f"notebook ({state['active']})")
+    if cyc is None or cyc["pointer"] is None or canon.digest(cyc["pointer"]) != \
+            d["active_sha256"]:
+        return fail(f"no cycle record names this pointer (canonical digest "
+                    f"{d['active_sha256']})")
+    if (ptr["policy_id"], ptr["epoch_id"], cyc["policy_id"], cyc["epoch_id"]) != \
+            (pol["policy_id"], pol["epoch"]["id"]) * 2:
+        return fail("stale: the learning policy or the evaluation epoch changed since the cycle")
+    con = contracts.get(cyc["contract_id"])
+    if con is None or con["stage"] != "cycle" or con["policy_sha256"] != POL.sha256(pol):
+        return fail("the cycle's contract is not recorded, or the policy changed since")
+    if cyc["incumbent_sha256"] != state["active"]:
+        return fail("stale: the active notebook changed since the cycle (its incumbent "
+                    f"{cyc['incumbent_sha256']} is no longer active)")
+    nb, win = d["notebook"], cyc["winner"]
+    lines = [f"{head}: valid", "", f"- Cycle: `{cyc['cycle_id']}`, contract "
+             f"`{cyc['contract_id']}`",
+             f"- Curriculum: {ptr['curriculum']['kind']}, "
+             f"{len(ptr['curriculum']['mixture'])} arm(s)"]
+    if win is None:
+        if nb is not None:
+            return fail("the cycle had no winner, but the pull request changes the notebook")
+        if ptr["notebook_sha256"] != state["active"]:
+            return fail("the pointer names another notebook than the active one")
+        lines.append("- Notebook: unchanged (curriculum update only)")
+    else:
+        if nb is None:
+            return fail("the cycle's winner is not in the pull request")
+        if not nb["sha256"] == win["sha256"] == ptr["notebook_sha256"]:
+            return fail(f"the notebook bytes ({nb['sha256']}) are not the cycle's winner "
+                        f"({win['sha256']})")
+        comp = next((c for c in store.read("comparison")
+                     if c["record_id"] == win["comparison_id"]), None)
+        if comp is None or comp["stage"] != "cycle" or comp["contract_id"] != cyc["contract_id"]:
+            return fail("the winner's cycle comparison is not recorded")
+        ok, why = A.verdict_status(store, comp, pol, nb["sha256"], state["active"], None)
+        if not ok:
+            return fail(f"the winner's comparison is not valid: {why}")
+        lines += [f"- Winner: #{win['pr']} `{nb['sha256']}`: `{comp['verdict']}`, "
+                  f"n = {comp['n']}, w = {comp['w']}, l = {comp['l']}, LB = "
+                  f"{comp['lower_bound']:.4f} (alpha {comp['alpha']} / "
+                  f"{comp.get('family_size', 1)})",
+                  f"- Comparison: `{comp['record_id']}`"]
+    lines += ["", "Merged automatically by the merge queue (the maintainer-approved selection "
+              "cycle); the activation re-checks the incumbent (compare-and-swap)."]
+    return _decision("success", ["learning:designation"], "\n".join(lines),
+                     cycle_id=cyc["cycle_id"])
 
 
 def load_json(path: Path | None) -> dict | None:

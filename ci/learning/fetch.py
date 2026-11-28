@@ -1,8 +1,8 @@
 """Fetch a pull request's changed files as data, through the GitHub API (no checkout of it).
 
 Modelled on the core's `dag_tools.py fetch`, which downloads only DAG nodes. This one lists every
-changed file and downloads the contents of the added or modified files under `generators/` and
-`notebooks/` only:
+changed file and downloads the contents of the added or modified files under `generators/`,
+`notebooks/` and `active/` only:
 
     OUT/files.json   {"revision": HEAD, "files": [{filename, status, type, mode, size,
                                                    [previous_filename]}]}
@@ -28,7 +28,7 @@ from typing import Callable
 COMPARE_FILES = 300          # the compare API lists at most this many files
 MAX_FILE_BYTES = 1024 * 1024
 MAX_DOWNLOADS = 8            # a learning pull request has at most 3 files; more are not fetched
-LEARNING_PREFIXES = ("generators/", "notebooks/")
+LEARNING_PREFIXES = ("generators/", "notebooks/", "active/")
 
 Api = Callable[[str], object]
 

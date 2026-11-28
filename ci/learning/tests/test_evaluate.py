@@ -113,9 +113,9 @@ class Evaluate(Fixture):
         self.assertEqual(len(commits), len(set(commits)))
         for r in reveals:
             self.assertTrue(all(sampling.verify_reveal(r["contract_id"], i) for i in r["items"]))
-        # the PR check passes but never auto-merges
+        # a notebook pull request is a cycle candidate only: its check fails (queued)
         d = DE.decide(res_route(self), store=self.store, base=self.base)
-        self.assertEqual(d["conclusion"], "success")
+        self.assertEqual((d["conclusion"], d["labels"]), ("failure", ["learning:queued"]))
         self.assertFalse(d["automerge"])
 
     def test_screen_not_promising_stops(self):
@@ -138,7 +138,7 @@ class Evaluate(Fixture):
         self.assertEqual(res["records"], [])
         self.assertEqual(sampler.calls, [])
         d = DE.decide(self.route_for(GOOD), store=self.store, base=self.base)
-        self.assertEqual(d["labels"], ["learning:awaiting-evaluator"])
+        self.assertEqual(d["labels"], ["learning:queued"])
         self.assertEqual(d["conclusion"], "failure")
 
     def test_infra_retries_bounded(self):
@@ -295,9 +295,10 @@ class Activation(Fixture):
         self.assertEqual(out["record"]["predecessor_sha256"], canon.sha256_bytes(OLD))
         self.store.append([out["record"]])
         # The second PR's check is now stale (incumbent changed): its route is recomputed
-        d = DE.decide(self.route_for(GOOD2, "2" * 40, "f3"), store=self.store, base=self.base)
-        self.assertEqual(d["conclusion"], "failure")
-        self.assertTrue(any("stale" in l for l in d["comment"].splitlines()))
+        comp, why = A.find_valid(self.store, self.pol, "design", canon.sha256_bytes(GOOD2),
+                                 canon.sha256_bytes(GOOD), "2" * 40)
+        self.assertIsNone(comp)
+        self.assertTrue(any("stale" in w for w in why))
         self.merge(GOOD2)
         with self.assertRaises(A.ActivationError):
             self.activate("2" * 40)

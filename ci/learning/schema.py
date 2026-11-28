@@ -36,6 +36,8 @@ KINDS = {
     "sigaba.learning.comparison.v1": "comparison",
     "sigaba.learning.activation.v1": "activation",
     "sigaba.learning.reveal.v1": "reveal",
+    "sigaba.learning.cycle.v1": "cycle",
+    "sigaba.learning.active.v1": "active",
     "sigaba.learning.route.v1": "route",
     "sigaba.learning.certify-result.v1": "certify-result",
 }

@@ -22,13 +22,15 @@ FILES = {
     "sigaba.learning.comparison.v1": "comparisons.jsonl",
     "sigaba.learning.activation.v1": "activations.jsonl",
     "sigaba.learning.reveal.v1": "reveals.jsonl",
+    "sigaba.learning.cycle.v1": "cycles.jsonl",
 }
 KIND_OF_FILE = {v: k for k, v in FILES.items()}
 SHORT = {"certification": "sigaba.learning.certification.v1",
          "calibration": "sigaba.learning.calibration.v1",
          "contract": "sigaba.learning.contract.v1", "trial": "sigaba.learning.trial.v1",
          "comparison": "sigaba.learning.comparison.v1",
-         "activation": "sigaba.learning.activation.v1", "reveal": "sigaba.learning.reveal.v1"}
+         "activation": "sigaba.learning.activation.v1", "reveal": "sigaba.learning.reveal.v1",
+         "cycle": "sigaba.learning.cycle.v1"}
 
 
 class RecordError(Exception):
