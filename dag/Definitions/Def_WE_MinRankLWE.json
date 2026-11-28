@@ -1,0 +1,10 @@
+{
+  "name": "WE_MinRankLWE",
+  "title": "Vector-secret LWE encoding of Hair-Sahai MinRank witness encryption",
+  "description": "Defines the vector-secret LWE encoding X = S*A + E_X and Y = M(r)*S*A + E_Y of a MinRank instance, the linear decryption/distinguishing test, the rank-one witness predicate, and the secret-side signal combination.",
+  "tags": [
+    "witness-encryption",
+    "minrank",
+    "lwe"
+  ]
+}

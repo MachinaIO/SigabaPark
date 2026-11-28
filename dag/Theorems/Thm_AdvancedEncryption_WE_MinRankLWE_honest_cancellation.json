@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.MinRankLWE.honest_cancellation",
+  "title": "Exact signal cancellation for an honest rank-one MinRank witness",
+  "statement": "For any rank-one witness (a, u, v) satisfying sum_j a_j M_j = u v^T and scalar c = v^T r, the linear decryption test a^T Y - c u^T X cancels the entire S*A signal on every column l and equals the pure noise combination a^T E_Y - c u^T E_X."
+}
