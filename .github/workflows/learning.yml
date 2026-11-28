@@ -1,0 +1,952 @@
+# The learning check (README.md, "Learning"; ci/learning/RECORDS.md): certified problem
+# generators and role notebooks. It always runs the base branch's copy of this file and of
+# `ci/learning/` (`pull_request_target`), and never runs pull request code outside the sandbox.
+# A pull request that changes `ci/`, `.github/`, `meta/` or `env/` fails both `gate` and this
+# check, so only an administrator's bypass merges such a change.
+#
+#   route     reads the pull request's files through the API, as data: who wrote it (the gate's
+#             `collaborators` policy; the gate App's designation pull requests by its exact
+#             login), what it is (math / generator / notebook / designation / rejected), its
+#             schema, scope and limits. A math pull request passes here (the gate checks it).
+#   certify   generator: replays the universal Lean certificate of the family's exact predicates
+#             and smoke-samples seeds, in the environment image without network, token or secret.
+#   decide    runs no pull request code; the check `learning-decide` (require it with the gate's
+#             `decide`). A certified generator passes; a notebook pull request always fails with
+#             `learning:queued` (it is a candidate of the selection cycle, never merged by hand);
+#             a designation passes only when it says exactly what the trusted records say.
+#   report    comments the decision and sets the `learning:*` labels.
+#   merge     a certified generator of a writer or an `automerge` author: auto-merge (merge
+#             queue) with the gate's App token, in the `gate` Environment, as gate.yml's merge.
+#   post-merge  on `main`: records the certification of a merged generator, the activation of a
+#             merged notebook (compare-and-swap on the active notebook), and publishes the report.
+#
+# The selection cycle (schedule, every 5 hours, or `workflow_dispatch` action `cycle`) has a
+# fixed budget, independent of the number of notebook pull requests:
+#
+#   cycle-candidates  lists the open, ready notebook pull requests first come first served,
+#             re-routes each from its head as data, keeps at most `cycle.max_candidates`.
+#   cycle     the trusted evaluator in the `learning-evaluator` Environment: per role one frozen
+#             contract, `cycle.tasks` fresh tasks shared by the incumbent and every candidate,
+#             Bonferroni-corrected paired bounds, a winner, calibration from the incumbent's
+#             trials and the next curriculum; records to `learning-records`. With the evaluator
+#             disabled or unauthorized it records nothing and stops (`awaiting_evaluator`).
+#   designate in the `gate` Environment (main only), with the gate App's token: opens the
+#             designation pull request (`active/<role>.json`, and the winner's notebook) with
+#             auto-merge, then comments on every evaluated candidate and closes it.
+#
+# The CI code and the policy are always the default branch's at this run (`github.sha` for
+# `pull_request_target`, the group's base for a merge group), never the pull request's recorded
+# `base.sha`, which is the base when the pull request was last pushed and can predate this CI.
+#
+# Drafts are not checked (the core's docs/RESEARCH_PROTOCOL.md, D1). Records go to the protected
+# branch `learning-records`, the report to `learning-report`; only this workflow's trusted jobs
+# and maintainers write them.
+name: learning
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+  merge_group:
+    types: [checks_requested]
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 */5 * * *"
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "cycle | calibrate | anchor | report | record (record a past push: before, after)"
+        required: true
+        default: report
+      role:
+        description: "design | cryptanalysis"
+        required: false
+        default: design
+      epoch:
+        description: "anchor epoch id (anchor only)"
+        required: false
+        default: ""
+      before:
+        description: "record only: main before the push (full SHA)"
+        required: false
+        default: ""
+      after:
+        description: "record only: main after the push (full SHA)"
+        required: false
+        default: ""
+
+permissions: {}
+
+# A selection cycle never cancels another run (nor is cancelled): it has its own group.
+concurrency:
+  group: learning-${{ github.event.pull_request.number || github.event.merge_group.head_ref || ((github.event_name == 'schedule' || inputs.action == 'cycle') && 'cycle') || github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'push' && github.event_name != 'schedule' && inputs.action != 'cycle' }}
+
+jobs:
+  route:
+    if: >-
+      github.event_name == 'merge_group' ||
+      (github.event_name == 'pull_request_target' &&
+       github.event.action != 'converted_to_draft' && !github.event.pull_request.draft)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      route: ${{ steps.route.outputs.route }}
+      revision: ${{ steps.route.outputs.revision }}
+      env_id: ${{ steps.env.outputs.env_id }}
+      image: ${{ steps.env.outputs.image }}
+      pr: ${{ steps.who.outputs.pr }}
+      author: ${{ steps.who.outputs.author }}
+    steps:
+      - name: Check out the base branch (never the pull request)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event_name == 'merge_group' && github.event.merge_group.base_sha || github.sha }}
+          path: base
+          persist-credentials: false
+      - name: Check out the DAG's verification records (source references)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        continue-on-error: true
+        with:
+          ref: records
+          path: records
+          persist-credentials: false
+      - name: Read the default environment
+        id: env
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, re
+          e = next(e for e in json.load(open("base/env/environments.json"))["environments"]
+                   if e["state"] == "default")
+          assert re.fullmatch(r"[\w./:-]+@sha256:[0-9a-f]{64}", e["image"]), "pin the image by digest"
+          assert re.fullmatch(r"[\w.-]+", e["id"])
+          print(f"env_id={e['id']}\nimage={e['image']}")
+          PY
+      - name: The author
+        id: who
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_REF: ${{ github.event.merge_group.head_ref }}
+        run: |
+          if [ -n "$PR_NUMBER" ]; then
+            echo "author=$PR_AUTHOR" >> "$GITHUB_OUTPUT"
+            echo "pr=$PR_NUMBER" >> "$GITHUB_OUTPUT"
+          else
+            n=$(printf '%s' "$HEAD_REF" | sed -nE 's#^.*/pr-([0-9]+)-[0-9a-f]+$#\1#p')
+            [ -n "$n" ] || { echo "cannot read the pull request of $HEAD_REF"; exit 1; }
+            author=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$n" --jq .user.login)
+            echo "author=$author" >> "$GITHUB_OUTPUT"
+            echo "pr=$n" >> "$GITHUB_OUTPUT"
+          fi
+      - name: The author's permission on the repository
+        id: perm
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTHOR: ${{ steps.who.outputs.author }}
+        # A GitHub App's bot is no collaborator: `none` (route admits only the policy's
+        # `cycle.app_login`, and only for a designation pull request).
+        run: |
+          case "$AUTHOR" in *"[bot]") echo "permission=none" >> "$GITHUB_OUTPUT"; exit 0 ;; esac
+          if out=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$AUTHOR/permission" --jq .permission 2>err.txt); then
+            echo "permission=$out" >> "$GITHUB_OUTPUT"
+          elif grep -q "HTTP 404" err.txt; then
+            echo "permission=none" >> "$GITHUB_OUTPUT"
+          else
+            cat err.txt; exit 1
+          fi
+      - name: Fetch the changed files (as data)
+        working-directory: base
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event_name == 'merge_group' && github.event.merge_group.base_sha || github.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.event.merge_group.head_sha }}
+        run: |
+          python3 -m ci.learning.cli fetch --repo "$GITHUB_REPOSITORY" --base "$BASE_SHA" \
+            --head "$HEAD_SHA" --out ../fetched
+      - name: Route
+        id: route
+        working-directory: base
+        env:
+          AUTHOR: ${{ steps.who.outputs.author }}
+          PERMISSION: ${{ steps.perm.outputs.permission }}
+          EVENT: ${{ github.event_name }}
+          PR: ${{ steps.who.outputs.pr }}
+        run: |
+          python3 -m ci.learning.cli route --base . --fetched ../fetched --author "$AUTHOR" \
+            --permission "$PERMISSION" --draft false --event "$EVENT" --pr "$PR" \
+            --records ../records --out ../fetched/route.json
+          python3 -c 'import json; r = json.load(open("../fetched/route.json")); print("route=" + r["route"]); print("revision=" + (r.get("revision") or ""))' >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: learning-fetched
+          path: fetched
+          retention-days: 14
+
+  certify:
+    needs: route
+    if: needs.route.outputs.route == 'generator'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the base branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event_name == 'merge_group' && github.event.merge_group.base_sha || github.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: learning-fetched
+          path: fetched
+      - name: Certify in the sandbox
+        env:
+          IMAGE: ${{ needs.route.outputs.image }}
+          ENV_ID: ${{ needs.route.outputs.env_id }}
+        # The certifier is the base branch's ci/learning, run with the image's Python; Lean runs
+        # as uid 1000 apart from it, without network, token or secret. CHOWN and FOWNER let the
+        # certifier (root) make the build outputs read only for Lean's user before any generator
+        # code runs (ci/learning/lean_iface.py, Workspace.lock); Lean gets no capability.
+        run: |
+          mkdir -p out fetched/files
+          docker pull "$IMAGE"
+          set +e
+          docker run --rm --network none --read-only --cap-drop ALL \
+            --cap-add SETUID --cap-add SETGID --cap-add CHOWN --cap-add FOWNER \
+            --security-opt no-new-privileges \
+            --user 0:0 -e SIGABA_LEAN_UID=1000 -e PYTHONDONTWRITEBYTECODE=1 \
+            --memory 14g --cpus 4 --pids-limit 4096 \
+            --tmpfs /work:rw,exec,size=10g,mode=1777 --tmpfs /tmp:rw,exec,size=2g,mode=1777 \
+            -v "$PWD/base:/base:ro" -v "$PWD/fetched/files:/new:ro" \
+            -v "$PWD/fetched/route.json:/route.json:ro" \
+            -w /base --entrypoint python3 "$IMAGE" -m ci.learning.cli certify \
+              --route /route.json --files /new --core /core --workdir /work/ws --env "$ENV_ID" \
+              --smoke-seeds 2 --timeout 1800 --out - > out/certify.json 2> out/log.txt
+          echo $? > out/exit
+          tail -c 20000 out/log.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: learning-certify
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 90
+
+  # Its check name is `learning-decide` (the gate's is `decide`): require both, by name.
+  learning-decide:
+    needs: [route, certify]
+    if: always() && needs.route.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      automerge: ${{ steps.decision.outputs.automerge }}
+    steps:
+      - name: Check out the base branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event_name == 'merge_group' && github.event.merge_group.base_sha || github.sha }}
+          path: base
+          persist-credentials: false
+      - name: Check out the learning records
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        continue-on-error: true
+        with:
+          ref: learning-records
+          path: learning-records
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        continue-on-error: true
+        with:
+          name: learning-fetched
+          path: fetched
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        continue-on-error: true
+        with:
+          name: learning-certify
+          path: out
+      - name: Decide
+        id: decision
+        working-directory: base
+        env:
+          ENV_ID: ${{ needs.route.outputs.env_id }}
+          BASE_SHA: ${{ github.event_name == 'merge_group' && github.event.merge_group.base_sha || github.sha }}
+        run: |
+          mkdir -p ../fetched ../out ../learning-records
+          [ -f ../fetched/route.json ] || echo '{"route": "rejected", "ok": false, "accepted": false, "problems": ["the route did not finish"]}' > ../fetched/route.json
+          args=(--route ../fetched/route.json --base . --env "$ENV_ID" --records ../learning-records --base-sha "$BASE_SHA")
+          [ -f ../out/certify.json ] && args+=(--certify ../out/certify.json --exit-code ../out/exit)
+          python3 -m ci.learning.cli decide "${args[@]}" --out ../decision.json || true
+          python3 - <<'PY'
+          import json
+          d = json.load(open("../decision.json"))
+          open("../comment.md", "w").write(d.get("comment", "")[:60000])
+          open("../labels.txt", "w").write("".join(f"{l}\n" for l in d.get("labels", [])))
+          open("../flags.txt", "w").write(f"{d['conclusion']} {int(bool(d.get('quiet')))} "
+                                          f"{int(d['conclusion'] == 'success' and bool(d.get('automerge')))}\n")
+          PY
+          read -r conclusion quiet automerge < ../flags.txt
+          echo "automerge=$automerge" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: learning-decision
+          path: |
+            decision.json
+            comment.md
+            labels.txt
+            flags.txt
+          retention-days: 14
+      - name: Conclusion
+        run: |
+          read -r conclusion quiet automerge < flags.txt
+          [ "$conclusion" = success ]
+
+  report:
+    needs: [route, learning-decide]
+    if: >-
+      always() && github.event_name == 'pull_request_target' &&
+      needs.route.result != 'skipped' && needs.route.outputs.pr != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Check out the base branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: learning-decision
+          path: .
+      - name: Report on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ needs.route.outputs.pr }}
+        run: |
+          read -r conclusion quiet automerge < flags.txt
+          [ "$quiet" = 1 ] || gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body-file comment.md
+          current=$(gh pr view "$PR" -R "$GITHUB_REPOSITORY" --json labels --jq '[.labels[].name]')
+          (cd base && python3 -m ci.learning.cli labels --decision ../decision.json --current "$current") > label-ops.txt
+          while read -r op label; do
+            if [ "$op" = add ]; then
+              gh label create "$label" -R "$GITHUB_REPOSITORY" --force >/dev/null
+              gh pr edit "$PR" -R "$GITHUB_REPOSITORY" --add-label "$label"
+            elif [ "$op" = remove ]; then
+              gh pr edit "$PR" -R "$GITHUB_REPOSITORY" --remove-label "$label"
+            fi
+          done < label-ops.txt
+
+  # A certified generator of a writer or an `automerge` author (meta/trusted.json, the gate's
+  # rule) goes into the merge queue, with the gate's App token as in gate.yml's merge job (the
+  # workflow's own token would start no workflow for the merge group). Only the certified commit
+  # of a pull request that is still ready.
+  merge:
+    needs: [route, learning-decide]
+    if: >-
+      github.event_name == 'pull_request_target' && needs.route.outputs.route == 'generator' &&
+      needs.learning-decide.outputs.automerge == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: gate
+    permissions: {}
+    steps:
+      - name: A token of the gate's GitHub App
+        id: app
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547 # v1.12.0
+        with:
+          app-id: ${{ vars.GATE_APP_ID }}
+          private-key: ${{ secrets.GATE_APP_KEY }}
+      - name: Enable auto-merge for the certified commit
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          PR: ${{ needs.route.outputs.pr }}
+          REVISION: ${{ needs.route.outputs.revision }}
+        run: |
+          [[ "$REVISION" =~ ^[0-9a-f]{40}$ ]] || { echo "no certified revision"; exit 1; }
+          state=$(gh pr view "$PR" -R "$GITHUB_REPOSITORY" --json isDraft,headRefOid \
+            --jq '"\(.isDraft) \(.headRefOid)"')
+          if [ "$state" != "false $REVISION" ]; then
+            echo "not merging: the pull request is now ($state), the check certified $REVISION"
+            exit 0
+          fi
+          gh pr merge "$PR" -R "$GITHUB_REPOSITORY" --auto --squash --match-head-commit "$REVISION"
+
+  # -- the selection cycle ----------------------------------------------------------------------
+
+  # The candidates: open, ready notebook pull requests, first come first served (when they last
+  # became ready for review), re-routed from their heads as data; read-only token, no secret.
+  cycle-candidates:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' ||
+       (github.event_name == 'workflow_dispatch' && inputs.action == 'cycle'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+          path: base
+          persist-credentials: false
+      - name: Check out the DAG's verification records (source references)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        continue-on-error: true
+        with:
+          ref: records
+          path: records
+          persist-credentials: false
+      - name: List, fetch and route the candidates
+        working-directory: base
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p ../records
+          python3 -m ci.learning.cli cycle-candidates --repo "$GITHUB_REPOSITORY" --base . \
+            --main "$GITHUB_SHA" --dir ../candidates --dag-records ../records
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: learning-candidates
+          path: candidates
+          retention-days: 14
+
+  # The paid part, with a fixed budget per cycle: cycle.tasks x (roles + candidates) trials at
+  # most. Maintainers give the `learning-evaluator` Environment the provider configuration; for
+  # the cycle to run unattended it must not require reviewers (a maintainer setting). By default
+  # it runs on a GitHub-hosted runner: Lean in a hardened container of the environment image
+  # (the Lean worker), the model CLIs pinned, the subscriptions' credentials
+  # (`CLAUDE_CODE_OAUTH_TOKEN`, `CODEX_AUTH_JSON`) in the cycle step only. A self-hosted runner
+  # with a built core (`LEARNING_EVALUATOR_CORE`) runs Lean directly instead.
+  cycle:
+    needs: cycle-candidates
+    runs-on: ${{ vars.LEARNING_EVALUATOR_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 360
+    environment: learning-evaluator
+    permissions:
+      contents: write   # appends to `learning-records` only
+    outputs:
+      act: ${{ steps.cycle.outputs.act }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+          path: base
+          persist-credentials: false
+      - name: Check out the learning records
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: learning-records
+          path: learning-records
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: learning-candidates
+          path: candidates
+      - name: Plan the evaluator
+        id: plan
+        env:
+          AUTHORIZED: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED }}
+          SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+        # mode: none (the evaluator is off or unauthorized: nothing to install, the run records
+        # `awaiting_evaluator`), core (a self-hosted runner with a built core) or worker (the
+        # default: Lean in the environment image, ci/learning/leanworker.py). The model CLIs are
+        # installed only for the solvers the policy's profiles name.
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          pol = json.load(open("base/meta/learning.json"))
+          e = next(e for e in json.load(open("base/env/environments.json"))["environments"]
+                   if e["state"] == "default")
+          assert re.fullmatch(r"[\w./:-]+@sha256:[0-9a-f]{64}", e["image"]), "pin the image by digest"
+          on = os.environ.get("AUTHORIZED") == "true" and pol["evaluator"]["enabled"] is True
+          mode = "none" if not on else ("core" if os.environ.get("SIGABA_CORE") else "worker")
+          names = set()
+          for p in pol["profiles"]:
+              s = p.get("settings") or {}
+              names |= {x.strip() for x in str(s.get("solvers") or s.get("solver") or "").split(",")}
+          print(f"mode={mode}\nimage={e['image']}")
+          print(f"claude={str(on and 'claude-code' in names).lower()}")
+          print(f"codex={str(on and 'codex' in names).lower()}")
+          PY
+      - name: Start the Lean worker (environment image; no network, no token, no secret)
+        if: steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          IMAGE: ${{ steps.plan.outputs.image }}
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        # The certify job's sandbox, long-lived: `docker run -d` of the base branch's
+        # `ci.learning.cli lean-worker` (argv: `ci.learning.cli lean-worker-command`), base
+        # checkout read only at /base, the queue directory at /io; then a ping. No secret is in
+        # this step's environment, and the command passes only fixed variables.
+        run: |
+          docker pull "$IMAGE"
+          python3 -m ci.learning.cli lean-worker-start --image "$IMAGE" --base . \
+            --io "$RUNNER_TEMP/lean-io" --name "$NAME" --wait 300
+      - name: Install the model CLIs (pinned)
+        if: steps.plan.outputs.claude == 'true' || steps.plan.outputs.codex == 'true'
+        env:
+          CLAUDE: ${{ steps.plan.outputs.claude }}
+          CODEX: ${{ steps.plan.outputs.codex }}
+        # Exact versions (checked: the flags ci/learning/solvers/ use exist in both).
+        run: |
+          pkgs=()
+          [ "$CLAUDE" = true ] && pkgs+=("@anthropic-ai/claude-code@2.1.325")
+          [ "$CODEX" = true ] && pkgs+=("@openai/codex@0.169.0")
+          npm install --prefix "$RUNNER_TEMP/model-clis" --no-fund --no-audit "${pkgs[@]}"
+          echo "$RUNNER_TEMP/model-clis/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Run the selection cycle
+        id: cycle
+        working-directory: base
+        env:
+          SIGABA_LEARNING_EVALUATOR: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED == 'true' && 'authorized' || '' }}
+          SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+          MODE: ${{ steps.plan.outputs.mode }}
+          # Only this step sees the subscriptions' credentials (never the Lean worker).
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CODEX_AUTH_JSON: ${{ secrets.CODEX_AUTH_JSON }}
+        run: |
+          args=()
+          case "$MODE" in
+            core) args+=(--core "$SIGABA_CORE" --workdir "$RUNNER_TEMP/learning-cycle") ;;
+            worker) args+=(--lean-worker "$RUNNER_TEMP/lean-io") ;;
+          esac
+          # The Codex login goes to a private file (never into an environment); each codex
+          # trial copies it into its fresh HOME. The Claude token stays in this process's
+          # environment, which the provider passes to the claude-code solver only.
+          auth_dir=$(umask 077 && mktemp -d "$RUNNER_TEMP/codex-auth.XXXXXX")
+          trap 'rm -rf "$auth_dir"' EXIT
+          if [ -n "$CODEX_AUTH_JSON" ]; then
+            (umask 077 && printf '%s' "$CODEX_AUTH_JSON" > "$auth_dir/auth.json")
+            export SIGABA_CODEX_AUTH_FILE="$auth_dir/auth.json"
+          fi
+          unset CODEX_AUTH_JSON
+          [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
+          # A token has no whitespace: a copy from a wrapped terminal line often has a newline.
+          # Strip it, and say (without the value) when it does not look like a setup-token token.
+          if [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]; then
+            CLAUDE_CODE_OAUTH_TOKEN=$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')
+            export CLAUDE_CODE_OAUTH_TOKEN
+            case "$CLAUDE_CODE_OAUTH_TOKEN" in
+              sk-ant-oat*) echo "CLAUDE_CODE_OAUTH_TOKEN: a setup-token token, ${#CLAUDE_CODE_OAUTH_TOKEN} characters" ;;
+              *) echo "::warning::CLAUDE_CODE_OAUTH_TOKEN does not start like a token of claude setup-token (sk-ant-oat...); re-create the secret with the token alone" ;;
+            esac
+          fi
+          python3 -m ci.learning.cli cycle --candidates ../candidates/candidates.json --base . \
+            --records ../learning-records --publish --actions ../actions "${args[@]}" \
+            --out ../cycle.json
+          python3 -c 'import json; d = json.load(open("../cycle.json")); print("status: " + d["status"]); print(json.dumps(d["roles"], indent=1, sort_keys=True)[:20000]); print("provider errors: " + json.dumps(d.get("provider_errors"), sort_keys=True) + " " + json.dumps(d.get("provider_error_kinds"), sort_keys=True))'
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open("../cycle.json"))
+          kinds = d.get("provider_error_kinds") or {}
+          for solver, n in sorted((d.get("provider_errors") or {}).items()):
+              k = kinds.get(solver, {})
+              need = k.get("auth", 0) or k.get("rate_limit", 0) or k.get("cli_missing", 0)
+              msg = (f"solver {solver}: {n} trial(s) ended in provider errors {k}"
+                     + ("; renew its credentials (expired login) or wait for its usage limit"
+                        if need else ""))
+              print(f"::warning::{msg}")
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                  f.write(f"- {msg}\n")
+          PY
+          python3 -c 'import json; print("act=" + ("true" if json.load(open("../cycle.json")).get("actions") else "false"))' >> "$GITHUB_OUTPUT"
+      - name: Publish the records
+        working-directory: learning-records
+        run: |
+          git config user.name "sigaba-learning"
+          git config user.email "learning@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Selection cycle records" && git push -q; }
+      - name: Stop the Lean worker
+        if: always() && steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python3 -m ci.learning.cli lean-worker-stop --io "$RUNNER_TEMP/lean-io" --name "$NAME" \
+            --wait 60 --log "$RUNNER_TEMP/lean-worker.log" || docker rm -f "$NAME" || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always() && steps.plan.outputs.mode == 'worker'
+        with:
+          name: learning-cycle-lean-worker
+          path: ${{ runner.temp }}/lean-worker.log
+          if-no-files-found: ignore
+          retention-days: 14
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: steps.cycle.outputs.act == 'true'
+        with:
+          name: learning-cycle-actions
+          path: actions
+          retention-days: 14
+
+  # After the records are on `learning-records`: the designation pull requests (commits made
+  # through the API by the gate's App, so that the merge queue and these checks run for them),
+  # auto-merge, then a comment on every evaluated candidate, which is closed. No pull request
+  # code runs here; the artifact holds the trusted cycle's outputs (a winner's notebook bytes are
+  # data, written to the commit through the API).
+  designate:
+    needs: cycle
+    if: needs.cycle.outputs.act == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: gate
+    permissions: {}
+    steps:
+      - name: A token of the gate's GitHub App
+        id: app
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547 # v1.12.0
+        with:
+          app-id: ${{ vars.GATE_APP_ID }}
+          private-key: ${{ secrets.GATE_APP_KEY }}
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: learning-cycle-actions
+          path: actions
+      - name: Designation pull requests, comments and closing
+        working-directory: base
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          python3 -m ci.learning.cli cycle-apply --repo "$GITHUB_REPOSITORY" --actions ../actions \
+            --out ../apply.json
+          cat ../apply.json
+
+  # Calibration and anchor assessments (manual, maintainers): the trusted evaluator on the
+  # maintainers' runner, as `cycle`. The report is rebuilt by `post-merge` afterwards.
+  assess:
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.action == 'calibrate' || inputs.action == 'anchor')
+    runs-on: ${{ vars.LEARNING_EVALUATOR_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 360
+    environment: learning-evaluator
+    permissions:
+      contents: write   # appends to `learning-records` only
+    steps:
+      - name: Check out main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          path: base
+          persist-credentials: false
+      - name: Check out the learning records
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: learning-records
+          path: learning-records
+      - name: Plan the evaluator
+        id: plan
+        env:
+          AUTHORIZED: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED }}
+          SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+        # mode: none (the evaluator is off or unauthorized: nothing to install, the run records
+        # `awaiting_evaluator`), core (a self-hosted runner with a built core) or worker (the
+        # default: Lean in the environment image, ci/learning/leanworker.py). The model CLIs are
+        # installed only for the solvers the policy's profiles name.
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          pol = json.load(open("base/meta/learning.json"))
+          e = next(e for e in json.load(open("base/env/environments.json"))["environments"]
+                   if e["state"] == "default")
+          assert re.fullmatch(r"[\w./:-]+@sha256:[0-9a-f]{64}", e["image"]), "pin the image by digest"
+          on = os.environ.get("AUTHORIZED") == "true" and pol["evaluator"]["enabled"] is True
+          mode = "none" if not on else ("core" if os.environ.get("SIGABA_CORE") else "worker")
+          names = set()
+          for p in pol["profiles"]:
+              s = p.get("settings") or {}
+              names |= {x.strip() for x in str(s.get("solvers") or s.get("solver") or "").split(",")}
+          print(f"mode={mode}\nimage={e['image']}")
+          print(f"claude={str(on and 'claude-code' in names).lower()}")
+          print(f"codex={str(on and 'codex' in names).lower()}")
+          PY
+      - name: Start the Lean worker (environment image; no network, no token, no secret)
+        if: steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          IMAGE: ${{ steps.plan.outputs.image }}
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        # The certify job's sandbox, long-lived: `docker run -d` of the base branch's
+        # `ci.learning.cli lean-worker` (argv: `ci.learning.cli lean-worker-command`), base
+        # checkout read only at /base, the queue directory at /io; then a ping. No secret is in
+        # this step's environment, and the command passes only fixed variables.
+        run: |
+          docker pull "$IMAGE"
+          python3 -m ci.learning.cli lean-worker-start --image "$IMAGE" --base . \
+            --io "$RUNNER_TEMP/lean-io" --name "$NAME" --wait 300
+      - name: Install the model CLIs (pinned)
+        if: steps.plan.outputs.claude == 'true' || steps.plan.outputs.codex == 'true'
+        env:
+          CLAUDE: ${{ steps.plan.outputs.claude }}
+          CODEX: ${{ steps.plan.outputs.codex }}
+        # Exact versions (checked: the flags ci/learning/solvers/ use exist in both).
+        run: |
+          pkgs=()
+          [ "$CLAUDE" = true ] && pkgs+=("@anthropic-ai/claude-code@2.1.325")
+          [ "$CODEX" = true ] && pkgs+=("@openai/codex@0.169.0")
+          npm install --prefix "$RUNNER_TEMP/model-clis" --no-fund --no-audit "${pkgs[@]}"
+          echo "$RUNNER_TEMP/model-clis/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Calibrate or assess
+        working-directory: base
+        env:
+          ACTION: ${{ inputs.action }}
+          ROLE: ${{ inputs.role }}
+          EPOCH: ${{ inputs.epoch }}
+          SIGABA_LEARNING_EVALUATOR: ${{ vars.LEARNING_EVALUATOR_AUTHORIZED == 'true' && 'authorized' || '' }}
+          SIGABA_CORE: ${{ vars.LEARNING_EVALUATOR_CORE }}
+          MODE: ${{ steps.plan.outputs.mode }}
+          # Only this step sees the subscriptions' credentials (never the Lean worker).
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CODEX_AUTH_JSON: ${{ secrets.CODEX_AUTH_JSON }}
+        run: |
+          case "$ROLE" in design|cryptanalysis) ;; *) echo "role: design | cryptanalysis"; exit 2 ;; esac
+          args=()
+          case "$MODE" in
+            core) args+=(--core "$SIGABA_CORE" --workdir "$RUNNER_TEMP/learning-assess") ;;
+            worker) args+=(--lean-worker "$RUNNER_TEMP/lean-io") ;;
+          esac
+          # The Codex login goes to a private file (never into an environment); each codex
+          # trial copies it into its fresh HOME. The Claude token stays in this process's
+          # environment, which the provider passes to the claude-code solver only.
+          auth_dir=$(umask 077 && mktemp -d "$RUNNER_TEMP/codex-auth.XXXXXX")
+          trap 'rm -rf "$auth_dir"' EXIT
+          if [ -n "$CODEX_AUTH_JSON" ]; then
+            (umask 077 && printf '%s' "$CODEX_AUTH_JSON" > "$auth_dir/auth.json")
+            export SIGABA_CODEX_AUTH_FILE="$auth_dir/auth.json"
+          fi
+          unset CODEX_AUTH_JSON
+          [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] || unset CLAUDE_CODE_OAUTH_TOKEN
+          # A token has no whitespace: a copy from a wrapped terminal line often has a newline.
+          # Strip it, and say (without the value) when it does not look like a setup-token token.
+          if [ -n "${CLAUDE_CODE_OAUTH_TOKEN:-}" ]; then
+            CLAUDE_CODE_OAUTH_TOKEN=$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d '[:space:]')
+            export CLAUDE_CODE_OAUTH_TOKEN
+            case "$CLAUDE_CODE_OAUTH_TOKEN" in
+              sk-ant-oat*) echo "CLAUDE_CODE_OAUTH_TOKEN: a setup-token token, ${#CLAUDE_CODE_OAUTH_TOKEN} characters" ;;
+              *) echo "::warning::CLAUDE_CODE_OAUTH_TOKEN does not start like a token of claude setup-token (sk-ant-oat...); re-create the secret with the token alone" ;;
+            esac
+          fi
+          case "$ACTION" in
+            calibrate) python3 -m ci.learning.cli calibrate --role "$ROLE" --base . --records ../learning-records --publish "${args[@]}" --out ../assess.json ;;
+            anchor)
+              [[ "$EPOCH" =~ ^[A-Za-z0-9._-]{1,64}$ ]] || { echo "bad epoch"; exit 2; }
+              python3 -m ci.learning.cli anchor --role "$ROLE" --epoch "$EPOCH" --base . --records ../learning-records --publish "${args[@]}" --out ../assess.json ;;
+            *) echo "unknown action $ACTION"; exit 2 ;;
+          esac
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open("../assess.json"))
+          kinds = d.get("provider_error_kinds") or {}
+          for solver, n in sorted((d.get("provider_errors") or {}).items()):
+              k = kinds.get(solver, {})
+              need = k.get("auth", 0) or k.get("rate_limit", 0) or k.get("cli_missing", 0)
+              msg = (f"solver {solver}: {n} trial(s) ended in provider errors {k}"
+                     + ("; renew its credentials (expired login) or wait for its usage limit"
+                        if need else ""))
+              print(f"::warning::{msg}")
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                  f.write(f"- {msg}\n")
+          PY
+      - name: Publish the records
+        working-directory: learning-records
+        run: |
+          git config user.name "sigaba-learning"
+          git config user.email "learning@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Assessment records" && git push -q; }
+      - name: Stop the Lean worker
+        if: always() && steps.plan.outputs.mode == 'worker'
+        working-directory: base
+        env:
+          NAME: sigaba-lean-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python3 -m ci.learning.cli lean-worker-stop --io "$RUNNER_TEMP/lean-io" --name "$NAME" \
+            --wait 60 --log "$RUNNER_TEMP/lean-worker.log" || docker rm -f "$NAME" || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always() && steps.plan.outputs.mode == 'worker'
+        with:
+          name: learning-assess-lean-worker
+          path: ${{ runner.temp }}/lean-worker.log
+          if-no-files-found: ignore
+          retention-days: 14
+
+  # On `main`: what was merged becomes a record. A generator version is certified again in the
+  # sandbox at the merge commit (its record is about exactly what is on main); a changed notebook
+  # (a designation pull request) is activated only against a passing cycle (or confirm)
+  # comparison for its exact bytes and the notebook it replaced (compare-and-swap), or recorded
+  # as an authorized rollback/bootstrap. Then the report, which also checks `active/<role>.json`.
+  post-merge:
+    if: >-
+      github.event_name == 'push' ||
+      (github.event_name == 'workflow_dispatch' && inputs.action != 'cycle')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write   # learning-records and learning-report only
+      pull-requests: read
+    steps:
+      - name: Check out main at this commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+          path: base
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check out the learning records
+        id: lr
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        continue-on-error: true
+        with:
+          ref: learning-records
+          path: learning-records
+      - name: What changed
+        id: changed
+        if: github.event_name == 'push' || inputs.action == 'record'
+        working-directory: base
+        env:
+          EVENT_BEFORE: ${{ github.event.before }}
+          IN_BEFORE: ${{ inputs.before }}
+          IN_AFTER: ${{ inputs.after }}
+        # The push's range (or, for `record`, a past push's, given by a maintainer); the CI code
+        # stays the one of this run's main.
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then before="$EVENT_BEFORE"; after="$GITHUB_SHA"
+          else before="$IN_BEFORE"; after="$IN_AFTER"; fi
+          [[ "$before" =~ ^[0-9a-f]{40}$ && "$after" =~ ^[0-9a-f]{40}$ ]] || { echo "bad range"; exit 2; }
+          git merge-base --is-ancestor "$before" "$after" || { echo "not a range of main"; exit 2; }
+          git merge-base --is-ancestor "$after" "$GITHUB_SHA" || { echo "after is not on main"; exit 2; }
+          git diff --name-only "$before" "$after" > ../changed.txt
+          echo "before=$before" >> "$GITHUB_OUTPUT"
+          echo "after=$after" >> "$GITHUB_OUTPUT"
+          grep -q '^generators/' ../changed.txt && echo "generator=true" >> "$GITHUB_OUTPUT" || true
+          grep -q '^notebooks/' ../changed.txt && echo "notebook=true" >> "$GITHUB_OUTPUT" || true
+      - name: Read the default environment
+        id: env
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, re
+          e = next(e for e in json.load(open("base/env/environments.json"))["environments"]
+                   if e["state"] == "default")
+          assert re.fullmatch(r"[\w./:-]+@sha256:[0-9a-f]{64}", e["image"])
+          print(f"env_id={e['id']}\nimage={e['image']}")
+          PY
+      - name: Certify the merged generators in the sandbox
+        if: steps.changed.outputs.generator == 'true' && steps.lr.outcome == 'success'
+        env:
+          IMAGE: ${{ steps.env.outputs.image }}
+          ENV_ID: ${{ steps.env.outputs.env_id }}
+          BEFORE: ${{ steps.changed.outputs.before }}
+          AFTER: ${{ steps.changed.outputs.after }}
+          GH_TOKEN: ${{ github.token }}
+        # The merge queue may land several pull requests in one push. Each generator version the
+        # range adds is routed (against main before the range: it must be new there), certified
+        # in the sandbox at the merged revision and recorded on its own; `dag/` nodes are the
+        # gate's. A merged version that cannot be certified fails this job, after the others.
+        run: |
+          mkdir -p merged
+          git -C base worktree add --quiet --detach "$PWD/before" "$BEFORE"
+          git -C base worktree add --quiet --detach "$PWD/after" "$AFTER"
+          (cd base && python3 -m ci.learning.cli fetch-local --repo-dir . --base "$BEFORE" --head "$AFTER" --out ../merged)
+          (cd base && python3 -m ci.learning.cli split-versions --fetched ../merged --dir "$PWD/versions" --out ../versions.json)
+          docker pull "$IMAGE"
+          failed=0
+          for v in $(python3 -c 'import json; print(" ".join(x["dir"] for x in json.load(open("versions.json"))["versions"]))'); do
+            vd=$(python3 -c 'import json,sys; print(next(x["version_dir"] for x in json.load(open("versions.json"))["versions"] if x["dir"] == sys.argv[1]))' "$v")
+            # The pull request that added this version, and who merged it.
+            sha=$(git -C base log --format=%H --diff-filter=A -1 "$BEFORE..$AFTER" -- "$vd/manifest.json")
+            pr=$(gh api "repos/$GITHUB_REPOSITORY/commits/$sha/pulls" --jq '.[0].number // empty' || true)
+            actor=unknown
+            [ -n "$pr" ] && actor=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '.merged_by.login // .user.login')
+            prarg=(); [ -n "$pr" ] && prarg=(--pr "$pr")
+            (cd base && python3 -m ci.learning.cli route --base ../before --fetched "$v" --author "$actor" \
+               --permission write --draft false --event push "${prarg[@]}" --out "$v/route.json")
+            mkdir -p "$v/out"
+            set +e
+            docker run --rm --network none --read-only --cap-drop ALL \
+              --cap-add SETUID --cap-add SETGID --cap-add CHOWN --cap-add FOWNER \
+              --security-opt no-new-privileges \
+              --user 0:0 -e SIGABA_LEAN_UID=1000 -e PYTHONDONTWRITEBYTECODE=1 \
+              --memory 14g --cpus 4 --pids-limit 4096 \
+              --tmpfs /work:rw,exec,size=10g,mode=1777 --tmpfs /tmp:rw,exec,size=2g,mode=1777 \
+              -v "$PWD/after:/base:ro" -v "$v/files:/new:ro" -v "$v/route.json:/route.json:ro" \
+              -w /base --entrypoint python3 "$IMAGE" -m ci.learning.cli certify \
+                --route /route.json --files /new --core /core --workdir /work/ws --env "$ENV_ID" \
+                --smoke-seeds 2 --timeout 1800 --out - > "$v/out/certify.json" 2> "$v/out/log.txt"
+            echo $? > "$v/out/exit"
+            set -e
+            (cd base && python3 -m ci.learning.cli decide --route "$v/route.json" --base ../after --env "$ENV_ID" \
+               --certify "$v/out/certify.json" --exit-code "$v/out/exit" --records ../learning-records \
+               --out "$v/decision.json") || true
+            (cd base && python3 -m ci.learning.cli publish --records ../learning-records "$v/decision.json")
+            c=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["conclusion"])' "$v/decision.json")
+            echo "$vd (#${pr:-?}): $c"
+            [ "$c" = success ] || { failed=1; tail -c 3000 "$v/out/log.txt"; }
+          done
+          exit $failed
+      - name: Activate the merged notebook
+        if: steps.changed.outputs.notebook == 'true' && steps.lr.outcome == 'success'
+        working-directory: base
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AFTER: ${{ steps.changed.outputs.after }}
+        run: |
+          # The pull request that changed the notebook (a notebook pull request changes nothing
+          # else), its head, and who merged it.
+          sha=$(git log --format=%H -1 "$AFTER" -- notebooks/)
+          PR=$(gh api "repos/$GITHUB_REPOSITORY/commits/$sha/pulls" --jq '.[0].number // empty' || true)
+          HEAD=""; ACTOR=unknown
+          if [ -n "$PR" ]; then
+            HEAD=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq .head.sha)
+            ACTOR=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq '.merged_by.login // .user.login')
+          fi
+          perm=$(gh api "repos/$GITHUB_REPOSITORY/collaborators/$ACTOR/permission" --jq .permission || echo none)
+          python3 -m ci.learning.cli activate --role auto --base . --records ../learning-records \
+            --merge-commit "$AFTER" --pr "${PR:-0}" --head "${HEAD:-$AFTER}" --actor "$ACTOR" \
+            --permission "$perm" --publish --out ../activation.json
+      - name: Publish the records
+        if: always() && steps.lr.outcome == 'success'
+        working-directory: learning-records
+        run: |
+          git config user.name "sigaba-learning"
+          git config user.email "learning@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -q -m "Learning records for ${GITHUB_SHA}" && git push -q; }
+      - name: Build the report
+        if: always()
+        working-directory: base
+        run: |
+          mkdir -p ../learning-records
+          python3 -m ci.learning.cli report --records ../learning-records --out ../report \
+            --policy meta/learning.json --base .
+      - name: Publish the report to learning-report
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd report
+          git init -q -b learning-report
+          git config user.name "sigaba-learning"
+          git config user.email "learning@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Learning report for ${GITHUB_SHA}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:learning-report
