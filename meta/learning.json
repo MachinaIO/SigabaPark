@@ -1,6 +1,6 @@
 {
  "schema": "sigaba.learning.policy.v1",
- "policy_id": "policy-0003",
+ "policy_id": "policy-0004",
  "epoch": {
   "id": "epoch-0001",
   "dag_snapshot": "fa3fa31397be4e5c1fab73bf4454a7a109a39778",
@@ -86,12 +86,12 @@
  },
  "profiles": [
   {
-   "profile_id": "design-claude-codex-0001",
+   "profile_id": "design-codex-0001",
    "role": "design",
    "provider": "local-cli",
-   "model": "mixed-claude-code-codex",
+   "model": "codex-subscription",
    "settings": {
-    "solvers": "claude-code,codex",
+    "solvers": "codex",
     "effort": "low",
     "max_budget_usd": 0.25
    },
@@ -104,12 +104,12 @@
    }
   },
   {
-   "profile_id": "cryptanalysis-claude-codex-0001",
+   "profile_id": "cryptanalysis-codex-0001",
    "role": "cryptanalysis",
    "provider": "local-cli",
-   "model": "mixed-claude-code-codex",
+   "model": "codex-subscription",
    "settings": {
-    "solvers": "claude-code,codex",
+    "solvers": "codex",
     "effort": "low",
     "max_budget_usd": 0.25
    },
