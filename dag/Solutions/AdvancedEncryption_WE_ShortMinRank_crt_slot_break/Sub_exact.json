@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.ShortMinRank.crt_slot_break", "proof_type": "prove", "explanation": "Apply the ring homomorphism ZMod.castHom entrywise to crtEncY and cancel the Q-multiple using map_natCast and ZMod.natCast_self."}

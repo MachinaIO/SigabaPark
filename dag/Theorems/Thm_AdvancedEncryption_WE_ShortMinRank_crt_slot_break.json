@@ -1,0 +1,1 @@
+{"name": "AdvancedEncryption.WE.ShortMinRank.crt_slot_break", "title": "Exact modulo-Q leakage break of naive CRT-slot ciphertext embedding", "statement": "Over ZMod (p1 * Q), if Y = Q * (M_r * Z) + E_Y, then reducing Y modulo Q via ZMod.castHom annihilates the signal and equals E_Y mod Q on every instance (YES and NO alike)."}
