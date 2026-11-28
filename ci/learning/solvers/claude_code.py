@@ -8,6 +8,14 @@ answer in the sandbox.
 
 Settings (`profiles[].settings`): `model` (optional), `max_budget_usd` (per trial, default
 0.5), `effort` (default `low`: longer reasoning without tools rarely fits a trial's wall clock). The model gets no tools and no MCP servers.
+
+Credentials: `CLAUDE_CODE_OAUTH_TOKEN` (a subscription token from `claude setup-token`; checked
+with Claude Code 2.1.325: with only that variable and an empty HOME, `claude -p` authenticates with
+it) or `ANTHROPIC_API_KEY`, or the CLI's own login in HOME on a maintainer's machine. Never
+`--bare`, which ignores OAuth. A failure of the service rather than of the model (not logged in, an
+invalid or expired token, a subscription usage or rate limit, an API error before any model
+answered) is `provider_error` with `error` = `auth` | `rate_limit` | `other`, so the trial is an
+infrastructure error, never `no_answer`.
 """
 
 import json
@@ -38,12 +46,35 @@ instructions; use what helps.
 """
 
 
+RATE_LIMIT = re.compile(r"rate.?limit|usage limit|limit reached|limit will reset|too many requests|"
+                        r"\b429\b|overloaded|quota", re.I)
+AUTH = re.compile(r"not logged in|/login|authenticat|unauthori[sz]ed|\b401\b|\b403\b|oauth|"
+                  r"token (is )?(invalid|expired|revoked)|invalid api key|credential", re.I)
+
+
+def service_error(out: dict, models: list) -> str | None:
+    """`auth` / `rate_limit` / `other` when the CLI failed before or outside the model's answer,
+    else None (an answer, a refusal or a budget stop is the model's)."""
+    text = str(out.get("result") or "")[:4000]
+    if str(out.get("subtype", "")).startswith("error_max"):
+        return None
+    if out.get("is_error") or (not models and "```lean" not in text):
+        if RATE_LIMIT.search(text):
+            return "rate_limit"
+        if AUTH.search(text):
+            return "auth"
+        if out.get("is_error") and (out.get("terminal_reason") == "api_error" or not models):
+            return "other"
+    return None
+
+
 def main() -> int:
     req = json.loads(sys.stdin.read())
     s = json.loads(os.environ.get("SIGABA_SOLVER_SETTINGS", "{}"))
     exe = shutil.which("claude")
     if exe is None:
-        print(json.dumps({"status": "provider_error", "solution": None, "usage": {}}))
+        print(json.dumps({"status": "provider_error", "error": "cli_missing", "solution": None,
+                          "usage": {}}))
         return 0
     fam = req["family"]
     prompt = PROMPT.format(target=req["target"], module=fam["lean_module"],
@@ -66,7 +97,12 @@ def main() -> int:
     try:
         out = json.loads(p.stdout)
     except json.JSONDecodeError:
-        print(json.dumps({"status": "provider_error", "solution": None, "usage": {}}))
+        out = None
+    if not isinstance(out, dict):
+        err = "rate_limit" if RATE_LIMIT.search(p.stderr or "") else \
+            "auth" if AUTH.search(p.stderr or "") else "protocol"
+        print(json.dumps({"status": "provider_error", "error": err, "solution": None,
+                          "usage": {}}))
         return 0
     u = out.get("usage") or {}
     usage = {"model_calls": int(out.get("num_turns") or 1),
@@ -76,6 +112,11 @@ def main() -> int:
     models = sorted((out.get("modelUsage") or {}).keys()) or ([out["model"]] if out.get("model")
                                                                  else [])
     model = ",".join(models)[:256] or None
+    err = service_error(out, models)
+    if err is not None:
+        print(json.dumps({"status": "provider_error", "error": err, "solution": None,
+                          "usage": usage, "model": model}))
+        return 0
     text = out.get("result") or ""
     m = re.search(r"```lean\s*\n(.*?)```", text, re.S)
     if out.get("is_error") or m is None:

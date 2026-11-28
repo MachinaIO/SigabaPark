@@ -19,6 +19,13 @@ the randomness, the frozen contracts, the provider and the verifier:
   infrastructure failures starts a full replacement run (new `run_id`), at most
   `infra_retries + 1` runs per contract.
 
+* A profile may name several solvers (`settings.solvers`): task i of a contract goes to
+  `solvers[i mod len]` (`solver_for`), frozen in the contract and the same for every arm, so pairs
+  stay paired; comparisons pool all pairs and add a per-solver breakdown (`by_solver`).
+* Lean runs either here (`LeanSampler`, `LeanTaskVerifier`, inside the sandbox image or with a
+  built core) or in the Lean worker container through a file queue (`leanworker.py`:
+  `ContainerSampler`, `ContainerVerifier`, the default on a GitHub-hosted runner).
+
 Providers implement `Provider`: `MockProvider` (tests and `--dry-run`) and `local-cli`
 (`providers.py`: one solver program per trial, run only when the runner is authorized). Until a
 maintainer enables one in the policy and authorizes the runner, evaluation is
@@ -64,6 +71,7 @@ class SolverRequest:
     lean_module: str
     descriptor_bits: str
     target: str
+    solver: str | None = None    # the contract's assignment for this task (None: the profile's)
 
 
 @dataclass
@@ -74,6 +82,43 @@ class SolverResponse:
     usage: dict = field(default_factory=dict)
     model_reported: str | None = None
     claimed_solved: bool | None = None   # ignored: only the verifier scores
+
+
+def solver_for(con: dict, task_index: int) -> str | None:
+    """The solver of task `task_index` under the contract: `solvers[i mod len]`, the same for every
+    arm, so that pairs stay paired (None when the contract names no solver)."""
+    names = con.get("solvers") or []
+    return names[task_index % len(names)] if names else None
+
+
+def by_solver(pairs: list[tuple[dict, dict]]) -> dict | None:
+    """Per-solver paired counts of (incumbent, candidate) trials (a breakdown of the pooled
+    counts, which alone decide), or None when no trial names a solver."""
+    if not any(a.get("solver") or b.get("solver") for a, b in pairs):
+        return None
+    out: dict[str, dict] = {}
+    for a, b in pairs:
+        x, y = int(a["outcome"] == "solved"), int(b["outcome"] == "solved")
+        d = out.setdefault(str(a.get("solver")), {"n": 0, "w": 0, "l": 0,
+                                                  "incumbent_successes": 0,
+                                                  "candidate_successes": 0})
+        d["n"] += 1
+        d["w"] += int(x == 0 and y == 1)
+        d["l"] += int(x == 1 and y == 0)
+        d["incumbent_successes"] += x
+        d["candidate_successes"] += y
+    return dict(sorted(out.items()))
+
+
+def provider_errors(trials: list[dict]) -> dict:
+    """{solver: number of trials ended by a provider error}: an expired login or a used-up
+    subscription shows here (the trials are infrastructure errors)."""
+    out: dict[str, int] = {}
+    for t in trials:
+        if t.get("schema") == "sigaba.learning.trial.v1" and t.get("reason") == "provider_error":
+            k = str(t.get("solver"))
+            out[k] = out.get(k, 0) + 1
+    return out
 
 
 class Provider:
@@ -243,9 +288,10 @@ class Engine:
     # -- one arm ---------------------------------------------------------------------------------
 
     def run_arm(self, *, run_id: str, con: dict, pair_id, arm: str, gen: dict, level: int,
-                draw: dict, bits: str | None, notebook: bytes) -> dict:
+                draw: dict, bits: str | None, notebook: bytes, task_index: int = 0) -> dict:
         fam = POL.family(self.pol, gen["family_id"])
-        base = {"schema": "sigaba.learning.trial.v1", "run_id": run_id,
+        solver = solver_for(con, task_index)
+        base = {"solver": solver, "schema": "sigaba.learning.trial.v1", "run_id": run_id,
                 "contract_id": con["contract_id"], "stage": con["stage"], "pair_id": pair_id,
                 "arm": arm, "role": con["role"], "family_id": gen["family_id"],
                 "generator_id": gen["generator_id"], "version": gen["version"], "level": level,
@@ -260,7 +306,8 @@ class Engine:
                               "certified_value": None})
         req = SolverRequest(con["role"], con["profile"], notebook, base["notebook_sha256"],
                             gen["family_id"], fam["lean_family"], fam["lean_module"], bits,
-                            f"SigabaNeo.Benchmark.Target {fam['lean_family']} {bits!r}")
+                            f"SigabaNeo.Benchmark.Target {fam['lean_family']} {bits!r}",
+                            solver)
         retries = 0
         while True:
             started = self.now()
@@ -349,7 +396,7 @@ class Engine:
             for a in order:
                 got[a] = self.run_arm(run_id=run_id, con=con, pair_id=pair_id, arm=a, gen=gen,
                                       level=m["level"], draw=draw, bits=bits,
-                                      notebook=notebooks[a])
+                                      notebook=notebooks[a], task_index=pair_id)
             pairs.append((got[old], got[new]))
             if any(t["outcome"] == "infra_error" for t in got.values()):
                 complete = False
@@ -378,7 +425,9 @@ class Engine:
             good = []         # an incomplete run is reported, never aggregated
             counts = stats.paired_counts([])
             b = stats.cp_union(0, 0, 0, POL.prob(self.pol["promotion"]["alpha"]))
+        split = by_solver(good)
         return self.seal({
+            **({"by_solver": split} if split is not None else {}),
             "schema": "sigaba.learning.comparison.v1", "role": con["role"],
             "contract_id": con["contract_id"], "stage": con["stage"], "scope": con["scope"],
             "provisional": con["provisional"],
@@ -398,6 +447,7 @@ class Engine:
     def run_calibration(self, con: dict, gens: dict, plan: list[dict], notebook: bytes) -> dict:
         run_id = "run-" + uuid.UUID(bytes=self.rng.bytes(16)).hex
         trials, reveal, complete = [], [], True
+        task = 0
         for p in plan:
             gen = gens[(p["family_id"], p["generator_id"], p["version"])]
             for _ in range(p["trials"]):
@@ -406,7 +456,9 @@ class Engine:
                                "generator_id": p["generator_id"], "version": p["version"],
                                "level": p["level"], **draw, "descriptor_bits": bits})
                 t = self.run_arm(run_id=run_id, con=con, pair_id=None, arm="reference", gen=gen,
-                                 level=p["level"], draw=draw, bits=bits, notebook=notebook)
+                                 level=p["level"], draw=draw, bits=bits, notebook=notebook,
+                                 task_index=task)
+                task += 1
                 trials.append(t)
                 if t["outcome"] == "infra_error" and t["reason"] == "generation_error":
                     break         # this arm's batch is invalid; the generator needs attention

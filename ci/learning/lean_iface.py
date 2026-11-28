@@ -78,6 +78,9 @@ IMPORT_ROOTS = ("Init", "Std", "Mathlib", "Batteries", "Aesop", "Qq", "Plausible
                 "CslibFrontier", "SigabaNeoStd", "SigabaNeo")
 IMPORT_DENIED = ("SigabaNeo.Platform",)
 LIB = "Generators"
+# Never in a Lean or Lake process's environment (a model's token, the Codex login's path, a
+# GitHub token), even when the evaluator runs Lean on its own runner (`--core`).
+SECRET_ENV = re.compile(r"TOKEN|SECRET|PASSWORD|API_KEY|AUTH|CREDENTIAL", re.I)
 
 
 def lean_str(s: str) -> str:
@@ -111,6 +114,16 @@ Runner = Callable[[list, "str | None", Path, float], subprocess.CompletedProcess
 def errors(log: str, n: int = 40) -> str:
     lines = [l for l in log.splitlines() if l.startswith("error") and "build failed" not in l]
     return "\n".join(lines[:n]) if lines else "\n".join(log.splitlines()[-n:])
+
+
+def lean_env(extra: dict | None = None, base: dict | None = None) -> dict:
+    """A Lean process's environment: this process's, without the module paths, Lean's uid and
+    anything that looks like a credential (`SECRET_ENV`)."""
+    env = {k: v for k, v in (os.environ if base is None else base).items()
+           if k not in ("LEAN_PATH", "LEAN_SRC_PATH", "SIGABA_LEAN_UID")
+           and not SECRET_ENV.search(k)}
+    env.update(extra or {})
+    return env
 
 
 class Workspace:
@@ -158,9 +171,7 @@ class Workspace:
         cwd = cwd or self.dir
         if self.runner is not None:
             return self.runner(args, stdin, cwd, self.timeout)
-        env = {k: v for k, v in os.environ.items()
-               if k not in ("LEAN_PATH", "LEAN_SRC_PATH", "SIGABA_LEAN_UID")}
-        env.update(extra_env or {})
+        env = lean_env(extra_env)
         user = {} if self.uid is None else {"user": self.uid, "group": self.uid,
                                              "extra_groups": []}
         p = subprocess.Popen(args, cwd=cwd, env=env, text=True, stdin=subprocess.PIPE,

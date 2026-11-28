@@ -644,7 +644,30 @@ def comparison_row(cmp, contract):
         "usage": cmp.get("usage") if isinstance(cmp.get("usage"), dict) else None,
         "pair_count": len(cmp.get("pair_refs")) if isinstance(cmp.get("pair_refs"), list)
         else None,
+        "by_solver": by_solver_rows(cmp.get("by_solver")),
         "notes": notes, "record_ids": rids(cmp, contract)}
+
+
+def by_solver_rows(v):
+    """The optional per-solver breakdown of a comparison (pooled counts decide; this only shows
+    how each model did on its share of the tasks), as a sorted list, or None."""
+    if not isinstance(v, dict):
+        return None
+    out = []
+    for name, c in sorted(v.items()):
+        if not isinstance(c, dict):
+            continue
+        out.append({"solver": as_str(name), **{k: as_int(c.get(k)) for k in (
+            "n", "w", "l", "incumbent_successes", "candidate_successes")}})
+    return out or None
+
+
+def by_solver_text(rows) -> str:
+    if not rows:
+        return ""
+    return "; ".join("%s: n=%s old %s new %s w=%s l=%s" % (
+        r["solver"], r["n"], r["incumbent_successes"], r["candidate_successes"], r["w"], r["l"])
+        for r in rows)
 
 
 EMPTY_NOTEBOOK = "sha256:" + hashlib.sha256(b"").hexdigest()
@@ -1674,7 +1697,7 @@ def render_performance(role, d):
                          [fmt(p["order"]), "activation", esc("#%s %s" % (p["sequence"],
                                                                          p["reason"])),
                           "", "", "", "", "", "", "", "provisional" if p["provisional"] else "",
-                          code(p["successor_sha256"])], p["record_ids"]))
+                          "", code(p["successor_sha256"])], p["record_ids"]))
             continue
         rows.append((fattrs(scope=p["scope"], epoch=p["epoch_id"], profile=p["profile_id"],
                             notebook=p["candidate_sha256"], date=p["date"]),
@@ -1685,12 +1708,14 @@ def render_performance(role, d):
                       esc("w=%s l=%s" % (p["w"], p["l"])), esc(pp(p["delta_pp"])),
                       esc(pp(p["lower_bound_pp"])),
                       esc("%s%s" % (p["scope"], " (provisional)" if p["provisional"] else "")),
+                      esc(by_solver_text(p.get("by_solver"))),
                       code(p["candidate_sha256"]) + ("<br>" + esc("; ".join(p["notes"]))
                                                      if p["notes"] else "")],
                      p["record_ids"]))
     body.append(table("Comparisons and activations",
                       ["#", "Date", "Stage / verdict", "Reason", "Pairs n", "Old rate",
-                       "New rate", "Discordant", "Delta", "Lower bound", "Scope", "Notebook"],
+                       "New rate", "Discordant", "Delta", "Lower bound", "Scope", "By solver",
+                       "Notebook"],
                       rows))
     return section(role + "-performance", "Notebook performance", caption, "".join(body))
 
@@ -2316,7 +2341,8 @@ def write_csvs(out_dir, data):
                                  failures=p["failures"], notes="; ".join(p["notes"])))
         for p in d["performance"]["points"]:
             if p["kind"] == "comparison":
-                cmps.append(dict(p, role=role, notes="; ".join(p["notes"])))
+                cmps.append(dict(p, role=role, notes="; ".join(p["notes"]),
+                                 by_solver=by_solver_text(p.get("by_solver"))))
         for r in d["compression"]["rows"]:
             acts.append(dict(r, role=role, comparison_ids=" ".join(r["comparison_ids"])))
         for g in d["anchors"]["series"]:
@@ -2342,7 +2368,8 @@ def write_csvs(out_dir, data):
         "both_failed", "delta_hat", "delta_pp", "lower_bound", "lower_bound_pp", "method",
         "alpha", "delta_ni", "incumbent_bytes", "incumbent_tokens", "candidate_bytes",
         "candidate_tokens", "cap_tokens", "tokenizer", "profile_id", "model", "profile_digest",
-        "mixture_digest", "epoch_id", "policy_id", "pr", "head", "notes", "record_ids"], cmps)
+        "mixture_digest", "epoch_id", "policy_id", "pr", "head", "by_solver", "notes",
+        "record_ids"], cmps)
     write_csv(os.path.join(out_dir, "activations.csv"), [
         "role", "sequence", "created_at", "reason", "scope", "provisional", "predecessor_sha256",
         "successor_sha256", "pr", "merge_commit", "actor", "policy_id", "epoch_id", "bytes",

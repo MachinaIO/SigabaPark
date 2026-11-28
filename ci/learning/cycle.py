@@ -360,6 +360,7 @@ def run_cycle(*, store: Store, base: Path, pol: dict, candidates: list[dict],
             res["designation"] = dsg["branch"]
         out["comments"] += res.pop("comments", [])
         out["roles"][role] = res
+    out["provider_errors"] = EV.provider_errors(out["records"])
     if all(r["status"] == "awaiting_evaluator" for r in out["roles"].values()):
         out["status"] = "awaiting_evaluator"
     return out
@@ -441,7 +442,7 @@ def run_role(*, store: Store, base: Path, pol: dict, role: str, cycle_id: str,
                        "generator_id": mx["generator_id"], "version": mx["version"],
                        "level": mx["level"], **draw, "descriptor_bits": bits})
         common = dict(run_id=run_id, con=con, pair_id=task, gen=gen, level=mx["level"],
-                      draw=draw, bits=bits)
+                      draw=draw, bits=bits, task_index=task)
         if bits is None:            # the task itself failed: nobody can be compared on it
             inc_trials.append(eng.run_arm(arm="incumbent", notebook=incumbent, **common))
             inc_ok = False
@@ -481,7 +482,9 @@ def run_role(*, store: Store, base: Path, pol: dict, role: str, cycle_id: str,
         if not complete:
             good, counts = [], stats.paired_counts([])
             b = stats.cp_union(0, 0, 0, POL.prob(cy["alpha"]))
+        split = EV.by_solver(good)
         comp = eng.seal({
+            **({"by_solver": split} if split is not None else {}),
             "schema": "sigaba.learning.comparison.v1", "role": role,
             "contract_id": con["contract_id"], "stage": "cycle", "scope": "fresh_seed",
             "provisional": True, "incumbent_sha256": inc_sha, "candidate_sha256": s,
