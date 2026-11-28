@@ -138,10 +138,11 @@ jobs:
           persist-credentials: false
       - name: Learning pull requests (checked by the learning workflow)
         id: kind
-        # A pull request whose every changed path is under generators/ or notebooks/ is a
-        # learning pull request: `learning-decide` checks it (ci/learning/), and this gate only
-        # defers to it. Any other path keeps the gate's own precheck, which rejects everything
-        # outside dag/ (so ci/, .github/, meta/ and env/ need an administrator's bypass).
+        # A pull request whose every changed path is under generators/, notebooks/ or active/
+        # (the selection cycle's designation pull requests) is a learning pull request:
+        # `learning-decide` checks it (ci/learning/), and this gate only defers to it. Any other
+        # path keeps the gate's own precheck, which rejects everything outside dag/ (so ci/,
+        # .github/, meta/ and env/ need an administrator's bypass).
         env:
           GITHUB_TOKEN: ${{ github.token }}
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha }}
@@ -152,7 +153,7 @@ jobs:
               --head "$HEAD_SHA" --out ../learning-fetched)
             EVENT="${{ github.event_name }}" python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
-          L = ("generators/", "notebooks/")
+          L = ("generators/", "notebooks/", "active/")
           rows = json.load(open("learning-fetched/files.json"))["files"]
           learning = bool(rows) and all(r["filename"].startswith(L) for r in rows)
           print(f"learning={'true' if learning else 'false'}")

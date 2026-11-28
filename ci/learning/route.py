@@ -17,7 +17,13 @@ files/). Output (`sigaba.learning.route.v1`):
   version = previous + 1 with the matching `parent`; Lean files restricted (imports, commands,
   attributes, options). Certification follows in the sandbox (`certify.py`).
 * `notebook` - exactly one of `notebooks/design.md`, `notebooks/cryptanalysis.md` added or
-  modified, UTF-8, within the byte and (proxy) token caps. Evaluation follows (`evaluate.py`).
+  modified, UTF-8, within the byte and (proxy) token caps. The pull request is a candidate of the
+  next periodic selection cycle (`cycle.py`); nothing is evaluated at pull request time.
+* `designation` - a pull request of the gate's GitHub App (exactly the policy's
+  `cycle.app_login`; the human collaborator check is skipped for that login only) that changes
+  exactly `active/<role>.json` and, optionally, `notebooks/<role>.md` of the same role. The
+  pointer's content and the notebook's bytes are checked against the trusted records by
+  `decide.py`. `active/` is changed by nobody else.
 """
 
 from __future__ import annotations
@@ -199,14 +205,18 @@ def admission(base: Path, author: str, permission: str | None) -> tuple[bool, li
 
 
 def _result(route: str, *, accepted=True, problems=(), revision=None, author="", permission="",
-            pr=None, event="", draft=False, policy_sha=None, generator=None, notebook=None) -> dict:
-    ok = route in ("math", "generator", "notebook") and not problems
+            pr=None, event="", draft=False, policy_sha=None, generator=None, notebook=None,
+            designation=None) -> dict:
+    ok = route in ("math", "generator", "notebook", "designation") and not problems
+    # `evaluate` stays in the output for compatibility: nothing is evaluated at pull request time
+    # any more (notebook pull requests are candidates of the periodic selection cycle).
     out = {"schema": "sigaba.learning.route.v1", "route": route if not problems else "rejected",
-           "ok": ok, "accepted": accepted, "evaluate": ok and route == "notebook",
+           "ok": ok, "accepted": accepted, "evaluate": False,
            "problems": [p[:4000] for p in list(problems)[:500]], "revision": revision,
            "author": author, "permission": (permission or "")[:32], "pr": pr,
            "event": (event or "")[:64], "draft": draft, "policy_sha256": policy_sha,
-           "generator": generator if ok else None, "notebook": notebook if ok else None}
+           "generator": generator if ok else None, "notebook": notebook if ok else None,
+           "designation": designation if ok else None}
     if route in ("rejected", "skipped") and not problems:
         out["route"] = route
     probs = schema.check(out, "route")
@@ -220,9 +230,14 @@ def route(base: Path, fetched: Path, author: str, permission: str | None, draft:
           records: Path | None = None) -> dict:
     base, fetched = Path(base), Path(fetched)
     common = dict(author=author, permission=permission or "", pr=pr, event=event, draft=draft)
-    ok, why = admission(base, author, permission)
-    if not ok:
-        return _result("rejected", accepted=False, problems=why, **common)
+    # The gate's App opens designation pull requests; it is not a collaborator, so the human
+    # admission is skipped for exactly that login (and it may open nothing else).
+    app = app_login(base)
+    is_app = app is not None and author == app
+    if not is_app:
+        ok, why = admission(base, author, permission)
+        if not ok:
+            return _result("rejected", accepted=False, problems=why, **common)
     if draft:
         return _result("skipped", **common)
     try:
@@ -250,9 +265,15 @@ def route(base: Path, fetched: Path, author: str, permission: str | None, draft:
             k = "generator"
         elif all(p.startswith("notebooks/") for p in paths):
             k = "notebook"
+        elif all(p.startswith("active/") for p in paths):
+            k = "active"
         else:
             k = "maintainer"
         kinds.setdefault(k, []).append(r)
+    if is_app and "math" in kinds and event != "merge_group":
+        return _result("rejected", problems=[
+            f"@{author} opens designation pull requests only (active/ and notebooks/)"],
+            **common)
     if set(kinds) == {"math"}:
         return _result("math", **common)
     # A merge group combines pull requests that each passed their own checks: its mathematical
@@ -266,6 +287,24 @@ def route(base: Path, fetched: Path, author: str, permission: str | None, draft:
             f"{f}: a maintainer-only path (only dag/, generators/ and notebooks/ may change in a "
             "pull request; CI, workflows, meta/, env/ and Lake configuration change only by an "
             "admin bypass)" for f in names[:100]], **common)
+    if "active" in kinds or is_app:
+        if not is_app:
+            return _result("rejected", problems=[
+                "active/: the current-best pointers are changed only by the selection cycle's "
+                "designation pull requests (opened by the gate's GitHub App)"], **common)
+        if "active" not in kinds or set(kinds) - {"active", "notebook"}:
+            return _result("rejected", problems=[
+                "a designation pull request changes exactly active/<role>.json and optionally "
+                f"notebooks/<role>.md of the same role; this one changes {sorted(kinds)}"],
+                **common)
+        try:
+            pol = POL.load_base(base)
+        except POL.PolicyError as e:
+            return _result("rejected", problems=[f"the learning policy is not usable: {e}"],
+                           **common)
+        common["policy_sha"] = POL.sha256(pol)
+        info, probs = designation_route(base, fetched, rows, pol)
+        return _result("designation", problems=probs, designation=info, **common)
     if len(kinds) > 1:
         return _result("rejected", problems=[
             "a pull request may change only one of: mathematical nodes (dag/), one generator "
@@ -280,11 +319,16 @@ def route(base: Path, fetched: Path, author: str, permission: str | None, draft:
         info, probs = generator_route(base, fetched, rows, pol, records)
         return _result("generator", problems=probs, generator=info, **common)
     info, probs = notebook_route(base, fetched, rows, pol)
-    out = _result("notebook", problems=probs, notebook=info, **common)
-    # `evaluate`: whether the trusted evaluator should run (and ask for its Environment's
-    # approval) at all. With the evaluator disabled the decision is `awaiting_evaluator` at once.
-    out["evaluate"] = bool(out["evaluate"] and pol["evaluator"]["enabled"])
-    return out
+    return _result("notebook", problems=probs, notebook=info, **common)
+
+
+def app_login(base: Path) -> str | None:
+    """The gate App's bot login from the base policy (`cycle.app_login`), or None when the
+    policy is absent or unusable (then nobody is the App)."""
+    try:
+        return POL.cycle(POL.load_base(base))["app_login"]
+    except POL.PolicyError:
+        return None
 
 
 def _regular(r: dict) -> str | None:
@@ -468,3 +512,80 @@ def notebook_route(base: Path, fetched: Path, rows: list[dict], pol: dict) \
             "bytes": me["bytes"], "tokens": me["tokens"], "tokenizer": me["tokenizer"],
             "incumbent_sha256": mi["sha256"], "incumbent_bytes": mi["bytes"],
             "incumbent_tokens": mi["tokens"]}, []
+
+
+ACTIVE_FILE = re.compile(r"active/(design|cryptanalysis)\.json")
+MAX_ACTIVE_BYTES = 64 * 1024
+
+
+def strict_json(data: bytes):
+    """JSON from UTF-8 bytes, rejecting duplicate keys and NaN/Infinity (so that the canonical
+    form is unambiguous)."""
+    def pairs(items):
+        keys = [k for k, _ in items]
+        if len(keys) != len(set(keys)):
+            raise ValueError("duplicate keys")
+        return dict(items)
+
+    def const(name):
+        raise ValueError(f"{name} is not JSON")
+    return json.loads(data.decode("utf-8"), object_pairs_hook=pairs, parse_constant=const)
+
+
+def designation_route(base: Path, fetched: Path, rows: list[dict], pol: dict) \
+        -> tuple[dict | None, list[str]]:
+    probs = []
+    active_rows, nb_rows = [], []
+    for r in rows:
+        f = str(r.get("filename"))
+        if r.get("status") not in ("added", "modified") or r.get("previous_filename"):
+            probs.append(f"{f}: {r.get('status')}; a designation adds or modifies its files")
+        elif p := _regular(r):
+            probs.append(p)
+        elif ACTIVE_FILE.fullmatch(f):
+            active_rows.append(r)
+        elif NB.path_role(f) is not None:
+            nb_rows.append(r)
+        else:
+            probs.append(f"{f}: not active/<role>.json or notebooks/<role>.md")
+    if probs:
+        return None, probs
+    if len(active_rows) != 1 or len(nb_rows) > 1:
+        return None, ["a designation changes exactly one active/<role>.json and at most one "
+                      "notebook"]
+    a = active_rows[0]
+    role = ACTIVE_FILE.fullmatch(a["filename"]).group(1)
+    if nb_rows and NB.path_role(nb_rows[0]["filename"]) != role:
+        return None, ["the notebook and the pointer of a designation are of the same role"]
+    p = fetched / "files" / a["filename"]
+    if not p.is_file() or p.is_symlink() or p.stat().st_size > MAX_ACTIVE_BYTES:
+        return None, [f"{a['filename']}: its content could not be fetched (or it is too large)"]
+    try:
+        ptr = strict_json(p.read_bytes())
+    except (UnicodeDecodeError, ValueError) as e:
+        return None, [f"{a['filename']}: not strict JSON: {e}"]
+    if not isinstance(ptr, dict):
+        return None, [f"{a['filename']}: not a JSON object"]
+    sp = schema.check(ptr, "active")
+    if sp:
+        return None, [f"{a['filename']}: {x}" for x in sp[:50]]
+    if ptr["role"] != role:
+        return None, [f"{a['filename']}: `role` is {ptr['role']}"]
+    nb = None
+    if nb_rows:
+        f = nb_rows[0]["filename"]
+        q = fetched / "files" / f
+        if not q.is_file() or q.is_symlink():
+            return None, [f"{f}: its content could not be fetched (or it is too large)"]
+        data = q.read_bytes()
+        if bad := NB.problems(data, pol):
+            return None, [f"{f}: {x}" for x in bad]
+        me = NB.measure(data, pol)
+        nb = {"path": f, "sha256": me["sha256"], "bytes": me["bytes"], "tokens": me["tokens"]}
+    try:
+        inc = NB.read_active_file(base, role)
+    except ValueError as e:
+        return None, [str(e)]
+    return {"role": role, "active_path": a["filename"], "active": ptr,
+            "active_sha256": canon.digest(ptr), "notebook": nb,
+            "incumbent_sha256": canon.sha256_bytes(inc)}, []

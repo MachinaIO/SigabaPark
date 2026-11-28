@@ -21,6 +21,9 @@ PATH = "meta/learning.json"
 ROLES = ("design", "cryptanalysis")
 # A hard ceiling on levels whatever the policy says (the spec suggests eight).
 MAX_LEVELS = 64
+# The selection cycle's defaults (`cycle` in the policy; every key may be overridden).
+CYCLE_DEFAULTS = {"tasks": 10, "max_candidates": 30, "alpha": "0.05", "delta_ni": "0.05",
+                  "app_login": "sigaba-park-gate[bot]"}
 
 
 class PolicyError(Exception):
@@ -65,6 +68,13 @@ def problems(p: dict) -> list[str]:
         probs.append("promotion: alpha must be in (0, 1/2)")
     if prob(pr["delta_ni"]) >= 1:
         probs.append("promotion: delta_ni must be below 1")
+    cy = cycle(p)
+    if not 0 < prob(cy["alpha"]) < Fraction(1, 2):
+        probs.append("cycle: alpha must be in (0, 1/2)")
+    if prob(cy["delta_ni"]) >= 1:
+        probs.append("cycle: delta_ni must be below 1")
+    if not cy["app_login"].endswith("[bot]"):
+        probs.append("cycle: app_login must be a GitHub App's bot login (`<name>[bot]`)")
     if p["notebooks"]["tokenizer"] != notebooks.PROXY:
         probs.append(f"notebooks.tokenizer: only {notebooks.PROXY} is implemented")
     ids = set()
@@ -105,6 +115,11 @@ def load_base(base: Path) -> dict:
 
 def sha256(p: dict) -> str:
     return canon.digest(p)
+
+
+def cycle(p: dict) -> dict:
+    """The selection cycle's settings: the policy's `cycle` object over `CYCLE_DEFAULTS`."""
+    return {**CYCLE_DEFAULTS, **(p.get("cycle") or {})}
 
 
 def family(p: dict, family_id: str) -> dict | None:

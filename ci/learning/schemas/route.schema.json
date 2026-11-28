@@ -29,6 +29,7 @@
     "math",
     "generator",
     "notebook",
+    "designation",
     "rejected",
     "skipped"
    ]
@@ -236,6 +237,79 @@
       },
       "incumbent_tokens": {
        "$ref": "#/$defs/count"
+      }
+     }
+    }
+   ]
+  },
+  "designation": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "role",
+      "active_path",
+      "active",
+      "active_sha256",
+      "notebook",
+      "incumbent_sha256"
+     ],
+     "properties": {
+      "role": {
+       "$ref": "#/$defs/role"
+      },
+      "active_path": {
+       "enum": [
+        "active/design.json",
+        "active/cryptanalysis.json"
+       ]
+      },
+      "active": {
+       "type": "object"
+      },
+      "active_sha256": {
+       "$ref": "#/$defs/sha256"
+      },
+      "notebook": {
+       "anyOf": [
+        {
+         "type": "null"
+        },
+        {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "path",
+          "sha256",
+          "bytes",
+          "tokens"
+         ],
+         "properties": {
+          "path": {
+           "enum": [
+            "notebooks/design.md",
+            "notebooks/cryptanalysis.md"
+           ]
+          },
+          "sha256": {
+           "$ref": "#/$defs/sha256"
+          },
+          "bytes": {
+           "$ref": "#/$defs/count"
+          },
+          "tokens": {
+           "$ref": "#/$defs/count"
+          }
+         }
+        }
+       ]
+      },
+      "incumbent_sha256": {
+       "$ref": "#/$defs/sha256"
       }
      }
     }

@@ -127,7 +127,7 @@ class Notebook(TempCase):
     def test_valid(self):
         r = self.r(NB_TEXT)
         self.assertEqual(r["route"], "notebook", r["problems"])
-        self.assertTrue(r["evaluate"])
+        self.assertFalse(r["evaluate"])          # never evaluated at pull request time
         nb = r["notebook"]
         import hashlib
         self.assertEqual(nb["sha256"], "sha256:" + hashlib.sha256(NB_TEXT).hexdigest())

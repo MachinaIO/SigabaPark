@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from . import policy as POL, records, sampling, stats
 
-STAGES = ("calibration", "screen", "confirm", "anchor", "transfer")
+STAGES = ("calibration", "screen", "confirm", "anchor", "transfer", "cycle")
 
 
 def common(pol: dict, dag_snapshot: str | None = None) -> dict:
@@ -28,11 +28,20 @@ def arm(name: str, measure: dict, pr: int | None = None, head: str | None = None
 
 def build(*, stage: str, role: str, scope: str, provisional: bool, arms: list[dict],
           mixture: list[dict], excluded_families: list[str], trials_planned: int, profile: dict,
-          pol: dict, calibration_snapshot: list[str]) -> dict:
+          pol: dict, calibration_snapshot: list[str], cycle: dict | None = None) -> dict:
+    """The contract body. A `cycle` contract (one role's share of a selection cycle) carries
+    `cycle` (`cycle_id`, `tasks`, `candidates`, `bonferroni_m`, `curriculum`), lists the
+    incumbent and every candidate in `arms`, and takes its statistics from the policy's
+    `cycle` settings instead of `promotion`."""
     if stage not in STAGES:
         raise ValueError(f"unknown stage {stage}")
-    pr = pol["promotion"]
-    return {"schema": "sigaba.learning.contract.v1", "stage": stage, "role": role,
+    if (stage == "cycle") != (cycle is not None):
+        raise ValueError("a cycle contract, and only it, carries `cycle`")
+    if stage != "cycle" and len(arms) > 2:
+        raise ValueError("only a cycle contract has more than two arms")
+    pr = POL.cycle(pol) if stage == "cycle" else pol["promotion"]
+    extra = {"cycle": dict(cycle)} if cycle is not None else {}
+    return {**extra, "schema": "sigaba.learning.contract.v1", "stage": stage, "role": role,
             "scope": scope, "provisional": provisional, "arms": arms, "mixture": mixture,
             "excluded_families": sorted(set(excluded_families)),
             "trials_planned": trials_planned, "profile": profile,

@@ -37,8 +37,9 @@ class Certify(TempCase):
         d = DE.decide(self.route, certify=res, exit_code=0, env="env-2", base=self.base,
                       base_sha="b" * 40, created_at="2026-11-28T00:00:00Z")
         self.assertEqual(d["conclusion"], "success", d["comment"])
-        self.assertFalse(d["automerge"])
-        self.assertEqual(d["labels"], ["learning:needs-maintainer"])
+        # a writer's certified generator is merged automatically (the gate's rule)
+        self.assertTrue(d["automerge"])
+        self.assertEqual(d["labels"], [])
         cert = d["records"][0]
         self.assertEqual((cert["status"], cert["entropy_bits"], cert["required_bits"]),
                          ("certified", 8, 8))

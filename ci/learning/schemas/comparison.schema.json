@@ -70,7 +70,8 @@
     "screen",
     "confirm",
     "anchor",
-    "transfer"
+    "transfer",
+    "cycle"
    ]
   },
   "scope": {
@@ -223,6 +224,11 @@
      "type": "null"
     }
    ]
+  },
+  "family_size": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 100
   }
  },
  "$defs": {

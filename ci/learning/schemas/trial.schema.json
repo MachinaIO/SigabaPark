@@ -65,7 +65,8 @@
     "screen",
     "confirm",
     "anchor",
-    "transfer"
+    "transfer",
+    "cycle"
    ]
   },
   "pair_id": {

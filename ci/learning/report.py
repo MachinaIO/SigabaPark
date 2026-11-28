@@ -15,10 +15,15 @@ timestamp, which ``--as-of`` omits (``--as-of`` also drops records created after
 Generating a report makes no model, provider or network call. All record text is untrusted: it is
 escaped for HTML, Markdown and CSV, and notebook text is never read or rendered.
 
+Selection cycles (stage ``cycle``) are comparisons like the others: they appear in the notebook
+performance chart, and their trials in the allocation as the ``selection`` stage group. With
+``--base`` (a checkout of ``main``) the report also checks each role's current-best pointer
+``active/<role>.json`` against ``notebooks/<role>.md`` and reports a mismatch as an issue.
+
 Usage::
 
     python3 -m ci.learning.report --records DIR --out DIR [--as-of YYYY-MM-DD]
-                                  [--policy meta/learning.json]
+                                  [--policy meta/learning.json] [--base .]
 """
 
 import argparse
@@ -45,14 +50,16 @@ KINDS = (
     ("comparisons", "sigaba.learning.comparison.v1"),
     ("activations", "sigaba.learning.activation.v1"),
     ("reveals", "sigaba.learning.reveal.v1"),
+    ("cycles", "sigaba.learning.cycle.v1"),
 )
-ROLE_KINDS = ("certifications", "calibrations", "contracts", "trials", "comparisons", "activations")
+ROLE_KINDS = ("certifications", "calibrations", "contracts", "trials", "comparisons",
+              "activations", "cycles")
 PASS_VERDICTS = ("pass_performance", "pass_compression")
 VERDICTS = ("pass_performance", "pass_compression", "fail", "inconclusive", "awaiting_evaluator",
             "stale", "infra_error")
 STAGE_GROUPS = {"calibration": "exploration", "screen": "promotion", "confirm": "promotion",
-                "anchor": "anchor", "transfer": "transfer"}
-STAGE_GROUP_ORDER = ("exploration", "promotion", "anchor", "transfer", "unknown")
+                "cycle": "selection", "anchor": "anchor", "transfer": "transfer"}
+STAGE_GROUP_ORDER = ("exploration", "promotion", "selection", "anchor", "transfer", "unknown")
 SPEC_CURRICULUM_DEFAULTS = {"target": "0.40", "lo": "0.20", "hi": "0.60"}
 ADVERSARY_STATEMENT = (
     "The adversary model of every record is classical. Nothing in this report certifies "
@@ -946,8 +953,23 @@ def derive_role(role, records, pview, issues):
                                    or p["created_at"] >= last_anchor["created_at"]):
                 last_anchor = dict(p, anchor_epoch=g["anchor_epoch"],
                                    profile_id=g["profile_id"])
+    last_cycle = None
+    for c in pick["cycles"]:
+        winner = c.get("winner") if isinstance(c.get("winner"), dict) else None
+        cur = c.get("curriculum") if isinstance(c.get("curriculum"), dict) else {}
+        last_cycle = {"cycle_id": as_str(c.get("cycle_id")), "date": date_of(c),
+                      "status": as_str(c.get("status")),
+                      "candidates": len(c.get("candidates"))
+                      if isinstance(c.get("candidates"), list) else None,
+                      "winner_pr": winner.get("pr") if winner else None,
+                      "winner_sha256": as_str(winner.get("sha256")) if winner else None,
+                      "curriculum": as_str(cur.get("kind")),
+                      "designated": isinstance(c.get("pointer"), dict),
+                      "record_ids": rids(c)}
     summary = dict(library["summary"])
     summary.update({
+        "cycles": len(pick["cycles"]),
+        "last_cycle": last_cycle,
         "active_notebook": active_info,
         "activations_applied": len(chain),
         "evaluations_by_verdict": counts,
@@ -1513,8 +1535,9 @@ def render_difficulty(role, d):
 def render_allocation(role, d):
     al = d["allocation"]
     caption = ("Evaluated task counts (trials) per epoch and family, split into exploration "
-               "(calibration), promotion (screen/confirm), anchor and transfer, with invalid "
-               "(infrastructure or generation error) counts; planned mixture weights below.")
+               "(calibration), promotion (screen/confirm), selection (cycle), anchor and "
+               "transfer, with invalid (infrastructure or generation error) counts; planned "
+               "mixture weights below.")
     if not al["rows"] and not al["planned"]:
         return section(role + "-allocation", "Curriculum allocation", caption,
                        '<p class="empty">No observations: no trials or contracts.</p>')
@@ -1595,8 +1618,9 @@ CLASS_STYLE = {"accepted": ("emp", "circle"), "provisional": ("prov hollow", "di
 def render_performance(role, d):
     pts = d["performance"]["points"]
     caption = ("Each paired comparison is a separate point in record order (no line: contracts "
-               "differ). Top: incumbent (old) and candidate (new) <b>empirical</b> success rates. "
-               "Bottom: paired difference in percentage points with the recorded one-sided lower "
+               "differ); selection-cycle comparisons (stage cycle, a few shared tasks per "
+               "candidate, bound at alpha / m) are included. Top: incumbent (old) and "
+               "candidate (new) <b>empirical</b> success rates. Bottom: paired difference in percentage points with the recorded one-sided lower "
                "bound (whisker). Vertical lines are activation events. Rejected and inconclusive "
                "candidates are shown. n = 0 (awaiting evaluator) is unavailable, not zero.")
     if not pts:
@@ -1922,6 +1946,19 @@ def render_summary_tiles(role, s):
              esc("%s, epoch %s, active %s vs baseline %s, n=%s" % (
                  la["date"], la["anchor_epoch"], pct(la["active_rate"]),
                  pct(la["baseline_rate"]), la["n"])) if la else ""),
+        tile("Last selection cycle", esc(s["last_cycle"]["status"]) if s.get("last_cycle")
+             else '<span class="muted">none</span>',
+             esc("%s, %s candidate(s), winner %s, curriculum %s%s" % (
+                 s["last_cycle"]["date"], s["last_cycle"]["candidates"],
+                 ("#%s" % s["last_cycle"]["winner_pr"]) if s["last_cycle"]["winner_pr"]
+                 else "none", s["last_cycle"]["curriculum"],
+                 ", designated" if s["last_cycle"]["designated"] else ""))
+             if s.get("last_cycle") else ""),
+        tile("Current-best pointer", esc("consistent" if s["pointer"]["consistent"] else
+                                         "INCONSISTENT") if s.get("pointer")
+             else '<span class="muted">not checked</span>',
+             esc("active/%s.json %s" % (role, "present" if s["pointer"]["present"]
+                                         else "absent")) if s.get("pointer") else ""),
         tile("Evaluations pending / failed", esc("%d / %d" % (s["evaluations_pending"],
                                                               s["evaluations_failed"])),
              esc("inconclusive %d, stale %d, infra error %d, passed %d" % (
@@ -2014,7 +2051,8 @@ font-size:.85em}.legend li{display:flex;align-items:center;gap:6px}
         ("cert", "cert"), ("emp", "emp"), ("prov", "prov"), ("rej", "rej"), ("inc", "inc"),
         ("base", "base"), ("req", "req"), ("k0", "k0"), ("old", "muted"), ("k1", "k1"),
         ("k2", "k2"), ("k3", "k3"), ("k4", "k4"), ("k5", "k5"), ("k6", "k6"), ("k7", "k7"),
-        ("k8", "k8"), ("g0", "k3"), ("g1", "k1"), ("g2", "k7"), ("g3", "k5"), ("g4", "rej"),
+        ("k8", "k8"), ("g0", "k3"), ("g1", "k1"), ("g2", "k2"), ("g3", "k7"), ("g4", "k5"),
+        ("g5", "rej"),
         ("front", "cert"))) + """
 .pt.hollow>*:not(.hit){fill:var(--bg);stroke:currentColor;stroke-width:2}
 .pt.sel>circle:not(.hit){stroke:var(--text);stroke-width:2.5}
@@ -2209,6 +2247,21 @@ def render_markdown(data):
                              md(la["n"]), md(pp(la["delta_pp"]))))
         else:
             lines.append("- Last anchor result: none.")
+        lc = s.get("last_cycle")
+        if lc:
+            lines.append("- Last selection cycle: %s, %s, %s candidate(s), winner %s, "
+                         "curriculum %s%s (%d cycle record(s))." % (
+                             md(lc["date"]), md(lc["status"]), md(lc["candidates"]),
+                             md(("#%s" % lc["winner_pr"]) if lc["winner_pr"] else "none"),
+                             md(lc["curriculum"]), ", designated" if lc["designated"] else "",
+                             s["cycles"]))
+        else:
+            lines.append("- Last selection cycle: none.")
+        po = s.get("pointer")
+        if po:
+            lines.append("- Current-best pointer active/%s.json: %s%s." % (
+                role, "present" if po["present"] else "absent",
+                "" if po["consistent"] else ", INCONSISTENT: " + md("; ".join(po["problems"]))))
         ev = s["evaluations_by_verdict"]
         lines.append("- Evaluations: %d pending (awaiting evaluator), %d failed (%d fail, %d "
                      "infra error), %d inconclusive, %d stale, %d passed." % (
@@ -2316,7 +2369,45 @@ def parse_as_of(value):
         raise ValueError("--as-of must be YYYY-MM-DD, got %r" % value)
 
 
-def build_report(records_dir, out_dir, as_of=None, policy=None):
+def pointer_check(base, role):
+    """The current-best pointer ``active/<role>.json`` of a checkout of ``main``: present, and
+    consistent (it names the sha256 of ``notebooks/<role>.md``, missing file = empty)."""
+    p = os.path.join(base, "active", role + ".json")
+    nb_path = os.path.join(base, "notebooks", role + ".md")
+    out = {"present": os.path.isfile(p), "consistent": True, "problems": [],
+           "notebook_sha256": None, "main_sha256": None, "curriculum": None}
+    try:
+        data = b""
+        if os.path.isfile(nb_path):
+            with open(nb_path, "rb") as fh:
+                data = fh.read()
+    except OSError as exc:
+        out.update(consistent=False, problems=["notebook unreadable: %s" % exc])
+        return out
+    out["main_sha256"] = "sha256:" + hashlib.sha256(data).hexdigest()
+    if not out["present"]:
+        return out
+    try:
+        with open(p, "rb") as fh:
+            obj = json.loads(fh.read().decode("utf-8"), parse_constant=_reject_constant)
+    except (OSError, UnicodeDecodeError, ValueError) as exc:
+        out.update(consistent=False, problems=["not JSON: %s" % str(exc)[:120]])
+        return out
+    if not isinstance(obj, dict) or obj.get("schema") != "sigaba.learning.active.v1" \
+            or obj.get("role") != role:
+        out.update(consistent=False, problems=["not a sigaba.learning.active.v1 pointer of "
+                                               "the role"])
+        return out
+    out["notebook_sha256"] = as_str(obj.get("notebook_sha256"))
+    cur = obj.get("curriculum")
+    out["curriculum"] = as_str(cur.get("kind")) if isinstance(cur, dict) else None
+    if out["notebook_sha256"] != out["main_sha256"]:
+        out.update(consistent=False, problems=["names %s, but notebooks/%s.md is %s" % (
+            out["notebook_sha256"], role, out["main_sha256"])])
+    return out
+
+
+def build_report(records_dir, out_dir, as_of=None, policy=None, base=None):
     """Build the report from ``records_dir`` into ``out_dir``; returns the derived data."""
     as_of = parse_as_of(as_of)
     pview = policy_view(load_policy(policy))
@@ -2326,6 +2417,14 @@ def build_report(records_dir, out_dir, as_of=None, policy=None):
         generated_at = datetime.datetime.now(datetime.timezone.utc).strftime(
             "%Y-%m-%dT%H:%M:%SZ")
     data = derive(records, issues, inputs, pview, as_of, generated_at)
+    if base is not None:
+        for role in ROLES:
+            chk = pointer_check(base, role)
+            data["roles"][role]["summary"]["pointer"] = chk
+            for prob in chk["problems"]:
+                data["issues"].append({"file": "active/%s.json" % role, "line": None,
+                                       "record_id": None, "problem": prob,
+                                       "action": "reported"})
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "data.json"), "w", encoding="utf-8") as fh:
         fh.write(json.dumps(data, sort_keys=True, indent=1, ensure_ascii=True,
@@ -2348,9 +2447,11 @@ def main(argv=None):
     parser.add_argument("--as-of", help="YYYY-MM-DD: ignore records created after this day and "
                                         "omit the generated-at timestamp")
     parser.add_argument("--policy", help="policy file (meta/learning.json)")
+    parser.add_argument("--base", help="checkout of main: check the active/<role>.json pointers")
     args = parser.parse_args(argv)
     try:
-        data = build_report(args.records, args.out, as_of=args.as_of, policy=args.policy)
+        data = build_report(args.records, args.out, as_of=args.as_of, policy=args.policy,
+                            base=args.base)
     except (OSError, ValueError) as exc:
         print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
         return 2

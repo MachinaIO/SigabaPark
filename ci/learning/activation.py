@@ -12,6 +12,9 @@ on `main` must equal the replayed active hash; `status` and `doctor` report a mi
   the active notebook, under the current policy and epoch, with a promotable scope (`improvement`
   or `compression`); a second candidate evaluated against the same old incumbent then fails the
   swap and must be re-evaluated; or
+* a valid passing `cycle` comparison (the periodic selection cycle, `cycle.py`) exists for
+  exactly these candidate bytes against exactly the active notebook (the designation pull
+  request that brought the bytes has its own head, so the head is not compared); or
 * an admin/maintainer restores the exact bytes of an earlier active notebook (`rollback`, never
   shown as an empirical improvement); or
 * an admin/maintainer explicitly seeds the first notebook of a role (`bootstrap`).
@@ -85,6 +88,9 @@ def recompute(store: Store, comp: dict) -> list[str]:
             ("incumbent", "candidate")
         if (ta["arm"], tb["arm"]) != want:
             probs.append("a pair's arms are wrong")
+        if (ta["notebook_sha256"], tb["notebook_sha256"]) != \
+                (comp["incumbent_sha256"], comp["candidate_sha256"]):
+            probs.append("a pair's trials are not about the compared notebooks")
         if (ta["seed_commitment"], ta["descriptor_sha256"]) != \
                 (tb["seed_commitment"], tb["descriptor_sha256"]):
             probs.append("a pair's arms did not get the same task")
@@ -95,7 +101,9 @@ def recompute(store: Store, comp: dict) -> list[str]:
     for k, v in counts.items():
         if comp[k] != v:
             probs.append(f"`{k}` is {comp[k]}, the trials give {v}")
-    if comp["verdict"] in PASSING and counts["n"] != con["trials_planned"]:
+    planned = con["cycle"]["tasks"] if comp["stage"] == "cycle" and "cycle" in con \
+        else con["trials_planned"]
+    if comp["verdict"] in PASSING and counts["n"] != planned:
         probs.append("a passing verdict needs the planned number of complete pairs")
     return probs
 
@@ -108,13 +116,15 @@ def promotable_scope(comp: dict, pol: dict) -> bool:
 
 def verdict_status(store: Store, comp: dict, pol: dict, candidate_sha: str, incumbent_sha: str,
                    head: str | None) -> tuple[bool, str]:
-    if comp["stage"] != "confirm":
-        return False, "not a confirm comparison"
+    if comp["stage"] not in ("confirm", "cycle"):
+        return False, "not a confirm or cycle comparison"
     if comp["verdict"] not in PASSING:
         return False, f"verdict {comp['verdict']}"
     if comp["candidate_sha256"] != candidate_sha:
         return False, "stale: the candidate notebook changed"
-    if head is not None and comp["head"] != head:
+    # A cycle comparison is keyed by the candidate's bytes and the incumbent: the designation
+    # pull request that carries the bytes to main has its own head.
+    if head is not None and comp["stage"] != "cycle" and comp["head"] != head:
         return False, "stale: the pull request's head changed"
     if comp["incumbent_sha256"] != incumbent_sha:
         return False, "stale: the active notebook changed (re-evaluate against the new incumbent)"
