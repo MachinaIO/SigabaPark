@@ -1,0 +1,1 @@
+{"name": "AdvancedEncryption.WE.Assumptions.VandermondeDLWE.realLawAt_one_eq_decomposed", "title": "Fixing the hidden folding challenge to r = 1 recovers Decomposed LWE identically", "statement": "For any DecomposedLWE parameter tuple p, realLawAt p 1 equals DecomposedLWE.realLaw p."}
