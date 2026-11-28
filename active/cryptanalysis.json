@@ -1,0 +1,27 @@
+{
+ "comparison_ids": [],
+ "contract_ids": [
+  "sha256:4e1aad0895f3c80fed4a1dcd0d5ce3905898a76269179214f05ea14201afeca4"
+ ],
+ "curriculum": {
+  "kind": "exploration",
+  "mixture": [
+   {
+    "family_id": "avoid-word-attack",
+    "generator_id": "seed-word",
+    "level": 0,
+    "version": 1,
+    "weight": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "epoch_id": "epoch-0001",
+ "notebook_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "policy_id": "policy-0003",
+ "role": "cryptanalysis",
+ "schema": "sigaba.learning.active.v1",
+ "updated_at": "2026-11-28T18:18:15Z"
+}
