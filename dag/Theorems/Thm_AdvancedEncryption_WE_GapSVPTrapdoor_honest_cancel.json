@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.GapSVPTrapdoor.honest_cancel",
+  "title": "Exact secret cancellation in GapSVP gadget-trapdoor WE decryption",
+  "statement": "Under the gadget trapdoor relations A * R = G, G * GinvU = U, and witness alignment V^T * S_aug = S0, honest decryption cancels S0 * U exactly and leaves mu + E' - (B * V)^T * E * R * GinvU, so the amplified noise is controlled strictly by the short lattice vector B * V."
+}

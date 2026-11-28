@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.GapSVPTrapdoor.public_R_witnessless_break",
+  "title": "Witnessless plaintext recovery when a public gadget trapdoor R meets small-error C1",
+  "statement": "If A * R = G and G * GinvU = U with R publicly known, and C1_plain = S0 * A + E_small already has small error without applying a witness V, then witnesslessAttack recovers mu + E' - E_small * R * GinvU without any witness."
+}
