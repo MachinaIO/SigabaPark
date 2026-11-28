@@ -1,6 +1,6 @@
 {
  "schema": "sigaba.learning.policy.v1",
- "policy_id": "policy-0001",
+ "policy_id": "policy-0002",
  "epoch": {
   "id": "epoch-0001",
   "dag_snapshot": "fa3fa31397be4e5c1fab73bf4454a7a109a39778",
@@ -74,7 +74,7 @@
   "alpha": "0.05",
   "delta_ni": "0.05",
   "infra_retries": 1,
-  "provisional_within_family": false,
+  "provisional_within_family": true,
   "require_family_disjoint": true
  },
  "cycle": {
