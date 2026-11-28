@@ -169,7 +169,7 @@ def check_request(req, rid: str) -> dict:
         _str(r["lean_module"], "lean_module", LEAN_NAME)
         _str(r["descriptor_bits"], "descriptor_bits", r"[01]*", MAX_BITS)
         _str(r["target"], "target", None, MAX_BITS + 2 * MAX_NAME)
-        _str(r["notebook_sha256"], "notebook_sha256", r"[0-9a-f]{64}")
+        _str(r["notebook_sha256"], "notebook_sha256", r"(sha256:)?[0-9a-f]{64}")
         _int(r["lean_seconds"], "lean_seconds", 1, 86400)
         s = _keys(req["solution"], {"module_text", "theorem"}, "solution")
         if not isinstance(s["module_text"], str) or \
