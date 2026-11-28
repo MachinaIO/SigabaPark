@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.GapMDCLWE.minkowski_dual_bound",
+  "proof_type": "prove",
+  "explanation": "Apply Fintype.exists_ne_map_eq_of_card_lt to the linear map x |-> x^T H from (Fin N -> Fin (K + 1)) to (Fin m -> ZMod q), then take the difference w = x - y."
+}
