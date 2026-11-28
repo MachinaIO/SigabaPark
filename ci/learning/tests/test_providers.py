@@ -66,3 +66,11 @@ class LocalCli(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Redaction(unittest.TestCase):
+    def test_redact(self):
+        r = P.redact("401 OAuth token sk-ant-oat01-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA is invalid\n" + "x" * 500)
+        self.assertNotIn("AAAAAAAAAAAAAAAAAAAAAAAA", r)
+        self.assertIn("401 OAuth token", r)
+        self.assertLessEqual(len(r), 300)

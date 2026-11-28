@@ -122,7 +122,8 @@ def main() -> int:
         if answer is None and (errors or p.returncode != 0 or turns == 0):
             return emit({"status": "provider_error",
                          "error": classify(errors + [p.stderr or ""]), "solution": None,
-                         "usage": usage, "model": model})
+                         "usage": usage, "model": model,
+                         "detail": (" | ".join(errors) + " " + (p.stderr or ""))[-600:]})
         return emit({"status": "no_answer", "solution": None, "usage": usage, "model": model})
     return emit({"status": "answered", "usage": usage, "model": model,
                  "solution": {"module_text": m.group(1), "theorem": "Answers.Solution.solve"}})

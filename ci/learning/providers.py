@@ -58,6 +58,7 @@ kept). A missing credential, an expired login or a subscription rate limit is th
 from __future__ import annotations
 
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -82,7 +83,18 @@ ERROR_KINDS = ("auth", "rate_limit", "cli_missing", "protocol", "other")
 PROVIDER_ERRORS: dict[str, dict[str, int]] = {}
 
 
-def note_error(solver: str | None, kind) -> None:
+_SECRETISH = re.compile(r"[A-Za-z0-9_\-+/=.]{24,}")
+
+
+def redact(text) -> str:
+    """A short, secret-free excerpt of a CLI's error message for the run log: any long
+    token-like run of characters is replaced, and at most 300 characters are kept."""
+    return _SECRETISH.sub("[redacted]", " ".join(str(text or "").split()))[:300]
+
+
+def note_error(solver: str | None, kind, detail=None) -> None:
+    if detail:
+        print(f"provider error ({solver}, {kind}): {redact(detail)}", file=sys.stderr)
     kind = kind if kind in ERROR_KINDS else "other"
     d = PROVIDER_ERRORS.setdefault(str(solver), {})
     d[kind] = d.get(kind, 0) + 1
@@ -189,7 +201,7 @@ class LocalCliProvider:
                           "provider_error"):
             status = "provider_error"
         if status == "provider_error":
-            note_error(name, out.get("error"))
+            note_error(name, out.get("error"), out.get("detail"))
         model = out.get("model") if isinstance(out.get("model"), str) else None
         return SolverResponse(status, sol, usage, model)
 

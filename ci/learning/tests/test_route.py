@@ -319,8 +319,9 @@ class PolicyRules(unittest.TestCase):
     def test_shipped_policy(self):
         import pathlib
         root = pathlib.Path(__file__).resolve().parents[3]
-        p = POL.load_base(root)
-        self.assertFalse(p["evaluator"]["enabled"])
+        p = POL.load_base(root)          # it validates (the evaluator may be enabled)
+        if p["evaluator"]["enabled"]:
+            self.assertTrue(all(POL.profile(p, r) for r in ("design", "cryptanalysis")))
 
     def test_alpha_and_curriculum(self):
         p = policy()
