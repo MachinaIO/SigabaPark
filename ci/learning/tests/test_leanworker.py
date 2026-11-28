@@ -383,3 +383,35 @@ class LeanEnvironment(TempCase):
             "SIGABA_CODEX_AUTH_FILE": "/a", "CODEX_AUTH_JSON": "{}", "GITHUB_TOKEN": "g",
             "SIGABA_LEAN_UID": "1000", "LEAN_SRC_PATH": "/s"})
         self.assertEqual(env, {"PATH": "/bin", "HOME": "/h", "LEAN_PATH": "/x"})
+
+
+import unittest as _unittest
+
+
+class EngineShapedVerifyRequest(_unittest.TestCase):
+    """Regression: the engine passes notebook hashes as `sha256:<hex>` (the first hosted cycle's
+    verify requests were refused by the worker's own validation before reaching Lean)."""
+
+    def test_engine_request_passes_validation(self):
+        from ci.learning import evaluate as EV, leanworker as W
+        profile = {"budget": {"lean_seconds": 600}}
+        bits = "0110"
+        req = EV.SolverRequest("design", profile, b"", "sha256:" + "e" * 64, "avoid-word",
+                               "SigabaNeo.Benchmark.Fixture.avoidDesignFamily",
+                               "SigabaNeoStd.Benchmarks.Families.AvoidWordDesign", bits,
+                               f"SigabaNeo.Benchmark.Target X {bits!r}", "codex")
+        sent = {}
+
+        class FakeClient:
+            def call(self, body, timeout):
+                sent["body"] = {"schema": W.REQUEST_SCHEMA, "id": "r1", **body}
+                W.check_request(sent["body"], "r1")        # the worker's validation
+                return {"schema": W.RESPONSE_SCHEMA, "id": "r1", "kind": "verify",
+                        "status": "ok", "result": {"verdict": "accepted",
+                                                   "theorem_sha256": None,
+                                                   "certified_value": None}}
+
+        v = W.ContainerVerifier(Path("/nonexistent"), client=FakeClient())
+        out = v.verify(req, {"module_text": "theorem solve : True := trivial",
+                             "theorem": "Answers.Solution.solve"})
+        self.assertEqual(out["verdict"], "accepted")
