@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_TripleSupportImage", "title": "Every three-element input support is represented by an ordered candidate tuple.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.TripleSupportImage on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

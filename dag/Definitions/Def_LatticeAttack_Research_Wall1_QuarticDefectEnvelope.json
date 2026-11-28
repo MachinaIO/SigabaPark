@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_QuarticDefectEnvelope", "title": "Assemble absolute coefficient bounds for all terms of the factored quartic defect.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.QuarticDefectEnvelope on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

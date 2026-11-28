@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_RawFourCircuitCount", "title": "Cover all actual raw four-circuits by at most q squared fixed-relation families.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.RawFourCircuitCount on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}
