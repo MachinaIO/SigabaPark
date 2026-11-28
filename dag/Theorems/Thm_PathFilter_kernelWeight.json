@@ -1,0 +1,5 @@
+{
+  "name": "PathFilter.kernelWeight",
+  "title": "Exact size of a binary tridiagonal path kernel",
+  "statement": "For every binary edge mask, the number of solutions to its homogeneous adjacency equations times the square of its greedy pivot weight equals the size of its vertex space."
+}
