@@ -1,0 +1,10 @@
+{
+  "name": "RouterBlockAssumption",
+  "title": "Proposed 128-bit classical strength for the fixed one-block router decision problem",
+  "description": "RouterBlockCandidate.singleBlock128 : SigabaNeo.Assumption, at the sole Unit parameter (). Real samples run StreamedRouterBlock.machine on an independent uniform 256-bit list and expose only its output. Ideal samples are uniform 512-bit lists. Generator revision 2d3de3d05cf549593466ea3723721ce12ce4eb06 (PR #173). H(())=128 is a candidate classical Machine strength under review in PR #179. PR #174 (https://github.com/MachinaIO/SigabaPark/pull/174) derives a two-sided loss up to 67576, about 32.09 bits in squared advantage before wrapper cost. Thus 128 alone does not establish a 128-bit router bound. The fixed WE registry is separate. QPT security, a same-key two-block challenger, and PR #170's adaptive pad oracle require distinct premises or reductions.",
+  "tags": [
+    "assumption",
+    "witness-encryption",
+    "chacha20"
+  ]
+}
