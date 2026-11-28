@@ -1,0 +1,6 @@
+{
+  "name": "WE_GapMDCLWE",
+  "title": "GapMDC-LWE noisy code encryption, dual codewords, Hamming weight, and dual test",
+  "description": "Parameter tuple and core operations for GapMDC-LWE / LPN witness encryption: noisy code encoding Y = H Z + E (mod q), dual codeword predicate w^T H = 0 (mod q), Hamming weight, and dual linear decryption test.",
+  "tags": ["witness-encryption", "coding", "lwe", "gapmdc"]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.GapMDCLWE.honest_weight_cancel",
+  "title": "Dual codeword cancels code signal and bounds residual noise by Hamming weight",
+  "statement": "If w is a dual codeword of H over ZMod q, then for every column l the dual test on Y = H Z + E equals sum_i w_i E_{i,l} (mod q), and if |w_i| <= B_w and |E_{i,l}| <= B_e for all i then |sum_i w_i E_{i,l}| <= hammingWt(w) * B_w * B_e."
+}
