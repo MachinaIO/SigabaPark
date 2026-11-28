@@ -1,0 +1,11 @@
+{
+  "name": "WE_RefutationHybrid",
+  "title": "Refutation-indexed WE hybrids: Resolution calculus, Tseitin NAND encoding, and hybrid parameters",
+  "description": "Defines parameter bookkeeping, propositional CNFs, length-indexed Resolution derivations, and Tseitin CNF encodings for NAND circuits in AdvancedEncryption.WE.CircuitSAT.",
+  "tags": [
+    "witness-encryption",
+    "circuit-sat",
+    "resolution",
+    "refutation-hybrid"
+  ]
+}

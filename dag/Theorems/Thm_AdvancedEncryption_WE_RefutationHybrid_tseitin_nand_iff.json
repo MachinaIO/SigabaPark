@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.RefutationHybrid.tseitin_nand_iff",
+  "title": "Exact local Tseitin equivalence for a NAND gate",
+  "statement": "For any Booleans a, b, z, the three-clause Tseitin conjunction (a || z) && (b || z) && (!a || !b || !z) holds iff z = !(a && b), and under any wire assignment σ the three clauses of tseitinGateClauses ia ib iz are satisfied iff σ iz = !(σ ia && σ ib)."
+}
