@@ -102,7 +102,7 @@ def main() -> int:
         err = "rate_limit" if RATE_LIMIT.search(p.stderr or "") else \
             "auth" if AUTH.search(p.stderr or "") else "protocol"
         print(json.dumps({"status": "provider_error", "error": err, "solution": None,
-                          "usage": {}}))
+                          "usage": {}, "detail": ((p.stderr or "") + " " + (p.stdout or ""))[-600:]}))
         return 0
     u = out.get("usage") or {}
     usage = {"model_calls": int(out.get("num_turns") or 1),
@@ -115,7 +115,8 @@ def main() -> int:
     err = service_error(out, models)
     if err is not None:
         print(json.dumps({"status": "provider_error", "error": err, "solution": None,
-                          "usage": usage, "model": model}))
+                          "usage": usage, "model": model,
+                          "detail": str(out.get("result") or out.get("subtype") or "")[:600]}))
         return 0
     text = out.get("result") or ""
     m = re.search(r"```lean\s*\n(.*?)```", text, re.S)
