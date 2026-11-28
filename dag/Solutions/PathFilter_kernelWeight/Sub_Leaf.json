@@ -1,0 +1,5 @@
+{
+  "theorem": "PathFilter.kernelWeight",
+  "proof_type": "prove",
+  "explanation": "An absent first edge leaves the first bit free. A present first edge forces the second bit to zero and uniquely fixes the first bit from the third, giving explicit equivalences of solution sets. Induct on the edge mask."
+}

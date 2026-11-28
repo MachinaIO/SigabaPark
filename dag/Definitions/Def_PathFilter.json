@@ -1,0 +1,9 @@
+{
+  "name": "PathFilter",
+  "title": "Binary tridiagonal path kernels and mask sums",
+  "description": "A length-indexed Boolean vertex word, the kernel equations for a weighted path over GF(2), a pivot weight and a sum over all edge masks.",
+  "tags": [
+    "linear-algebra",
+    "witness-encryption"
+  ]
+}
