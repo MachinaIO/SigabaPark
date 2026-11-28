@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.ShortMinRank.bit_decomp_break", "proof_type": "prove", "explanation": "Unfold gadgetEncY entrywise in the commutative ring ZMod q and cancel 2 * (M_r * Z) i j by ring arithmetic."}
