@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_ADS",
+  "title": "Authenticated data structures for set membership (Def 8.3, Def 8.4) after Boneh-Shoup",
+  "description": "Primitive Foundations.ADS p with algorithms S() -> Lambda (system parameter, randomized), H(Lambda,T) -> y, P(Lambda,i,x,T) -> pi, V(Lambda,i,x,y,pi) -> accept (deterministic), over data sets of size items in {0,1}^itemLen and digests in {0,1}^digestLen. Propositions: correctness (Def 8.3) and security with lambda bits (Attack Game 8.2: no adversary proves two different items at one position). Cost: worst-case time plus description length of the four algorithms.",
+  "tags": [
+    "primitive",
+    "foundations",
+    "authenticated-data-structure",
+    "merkle-tree"
+  ]
+}
