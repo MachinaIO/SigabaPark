@@ -1,5 +1,4 @@
 import Definitions.Def_Foundations_Impl_PolyUHF
-import Theorems.Thm_Foundations_PolyUHF_epsUHF_spec
 
 open SigabaNeo Foundations
 
