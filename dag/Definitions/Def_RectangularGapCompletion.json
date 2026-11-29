@@ -1,0 +1,6 @@
+{
+  "name": "RectangularGapCompletion",
+  "title": "Uniform square completion of a rectangular integral gap family",
+  "description": "A square block-triangular matrix preserves a strict factor-two integer L1 gap with explicit coefficient height and determinant T^r, so invertibility at a shared prime depends only on T.",
+  "tags": ["lattices", "gapsvp", "reduction", "integer-matrices"]
+}
