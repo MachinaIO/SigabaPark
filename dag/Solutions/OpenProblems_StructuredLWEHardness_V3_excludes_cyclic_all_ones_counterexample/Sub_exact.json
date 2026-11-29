@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.StructuredLWEHardness_V3.excludes_cyclic_all_ones_counterexample",
+  "proof_type": "prove",
+  "explanation": "Instantiate isL2DualAttackFree H 1 with the all-ones dual vector w = fun _ => (1 : ℤ), which is nonzero at 0, orthogonal to every column of H by hcol, and has l2NormSq w = 128, contradicting 4 * 769 * 769 ≤ 1 * 1 * 128."
+}

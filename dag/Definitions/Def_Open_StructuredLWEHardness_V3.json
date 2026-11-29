@@ -1,0 +1,6 @@
+{
+  "name": "Open_StructuredLWEHardness_V3",
+  "title": "Finite Non-Linear Distinguisher Primitives for L2 Dual-Attack-Free Structured-LWE (v3)",
+  "description": "Defines Params, isSmallMod, smallErrorDomain, errorVal, errorMatrix, realSample, boolToRat, realAcceptProb, unifAcceptProb, structLWEAdv, DistGate, DistCircuit, evalGate, evalPrefix, evalDistCircuit, hammingWeightModQ, hasSparkGt, l2NormSq, and isL2DualAttackFree in namespace OpenProblems.StructuredLWEHardness_V3 using pure finite Fintype + Rat primitives.",
+  "tags": ["open-problem", "lattice", "structured-lwe", "high-spark", "l2-dual-attack-free", "nonlinear-distinguisher"]
+}

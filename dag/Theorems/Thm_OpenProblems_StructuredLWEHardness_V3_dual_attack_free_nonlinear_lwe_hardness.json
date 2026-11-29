@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.StructuredLWEHardness_V3.dual_attack_free_nonlinear_lwe_hardness",
+  "title": "Non-linear distinguisher hardness for worst-case high-spark L2 dual-attack-free Structured-LWE",
+  "statement": "For every prime q (Fact (Nat.Prime q)), dimension m ≥ 64, error bound Be ≥ 1 with 4 * Be < q, threshold B : ℕ, parity-check matrix H : Matrix (Fin (2 * m)) (Fin m) (ZMod q) satisfying hasSparkGt H (m / 2) and isL2DualAttackFree H Be, and small-constant arithmetic distinguisher circuit C : DistCircuit (2 * m) 4 (m * m), the Structured-LWE distinguishing advantage structLWEAdv (Be := Be) H (evalDistCircuit B C) is at most 1 / 4."
+}
