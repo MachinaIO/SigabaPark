@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.RandBoundary.left_transform_undoable",
+  "proof_type": "prove",
+  "explanation": "Destructure isLeftTransform into Linv * L = 1 and Hrand = L * H, unfold lweSample, distribute Linv over L * H * Z + E via Matrix.mul_add, reassociate via Matrix.mul_assoc, and cancel Linv * L = 1 via Matrix.one_mul."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "WE_RandBoundary",
+  "title": "Single-Shot Randomization Barriers for Lattice LOHE Witness Encryption",
+  "description": "Defines Params, lweSample, isGPVPreimage, isLeftTransform, and smoothingFeasible in namespace AdvancedEncryption.WE.RandBoundary for analyzing GPV preimage leakage, undoable left transforms, and the smoothing-gap SZK barrier.",
+  "tags": ["witness-encryption", "lattice", "cryptanalysis", "lohe", "barrier"]
+}

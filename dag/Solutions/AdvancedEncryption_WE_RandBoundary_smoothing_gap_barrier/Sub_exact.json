@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.RandBoundary.smoothing_gap_barrier",
+  "proof_type": "prove",
+  "explanation": "From sqrt(N) / tauN <= sigma and 0 < tauN deduce sqrt(N) <= sigma * tauN via div_le_iff₀; from tauY * sigma < 1, 0 < tauY, and 0 < tauN deduce sigma * tauN < tauN / tauY via lt_div_iff₀ and mul_lt_mul_of_pos_right; combine by transitivity."
+}

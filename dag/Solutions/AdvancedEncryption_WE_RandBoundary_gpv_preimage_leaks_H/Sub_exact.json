@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.RandBoundary.gpv_preimage_leaks_H",
+  "proof_type": "prove",
+  "explanation": "Unfold isGPVPreimage and lweSample, distribute R.transpose over A * Z + E via Matrix.mul_add, reassociate via Matrix.mul_assoc, and substitute R.transpose * A = H."
+}
