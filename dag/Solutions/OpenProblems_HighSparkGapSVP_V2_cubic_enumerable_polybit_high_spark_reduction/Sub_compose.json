@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.cubic_enumerable_polybit_high_spark_reduction",
+  "proof_type": "prove",
+  "explanation": "Bound the exact prefix-tree cost by the endpoint compiler allowance using 19c+4 ≤ 32(n+c+1)."
+}

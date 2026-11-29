@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.prefix_tree_sat_wires",
+  "proof_type": "prove",
+  "explanation": "Induct over the assignment tree while preserving the existing circuit and the literal accumulators. Each one-hot literal is reached at one variable only. A leaf uses 7c+1 wires and each branch adds 12c+3 wires besides its children. The initial zero takes one wire."
+}

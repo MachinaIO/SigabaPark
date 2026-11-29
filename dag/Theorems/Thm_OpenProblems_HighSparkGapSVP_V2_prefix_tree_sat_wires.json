@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.prefix_tree_sat_wires",
+  "title": "Exact wire count of shared-prefix SAT enumeration",
+  "statement": "For n variables and c clauses, over every modulus q, a small-constant circuit decides SAT with exactly (19c+4)2^n−12c−2 wires."
+}

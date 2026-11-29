@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.exact_budget_polybit_high_spark_reduction",
+  "title": "Polynomial-bit high-spark reduction at the exact enumeration budget",
+  "statement": "For 4 ≤ n ≤ c, the original pointwise specification follows if (19c+4)2^n ≤ 32(n+c+1)^4+12c+2."
+}

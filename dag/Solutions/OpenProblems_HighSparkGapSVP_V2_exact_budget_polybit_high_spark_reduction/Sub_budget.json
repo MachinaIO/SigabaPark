@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.exact_budget_polybit_high_spark_reduction",
+  "proof_type": "prove",
+  "explanation": "Combine the exact prefix-tree wire count with the bounded endpoint compiler. The sufficient inequality includes the additional case n=c=17."
+}
