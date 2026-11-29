@@ -1,0 +1,6 @@
+{
+  "name": "Open_HighSparkGapSVP_V2",
+  "title": "Tightened High-Spark 3-SAT to q-ary Dual-Lattice GapSVP Reduction (v2)",
+  "description": "Defines the tightened pure combinatorial and linear-algebraic primitives (Params, l1Norm, hammingWeight, hammingWeightModQ, inDualLattice, isNonzeroVec, hasSparkGt, isGapSVPYes, isGapSVPNo, ThreeCNF, evalCNF, isSatCNF, SmallGate, SmallConstWires, SmallConstCircuit, evalWires, evalSmallConstCircuit, encodeCNF, flatIdx, isSmallConstCircuitReduction, isHighSparkReduction, isPolyBitHighSparkSpec) in namespace OpenProblems.HighSparkGapSVP_V2, sealing the three loopholes exposed by PR #300 (arbitrary ZMod q advice constants, unbounded modulus q, and degenerate m = 1, N = 2, k = 1 dimensions).",
+  "tags": ["open-problem", "combinatorics", "linear-algebra", "gapsvp", "spark", "sat-reduction", "v2"]
+}
