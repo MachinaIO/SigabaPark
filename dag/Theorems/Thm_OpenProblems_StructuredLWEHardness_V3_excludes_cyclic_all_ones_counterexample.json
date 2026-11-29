@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.StructuredLWEHardness_V3.excludes_cyclic_all_ones_counterexample",
+  "title": "The L2 dual-attack-free condition excludes the PR #308/#309 cyclic all-ones counterexample",
+  "statement": "For any parity-check matrix H : Matrix (Fin 128) (Fin 64) (ZMod 769) whose columns all sum to 0 (∀ j : Fin 64, ∑ i : Fin 128, H i j = 0), H does not satisfy isL2DualAttackFree H 1."
+}
