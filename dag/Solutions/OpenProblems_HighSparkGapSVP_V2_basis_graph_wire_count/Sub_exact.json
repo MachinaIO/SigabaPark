@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.basis_graph_wire_count",
+  "proof_type": "prove",
+  "explanation": "Invoke the constructive circuit compiler, which retains all source wires and normalizes the output selectors to the row-major graph layout."
+}

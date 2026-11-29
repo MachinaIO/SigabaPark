@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.spec_of_bounded_basis",
+  "title": "A bounded integer-basis source yields the complete high-spark specification",
+  "statement": "For any positive variable count and any clause count, the bounded-basis contract yields a byte mixer whose graph meets every V2 specification condition at the exact compiled gate count."
+}

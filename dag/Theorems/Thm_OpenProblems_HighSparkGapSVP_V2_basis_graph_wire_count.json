@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.basis_graph_wire_count",
+  "title": "Exact gate count for the high-spark graph compiler",
+  "statement": "From a source basis circuit of size s, the compiler computes the negative transposed product and lower identity in exactly s + 256 + 2L + m\u00b2(2m+2) gates, when the scale residue fits in L bits."
+}

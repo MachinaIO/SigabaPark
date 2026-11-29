@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.exists_dense_bounded_basis_source",
+  "title": "An ordinary bounded-gap integer basis source for the residual shapes",
+  "statement": "Construct the quantified bounded-basis source for every dense-variable input shape: bounded full-rank integer bases with a strict factor-two norm gap, finite family, compatible prime modulus and affordable small-constant basis circuit."
+}
