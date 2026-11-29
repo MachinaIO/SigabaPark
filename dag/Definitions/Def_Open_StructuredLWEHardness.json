@@ -1,0 +1,6 @@
+{
+  "name": "Open_StructuredLWEHardness",
+  "title": "Finite Non-Linear Distinguisher Primitives for High-Spark Dual-GapSVP Structured-LWE",
+  "description": "Defines Params, isSmallMod, smallErrorDomain, errorVal, errorMatrix, realSample, boolToRat, realAcceptProb, unifAcceptProb, structLWEAdv, DistGate, DistCircuit, evalDistCircuit, l1Norm, hammingWeightModQ, hasSparkGt, isGapSVPNo, and linearDist in namespace OpenProblems.StructuredLWEHardness using pure finite Fintype + Rat primitives.",
+  "tags": ["open-problem", "lattice", "structured-lwe", "high-spark", "gapsvp", "nonlinear-distinguisher"]
+}
