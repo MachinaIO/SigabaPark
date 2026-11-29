@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.exists_polybit_high_spark_reduction",
+  "title": "Existence of a polynomial-bit-length, small-constant-circuit, high-spark 3-SAT to q-ary L1-GapSVP reduction",
+  "statement": "For all numVars >= 4 and numClauses >= numVars, there exist prime q <= 2^(8*(numVars + numClauses + 1)), dimensions numVars <= m with 2*m <= N <= 64*(numVars + numClauses + 1)^2, circuit size S <= 64*(numVars + numClauses + 1)^4, thresholds 0 < τY with 2*τY <= τN < q, spark bound k < q with 2*k >= m, and a reduction red computed by a small-constant (0/1 only) arithmetic circuit of size S satisfying isHighSparkReduction τY τN k red."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.excludes_two_row_advice",
+  "proof_type": "prove",
+  "explanation": "Unpack numVars <= m, 2 * m <= N, and 2 * k >= m from isPolyBitHighSparkSpec, and combine with 4 <= numVars by linear arithmetic (omega) to obtain 8 <= N, 4 <= m, and 2 <= k."
+}

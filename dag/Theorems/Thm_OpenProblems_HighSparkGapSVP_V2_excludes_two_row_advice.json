@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.excludes_two_row_advice",
+  "title": "Tightened v2 specification excludes degenerate N = 2, m = 1, k = 1 reductions",
+  "statement": "Whenever 4 <= numVars and isPolyBitHighSparkSpec numVars numClauses q N m τY τN k S red holds, the parameters satisfy 8 <= N, 4 <= m, and 2 <= k, ruling out the two-row N = 2, m = 1, k = 1 advice construction of PR #300."
+}
