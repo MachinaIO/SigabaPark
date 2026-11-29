@@ -1,0 +1,6 @@
+{
+  "name": "WE_HGSW_LOHE",
+  "title": "Module Half-GSW (HGSW / LUNA-style gadget LOHE) primitives over ZMod q",
+  "description": "Self-contained gadget vector, bit-decomposition predicate, HGSW encryption, scalar evaluation, and integer noise evaluation over ZMod q and Int for large-coefficient witness encryption.",
+  "tags": ["witness-encryption", "lattice", "hgsw", "lohe", "gadget"]
+}
