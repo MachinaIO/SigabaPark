@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.StructuredLWEHardness.linear_distinguisher_zero_advantage",
+  "title": "Every linear threshold distinguisher outside the dual kernel has zero Structured-LWE advantage",
+  "statement": "For any prime q (Fact (Nat.Prime q)), parity-check matrix H : Matrix (Fin N) (Fin m) (ZMod q), weight vector w : Fin N → ZMod q, column col : Fin n, and bounds B Be : ℕ, if there exists j : Fin m with ∑ i, w i * H i j ≠ 0, then structLWEAdv (Be := Be) H (linearDist w col B) = 0."
+}
