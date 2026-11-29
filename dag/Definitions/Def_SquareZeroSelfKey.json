@@ -1,0 +1,9 @@
+{
+  "name": "SquareZeroSelfKey",
+  "title": "Square-zero polynomial Ring-GSW rows",
+  "description": "Native gadget rows, public Taylor corrections, the translated row, and the concrete binary nearest-rounding decoder.",
+  "tags": [
+    "ring-lwe",
+    "ring-gsw"
+  ]
+}
