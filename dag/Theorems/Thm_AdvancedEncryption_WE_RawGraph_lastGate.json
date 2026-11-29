@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.RawGraph.lastGate",
+  "title": "The final primary NAND reads exactly the two original witness pins",
+  "statement": "The final primary NAND reads exactly the two original witness pins"
+}

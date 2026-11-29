@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.RawGraph.costs",
+  "proof_type": "prove",
+  "explanation": "Joint native cost of registered tuple adapters and graph assembly"
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.RawGraph.maskSwap",
+  "proof_type": "prove",
+  "explanation": "Coupling a tail-class mask with the payload preserves every joint view"
+}
