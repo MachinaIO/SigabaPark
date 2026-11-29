@@ -1,1 +1,0 @@
-{"name": "LatticeAttack_Research_Wall1_CoefficientRebasis", "title": "Admissible reconstruction encodings can use any independent selection of coefficient rows.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.CoefficientRebasis on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

@@ -1,1 +1,0 @@
-{"name": "LatticeAttack_Research_Wall1_CoefficientExchangeCount", "title": "Counting distinct nonzero-pivot exchanges of an admissible coefficient basis.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.CoefficientExchangeCount on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

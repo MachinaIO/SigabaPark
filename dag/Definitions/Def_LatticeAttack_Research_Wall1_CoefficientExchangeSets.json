@@ -1,1 +1,0 @@
-{"name": "LatticeAttack_Research_Wall1_CoefficientExchangeSets", "title": "Single exchanges have distinct underlying basis sets, independently of ordering.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.CoefficientExchangeSets on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

@@ -1,1 +1,0 @@
-{"name": "LatticeAttack_Research_Wall1_ShortDualRankBound", "title": "Short dual vectors have real rank at most three, not merely modular rank.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.ShortDualRankBound on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}
