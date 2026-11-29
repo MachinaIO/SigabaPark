@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.DNFThreshold.dnf_unsat_no_term_accepts", "proof_type": "prove", "explanation": "Unfold evalDNF and apply List.any_eq_false to deduce that every term t in phi evaluates to false on x."}
