@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_SupportCoefficientCancellation", "title": "Coefficient extraction commutes with mandatory-label support cancellation.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.SupportCoefficientCancellation on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

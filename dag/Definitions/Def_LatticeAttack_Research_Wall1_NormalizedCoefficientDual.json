@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_NormalizedCoefficientDual", "title": "Structural dual constraints forced by distinct normalized coefficient rows.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.NormalizedCoefficientDual on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

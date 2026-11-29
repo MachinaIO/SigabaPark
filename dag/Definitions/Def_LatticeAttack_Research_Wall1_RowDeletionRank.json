@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_RowDeletionRank", "title": "Deleting one row lowers rank by at most one; compatibility restricts to deletions.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.RowDeletionRank on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

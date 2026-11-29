@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_GeneralAbsoluteRankError", "title": "All-order absolute rank error, retaining the compatible deficient mass explicitly.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.GeneralAbsoluteRankError on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

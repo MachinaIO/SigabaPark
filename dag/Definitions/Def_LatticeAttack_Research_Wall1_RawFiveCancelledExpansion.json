@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_RawFiveCancelledExpansion", "title": "Exact cancelled finite expansion of actual five-input support coefficients through degree 24.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.RawFiveCancelledExpansion on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

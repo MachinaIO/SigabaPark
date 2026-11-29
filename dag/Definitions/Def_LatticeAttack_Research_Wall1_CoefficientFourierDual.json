@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_CoefficientFourierDual", "title": "Finite Fourier duality for an arbitrary coefficient matrix.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.CoefficientFourierDual on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}

@@ -1,0 +1,1 @@
+{"name": "LatticeAttack_Research_Wall1_FiveTupleSupportCancellation", "title": "Support extraction of the finite log expansion, with missing-label factors retained.", "description": "Moved from SigabaNeo.Lib.Lattices.Research.Wall1.FiveTupleSupportCancellation on branch t3/revise-lwe-assumptions-cost-models (commit 8214a015).", "tags": ["lattice-attack", "wall1"]}
