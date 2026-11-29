@@ -1,0 +1,6 @@
+{
+  "name": "WE_NPAtlas",
+  "title": "Post-Quantum Witness Encryption NP-Complete Atlas Definitions",
+  "description": "Defines Params, isParityCheck, gap3linCipher, l1NormInt, permuteVec, quadEval, and rankOneMatrix in namespace AdvancedEncryption.WE.NPAtlas for comparative post-quantum witness encryption analysis of Gap-3LIN_q, PKP, and MQ linearization.",
+  "tags": ["witness-encryption", "gap3lin", "pkp", "mq", "post-quantum"]
+}
