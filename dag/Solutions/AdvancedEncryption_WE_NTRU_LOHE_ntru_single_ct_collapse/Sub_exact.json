@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.NTRU_LOHE.ntru_single_ct_collapse", "proof_type": "prove", "explanation": "Unfold ntruZeroTest, ntruZeroTestKey, and ntruEnc, rearrange the commutative ring product to isolate f * fInv, rewrite with hf : f * fInv = 1, and conclude by ring."}
