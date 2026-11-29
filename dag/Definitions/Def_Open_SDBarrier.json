@@ -1,0 +1,6 @@
+{
+  "name": "Open_SDBarrier",
+  "title": "Statistical Distance (SD) Reduction Barrier & SZK Polarization Primitives",
+  "description": "Defines Params, l1Dist, tvDist, isProbDist, prodDist, isSDReduction, and isSmoothingRegime in namespace OpenProblems.SDBarrier for formalizing the SD/SZK complexity barrier and Sahai-Vadhan direct-product polarization.",
+  "tags": ["complexity", "szk", "statistical-distance", "polarization", "open-problem"]
+}
