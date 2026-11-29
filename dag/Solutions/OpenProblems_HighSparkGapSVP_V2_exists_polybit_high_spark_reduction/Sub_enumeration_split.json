@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.exists_polybit_high_spark_reduction",
+  "proof_type": "prove",
+  "explanation": "The enumeration regime has a constructive solution. The complementary regime remains an explicit open child theorem."
+}

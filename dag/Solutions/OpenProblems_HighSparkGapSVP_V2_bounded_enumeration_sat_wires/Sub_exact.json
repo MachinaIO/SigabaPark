@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.bounded_enumeration_sat_wires",
+  "proof_type": "prove",
+  "explanation": "Compile the padded Boolean formula that enumerates all assignments and evaluates the source literal indicators. Three straight-line gates suffice for each binary Boolean operation."
+}

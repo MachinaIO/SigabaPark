@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.bounded_enumeration_sat_wires",
+  "title": "Bounded SAT wires by enumerating assignments",
+  "statement": "For every modulus, the variable-enumerable shapes admit exact small-constant SAT decision wires within half the gate budget."
+}
