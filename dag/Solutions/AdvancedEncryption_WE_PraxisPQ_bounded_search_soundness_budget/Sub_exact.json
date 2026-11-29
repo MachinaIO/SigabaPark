@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.PraxisPQ.bounded_search_soundness_budget", "proof_type": "prove", "explanation": "Unfold unionSoundness, apply mul_le_mul with the non-negativity of pfa and 2^36, and close the exact rational power identity 2^36 * (1 / 2^168) = 1 / 2^132 via norm_num."}
