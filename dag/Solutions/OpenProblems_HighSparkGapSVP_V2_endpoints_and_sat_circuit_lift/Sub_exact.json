@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.endpoints_and_sat_circuit_lift",
+  "proof_type": "prove",
+  "explanation": "Use scaled Vandermonde moments to enforce spark, a kernel dependency to give a short YES witness, and disjoint balanced-radix columns to exclude short NO witnesses. Compile two field constants per output in binary, then use the SAT decision bit to select the output."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.coprime_advice_exceeds_modulus",
+  "title": "Coprime satisfiability advice exceeds every permitted modulus",
+  "statement": "Any positive integer divisible by pairwise coprime factors of size at least two for all satisfiable formulas exceeds the largest allowed modulus at every admissible input shape."
+}
