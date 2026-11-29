@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.StructuredLWEHardness.linear_distinguisher_zero_advantage",
+  "proof_type": "prove",
+  "explanation": "Translate the secret matrix along a row with a nonzero coefficient of the projected linear form. Every fixed scalar shift induces an equivalent indexing of the matrices, so double-counting makes the average of the threshold test the uniform scalar average for each fixed error table. The same argument for the nonzero row w computes the ideal acceptance probability. Both rational probabilities are equal."
+}
