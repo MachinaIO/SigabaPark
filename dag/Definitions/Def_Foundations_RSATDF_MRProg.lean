@@ -146,4 +146,590 @@ theorem run_subR (u : Fin 11 → Fin NT) (hu : Function.Injective u) {o x y : Fi
   rw [run_map_eq_update hu _ (G r) 0 _ (run_subP _ hc (by simp [h2, h3, hl]))]
   simp only [Function.comp_apply, h0, h2, h3, G_reg, update_G]
 
+/-! ### The registers of the test -/
+
+/-- The result `[decide (m prime)]`. -/
+def rRES : Fin NR := 0
+/-- `m`, in `W = ℓ + 2` bits. -/
+def rM : Fin NR := 1
+/-- `1`, in `W` bits. -/
+def rONE : Fin NR := 2
+/-- `2`, in `W` bits. -/
+def rTWO : Fin NR := 3
+/-- The constant `[true]`. -/
+def rT1 : Fin NR := 4
+/-- The constant `[false]`. -/
+def rF1 : Fin NR := 5
+/-- The hard-wired bases, `2ℓ` bits each, concatenated. -/
+def rBAS : Fin NR := 6
+/-- The counter of the bases (one bit per base). -/
+def rKB : Fin NR := 7
+/-- A template of `2ℓ` bits. -/
+def rT2 : Fin NR := 8
+/-- `m − 1`. -/
+def rMM1 : Fin NR := 9
+/-- `d` (the bits of `m − 1` above its `s` trailing zeros). -/
+def rD : Fin NR := 10
+/-- A word of length `s`. -/
+def rS : Fin NR := 11
+/-- A flag of the zero-dropping loop. -/
+def rZ : Fin NR := 12
+/-- A loop counter. -/
+def rCNT : Fin NR := 13
+/-- The counter of the extraction loop. -/
+def rCNT2 : Fin NR := 14
+/-- The current base, `2ℓ` bits. -/
+def rA : Fin NR := 15
+/-- The current base mod `m`. -/
+def rAR : Fin NR := 16
+/-- The running power `a^{2^i d} mod m`. -/
+def rX : Fin NR := 17
+/-- The liar flag. -/
+def rL : Fin NR := 18
+/-- An equality flag. -/
+def rE : Fin NR := 19
+/-- A popped bit. -/
+def rFB : Fin NR := 20
+/-- A comparison flag. -/
+def rQ : Fin NR := 21
+/-- A copy for the squaring. -/
+def rY : Fin NR := 22
+/-- The input `m` in `ℓ` bits. -/
+def rIN : Fin NR := 23
+
+/-! ### Placements -/
+
+/-- The comparison `q := [x < y]`, scratch on tapes `24 … 31`. -/
+def uLt (q x y : Fin NR) : Fin 11 → Fin NT := ![reg q, 24, reg x, reg y, 25, 26, 27, 28, 29, 30, 31]
+
+theorem uLt_hi (q x y : Fin NR) : ∀ i : Fin 11, (i = 1 ∨ 4 ≤ i.val) → NR ≤ (uLt q x y i).val := by
+  intro i hi
+  fin_cases i <;> simp_all [uLt] <;> decide
+
+/-- `MM1 := subW M ONE`. -/
+def uSub : Fin 11 → Fin NT := ![reg rMM1, 24, reg rM, reg rONE, 25, 26, 27, 28, 29, 30, 31]
+
+/-- `AR := (ONE · A) mod M` (the base reduced mod `m`). -/
+def uRed : Fin 20 → Fin NT :=
+  ![reg rAR, reg rONE, reg rA, reg rM, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+
+/-- `AR := (X · Y) mod M` (the squaring). -/
+def uSq : Fin 20 → Fin NT :=
+  ![reg rAR, reg rX, reg rY, reg rM, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+
+/-- `X := (ONE · AR^D) mod M`. -/
+def uPow : Fin 28 → Fin NT :=
+  ![reg rX, reg rAR, reg rD, reg rM, reg rONE, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36,
+    37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+
+theorem uSub_inj : Function.Injective uSub := by decide
+theorem uRed_inj : Function.Injective uRed := by decide
+theorem uSq_inj : Function.Injective uSq := by decide
+theorem uPow_inj : Function.Injective uPow := by decide
+
+theorem uSub_hi : ∀ i : Fin 11, (i = 1 ∨ 4 ≤ i.val) → NR ≤ (uSub i).val := by decide
+theorem uRed_hi : ∀ i : Fin 20, 4 ≤ i.val → NR ≤ (uRed i).val := by decide
+theorem uSq_hi : ∀ i : Fin 20, 4 ≤ i.val → NR ≤ (uSq i).val := by decide
+theorem uPow_hi : ∀ i : Fin 28, 5 ≤ i.val → NR ≤ (uPow i).val := by decide
+
+/-! ### Equality of two registers -/
+
+/-- `e := [decide (val x = val y)]`, by two comparisons (flag `Q`). -/
+def eqInto (e x y : Fin NR) : Prog NT :=
+  map (uLt rQ x y) ltP ⨾ cp (reg e) (reg rT1) ⨾
+    ifBit (reg rQ) (cp (reg e) (reg rF1)) (nop (reg e)) ⨾
+    map (uLt rQ y x) ltP ⨾ ifBit (reg rQ) (cp (reg e) (reg rF1)) (nop (reg e)) ⨾ clr (reg rQ)
+
+theorem run_eqInto (e x y : Fin NR) (h1 : Function.Injective (uLt rQ x y))
+    (h2 : Function.Injective (uLt rQ y x)) (hex : e ≠ x) (hey : e ≠ y) (heQ : e ≠ rQ)
+    (heT : e ≠ rT1) (heF : e ≠ rF1) (r : Regs) (hQ : r rQ = []) (hT : r rT1 = [true])
+    (hF : r rF1 = [false]) (hl : (r x).length = (r y).length) (hx0 : r x ≠ []) :
+    run (eqInto e x y) (G r) = G (Function.update r e [decide (val (r x) = val (r y))]) := by
+  have hxQ : x ≠ rQ := fun h => by
+    have := @h1 0 2 (by simp [uLt, h]); exact absurd this (by decide)
+  have hyQ : y ≠ rQ := fun h => by
+    have := @h1 0 3 (by simp [uLt, h]); exact absurd this (by decide)
+  have hy0 : r y ≠ [] := fun h => hx0 (List.eq_nil_of_length_eq_zero (by rw [hl, h]; rfl))
+  have hQT : rQ ≠ rT1 := by decide
+  have hQF : rQ ≠ rF1 := by decide
+  have hxe := hex.symm
+  have hye := hey.symm
+  have hQe := heQ.symm
+  have hTe := heT.symm
+  have hFe := heF.symm
+  have hQx := hxQ.symm
+  have hQy := hyQ.symm
+  have hTQ := hQT.symm
+  have hFQ := hQF.symm
+  simp only [eqInto, run_seq]
+  rw [run_ltR _ h1 rfl rfl rfl (uLt_hi _ _ _) r hl hx0, run_cpR, run_ifBitR]
+  simp only [Function.update_self, Function.update_of_ne, ne_eq, hxe, hye, hQe, hTe, hFe, hQx, hQy,
+    hTQ, hFQ, hex, hey, heQ, heT, heF, hxQ, hyQ, hQT, hQF, not_false_eq_true, hT, hd_cons]
+  have hl' : (r y).length = (r x).length := hl.symm
+  by_cases hxy : val (r x) < val (r y)
+  · simp only [hxy, decide_true, if_true]
+    rw [run_cpR]
+    simp only [Function.update_self, Function.update_of_ne, ne_eq, hxe, hye, hQe, hTe, hFe, hQx,
+      hQy, hTQ, hFQ, hex, hey, heQ, heT, heF, hxQ, hyQ, hQT, hQF, not_false_eq_true, hF]
+    rw [run_ltR _ h2 rfl rfl rfl (uLt_hi _ _ _) _ (by
+        simp only [Function.update_of_ne, ne_eq, hxe, hye, hxQ, hyQ, not_false_eq_true]; exact hl')
+        (by simp only [Function.update_of_ne, ne_eq, hye, hyQ, not_false_eq_true]; exact hy0),
+      run_ifBitR]
+    simp only [Function.update_self, hd_cons]
+    split_ifs
+    · rw [run_cpR, run_clrR]; congr 1; funext j
+      by_cases hj : j = rQ <;> by_cases hj' : j = e <;> simp_all [Function.update_apply, Nat.ne_of_lt hxy]
+    · rw [run_nopR, run_clrR]; congr 1; funext j
+      by_cases hj : j = rQ <;> by_cases hj' : j = e <;> simp_all [Function.update_apply, Nat.ne_of_lt hxy]
+  · simp only [hxy, decide_false, Bool.false_eq_true, if_false]
+    rw [run_nopR]
+    rw [run_ltR _ h2 rfl rfl rfl (uLt_hi _ _ _) _ (by
+        simp only [Function.update_of_ne, ne_eq, hxe, hye, hxQ, hyQ, not_false_eq_true]; exact hl')
+        (by simp only [Function.update_of_ne, ne_eq, hye, hyQ, not_false_eq_true]; exact hy0),
+      run_ifBitR]
+    simp only [Function.update_self, hd_cons, Function.update_of_ne, ne_eq, hxe, hye, hxQ, hyQ,
+      not_false_eq_true]
+    by_cases hyx : val (r y) < val (r x)
+    · simp only [hyx, decide_true, if_true]
+      rw [run_cpR, run_clrR]; congr 1; funext j
+      by_cases hj : j = rQ <;> by_cases hj' : j = e <;> simp_all [Function.update_apply, Nat.ne_of_gt hyx]
+    · simp only [hyx, decide_false, Bool.false_eq_true, if_false]
+      rw [run_nopR, run_clrR]; congr 1; funext j
+      have heqv : val (r x) = val (r y) := by omega
+      by_cases hj : j = rQ <;> by_cases hj' : j = e <;> simp_all [Function.update_apply]
+
+/-! ### Words -/
+
+theorem toBits_two_pow_mul : ∀ (s W d : ℕ), s ≤ W →
+    toBits W (2 ^ s * d) = List.replicate s false ++ toBits (W - s) d
+  | 0, W, d, _ => by simp
+  | s + 1, 0, d, h => by omega
+  | s + 1, W + 1, d, h => by
+    have h2 : 2 ^ (s + 1) * d = 2 * (2 ^ s * d) := by ring
+    rw [toBits, h2, Nat.mul_div_cancel_left _ (by norm_num : 0 < 2),
+      toBits_two_pow_mul s W d (by omega)]
+    simp [List.replicate_succ, Nat.mul_mod_right]
+
+/-- The first `j` bits of `b`, padded with `false`. -/
+def heads (j : ℕ) (b : List Bool) : List Bool := (List.range j).map fun i => hd (b.drop i)
+
+theorem heads_succ (j : ℕ) (b : List Bool) : heads (j + 1) b = heads j b ++ [hd (b.drop j)] := by
+  simp [heads, List.range_succ]
+
+theorem length_heads (j : ℕ) (b : List Bool) : (heads j b).length = j := by simp [heads]
+
+theorem heads_append : ∀ (w rest : List Bool), heads w.length (w ++ rest) = w
+  | [], rest => rfl
+  | x :: w, rest => by
+    have := heads_append w rest
+    simp only [heads, List.length_cons, List.range_succ_eq_map, List.map_cons, List.map_map,
+      List.drop_zero, List.cons_append, hd_cons] at this ⊢
+    congr 1
+
+/-! ### The zero-dropping loop -/
+
+/-- `if Z then nop else if D starts with 1 then Z := 1 else D := tail D`. -/
+def dropBody : Prog NT :=
+  ifBit (reg rZ) (nop (reg rZ)) (ifBit (reg rD) (cp (reg rZ) (reg rT1)) (prim (.tail (reg rD))))
+
+def dropStep (r : Regs) : Regs :=
+  if hd (r rZ) = true then r
+  else if hd (r rD) = true then Function.update r rZ (r rT1) else Function.update r rD (r rD).tail
+
+theorem run_dropBody (r : Regs) : run dropBody (G r) = G (dropStep r) := by
+  simp only [dropBody, dropStep, run_ifBitR]
+  split_ifs
+  · exact run_nopR _ _
+  · exact run_cpR _ _ _
+  · exact run_tailR _ _
+
+theorem dropStep_cnt (r : Regs) (w : List Bool) :
+    dropStep (Function.update r rCNT w) = Function.update (dropStep r) rCNT w := by
+  have h1 : rZ ≠ rCNT := by decide
+  have h2 : rD ≠ rCNT := by decide
+  have h3 : rT1 ≠ rCNT := by decide
+  simp only [dropStep, Function.update_of_ne h1, Function.update_of_ne h2, Function.update_of_ne h3]
+  split_ifs
+  · rfl
+  · exact Function.update_comm h1.symm _ _ _
+  · exact Function.update_comm h2.symm _ _ _
+
+theorem dropStep_zeros (t : List Bool) : ∀ (j : ℕ) (r : Regs), r rZ = [false] →
+    r rD = List.replicate j false ++ t → dropStep^[j] r = Function.update r rD t
+  | 0, r, _, hD => by
+    simp only [List.replicate_zero, List.nil_append] at hD
+    simp only [Function.iterate_zero, id]; rw [← hD, Function.update_eq_self]
+  | j + 1, r, hZ, hD => by
+    rw [Function.iterate_succ_apply]
+    have hs : dropStep r = Function.update r rD (List.replicate j false ++ t) := by
+      simp only [dropStep, hZ, hD, List.replicate_succ, List.cons_append, hd_cons]
+      rfl
+    rw [hs, dropStep_zeros t j _ (by rw [Function.update_of_ne (by decide)]; exact hZ)
+      (Function.update_self _ _ _), Function.update_idem]
+
+theorem dropStep_fix : ∀ (j : ℕ) (r : Regs), r rZ = [true] → dropStep^[j] r = r
+  | 0, r, _ => rfl
+  | j + 1, r, h => by
+    rw [Function.iterate_succ_apply]
+    have : dropStep r = r := by simp [dropStep, h]
+    rw [this, dropStep_fix j r h]
+
+/-- **The zero-dropping loop**: from `D = 0^s 1 t`, `Z = [false]`, any `n > s` rounds leave
+`D = 1 t` and `Z = [true]`. -/
+theorem dropStep_iter (r : Regs) (s n : ℕ) (t : List Bool) (hn : s < n) (hZ : r rZ = [false])
+    (hT : r rT1 = [true]) (hD : r rD = List.replicate s false ++ true :: t) :
+    dropStep^[n] r = Function.update (Function.update r rD (true :: t)) rZ [true] := by
+  obtain ⟨c, rfl⟩ : ∃ c, n = c + 1 + s := ⟨n - s - 1, by omega⟩
+  rw [Function.iterate_add_apply, dropStep_zeros (true :: t) s r hZ hD, Function.iterate_succ_apply]
+  have h1 : dropStep (Function.update r rD (true :: t)) =
+      Function.update (Function.update r rD (true :: t)) rZ [true] := by
+    have hZD : rZ ≠ rD := by decide
+    have hTD : rT1 ≠ rD := by decide
+    simp [dropStep, Function.update_of_ne hZD, Function.update_of_ne hTD, hZ, hT]
+  rw [h1, dropStep_fix c _ (Function.update_self _ _ _)]
+
+/-! ### The loop measuring `s` -/
+
+def sStep (r : Regs) : Regs := Function.update r rS (r rS).tail
+
+theorem sStep_cnt (r : Regs) (w : List Bool) :
+    sStep (Function.update r rCNT w) = Function.update (sStep r) rCNT w := by
+  have h1 : rS ≠ rCNT := by decide
+  simp only [sStep, Function.update_of_ne h1]
+  exact Function.update_comm h1.symm _ _ _
+
+theorem sStep_iter : ∀ (j : ℕ) (r : Regs), sStep^[j] r = Function.update r rS ((r rS).drop j)
+  | 0, r => by simp
+  | j + 1, r => by
+    rw [Function.iterate_succ_apply', sStep_iter j r, sStep]
+    simp [List.tail_drop]
+
+/-! ### The extraction loop -/
+
+/-- Pop a bit of the bases and shift it into `A`. -/
+def extBody : Prog NT := pp (reg rBAS) (reg rFB) ⨾ push (reg rA) (reg rFB) ⨾ clr (reg rFB)
+
+def extStep (r : Regs) : Regs :=
+  Function.update (Function.update r rBAS (r rBAS).tail) rA ((r rA ++ [hd (r rBAS)]).tail)
+
+theorem hd_take_one (l : List Bool) : hd (l.take 1) = hd l := by cases l <;> rfl
+
+theorem run_extBody (r : Regs) (hFB : r rFB = []) : run extBody (G r) = G (extStep r) := by
+  simp only [extBody, run_seq, run_ppR, run_pushR, run_clrR]
+  congr 1
+  funext j
+  have h1 : rFB ≠ rA := by decide
+  have h2 : rFB ≠ rBAS := by decide
+  have h3 : rA ≠ rBAS := by decide
+  by_cases hj1 : j = rFB
+  · subst hj1; simp [extStep, Function.update_apply, hFB, h1, h2]
+  · by_cases hj2 : j = rA
+    · subst hj2; simp [extStep, Function.update_apply, h1.symm, h3, hd_take_one]
+    · simp [extStep, Function.update_apply, hj1, hj2]
+
+theorem extStep_cnt (r : Regs) (w : List Bool) :
+    extStep (Function.update r rCNT2 w) = Function.update (extStep r) rCNT2 w := by
+  have h1 : rBAS ≠ rCNT2 := by decide
+  have h2 : rA ≠ rCNT2 := by decide
+  simp only [extStep, Function.update_of_ne h1, Function.update_of_ne h2]
+  rw [Function.update_comm h1.symm, Function.update_comm h2.symm]
+
+theorem extStep_iter (a b : List Bool) : ∀ (j : ℕ) (r : Regs), r rBAS = b → r rA = a →
+    extStep^[j] r = Function.update (Function.update r rBAS (b.drop j)) rA
+      ((a ++ heads j b).drop j)
+  | 0, r, hb, ha => by
+    simp only [Function.iterate_zero, id, List.drop_zero, heads, List.range_zero, List.map_nil,
+      List.append_nil]
+    rw [← hb, ← ha]; simp
+  | j + 1, r, hb, ha => by
+    rw [Function.iterate_succ_apply', extStep_iter a b j r hb ha, extStep]
+    have hBA : rA ≠ rBAS := by decide
+    have hl : j ≤ (a ++ heads j b).length := by simp [length_heads]
+    have key : ((a ++ heads j b).drop j ++ [hd (b.drop j)]).tail =
+        (a ++ heads (j + 1) b).drop (j + 1) := by
+      rw [heads_succ, ← List.append_assoc, ← List.tail_drop, List.drop_append_of_le_length hl]
+    simp only [Function.update_self, Function.update_of_ne hBA, Function.update_of_ne hBA.symm,
+      List.tail_drop, key]
+    funext t
+    by_cases h1 : t = rA
+    · subst h1; simp [Function.update_apply, hBA]
+    · by_cases h2 : t = rBAS
+      · subst h2; simp [Function.update_apply, hBA.symm]
+      · simp [Function.update_apply, h1, h2]
+
+/-! ### The squaring loop -/
+
+/-- One round of the squaring loop: `L := L ∨ [X = m − 1]`, then `X := X² mod m`. -/
+def sqBody : Prog NT :=
+  eqInto rE rX rMM1 ⨾ ifBit (reg rE) (cp (reg rL) (reg rT1)) (nop (reg rL)) ⨾ clr (reg rE) ⨾
+    cp (reg rY) (reg rX) ⨾ map uSq mulModP ⨾ cp (reg rX) (reg rAR) ⨾ clr (reg rAR) ⨾ clr (reg rY)
+
+/-- The registers the arithmetic reads, with their invariants. -/
+def ArInv (r : Regs) : Prop :=
+  r rQ = [] ∧ r rE = [] ∧ r rY = [] ∧ r rAR = [] ∧ r rT1 = [true] ∧ r rF1 = [false] ∧
+    (r rMM1).length = (r rM).length ∧ r rM ≠ [] ∧ 2 * val (r rM) ≤ 2 ^ (r rM).length
+
+/-- The invariant of the squaring loop. -/
+def SqInv (r : Regs) : Prop :=
+  ArInv r ∧ (r rX).length = (r rM).length ∧ val (r rX) < val (r rM)
+
+def sqStep (r : Regs) : Regs :=
+  Function.update (Function.update r rL (if val (r rX) = val (r rMM1) then [true] else r rL)) rX
+    (mulModW (r rM) (r rX) (r rX))
+
+theorem uLt_QXM_inj : Function.Injective (uLt rQ rX rMM1) := by decide
+theorem uLt_QMX_inj : Function.Injective (uLt rQ rMM1 rX) := by decide
+
+theorem run_sqBody (r : Regs) (h : SqInv r) : run sqBody (G r) = G (sqStep r) := by
+  obtain ⟨⟨hQ, hE, hY, hAR, hT, hF, hMM, hM0, hMv⟩, hX, hXv⟩ := h
+  have hX0 : r rX ≠ [] := fun h0 => hM0 (List.eq_nil_of_length_eq_zero (by rw [← hX, h0]; rfl))
+  simp only [sqBody, run_seq]
+  rw [run_eqInto rE rX rMM1 uLt_QXM_inj uLt_QMX_inj (by decide) (by decide) (by decide)
+    (by decide) (by decide) r hQ hT hF (by rw [hX, hMM]) hX0, run_ifBitR]
+  simp only [Function.update_self, hd_cons, decide_eq_true_eq]
+  have e1 : ∀ v, Function.update r rE v rT1 = [true] := fun v => by
+    rw [Function.update_of_ne (by decide)]; exact hT
+  split_ifs with hc
+  · rw [run_cpR, e1, run_clrR, run_cpR, run_mulR uSq uSq_inj rfl rfl rfl rfl uSq_hi _
+      (by simp (config := {decide := true}) [Function.update_apply, hX])
+      (by simp (config := {decide := true}) [Function.update_apply, hM0])
+      (by simp (config := {decide := true}) [Function.update_apply, hXv])
+      (by simp (config := {decide := true}) [Function.update_apply, hMv]),
+      run_cpR, run_clrR, run_clrR]
+    congr 1
+    funext j
+    simp only [sqStep, Function.update_apply, if_pos hc]
+    by_cases h1 : j = rE
+    · subst h1; simp (config := {decide := true}) [hE]
+    by_cases h2 : j = rY
+    · subst h2; simp (config := {decide := true}) [hY]
+    by_cases h3 : j = rAR
+    · subst h3; simp (config := {decide := true}) [hAR]
+    by_cases h4 : j = rX
+    · subst h4; simp (config := {decide := true})
+    by_cases h5 : j = rL
+    · subst h5; simp (config := {decide := true})
+    simp [h1, h2, h3, h4, h5]
+  · rw [run_nopR, run_clrR, run_cpR, run_mulR uSq uSq_inj rfl rfl rfl rfl uSq_hi _
+      (by simp (config := {decide := true}) [Function.update_apply, hX])
+      (by simp (config := {decide := true}) [Function.update_apply, hM0])
+      (by simp (config := {decide := true}) [Function.update_apply, hXv])
+      (by simp (config := {decide := true}) [Function.update_apply, hMv]),
+      run_cpR, run_clrR, run_clrR]
+    congr 1
+    funext j
+    simp only [sqStep, Function.update_apply, if_neg hc]
+    by_cases h1 : j = rE
+    · subst h1; simp (config := {decide := true}) [hE]
+    by_cases h2 : j = rY
+    · subst h2; simp (config := {decide := true}) [hY]
+    by_cases h3 : j = rAR
+    · subst h3; simp (config := {decide := true}) [hAR]
+    by_cases h4 : j = rX
+    · subst h4; simp (config := {decide := true})
+    by_cases h5 : j = rL
+    · subst h5; simp (config := {decide := true})
+    simp [h1, h2, h3, h4, h5]
+
+theorem sqStep_cnt (r : Regs) (w : List Bool) :
+    sqStep (Function.update r rCNT w) = Function.update (sqStep r) rCNT w := by
+  have h1 : rL ≠ rCNT := by decide
+  have h2 : rX ≠ rCNT := by decide
+  have h3 : rM ≠ rCNT := by decide
+  have h4 : rMM1 ≠ rCNT := by decide
+  simp only [sqStep, Function.update_of_ne h1, Function.update_of_ne h2, Function.update_of_ne h3,
+    Function.update_of_ne h4]
+  rw [Function.update_comm h1.symm, Function.update_comm h2.symm]
+
+theorem arInv_update {r : Regs} (h : ArInv r) (j : Fin NR) (v : List Bool)
+    (hj : j ∉ [rQ, rE, rY, rAR, rT1, rF1, rMM1, rM]) : ArInv (Function.update r j v) := by
+  simp only [List.mem_cons, List.not_mem_nil, or_false, not_or] at hj
+  obtain ⟨h1, h2, h3, h4, h5, h6, h7, h8⟩ := hj
+  obtain ⟨a1, a2, a3, a4, a5, a6, a7, a8, a9⟩ := h
+  simp only [ArInv, Function.update_of_ne (Ne.symm h1), Function.update_of_ne (Ne.symm h2),
+    Function.update_of_ne (Ne.symm h3), Function.update_of_ne (Ne.symm h4),
+    Function.update_of_ne (Ne.symm h5), Function.update_of_ne (Ne.symm h6),
+    Function.update_of_ne (Ne.symm h7), Function.update_of_ne (Ne.symm h8)]
+  exact ⟨a1, a2, a3, a4, a5, a6, a7, a8, a9⟩
+
+theorem sqInv_step {r : Regs} (h : SqInv r) : SqInv (sqStep r) := by
+  obtain ⟨hA, hX, hXv⟩ := h
+  have hM : (0 : ℕ) < val (r rM) := by omega
+  refine ⟨arInv_update (arInv_update hA _ _ (by decide)) _ _ (by decide), ?_, ?_⟩
+  · simp only [sqStep, Function.update_self, Function.update_of_ne (show rM ≠ rX by decide),
+      Function.update_of_ne (show rM ≠ rL by decide), length_mulModW]
+  · simp only [sqStep, Function.update_self, Function.update_of_ne (show rM ≠ rX by decide),
+      Function.update_of_ne (show rM ≠ rL by decide)]
+    rw [val_mulModW _ _ hM.ne']
+    exact Nat.mod_lt _ hM
+
+theorem sqInv_cnt {r : Regs} (h : SqInv r) (w : List Bool) : SqInv (Function.update r rCNT w) := by
+  obtain ⟨hA, hX, hXv⟩ := h
+  refine ⟨arInv_update hA _ _ (by decide), ?_, ?_⟩ <;>
+    simpa [Function.update_of_ne (show rM ≠ rCNT by decide),
+      Function.update_of_ne (show rX ≠ rCNT by decide)]
+
+theorem exists_succ_iff (P : ℕ → Prop) (j : ℕ) :
+    (∃ i, i < j + 1 ∧ P i) ↔ P 0 ∨ ∃ i, i < j ∧ P (i + 1) := by
+  constructor
+  · rintro ⟨i, hi, hp⟩
+    rcases i with _ | i
+    · exact Or.inl hp
+    · exact Or.inr ⟨i, by omega, hp⟩
+  · rintro (h | ⟨i, hi, hp⟩)
+    · exact ⟨0, by omega, h⟩
+    · exact ⟨i + 1, by omega, hp⟩
+
+/-- **The squaring loop**: `j` rounds from `X = x`, `L = [b]` give
+`L = [b ∨ ∃ i < j, x^{2^i} mod m = m − 1]` and `X = x^{2^j} mod m`. -/
+theorem sqStep_iter (m mm1 : ℕ) : ∀ (j : ℕ) (r : Regs) (x : ℕ) (b : Bool), SqInv r →
+    val (r rM) = m → val (r rMM1) = mm1 → r rX = toBits (r rM).length x → x < m → r rL = [b] →
+    sqStep^[j] r = Function.update (Function.update r rL
+      [b || decide (∃ i, i < j ∧ x ^ 2 ^ i % m = mm1)]) rX (toBits (r rM).length (x ^ 2 ^ j % m))
+  | 0, r, x, b, _, _, _, hX, hx, hL => by
+    have hb : (b || decide (∃ i, i < 0 ∧ x ^ 2 ^ i % m = mm1)) = b := by simp
+    rw [hb, pow_zero, pow_one, Nat.mod_eq_of_lt hx, ← hX, ← hL]
+    simp
+  | j + 1, r, x, b, hI, hm, hmm, hX, hx, hL => by
+    have hM : 0 < m := by omega
+    have hxv : val (r rX) = x := by
+      rw [hX, val_toBits, Nat.mod_eq_of_lt (lt_of_lt_of_le hx (hm ▸ (val_lt _).le))]
+    have hLX : rL ≠ rX := by decide
+    have hMX : rM ≠ rX := by decide
+    have hML : rM ≠ rL := by decide
+    have hMMX : rMM1 ≠ rX := by decide
+    have hMML : rMM1 ≠ rL := by decide
+    rw [Function.iterate_succ_apply]
+    set r' := sqStep r with hr'
+    have h1 : val (r' rM) = m := by
+      simp only [hr', sqStep, Function.update_of_ne hMX, Function.update_of_ne hML, hm]
+    have h2 : val (r' rMM1) = mm1 := by
+      simp only [hr', sqStep, Function.update_of_ne hMMX, Function.update_of_ne hMML, hmm]
+    have hlen : (r' rM).length = (r rM).length := by
+      simp only [hr', sqStep, Function.update_of_ne hMX, Function.update_of_ne hML]
+    have h3 : r' rX = toBits (r' rM).length (x * x % m) := by
+      simp only [hr', sqStep, Function.update_self, Function.update_of_ne hMX,
+        Function.update_of_ne hML, mulModW, hxv, hm]
+    have h4 : r' rL = [b || decide (x = mm1)] := by
+      simp only [hr', sqStep, Function.update_of_ne hLX, Function.update_self, hxv, hmm, hL]
+      by_cases hc : x = mm1 <;> simp [hc]
+    rw [sqStep_iter m mm1 j r' (x * x % m) _ (sqInv_step hI) h1 h2 h3 (Nat.mod_lt _ hM) h4, hlen]
+    have e1 : (x * x % m) ^ 2 ^ j % m = x ^ 2 ^ (j + 1) % m := by
+      rw [← Nat.pow_mod, ← pow_two, ← pow_mul, ← pow_succ']
+    have e2 : ((b || decide (x = mm1)) || decide (∃ i, i < j ∧ (x * x % m) ^ 2 ^ i % m = mm1)) =
+        (b || decide (∃ i, i < j + 1 ∧ x ^ 2 ^ i % m = mm1)) := by
+      have : (∃ i, i < j + 1 ∧ x ^ 2 ^ i % m = mm1) ↔
+          (x = mm1 ∨ ∃ i, i < j ∧ (x * x % m) ^ 2 ^ i % m = mm1) := by
+        rw [exists_succ_iff]
+        apply or_congr
+        · rw [pow_zero, pow_one, Nat.mod_eq_of_lt hx]
+        · apply exists_congr; intro i; apply and_congr_right; intro _
+          rw [← Nat.pow_mod, ← pow_two, ← pow_mul, ← pow_succ']
+      rw [Bool.or_assoc, decide_eq_decide.mpr this, Bool.decide_or]
+    rw [e1, e2]
+    simp only [hr', sqStep]
+    rw [Function.update_comm hLX.symm, Function.update_idem, Function.update_idem]
+
+/-! ### The strong-liar check of one reduced base -/
+
+/-- With the base mod `m` in `AR` (nonzero): `X := AR^D mod m`, `L := [X = 1]`, `|S|` rounds of the
+squaring loop, and `RES := [false]` unless `L`. -/
+def wit : Prog NT :=
+  map uPow powModP ⨾ clr (reg rAR) ⨾ eqInto rL rX rONE ⨾ cp (reg rCNT) (reg rS) ⨾
+    loop (reg rCNT) sqBody ⨾ ifBit (reg rL) (nop (reg rRES)) (cp (reg rRES) (reg rF1)) ⨾
+    clr (reg rX) ⨾ clr (reg rL)
+
+/-- The liar test computed by `wit`, for `x₀ = a^d mod m`. -/
+def liarB (m x0 s : ℕ) : Bool :=
+  decide (x0 = 1) || decide (∃ i, i < s ∧ x0 ^ 2 ^ i % m = m - 1)
+
+theorem uLt_QXO_inj : Function.Injective (uLt rQ rX rONE) := by decide
+theorem uLt_QOX_inj : Function.Injective (uLt rQ rONE rX) := by decide
+
+theorem run_wit (r : Regs) (hA : ArInv (Function.update r rAR [])) (hX : r rX = [])
+    (hL : r rL = []) (hC : r rCNT = []) (hO : (r rONE).length = (r rM).length)
+    (hOv : val (r rONE) = 1) (hM1 : 1 < val (r rM)) (hMM : val (r rMM1) = val (r rM) - 1)
+    (hAR : (r rAR).length = (r rM).length) (hARv : val (r rAR) < val (r rM)) :
+    run wit (G r) = G (Function.update (Function.update r rAR []) rRES
+      (if liarB (val (r rM)) (val (r rAR) ^ val (r rD) % val (r rM)) (r rS).length
+        then r rRES else r rF1)) := by
+  have hA' := hA
+  obtain ⟨hQ, hE, hY, -, hT, hF, hMMl, hM0, hMv⟩ := hA'
+  simp only [Function.update_of_ne (show rQ ≠ rAR by decide),
+    Function.update_of_ne (show rE ≠ rAR by decide), Function.update_of_ne (show rY ≠ rAR by decide),
+    Function.update_of_ne (show rT1 ≠ rAR by decide), Function.update_of_ne (show rF1 ≠ rAR by decide),
+    Function.update_of_ne (show rMM1 ≠ rAR by decide),
+    Function.update_of_ne (show rM ≠ rAR by decide)] at hQ hE hY hT hF hMMl hM0 hMv
+  set m := val (r rM) with hm
+  set W := (r rM).length with hW
+  set x0 := val (r rAR) ^ val (r rD) % m with hx0
+  have hm0 : 0 < m := by omega
+  have hmW : m < 2 ^ W := val_lt _
+  have hx0m : x0 < m := Nat.mod_lt _ hm0
+  simp only [wit, run_seq]
+  rw [run_powR uPow uPow_inj rfl rfl rfl rfl rfl uPow_hi r hAR hO hM0 hARv (by omega) hMv, run_clrR]
+  have ePow : powModW (r rM) (r rONE) (r rAR) (r rD) = toBits W x0 := by
+    simp only [powModW, hOv, one_mul]; rfl
+  rw [ePow]
+  set r1 := Function.update (Function.update r rX (toBits W x0)) rAR [] with hr1
+  have hvx : val (toBits W x0) = x0 := by rw [val_toBits, Nat.mod_eq_of_lt (by omega)]
+  rw [run_eqInto rL rX rONE uLt_QXO_inj uLt_QOX_inj (by decide) (by decide) (by decide) (by decide)
+    (by decide) r1 (by simp (config := {decide := true}) [hr1, hQ])
+    (by simp (config := {decide := true}) [hr1, hT]) (by simp (config := {decide := true}) [hr1, hF])
+    (by simp (config := {decide := true}) [hr1, hO]) (by
+      simp (config := {decide := true}) only [hr1, Function.update_of_ne, Function.update_self,
+        ne_eq, not_false_eq_true]
+      intro h
+      have := congrArg List.length h
+      rw [length_toBits, List.length_nil] at this
+      exact hM0 (List.eq_nil_of_length_eq_zero this)), run_cpR]
+  simp (config := {decide := true}) only [hr1, Function.update_self, Function.update_of_ne, ne_eq,
+    not_false_eq_true, hvx, hOv]
+  set r2 := Function.update (Function.update (Function.update r rX (toBits W x0)) rAR []) rL
+    [decide (x0 = 1)] with hr2
+  have hI2 : SqInv r2 := by
+    refine ⟨?_, ?_, ?_⟩
+    · simp (config := {decide := true}) [ArInv, hr2, hQ, hE, hY, hT, hF, hMMl, hM0, hW]; exact hMv
+    · simp (config := {decide := true}) [hr2, hW]
+    · simp (config := {decide := true}) [hr2, hvx]; exact hx0m
+  have hloop := run_loopR rCNT sqBody sqStep SqInv run_sqBody sqStep_cnt (fun r w h => sqInv_cnt h w)
+    (fun r h => sqInv_step h) (r rS) r2 hI2
+  rw [hloop]
+  rw [sqStep_iter m (m - 1) (r rS).length r2 x0 (decide (x0 = 1)) hI2
+    (by simp (config := {decide := true}) [hr2, hm]) (by simp (config := {decide := true}) [hr2, hMM])
+    (by simp (config := {decide := true}) [hr2, hW]) hx0m (by simp (config := {decide := true}) [hr2]),
+    run_ifBitR]
+  simp only [Function.update_of_ne (show rL ≠ rCNT by decide), Function.update_of_ne
+    (show rL ≠ rX by decide), Function.update_self, hd_cons]
+  have hlb : (decide (x0 = 1) || decide (∃ i, i < (r rS).length ∧ x0 ^ 2 ^ i % m = m - 1)) =
+      liarB m x0 (r rS).length := rfl
+  rw [hlb]
+  split_ifs with hc
+  · rw [run_nopR, run_clrR, run_clrR]
+    congr 1; funext j
+    by_cases h1 : j = rX
+    · subst h1; simp (config := {decide := true}) [hX]
+    by_cases h2 : j = rL
+    · subst h2; simp (config := {decide := true}) [hL]
+    by_cases h3 : j = rCNT
+    · subst h3; simp (config := {decide := true}) [hC]
+    by_cases h4 : j = rAR
+    · subst h4; simp (config := {decide := true}) [hr2]
+    by_cases h5 : j = rRES
+    · subst h5; simp (config := {decide := true}) [hr2]
+    simp [hr2, h1, h2, h3, h4, h5]
+  · rw [run_cpR, run_clrR, run_clrR]
+    congr 1; funext j
+    by_cases h1 : j = rX
+    · subst h1; simp (config := {decide := true}) [hX]
+    by_cases h2 : j = rL
+    · subst h2; simp (config := {decide := true}) [hL]
+    by_cases h3 : j = rCNT
+    · subst h3; simp (config := {decide := true}) [hC]
+    by_cases h4 : j = rAR
+    · subst h4; simp (config := {decide := true}) [hr2]
+    by_cases h5 : j = rRES
+    · subst h5; simp (config := {decide := true}) [hr2]
+    simp [hr2, h1, h2, h3, h4, h5]
+
 end Foundations.RSATDF.MRProg
