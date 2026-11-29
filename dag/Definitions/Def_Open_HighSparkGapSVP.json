@@ -1,0 +1,6 @@
+{
+  "name": "Open_HighSparkGapSVP",
+  "title": "High-Spark 3-SAT to q-ary Dual-Lattice GapSVP Reduction",
+  "description": "Defines pure combinatorial and linear-algebraic primitives (Params, l1Norm, hammingWeight, hammingWeightModQ, inDualLattice, isNonzeroVec, hasSparkGt, isGapSVPYes, isGapSVPNo, ThreeCNF, evalCNF, isSatCNF, ArithCircuit, isCircuitReduction, isHighSparkReduction) in namespace OpenProblems.HighSparkGapSVP for the open problem of polynomial-size high-spark reductions from 3-SAT to q-ary dual-lattice L1-GapSVP.",
+  "tags": ["open-problem", "combinatorics", "linear-algebra", "gapsvp", "spark", "sat-reduction"]
+}
