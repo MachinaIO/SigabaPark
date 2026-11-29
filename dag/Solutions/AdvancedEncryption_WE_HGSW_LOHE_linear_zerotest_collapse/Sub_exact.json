@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.HGSW_LOHE.linear_zerotest_collapse",
+  "proof_type": "prove",
+  "explanation": "Unfolds hgswEnc, rewrites U k using hU k and casts the integer difference via Int.cast_sub, then closes the CommRing identity over ZMod q by ring."
+}
