@@ -1,0 +1,10 @@
+{
+  "name": "ClauseRichPreprocessing",
+  "title": "Ordered clause presence and rational radius normalization",
+  "description": "Defines occurrence of an ordered signed triple in a 3-CNF and proves integer scaling bounds for a family of positive rational gap radii bounded by a common height.",
+  "tags": [
+    "circuits",
+    "lattices",
+    "gapsvp"
+  ]
+}
