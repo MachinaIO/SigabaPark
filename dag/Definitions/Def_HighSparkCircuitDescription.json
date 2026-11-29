@@ -1,0 +1,9 @@
+{
+  "name": "HighSparkCircuitDescription",
+  "title": "A binary encoding of small-constant arithmetic circuits",
+  "description": "A circuit with S gates and O outputs is represented by three fixed-width binary fields per gate and one wire index per output. The encoder preserves gate order, both operands, and every output selection.",
+  "tags": [
+    "circuits",
+    "description-length"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkDescription.polybit_circuit_description",
+  "proof_type": "prove",
+  "explanation": "The bounded field width separates all opcodes, input indices and wire indices. Binary serialization preserves the complete wire sequence and output selection map. The number of fields is at most 2240 n^4 and each field has at most 14 n bits."
+}

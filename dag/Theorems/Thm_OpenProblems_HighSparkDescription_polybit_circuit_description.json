@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkDescription.polybit_circuit_description",
+  "title": "Polynomial bit length of the complete small-constant circuit description",
+  "statement": "For n = v+c+1, the gate and dimension caps imply that the concrete encoding of small-constant circuits is injective. Its total bit length is at most 31360 n^5, with 6+4(floor(log2 n)+1) bits per field."
+}
