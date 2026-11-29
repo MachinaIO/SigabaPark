@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP.yes_witness_exceeds_spark",
+  "title": "Every nonzero dual-lattice vector has L1 norm exceeding the matrix spark bound",
+  "statement": "For any matrix H over ZMod q, spark bound k < q with hasSparkGt H k, and nonzero integer vector w in the q-ary dual lattice of H, the L1 norm of w strictly exceeds k."
+}
