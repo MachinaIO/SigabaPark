@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.BinaryKernelLift.tanner_two_cover_distance",
+  "proof_type": "prove",
+  "explanation": "Split a lifted word into equal-length halves x,y and add the lifted parity checks. If x+y is nonzero then it is a base codeword and its Hamming weight is bounded by the sum of the two half weights. Otherwise x=y in characteristic two, so x is a nonzero base codeword and the lifted weight is twice its weight."
+}
