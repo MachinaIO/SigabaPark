@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.NPAtlas.gap3lin_syndrome_cancel",
+  "proof_type": "prove",
+  "explanation": "Expand HA.mulVec coordinatewise, exchange finite sums to factor out (HA * A) i l = 0 for both x and s, and simplify the remaining linear combination to alpha • HA.mulVec eYes + HA.mulVec eEnc."
+}
