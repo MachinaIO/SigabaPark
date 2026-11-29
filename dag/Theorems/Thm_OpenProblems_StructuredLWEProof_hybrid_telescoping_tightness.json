@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.StructuredLWEProof.hybrid_telescoping_tightness",
+  "title": "Linear-in-S hybrid telescoping loss is tight without extra algebraic structure",
+  "statement": "For every chain length S : ℕ and non-negative per-step distinguishing bound ε : ℚ (0 ≤ ε), there exists a hybrid sequence h : Fin (S + 1) → ℚ satisfying hybridChainBound S h ε whose total endpoint gap |h (Fin.last S) - h 0| equals (S : ℚ) * ε."
+}

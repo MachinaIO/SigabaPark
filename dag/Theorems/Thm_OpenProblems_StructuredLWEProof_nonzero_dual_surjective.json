@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.StructuredLWEProof.nonzero_dual_surjective",
+  "title": "Every nonzero linear functional over a prime field ZMod q is surjective",
+  "statement": "For any prime q (Fact (Nat.Prime q)), dimension m : ℕ, and vector v : Fin m → ZMod q satisfying isNonzeroRow v, the evaluation map z ↦ linearMapEval v z is surjective onto ZMod q."
+}

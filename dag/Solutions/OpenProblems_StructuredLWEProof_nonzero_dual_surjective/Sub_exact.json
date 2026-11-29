@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.StructuredLWEProof.nonzero_dual_surjective",
+  "proof_type": "prove",
+  "explanation": "Extract a nonzero coordinate j0 with v j0 ≠ 0 from isNonzeroRow v. Given y : ZMod q, define z to be y * (v j0)⁻¹ at j0 and 0 elsewhere; collapse the finite sum via mul_ite, mul_zero, and Finset.sum_ite_eq', then cancel v j0 * (v j0)⁻¹ = 1 using mul_inv_cancel₀ over the field ZMod q."
+}
