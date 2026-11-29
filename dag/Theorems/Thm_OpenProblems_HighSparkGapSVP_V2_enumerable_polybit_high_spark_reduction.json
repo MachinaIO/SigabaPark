@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.enumerable_polybit_high_spark_reduction",
+  "title": "The full high-spark reduction for enumerable variable counts",
+  "statement": "The exact V2 high-spark reduction exists whenever 2^n is at most the square of the combined input-shape parameter."
+}

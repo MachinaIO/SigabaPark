@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.cubic_enumerable_polybit_high_spark_reduction",
+  "title": "Polynomial-bit high-spark reduction in the cubic enumeration range",
+  "statement": "The pointwise original polynomial-bit high-spark specification holds whenever 4 ≤ n ≤ c and 2^n ≤ (n+c+1)^3."
+}

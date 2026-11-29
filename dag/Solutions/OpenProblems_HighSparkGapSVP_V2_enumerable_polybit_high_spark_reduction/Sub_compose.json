@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.enumerable_polybit_high_spark_reduction",
+  "proof_type": "prove",
+  "explanation": "Compose the bounded assignment enumeration circuit with the proved endpoint compiler, preserving all of the exact V2 parameters."
+}

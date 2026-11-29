@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.dense_variable_polybit_high_spark_reduction",
+  "title": "Remaining high-spark reduction for non-enumerable variable counts",
+  "statement": "Construct the V2 reduction for shapes where the number of assignments exceeds the square of the combined input-shape parameter."
+}

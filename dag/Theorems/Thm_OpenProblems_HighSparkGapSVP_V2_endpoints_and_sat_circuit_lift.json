@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.endpoints_and_sat_circuit_lift",
+  "title": "High-spark endpoints and bounded SAT circuit compilation",
+  "statement": "Every admissible input shape admits one prime with bounded bit length and fixed YES and NO matrices at rank parameter 2n, ambient dimension 4n, spark bound n and factor-two gap. A SAT decision wire using up to half the gate budget over that prime suffices for the full reduction."
+}

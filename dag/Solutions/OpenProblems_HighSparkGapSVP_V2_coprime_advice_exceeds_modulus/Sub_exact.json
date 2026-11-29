@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.coprime_advice_exceeds_modulus",
+  "proof_type": "prove",
+  "explanation": "Inject n^c assignments of positive clause-variable choices into satisfiable formulas. The product of their pairwise coprime factors divides the advice, and dominates 2^(n^c), which exceeds the maximum modulus."
+}
