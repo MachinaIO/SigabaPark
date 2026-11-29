@@ -1,0 +1,6 @@
+{
+  "name": "HighSparkGraphCompiler",
+  "title": "Integer graph embedding with explicit gap, spark and modular lift bounds",
+  "description": "Transfers an integral L1 gap through a scaled matrix perturbation to a modular graph, reduces spark to restricted submatrix injectivity, and proves a shift-count obstruction for one-copy projected gadgets.",
+  "tags": ["lattices", "spark", "gapsvp", "reduction", "graphs"]
+}
