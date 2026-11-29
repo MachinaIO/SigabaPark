@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_CPAFinal", "title": "B_cpa as an explicit machine with the reduction law", "description": "machCPA A = fwdMachine Hf (Fetch.fetch A) [] Q L; cpaReductionLaw_machCPA: EtM.CPAReductionLaw holds.", "tags": ["reduction", "foundations", "authenticated-encryption", "turing-machines"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_CIRed", "title": "Tape programs of the EtM CI reduction B_mac", "description": "Prog 42 stages of B_mac (Boneh-Shoup Theorem 9.2): ciA (message-length check, encryption input), ciB (c := dec1 w, query word), ciC (answer encodeTuple [c, t]) with their pure semantics.", "tags": ["reduction", "foundations", "authenticated-encryption", "turing-machines"]}
