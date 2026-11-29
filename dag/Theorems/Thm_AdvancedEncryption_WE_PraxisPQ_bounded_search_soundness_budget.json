@@ -1,0 +1,1 @@
+{"name": "AdvancedEncryption.WE.PraxisPQ.bounded_search_soundness_budget", "title": "Concrete union-bound soundness budget for Praxis-style 2^36 bounded decryption search", "statement": "For any T : Nat and pfa : Rat, if 0 <= pfa, (T : Rat) <= 2^36, and pfa <= 1 / 2^168, then unionSoundness T pfa <= 1 / 2^132."}

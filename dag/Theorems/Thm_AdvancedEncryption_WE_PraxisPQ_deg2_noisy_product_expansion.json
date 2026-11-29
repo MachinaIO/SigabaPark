@@ -1,0 +1,1 @@
+{"name": "AdvancedEncryption.WE.PraxisPQ.deg2_noisy_product_expansion", "title": "Exact expansion of depth-1 noisy degree-2 product over ZMod q", "statement": "For any q : Nat and u, v, eL, eR : ZMod q, noisyDeg2Eval u v eL eR = u * v + deg2NoiseTerm u v eL eR, and if u * v = 0 then noisyDeg2Eval u v eL eR = deg2NoiseTerm u v eL eR."}
