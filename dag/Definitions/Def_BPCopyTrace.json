@@ -1,0 +1,9 @@
+{
+  "name": "BPCopyTrace",
+  "title": "Wire-copy address and NAND occurrence verifier",
+  "description": "Occurrence triples with the registered forward-wire default and a separate output pin. The primary header and row outputs recover every signal.",
+  "tags": [
+    "witness-encryption",
+    "circuit-sat"
+  ]
+}

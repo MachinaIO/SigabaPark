@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.BPCopyTrace.registeredDiagonal",
+  "title": "Diagonal occurrence verification at the registered NAND point",
+  "statement": "A given registered witness satisfies its circuit exactly when a trace with its gate addresses passes every NAND occurrence and the output pin."
+}

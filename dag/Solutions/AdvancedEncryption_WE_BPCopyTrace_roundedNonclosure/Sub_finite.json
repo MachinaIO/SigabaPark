@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.BPCopyTrace.roundedNonclosure",
+  "proof_type": "prove",
+  "explanation": "Kernel reduction over all 675 possible pairs of coefficients and masks. The test uses three seed inputs and odd rounding ratios."
+}
