@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP.exists_high_spark_reduction",
+  "proof_type": "prove",
+  "explanation": "Encode each formula by an affine value coprime to all other such values. A nonuniform product contains exactly the values of satisfiable formulas. Two rows encode divisibility as a short L1 dependency, and a sufficiently large prime prevents short relations from wrapping."
+}
