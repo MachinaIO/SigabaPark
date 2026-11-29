@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.StructuredLWEProof.hybrid_telescoping_tightness",
+  "proof_type": "prove",
+  "explanation": "The rational arithmetic progression h(i) = i times epsilon has constant adjacent increments and achieves the stated endpoint difference."
+}
