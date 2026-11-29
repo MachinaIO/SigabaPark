@@ -1,7 +1,9 @@
 {
- "comparison_ids": [],
+ "comparison_ids": [
+  "sha256:90211a73d08cfbd9beb9461ba93d2ccfa29650f9a1cb50f47ccd9f53cd0edf54"
+ ],
  "contract_ids": [
-  "sha256:4e1aad0895f3c80fed4a1dcd0d5ce3905898a76269179214f05ea14201afeca4"
+  "sha256:a5dc7dd9160b7593b6fd6b0990e7c06fba389feddf9c11ce87c39c54e34641d1"
  ],
  "curriculum": {
   "kind": "exploration",
@@ -19,9 +21,9 @@
   ]
  },
  "epoch_id": "epoch-0001",
- "notebook_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
- "policy_id": "policy-0003",
+ "notebook_sha256": "sha256:cf85461830559b59d139012da8ac90bd816e5a23c752206628d67d01209353b6",
+ "policy_id": "policy-0004",
  "role": "cryptanalysis",
  "schema": "sigaba.learning.active.v1",
- "updated_at": "2026-11-28T18:18:15Z"
+ "updated_at": "2026-11-29T02:10:52Z"
 }
