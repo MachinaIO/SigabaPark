@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.BinaryKernelLift.tanner_two_cover_distance",
+  "title": "Binary Tanner two-covers preserve the base minimum-distance lower bound",
+  "statement": "For arbitrary binary matrices A and B of equal shape, if every nonzero vector in the kernel of A+B has Hamming weight at least D, then every nonzero vector in the kernel of the double block matrix with diagonal A and off-diagonal B also has Hamming weight at least D."
+}

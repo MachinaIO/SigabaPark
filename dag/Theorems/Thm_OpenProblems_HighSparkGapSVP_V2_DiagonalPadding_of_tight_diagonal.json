@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.DiagonalPadding.of_tight_diagonal",
+  "title": "A tight diagonal reduction suffices for all polynomial-bit high-spark shapes",
+  "statement": "Suppose each c≥4 admits the V2 reduction at (c,c) with modulus at most 2^(8(c+5)), at most 64(c+5)^2 rows and at most 64(c+5)^4 gates. Then the original V2 reduction exists at every 4≤n≤c."
+}

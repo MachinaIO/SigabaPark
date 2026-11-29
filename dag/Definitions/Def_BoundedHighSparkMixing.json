@@ -1,0 +1,6 @@
+{
+  "name": "BoundedHighSparkMixing",
+  "title": "A common bounded high-spark perturbation for finite lattice families",
+  "description": "Proves the simultaneous restricted-rank bound by hyperplane counting over a 256-symbol alphabet, obtains a common integer graph mixer and transfers a source lattice gap with explicit parameters.",
+  "tags": ["lattices", "spark", "counting", "gapsvp"]
+}

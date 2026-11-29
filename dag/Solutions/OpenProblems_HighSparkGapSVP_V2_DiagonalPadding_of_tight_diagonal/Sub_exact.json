@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.DiagonalPadding.of_tight_diagonal",
+  "proof_type": "prove",
+  "explanation": "Pad an n-variable formula to c variables without changing its clauses. Assignments restrict and extend across this inclusion. Redirect genuine indicator inputs to their flattened original coordinates and replace each dummy-variable input gate by a zero gate. All prior wire references and output selectors retain their indices, so the gate count is preserved. Monotonicity of the three budgets gives the required shape bounds."
+}

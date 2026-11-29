@@ -1,0 +1,11 @@
+{
+  "name": "BinaryKernelLift",
+  "title": "A binary kernel distance lower bound for an integral penalty matrix",
+  "description": "Integer 2-adic descent, a rectangular penalty matrix with exact gate cost, and a three-row obstruction to lifting binary words into a nonzero integer kernel.",
+  "tags": [
+    "lattices",
+    "binary-codes",
+    "gapsvp",
+    "circuits"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.HighSparkGapSVP_V2.ordered_clause_presence_circuit",
+  "title": "Ordered clause-presence circuit with exact size",
+  "statement": "For every n, one enumeration of all (2n)^3 signed ordered triples works for every clause count c. One small-constant circuit of size 1+8c(2n)^3 computes their presence over every modulus. An assignment satisfies the input exactly when it satisfies each triple whose output flag over ZMod 2 equals one."
+}

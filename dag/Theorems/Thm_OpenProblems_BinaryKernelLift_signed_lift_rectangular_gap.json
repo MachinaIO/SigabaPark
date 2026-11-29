@@ -1,0 +1,5 @@
+{
+  "name": "OpenProblems.BinaryKernelLift.signed_lift_rectangular_gap",
+  "title": "A signed lift and binary NO distance imply a rectangular integer gap",
+  "statement": "Given an integer parity-check matrix with entry height at most b, a YES integer null vector of L1 cost at most w, and NO binary kernel Hamming distance at least D>2w, the explicit rectangular matrix formed by placing I above DB has height at most max(1,Db), YES input and output norms at most w, and NO output norm at least D for all nonzero integer inputs."
+}

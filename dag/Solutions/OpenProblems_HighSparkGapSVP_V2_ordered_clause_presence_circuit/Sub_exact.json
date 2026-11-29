@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.ordered_clause_presence_circuit",
+  "proof_type": "prove",
+  "explanation": "Each row match uses three one-hot input coordinates and two multiplications. An arithmetic OR uses three gates to merge that match into the current flag. Scan all rows for every triple while preserving earlier wires and sharing one zero wire. The finite triple enumeration is surjective, so testing the present triples characterizes satisfaction of every original row."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.BinaryKernelLift.signed_lift_rectangular_gap",
+  "proof_type": "prove",
+  "explanation": "The upper identity block charges the L1 norm of the input. A nonzero residual contributes at least D through the lower block. For an exact integer kernel vector, divide out common powers of two until the binary reduction is nonzero and bound its Hamming support by the integer L1 norm."
+}
