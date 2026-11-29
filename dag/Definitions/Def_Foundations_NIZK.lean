@@ -41,6 +41,15 @@ by trivial systems (`π = x` with `VrfyPrf` checking `R`), so this primitive is 
 block. Special computational HVZK (Section 20.4.2, Definition 20.6) is a property of Sigma
 protocols and is in `Def_Foundations_Sigma` (`SigmaProtocolCHVZK`).
 
+**Parameter conditions and strength.** The soundness game is keyless (the relation's description
+is fixed and there is no common reference string), so a machine that prints a valid proof of a
+false statement wins with probability `1` at a cost of about `90` times the length of `(y, π)`.
+Soundness with `λ` bits therefore means that no accepted proof of a false statement of length below
+about `2^λ / 90` bits exists: essentially perfect soundness, not computational soundness. A
+computationally sound argument cannot be an instance; that would need a randomized
+CRS/system-parameter algorithm given to the adversary (as `Def_Foundations_CRHF` does), which the
+book's Attack Game 20.2 does not have.
+
 **Cost.** The steps of one run each of `GenPrf` and `VrfyPrf` at their worst case, plus the
 description length of each machine.
 -/

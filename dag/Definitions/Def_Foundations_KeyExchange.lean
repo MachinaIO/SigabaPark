@@ -50,6 +50,12 @@ The transcript is `T_P = (m₁, m₂)`. Keys and messages are words of the imple
    key `k_A`. For every adversary, `2^λ · AnonKEadv[Adv, P] ≤ cost Adv`. (By correctness, the
    choice of `k_A` over `k_B` changes the advantage by at most `2^{-κ}`.)
 
+**Parameter conditions.** With `corrBits = 0` correctness reads `Pr[k_A = k_B] ≥ 0`, which is
+vacuous, and the protocol in which Alice and Bob each output an independent random `2λ`-bit key
+is "secure": the instantiation must take `corrBits ≥ 1`, in practice `corrBits ≥ λ`. The name
+`AnonKeyExchange` refers to the book's notion, but only its two-message protocols are instances
+(above).
+
 **Cost.** The steps of one run each of `A₁`, `B` and `A₂` at their worst case (one execution of the
 protocol), plus the description length of each machine.
 -/

@@ -35,6 +35,9 @@ another decryption syntax (authenticated encryption, `Foundations.AE`) reuse it 
 **Cost.** As for `Foundations.Cipher`: the worst-case steps of one run each of `E` and `D`, plus the
 description length of each machine.
 
+**Parameter conditions.** With `msgLens = ∅` no query is well formed, the two experiments
+coincide and every cipher is CPA secure; the instantiation must take `M ≠ ∅`.
+
 **Modelling choices.** The challenger of Experiment `b` keeps no state (every well-formed query is
 answered; the book places no bound on their number, the adversary's clock does). "Of the same
 length" is checked literally (`m₀.length = m₁.length`).

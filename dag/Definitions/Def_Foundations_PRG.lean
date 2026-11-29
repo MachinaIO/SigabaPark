@@ -44,6 +44,10 @@ deterministic algorithm", Section 3.1.1).
 **Cost.** The steps of one run of `G` at its worst case (the machine's clock), plus its
 description length.
 
+**Parameter conditions.** Nothing requires `L > ℓ`: at `L ≤ ℓ` a truncating `G` is perfectly
+secure, so the notion is only meaningful (a stretching generator) when the instantiation takes
+`L > ℓ`; at `L = 0` unpredictability is false for every `G` (below).
+
 **Modelling choices.**
 
 * Adversaries are explicit machines and "negligible advantage for every efficient adversary"

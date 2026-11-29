@@ -14,22 +14,33 @@ deterministic function:
 
 ## Secure KDF
 
-**Spaces.** `X = {0,1}^{nx}`, `Y = {0,1}^{ny}`, `Z = {0,1}^{nz}` (`xLen`, `yLen`, `zLen`); the
-book's arbitrary finite sets are taken to be sets of fixed-length words, each sampled uniformly.
+**Spaces.** `X` and `Y` are arbitrary nonempty finite sets of words (`xSet`, `ySet`), as in the
+book ("`X`, `Y`, and `Z` are arbitrary, finite sets"), each sampled uniformly by the challenger:
+for ElGamal (Theorem 11.5, `H : G² → K`) both are the set of encodings of the group `G`, which is
+usually a sparse subset of the words of some length — security on uniform bit strings would say
+nothing about uniform group elements. `Z = {0,1}^{nz}` (`zLen`): the derived value is a symmetric
+key, and every symmetric-key primitive of this collection has key space `{0,1}^ℓ`.
 
 | Algorithm | Inputs | Outputs | Randomized |
 | --- | --- | --- | --- |
 | `F` | `x`, `y` | `z` | no |
 
-`F` receives first `(1^λ, 1^{nx}, 1^{ny}, 1^{nz})`.
+`F` receives first `(1^λ, 1^{nz})`. The sets `X`, `Y` are not encoded into the parameters (they
+may have exponentially many elements); `F` and the adversary know them as part of the scheme, as
+in the book, where they are fixed by the instantiation.
 
 **Propositions.**
 
 1. `WellDefined`: `F(x, y) ∈ Z` for every `x ∈ X`, `y ∈ Y`.
 2. `SecureKDF` with `λ` bits (Attack Game 11.3): in Experiment `b` the challenger draws
-   `x ←R X`, `y ←R Y`, sets `z₀ ← F(x, y)`, `z₁ ←R Z`, and the adversary `A : Machine` runs on
-   `encodeTuple [(1^λ, 1^{nx}, 1^{ny}, 1^{nz}), x, z_b]` and outputs a bit. For every adversary,
+   `x ←R X`, `y ←R Y` (exactly uniform on the finite sets: the challenger is not a clocked
+   machine), sets `z₀ ← F(x, y)`, `z₁ ←R Z`, and the adversary `A : Machine` runs on
+   `encodeTuple [(1^λ, 1^{nz}), x, z_b]` and outputs a bit. For every adversary,
    `2^λ · KDFadv[A, F]² ≤ cost A`.
+
+**Parameter conditions.** The notion is meaningful only when `Y` carries more than `nz` bits of
+min-entropy (`|Y| > 2^{nz}` at the least); with `zLen = 0` or `|Y| ≤ 2^{nz}` small it is trivial or
+unsatisfiable, and the instantiation must choose the sets accordingly.
 
 **Cost.** The worst-case steps of `F` plus its description length.
 
@@ -56,9 +67,15 @@ book's arbitrary finite sets are taken to be sets of fixed-length words, each sa
 Winternitz runs it up to `d` times per chain; the cost counts one run, as for the other hash
 functions.)
 
-**Modelling choices.** Fixed-length spaces; the index `j` is sent in unary; the inverse `x'` must
+**Parameter conditions.** With `d = 0` there is no valid index, every adversary loses and the
+notion is vacuous; with `n` small (`2^n ≤ 2^λ`-ish) exhaustive search wins. The instantiation must
+take `d ≥ 1` and `n` large.
+
+**Modelling choices.** `X = {0,1}^n` is a fixed-length space (the book allows an arbitrary
+finite `X`; Winternitz uses bit strings); the index `j` is sent in unary; the inverse `x'` must
 lie in `X` (the book's adversary outputs `x' ∈ X`). An adversary that sends no well-formed `j`
-loses. Both functions are keyless: a distinguishing game (KDF) or an inversion game on fresh
+loses. Both functions are keyless: a distinguishing game (KDF, with `x`, `y` uniform on the
+given sets) or an inversion game on fresh
 randomness (`x ←R X`) has no fixed solution a machine could hard-wire.
 -/
 
@@ -72,10 +89,14 @@ namespace KDF
 structure Params where
   /-- `λ`: the bits of security. -/
   secBits : ℕ
-  /-- `X = {0,1}^{xLen}`. -/
-  xLen : ℕ
-  /-- `Y = {0,1}^{yLen}`. -/
-  yLen : ℕ
+  /-- `X`: a nonempty finite set of words (e.g. the encodings of a group `G`). -/
+  xSet : Finset (List Bool)
+  /-- `Y`: a nonempty finite set of words. -/
+  ySet : Finset (List Bool)
+  /-- `X` is nonempty. -/
+  xSet_nonempty : xSet.Nonempty
+  /-- `Y` is nonempty. -/
+  ySet_nonempty : ySet.Nonempty
   /-- `Z = {0,1}^{zLen}`. -/
   zLen : ℕ
 
@@ -89,9 +110,17 @@ def Alg.eval : Alg := 0
 def sig (_ : Alg) : AlgSig :=
   { name := "F", inputs := ["x", "y"], outputs := ["z"], randomized := false }
 
-/-- The encoded parameters given to `F`: `(1^λ, 1^{nx}, 1^{ny}, 1^{nz})`. -/
+/-- The encoded parameters given to `F`: `(1^λ, 1^{nz})`. -/
 def paramsWord (p : Params) : List Bool :=
-  encodeTuple [unary p.secBits, unary p.xLen, unary p.yLen, unary p.zLen]
+  encodeTuple [unary p.secBits, unary p.zLen]
+
+/-- `x ←R X`: the uniform law on `X`. -/
+noncomputable def uniformX (p : Params) : PMF (List Bool) :=
+  Cslib.Probability.PMF.uniformOfFinset p.xSet p.xSet_nonempty
+
+/-- `y ←R Y`: the uniform law on `Y`. -/
+noncomputable def uniformY (p : Params) : PMF (List Bool) :=
+  Cslib.Probability.PMF.uniformOfFinset p.ySet p.ySet_nonempty
 
 /-- `F(x, y)`: the law of its output (a point mass: `F` is deterministic). -/
 noncomputable def eval (p : Params) (impl : Impl sig) (x y : List Bool) : PMF (List Bool) :=
@@ -99,14 +128,14 @@ noncomputable def eval (p : Params) (impl : Impl sig) (x y : List Bool) : PMF (L
 
 /-- `F` maps `X × Y` into `Z`. -/
 def WellDefined (p : Params) (impl : Impl sig) : Prop :=
-  ∀ x y : List Bool, x.length = p.xLen → y.length = p.yLen →
+  ∀ x ∈ p.xSet, ∀ y ∈ p.ySet,
     prob (eval p impl x y) (fun z => z.length = p.zLen) = 1
 
 /-- The challenge `(x, z_b)` of Experiment `b` of Attack Game 11.3, encoded with the parameters:
 `x ←R X`, `y ←R Y`, `z₀ ← F(x, y)`, `z₁ ←R Z`. -/
 noncomputable def challenge (p : Params) (impl : Impl sig) (b : Bool) : PMF (List Bool) :=
-  (uniformWord p.xLen).bind fun x =>
-    (uniformWord p.yLen).bind fun y =>
+  (uniformX p).bind fun x =>
+    (uniformY p).bind fun y =>
       (if b then uniformWord p.zLen else eval p impl x y).map fun z =>
         encodeTuple [paramsWord p, x, z]
 

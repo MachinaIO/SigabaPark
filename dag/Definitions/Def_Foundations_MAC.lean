@@ -65,6 +65,9 @@ MAC). `V` outputs `accept` as the word `[true]`; every other word is `reject`.
 **Cost.** The steps of one run each of `S` and `V` at their worst case, plus the description
 length of each machine.
 
+**Parameter conditions.** With `msgLens = ∅` correctness is vacuous and no forgery can win (a
+forgery must be on a message of `M`): the instantiation must take `M ≠ ∅`.
+
 **Modelling choices.**
 
 * "Efficient adversary, negligible advantage" is `WinBits`: `2^λ · Pr[A wins] ≤ cost A`.

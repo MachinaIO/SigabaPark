@@ -43,6 +43,9 @@ Each receives first the parameters `(1^λ, 1^ℓ, msgLens, adLens, 1^n)`. As in 
 **Cost.** The worst-case steps of one run each of `E` and `D`, plus the description length of each
 machine.
 
+**Parameter conditions.** With an empty message or associated-data space correctness is vacuous
+and a `D` that rejects everything is secure: the instantiation must take both spaces nonempty.
+
 **Modelling choices.** As in `Foundations.AE` and `Foundations.NonceCipher`: `reject` is the
 explicit verdict output of `D`; the uniqueness of nonces and the well-formedness of queries are
 enforced by the challenger (refused queries are answered with the empty word and change nothing);

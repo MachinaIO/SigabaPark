@@ -50,6 +50,11 @@ is not a message is the book's `reject`.
 `id_Y ∈ {id_S, id_R}`, `id_X ∈ I` and `(id_X, id_Y) ≠ (id_S, id_R)` is answered with
 `D(pk_X, id_X, sk_Y, id_Y, ĉ)`.
 
+**Parameter conditions.** The games need two distinct identities and a message: if `I` has fewer
+than two elements (`idLens = ∅` or `idLens = {0}`) or `msgLens = ∅`, ciphertext integrity cannot
+be won and the two CCA experiments have the same law, so every implementation is secure. The
+instantiation must take `|I| ≥ 2` (some positive length in `idLens`) and `M ≠ ∅`.
+
 **Cost.** The steps of one run each of `G`, `E` and `D` at their worst case, plus the description
 length of each machine.
 

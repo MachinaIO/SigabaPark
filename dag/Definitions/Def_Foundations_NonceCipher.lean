@@ -34,6 +34,10 @@ Each receives first the parameters `(1^λ, 1^ℓ, msgLens, 1^n)`.
 **Cost.** The worst-case steps of one run each of `E` and `D`, plus the description length of each
 machine.
 
+**Parameter conditions.** With `msgLens = ∅` no query is well formed and every cipher is secure;
+with `nonceLen = 0` only one query can ever be answered. The instantiation takes `M ≠ ∅` and
+nonces long enough for its use.
+
 **Modelling choices.** The book's constraint on the adversary ("a nonce
 `N_i ∈ N \ {N_1, …, N_{i−1}}`") is enforced by the challenger, which refuses a repeated nonce; an
 adversary that respects the constraint sees the book's game. The nonce space is fixed-length bit

@@ -43,8 +43,9 @@ in `vst`. Keys, messages and states are the implementation's words.
 1. `Correct` (Definition 18.1): for every `(vk, sk)` that `G` may output, the interaction of
    `P(sk)` with `V(vk)` ends in `accept` with probability `1`.
 2. `Secure atk` with `λ` bits, for an attack `atk` (one per definition): for every adversary
-   `A : Machine 6`, `2^λ · Pr[A wins] ≤ cost A`. The challenger runs `(vk, sk) ← G()` and gives `A`
-   the parameters and `vk` (or the empty word when `vk` is secret). The channels of `A` are:
+   `A : Machine k`, `2^λ · Pr[A wins] ≤ cost A`, where `k` is the number of channels the attack
+   uses (below). The challenger runs `(vk, sk) ← G()` and gives `A` the parameters and `vk` (or
+   the empty word when `vk` is secret). The challenger has six channels:
    * `0`, *transcript* (eavesdropping): an honest run of `P(sk)` with `V(vk)`, answered
      `encodeTuple [t, c, z]`;
    * `1`, *prover open* and `2`, *prover respond* (active probing): `1` starts an instance `i` of
@@ -68,6 +69,20 @@ in `vst`. Keys, messages and states are the implementation's words.
    Malformed or disallowed queries are answered with the empty word and change nothing. The
    decision of every verifier instance is returned to the adversary (in the games with one attempt,
    it is the end of the game).
+   An adversary has only the channels its attack can use (`Attack.channels`): `3, 4, 5` always,
+   `0` with eavesdropping, `1, 2` with prover probing; its channel `i` is the challenger's channel
+   `(Attack.channels atk)[i]`. The others are always answered with the empty word, so dropping
+   them loses nothing, and the adversary's description length (a factor `3^k` in `descLen`) is not
+   inflated by channels it cannot use: a direct-attack adversary is a `Machine 3`, an active one a
+   `Machine 5`.
+
+**Parameter conditions.** Security with `λ` bits is a concrete bound; a protocol with a short
+secret (e.g. a password of fewer than `λ` bits, Section 18.3) cannot meet it at that `λ`, and the
+instantiation chooses `λ` accordingly.
+
+**Notes.** Weak eavesdropping security (Definition 18.7) is motivated in the book by the
+stateful one-time-password protocols of Section 18.5, which this model excludes; the primitive is
+well defined for stateless protocols but has no specific instance in the book.
 
 **Cost.** The steps of one run each of the five algorithms at their worst case (one run of the
 protocol runs each of `P₁`, `V₁`, `P₂`, `V₂` once; `G` runs once per key), plus the description
@@ -193,6 +208,18 @@ def Attack.active : Attack := ⟨true, false, true, false, false, false⟩
 attempts). -/
 def Attack.weakActive : Attack := ⟨false, false, true, true, true, true⟩
 
+/-- The challenger's channels an adversary of the attack `atk` has, in order: transcript (`0`)
+with eavesdropping, prover open and respond (`1`, `2`) with prover probing, and always begin
+impersonation, verifier open and verifier finish (`3`, `4`, `5`). -/
+def Attack.channels (atk : Attack) : List (Fin 6) :=
+  (if atk.eavesdrop then [0] else []) ++ (if atk.probeProver then [1, 2] else []) ++ [3, 4, 5]
+
+/-- A direct-attack adversary has three channels. -/
+theorem Attack.channels_direct_length : Attack.direct.channels.length = 3 := rfl
+
+/-- An active-attack adversary has five channels. -/
+theorem Attack.channels_active_length : Attack.active.channels.length = 5 := rfl
+
 /-- The state of the challenger. -/
 structure GameState where
   /-- The impersonation phase has begun. -/
@@ -279,17 +306,19 @@ noncomputable def oracle (p : Params) (impl : Impl sig) (atk : Attack) (vk sk : 
     | _ => none'
 
 /-- The attack game `atk`: `(vk, sk) ← G()`, then the adversary runs on the parameters and `vk`
-(or the empty word if `vk` is secret) against the challenger. -/
-noncomputable def exp (p : Params) (impl : Impl sig) (atk : Attack) (A : Machine 6) :
-    PMF (List Bool × GameState) :=
+(or the empty word if `vk` is secret) against the challenger; its channel `i` is the challenger's
+channel `atk.channels[i]`. -/
+noncomputable def exp (p : Params) (impl : Impl sig) (atk : Attack)
+    (A : Machine atk.channels.length) : PMF (List Bool × GameState) :=
   (gen p impl).bind fun k =>
-    A.runWith (oracle p impl atk k.1 k.2)
+    A.runWith (fun q => oracle p impl atk k.1 k.2 (atk.channels.get q.1, q.2))
       (encodeTuple [paramsWord p, if atk.givesVk then k.1 else []]) {}
 
 /-- Security against the attack `atk` with `λ` bits: every adversary has
 `cost / Pr[A wins] ≥ 2^λ`. -/
 def Secure (p : Params) (impl : Impl sig) (atk : Attack) : Prop :=
-  ∀ A : Machine 6, WinBits p.secBits A.cost (prob (exp p impl atk A) fun r => r.2.won = true)
+  ∀ A : Machine atk.channels.length,
+    WinBits p.secBits A.cost (prob (exp p impl atk A) fun r => r.2.won = true)
 
 /-- The cost: one run of each algorithm at its worst-case steps, plus the description length of
 each machine. -/

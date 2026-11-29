@@ -44,6 +44,9 @@ output is `reject`.
 **Cost.** One run each of `P`, `C` and `V` at their worst-case steps, plus their description
 lengths.
 
+**Parameter conditions.** With `|M| ≤ 1` (`msgLens = ∅` or `msgLens = {0}`) binding cannot be
+broken and hiding is trivial, so `c = m` is an instance; the instantiation must take `|M| ≥ 2`.
+
 **Modelling choices.** The system parameter `Λ` (above). The binding adversary's messages must lie
 in `M` (the book's `V` is only defined on `M`). The hiding game does not require `|m₀| = |m₁|`,
 as in the book; a scheme whose message space has several lengths must hide the length too.

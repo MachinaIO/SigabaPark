@@ -15,6 +15,17 @@ syntax:
 * `StronglyBindingAggregateSignature p`: the same and **strong binding** (Attack Game 15.3,
   p. 632, and Definition 15.6, p. 633).
 
+**System parameter.** As for collision resistance (Section 8.1.1, `Def_Foundations_CRHF`), the
+scheme has a randomized system-parameter generator `P` whose output `Λ` is given to every
+algorithm and to every adversary. Strong binding (Attack Game 15.3) is a keyless search game in
+the book ("a strong binding adversary takes no input"): for any compressing scheme (e.g. every
+BLS aggregation of Section 15.5.3) a binding collision exists at fixed parameters, and the
+machine that prints it costs only about `90` times its length here, where adversaries are charged
+for their description, so the keyless notion would be unsatisfiable by the schemes it is meant
+for. With `Λ ←R P` drawn before the adversary runs, the collision must be computed as a function
+of `Λ` (e.g. of the hash function or group description fixed at setup). A scheme with no system
+parameter takes `P` constant; it is then keyless and broken by a hard-wired collision.
+
 **Spaces.** The message space `M` is the set of words whose length lies in `msgLens`. Keys,
 signatures and aggregate signatures are the implementation's. A vector `x = (x₁, …, xₙ)` is
 given to the algorithms as the single word `encodeTuple [x₁, …, xₙ]`.
@@ -23,11 +34,12 @@ given to the algorithms as the single word `encodeTuple [x₁, …, xₙ]`.
 
 | Algorithm | Inputs | Outputs | Randomized |
 | --- | --- | --- | --- |
-| `G` | | `pk`, `sk` | yes |
-| `S` | `sk`, `m` | `σ` | yes |
-| `V` | `pk`, `m`, `σ` | `accept` | no |
-| `A` | `pk⃗`, `σ⃗` | `σag` | yes |
-| `VA` | `pk⃗`, `m⃗`, `σag` | `accept` | no |
+| `P` | | `Λ` | yes |
+| `G` | `Λ` | `pk`, `sk` | yes |
+| `S` | `Λ`, `sk`, `m` | `σ` | yes |
+| `V` | `Λ`, `pk`, `m`, `σ` | `accept` | no |
+| `A` | `Λ`, `pk⃗`, `σ⃗` | `σag` | yes |
+| `VA` | `Λ`, `pk⃗`, `m⃗`, `σag` | `accept` | no |
 
 Each receives first the parameters `(1^λ, msgLens, 1^N)`. `V` and `VA` accept by outputting the
 word `[true]`. `A` may be probabilistic (the book requires only `VA` to be deterministic).
@@ -38,35 +50,43 @@ the input vectors is less than some upper-bound parameter `N`").
 
 **Propositions.**
 
-1. `Correct` (Definition 13.1): for every `(pk, sk)` that `G` may output and every `m ∈ M`,
-   `Pr[V(pk, m, S(sk, m)) = accept] = 1`.
-2. `AggCorrect` (Definition 15.4, last bullet): for all vectors `pk⃗`, `m⃗`, `σ⃗` of the same
+1. `Correct` (Definition 13.1): for every `Λ` that `P` may output, every `(pk, sk)` that `G(Λ)`
+   may output and every `m ∈ M`, `Pr[V(Λ, pk, m, S(Λ, sk, m)) = accept] = 1`.
+2. `AggCorrect` (Definition 15.4, last bullet): for every `Λ` that `P` may output and all vectors `pk⃗`, `m⃗`, `σ⃗` of the same
    length `n ≤ N` with every `mᵢ ∈ M`, if `V(pkᵢ, mᵢ, σᵢ) = accept` for every `i`, then
    `Pr[VA(pk⃗, m⃗, A(pk⃗, σ⃗)) = accept] = 1`. The public keys are arbitrary words, as in the book.
-3. `AggSecure` with `λ` bits (Attack Game 15.2): `(pk, sk) ← G()`; the adversary `A : Machine 1`
-   gets `(params, pk)` as input; on its only channel it sends signing queries `m⁽ⁱ⁾ ∈ M`,
+3. `AggSecure` with `λ` bits (Attack Game 15.2): `Λ ← P`, `(pk, sk) ← G(Λ)`; the adversary
+   `A : Machine 1` gets `(params, Λ, pk)` as input; on its only channel it sends signing queries `m⁽ⁱ⁾ ∈ M`,
    answered with `σᵢ ← S(sk, m⁽ⁱ⁾)`; its output word encodes `(pk⃗, m⃗, σag)`. It wins if
    `(pk⃗, m⃗)` is well formed, `VA(pk⃗, m⃗, σag) = accept`, and for some `j`, `pkⱼ = pk` and
    `mⱼ` was not a signing query. Every adversary has `2^λ · ASIGadv[A, SA] ≤ cost A`.
-4. `StronglyBinding` with `λ` bits (Attack Game 15.3): an adversary `A : Machine` without oracles
-   is run on the parameters and outputs `(pk⃗, m⃗, pk⃗', m⃗', σag)`. It is successful if both pairs
+4. `StronglyBinding` with `λ` bits (Attack Game 15.3): `Λ ← P`; an adversary `A : Machine`
+   without oracles is run on `(params, Λ)` and outputs `(pk⃗, m⃗, pk⃗', m⃗', σag)`. It is successful if both pairs
    are well formed, `(pk⃗, m⃗) ≠ (pk⃗', m⃗')` and `VA(pk⃗, m⃗, σag) = VA(pk⃗', m⃗', σag) = accept`.
    Every adversary has `2^λ · sbASIGadv[A, SA] ≤ cost A`.
 
-**Cost.** The steps of one run each of `G`, `S`, `V`, `A` and `VA` at their worst case, plus the
+**Parameter conditions.** With `msgLens = ∅` or `maxSigners = 0` the only well-formed vectors
+are empty, so `Correct` is vacuous and neither game can be won (secure aggregation needs a
+position `j`; binding needs two distinct pairs): the instantiation must take `M ≠ ∅` and `N ≥ 1`.
+
+**Cost.** The steps of one run each of `P`, `G`, `S`, `V`, `A` and `VA` at their worst case, plus the
 description length of each machine.
 
 **Modelling choices.**
 
 * `N` is a parameter and the vectors have length at most `N` (the book's "less than"; the
   difference is only in the naming of the bound). Length `0` is allowed, as in the book.
-* The public key is handed to the adversary as part of its input word `encodeTuple [params, pk]`.
+* The system parameter `Λ` (see above) departs from the book's syntax `(G, S, V, A, VA)`; a
+  scheme of the book is the case of a constant `P` for secure aggregation, and for strong binding
+  `Λ` holds what the book's binding results fix at setup (hash functions, groups).
+* The public key is handed to the adversary as part of its input word
+  `encodeTuple [params, Λ, pk]`.
 * A signing query that is not a message is answered with the empty word and not recorded.
 * Forgeries and binding outputs that are not well formed lose (they lie outside the domain of
   `VA`, which Definition 15.4 defines on equal-length vectors of messages). An output word that
   does not encode the required tuple of vectors loses.
 * The strong binding adversary "takes no input" in the book; here it is given the public
-  parameters, as every machine of the framework is.
+  parameters and the system parameter `Λ`.
 -/
 
 namespace Foundations
@@ -84,8 +104,8 @@ structure Params where
   /-- `N`: the largest number of signatures aggregated. -/
   maxSigners : ℕ
 
-/-- The algorithms: `G` (`0`), `S` (`1`), `V` (`2`), `A` (`3`) and `VA` (`4`). -/
-abbrev Alg := Fin 5
+/-- The algorithms: `G` (`0`), `S` (`1`), `V` (`2`), `A` (`3`), `VA` (`4`) and `P` (`5`). -/
+abbrev Alg := Fin 6
 
 /-- `G`, the algorithm `0`. -/
 def Alg.keyGen : Alg := 0
@@ -102,18 +122,24 @@ def Alg.aggregate : Alg := 3
 /-- `VA`, the algorithm `4`. -/
 def Alg.aggVerify : Alg := 4
 
+/-- `P`, the system parameter generator, algorithm `5`. -/
+def Alg.setup : Alg := 5
+
 /-- The signatures of the algorithms. -/
 def sig (a : Alg) : AlgSig :=
   if a = Alg.keyGen then
-    { name := "G", inputs := [], outputs := ["pk", "sk"], randomized := true }
+    { name := "G", inputs := ["Λ"], outputs := ["pk", "sk"], randomized := true }
   else if a = Alg.sign then
-    { name := "S", inputs := ["sk", "m"], outputs := ["σ"], randomized := true }
+    { name := "S", inputs := ["Λ", "sk", "m"], outputs := ["σ"], randomized := true }
   else if a = Alg.verify then
-    { name := "V", inputs := ["pk", "m", "σ"], outputs := ["accept"], randomized := false }
+    { name := "V", inputs := ["Λ", "pk", "m", "σ"], outputs := ["accept"], randomized := false }
   else if a = Alg.aggregate then
-    { name := "A", inputs := ["pk⃗", "σ⃗"], outputs := ["σag"], randomized := true }
+    { name := "A", inputs := ["Λ", "pk⃗", "σ⃗"], outputs := ["σag"], randomized := true }
+  else if a = Alg.aggVerify then
+    { name := "VA", inputs := ["Λ", "pk⃗", "m⃗", "σag"], outputs := ["accept"],
+      randomized := false }
   else
-    { name := "VA", inputs := ["pk⃗", "m⃗", "σag"], outputs := ["accept"], randomized := false }
+    { name := "P", inputs := [], outputs := ["Λ"], randomized := true }
 
 /-- The encoded parameters given to every algorithm: `(1^λ, msgLens, 1^N)`. -/
 def paramsWord (p : Params) : List Bool :=
@@ -139,55 +165,63 @@ section Algorithms
 
 variable (p : Params) (impl : Impl sig)
 
-/-- `G()`: the law of `(pk, sk)`. -/
+/-- The law of the system parameter `Λ ←R P`. -/
+noncomputable def setup : PMF (List Bool) :=
+  out1 impl Alg.setup (paramsWord p) []
+
+variable (Λ : List Bool)
+
+/-- `G(Λ)`: the law of `(pk, sk)`. -/
 noncomputable def keyGen : PMF (List Bool × List Bool) :=
-  out2 impl Alg.keyGen (paramsWord p) []
+  out2 impl Alg.keyGen (paramsWord p) [Λ]
 
-/-- `S(sk, m)`: the law of the signature. -/
+/-- `S(Λ, sk, m)`: the law of the signature. -/
 noncomputable def sign (sk m : List Bool) : PMF (List Bool) :=
-  out1 impl Alg.sign (paramsWord p) [sk, m]
+  out1 impl Alg.sign (paramsWord p) [Λ, sk, m]
 
-/-- `V(pk, m, σ)`: the law of its output word (a point mass); `[true]` is `accept`. -/
+/-- `V(Λ, pk, m, σ)`: the law of its output word (a point mass); `[true]` is `accept`. -/
 noncomputable def verify (pk m σ : List Bool) : PMF (List Bool) :=
-  out1 impl Alg.verify (paramsWord p) [pk, m, σ]
+  out1 impl Alg.verify (paramsWord p) [Λ, pk, m, σ]
 
-/-- `A(pk⃗, σ⃗)`: the law of the aggregate signature. -/
+/-- `A(Λ, pk⃗, σ⃗)`: the law of the aggregate signature. -/
 noncomputable def aggregate (pks σs : List (List Bool)) : PMF (List Bool) :=
-  out1 impl Alg.aggregate (paramsWord p) [encodeTuple pks, encodeTuple σs]
+  out1 impl Alg.aggregate (paramsWord p) [Λ, encodeTuple pks, encodeTuple σs]
 
-/-- `VA(pk⃗, m⃗, σag)`: the law of its output word (a point mass); `[true]` is `accept`. -/
+/-- `VA(Λ, pk⃗, m⃗, σag)`: the law of its output word (a point mass); `[true]` is `accept`. -/
 noncomputable def aggVerify (pks ms : List (List Bool)) (σag : List Bool) : PMF (List Bool) :=
-  out1 impl Alg.aggVerify (paramsWord p) [encodeTuple pks, encodeTuple ms, σag]
+  out1 impl Alg.aggVerify (paramsWord p) [Λ, encodeTuple pks, encodeTuple ms, σag]
 
-/-- The law of `V(pk, m, S(sk, m))`. -/
+/-- The law of `V(Λ, pk, m, S(Λ, sk, m))`. -/
 noncomputable def verifyLaw (pk sk m : List Bool) : PMF (List Bool) :=
-  (sign p impl sk m).bind (verify p impl pk m)
+  (sign p impl Λ sk m).bind (verify p impl Λ pk m)
 
-/-- The law of `VA(pk⃗, m⃗, A(pk⃗, σ⃗))`. -/
+/-- The law of `VA(Λ, pk⃗, m⃗, A(Λ, pk⃗, σ⃗))`. -/
 noncomputable def aggVerifyLaw (pks ms σs : List (List Bool)) : PMF (List Bool) :=
-  (aggregate p impl pks σs).bind (aggVerify p impl pks ms)
+  (aggregate p impl Λ pks σs).bind (aggVerify p impl Λ pks ms)
 
 end Algorithms
 
 /-- Correctness of `(G, S, V)` (Definition 13.1): signatures generated by `S` are accepted. -/
 def Correct (p : Params) (impl : Impl sig) : Prop :=
-  ∀ keys ∈ (keyGen p impl).support, ∀ m : List Bool, IsMsg p m →
-    verifyLaw p impl keys.1 keys.2 m [true] = 1
+  ∀ Λ ∈ (setup p impl).support, ∀ keys ∈ (keyGen p impl Λ).support, ∀ m : List Bool,
+    IsMsg p m → verifyLaw p impl Λ keys.1 keys.2 m [true] = 1
 
 /-- Correctness of aggregation (Definition 15.4): an aggregate of valid signatures is accepted
 with probability `1`. -/
 def AggCorrect (p : Params) (impl : Impl sig) : Prop :=
-  ∀ pks ms σs : List (List Bool), WellFormed p pks ms → σs.length = ms.length →
-    (∀ i < ms.length, verify p impl (pks.getD i []) (ms.getD i []) (σs.getD i []) [true] = 1) →
-    aggVerifyLaw p impl pks ms σs [true] = 1
+  ∀ Λ ∈ (setup p impl).support, ∀ pks ms σs : List (List Bool), WellFormed p pks ms →
+    σs.length = ms.length →
+    (∀ i < ms.length,
+      verify p impl Λ (pks.getD i []) (ms.getD i []) (σs.getD i []) [true] = 1) →
+    aggVerifyLaw p impl Λ pks ms σs [true] = 1
 
 /-! ### Attack Game 15.2 -/
 
 /-- The signing challenger with the secret key `sk`; its state is the list of the messages
 queried so far. A query that is not a message is answered with the empty word. -/
-noncomputable def signOracle (p : Params) (impl : Impl sig) (sk : List Bool) :
+noncomputable def signOracle (p : Params) (impl : Impl sig) (Λ sk : List Bool) :
     Fin 1 × List Bool → StateT (List (List Bool)) PMF (List Bool) := fun q log =>
-  if IsMsg p q.2 then (sign p impl sk q.2).map fun σ => (σ, log ++ [q.2])
+  if IsMsg p q.2 then (sign p impl Λ sk q.2).map fun σ => (σ, log ++ [q.2])
   else PMF.pure ([], log)
 
 /-- The outcome of Attack Game 15.2: the challenger's `pk`, the decoded forgery `(pk⃗, m⃗)` (if
@@ -196,16 +230,17 @@ the output word encodes `(pk⃗, m⃗, σag)`), the signing queries, and the out
 abbrev Outcome :=
   List Bool × Option (List (List Bool) × List (List Bool)) × List (List Bool) × List Bool
 
-/-- The experiment of Attack Game 15.2. -/
+/-- The experiment of Attack Game 15.2 (after `Λ ← P`). -/
 noncomputable def forgeExp (p : Params) (impl : Impl sig) (A : Machine 1) : PMF Outcome :=
-  (keyGen p impl).bind fun keys =>
-    (A.runWith (signOracle p impl keys.2) (encodeTuple [paramsWord p, keys.1]) []).bind
+  (setup p impl).bind fun Λ =>
+  (keyGen p impl Λ).bind fun keys =>
+    (A.runWith (signOracle p impl Λ keys.2) (encodeTuple [paramsWord p, Λ, keys.1]) []).bind
       fun r =>
         match decodeArgs 3 r.1 with
         | some [wpk, wm, σag] =>
           match decodeVec wpk, decodeVec wm with
           | some pks, some ms =>
-            (aggVerify p impl pks ms σag).map fun v => (keys.1, some (pks, ms), r.2, v)
+            (aggVerify p impl Λ pks ms σag).map fun v => (keys.1, some (pks, ms), r.2, v)
           | _, _ => PMF.pure (keys.1, none, r.2, [])
         | _ => PMF.pure (keys.1, none, r.2, [])
 
@@ -232,16 +267,17 @@ abbrev BindOutcome :=
   Option ((List (List Bool) × List (List Bool)) × (List (List Bool) × List (List Bool))) ×
     List Bool × List Bool
 
-/-- The experiment of Attack Game 15.3: the adversary runs on the parameters, and the aggregate
-signature it outputs is verified against both pairs. -/
+/-- The experiment of Attack Game 15.3: `Λ ← P`, the adversary runs on the parameters and `Λ`,
+and the aggregate signature it outputs is verified against both pairs under `Λ`. -/
 noncomputable def bindExp (p : Params) (impl : Impl sig) (A : Machine) : PMF BindOutcome :=
-  (A.run (paramsWord p)).bind fun w =>
+  (setup p impl).bind fun Λ =>
+  (A.run (encodeTuple [paramsWord p, Λ])).bind fun w =>
     match decodeArgs 5 w with
     | some [wpk, wm, wpk', wm', σag] =>
       match decodeVec wpk, decodeVec wm, decodeVec wpk', decodeVec wm' with
       | some pks, some ms, some pks', some ms' =>
-        (aggVerify p impl pks ms σag).bind fun v =>
-          (aggVerify p impl pks' ms' σag).map fun v' => (some ((pks, ms), (pks', ms')), v, v')
+        (aggVerify p impl Λ pks ms σag).bind fun v =>
+          (aggVerify p impl Λ pks' ms' σag).map fun v' => (some ((pks, ms), (pks', ms')), v, v')
       | _, _, _, _ => PMF.pure (none, [], [])
     | _ => PMF.pure (none, [], [])
 
@@ -258,15 +294,15 @@ def BindWins (p : Params) (o : BindOutcome) : Prop :=
 def StronglyBinding (p : Params) (impl : Impl sig) : Prop :=
   ∀ A : Machine, WinBits p.secBits A.cost (prob (bindExp p impl A) (BindWins p))
 
-/-- The cost: one run each of `G`, `S`, `V`, `A` and `VA` at their worst-case steps, plus the
-description length of each machine. -/
+/-- The cost: one run each of `P`, `G`, `S`, `V`, `A` and `VA` at their worst-case steps, plus
+the description length of each machine. -/
 def cost (impl : Impl sig) : ℕ :=
-  (impl.machine Alg.keyGen).time + (impl.machine Alg.sign).time +
-    (impl.machine Alg.verify).time + (impl.machine Alg.aggregate).time +
-    (impl.machine Alg.aggVerify).time +
-    ((impl.machine Alg.keyGen).descLen + (impl.machine Alg.sign).descLen +
-      (impl.machine Alg.verify).descLen + (impl.machine Alg.aggregate).descLen +
-      (impl.machine Alg.aggVerify).descLen)
+  (impl.machine Alg.setup).time + (impl.machine Alg.keyGen).time +
+    (impl.machine Alg.sign).time + (impl.machine Alg.verify).time +
+    (impl.machine Alg.aggregate).time + (impl.machine Alg.aggVerify).time +
+    ((impl.machine Alg.setup).descLen + (impl.machine Alg.keyGen).descLen +
+      (impl.machine Alg.sign).descLen + (impl.machine Alg.verify).descLen +
+      (impl.machine Alg.aggregate).descLen + (impl.machine Alg.aggVerify).descLen)
 
 /-! ### Sanity lemmas -/
 

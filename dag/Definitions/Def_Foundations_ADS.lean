@@ -42,6 +42,11 @@ Each receives first `(1^λ, 1^n, 1^a, 1^t)`. `V` accepts when it outputs `[true]
 **Cost.** One run each of `S`, `H`, `P` and `V` at their worst-case steps, plus their
 description lengths.
 
+**Parameter conditions.** With `digestLen ≥ size · itemLen` the data set itself (`y = T`, empty
+proofs) is a perfectly secure digest, and with `size = 0` or `itemLen = 0` no two distinct items
+exist so security is vacuous: the instantiation takes `itemLen ≥ 1`, `size ≥ 1` and
+`digestLen < size · itemLen`.
+
 **Modelling choices.** The system parameter `Λ` (above). Fixed-length data items and digests (the
 propositions read `X` and `Y`; without the bound on `Y` the data set itself would be a secure
 digest). Book positions `i ∈ {1, …, n}` are the unary words `1^i`.

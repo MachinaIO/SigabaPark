@@ -61,6 +61,10 @@ fixed inside the implementation.
 In the game experiments, the adversary's input carries `pk` (the book's "sends `pk` to the
 adversary").
 
+**Parameter conditions.** With `|M| ≤ 1` (`msgLens = ∅` or `msgLens = {0}`) correctness and the
+distinguishing notions are trivial and one-wayness is broken by guessing; the instantiation must
+take `|M| ≥ 2` (in practice `M` large).
+
 **Cost.** The steps of one run each of `G`, `E` and `D` at their worst case, plus the description
 length of each machine.
 -/

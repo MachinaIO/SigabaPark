@@ -76,6 +76,11 @@ are algorithms of the implementation, so the cost counts them.
 **Not modelled.** Soundness of Sigma protocols (Attack Game 20.1) and unpredictable commitments
 (Definition 19.7) are not included.
 
+**Parameter conditions.** With `chalLen = 0` the challenge space has one element, so special
+soundness is vacuous (two distinct challenges never exist) and the trivial protocol (`V` accepts
+everything) is a Sigma protocol for every relation. The knowledge error is `2^{−ℓ}`; uses of the
+primitive need `chalLen ≥ 1`, in practice `chalLen` close to `λ`.
+
 **Cost.** The steps of one run each of the algorithms at their worst case, plus the description
 length of each machine.
 -/

@@ -1,7 +1,7 @@
 {
   "name": "Foundations_KDF",
   "title": "Secure KDF (Def 11.5) and functions one-way on d iterates (Def 14.5) after Boneh-Shoup",
-  "description": "Primitives Foundations.KDF p (deterministic F(x,y) on {0,1}^xLen x {0,1}^yLen into {0,1}^zLen; well-definedness and KDF security with lambda bits, Attack Game 11.3: (x, F(x,y)) vs (x, z) for uniform z) and Foundations.IterOneWay p (deterministic f : {0,1}^len -> {0,1}^len; well-definedness and one-wayness on iters iterates with lambda bits, Attack Game 14.1). Cost: worst-case time plus description length of the function.",
+  "description": "Primitives Foundations.KDF p (deterministic F(x,y) on X x Y into {0,1}^zLen for arbitrary nonempty finite word sets X = xSet, Y = ySet sampled uniformly (e.g. group encodings for ElGamal, Thm 11.5); well-definedness and KDF security with lambda bits, Attack Game 11.3: (x, F(x,y)) vs (x, z) for uniform z) and Foundations.IterOneWay p (deterministic f : {0,1}^len -> {0,1}^len; well-definedness and one-wayness on iters iterates with lambda bits, Attack Game 14.1). Cost: worst-case time plus description length of the function.",
   "tags": [
     "primitive",
     "foundations",

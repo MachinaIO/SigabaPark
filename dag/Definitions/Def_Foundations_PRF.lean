@@ -45,6 +45,10 @@ experiment. For `PrefixFreePRF`, inputs are sequences `(a₁, …, a_j)` of `j �
 **Cost.** The steps of one run of `F` at its worst case (the machine's clock), plus its
 description length.
 
+**Parameter conditions.** With `outLen = 0` the output space has one element and every `F` is
+secure; with `keyLen` small exhaustive key search wins. The instantiation takes `outLen ≥ 1` and a
+key length of at least `λ` bits.
+
 **Modelling choices.**
 
 * Adversaries are explicit machines and "negligible advantage for every efficient adversary"

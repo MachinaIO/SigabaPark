@@ -47,6 +47,10 @@ is not the message is a failure of correctness (the book's `reject` is any such 
    and one encryption query `(m₀, m₁)` on `encOp`, answered with `E(mpk, id, m_b)`;
    `2^λ · SelSSadv[A, Eid]² ≤ cost A`.
 
+**Parameter conditions.** With `idLens = ∅` or `msgLens = ∅` no encryption query is well formed,
+so the two experiments coincide and every implementation (with a then vacuous `Correct`) is
+secure. The instantiation must take both spaces nonempty.
+
 **Cost.** The steps of one run each of `S`, `G`, `E` and `D` at their worst case, plus the
 description length of each machine.
 

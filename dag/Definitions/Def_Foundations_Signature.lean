@@ -44,6 +44,10 @@ Each receives first the parameters `(1^λ, msgLens)`. `V` accepts by outputting 
 4. `QTimeSecure q`, `StronglyQTimeSecure q` (Definitions 14.1, 14.2): as 2 and 3, against
    adversaries that issue at most `q` signing queries.
 
+**Parameter conditions.** With `msgLens = ∅` the message space is empty, so `Correct` is vacuous
+and no forgery can win: every implementation (even constant machines) is then an instance. The
+instantiation must take `M ≠ ∅` (and `q ≥ 1` for the `q`-time notions to say anything).
+
 **Cost.** The steps of one run each of `G`, `S` and `V` at their worst case (the machine's clock),
 plus the description length of each machine.
 

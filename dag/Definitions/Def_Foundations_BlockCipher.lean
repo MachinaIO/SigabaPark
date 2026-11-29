@@ -41,6 +41,10 @@ deterministic cipher).
 **Cost.** The steps of one run each of `E` and `D` at their worst case (the machines' clocks), plus
 the description length of each machine.
 
+**Parameter conditions.** With `blockLen = 0` the block space has one element and every cipher is
+secure; with `keyLen` small exhaustive key search wins. The instantiation takes `blockLen ≥ 1`
+(in practice large enough that the PRF switching term is small) and `keyLen ≥ λ`.
+
 **Modelling choices.**
 
 * Adversaries are explicit machines and "negligible advantage for every efficient adversary"

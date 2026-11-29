@@ -55,6 +55,9 @@ the word `true :: m` for an accepted `m` and `[false]` for `reject`, an injectiv
 **Cost.** The worst-case steps of one run each of `E` and `D`, plus the description length of each
 machine.
 
+**Parameter conditions.** With `msgLens = ∅` correctness is vacuous and a `D` that rejects
+everything is CI secure while CPA security is trivial: the instantiation must take `M ≠ ∅`.
+
 **Modelling choices.**
 
 * `reject` is the explicit verdict output described above.

@@ -39,6 +39,12 @@ cannot have a number of output variables that depends on `N`); an output that is
 are the fixed parameters of the primitive (one primitive per allowable pair), with `0 < t ≤ N`
 part of `Params`.
 
+**Notes.** `Secure` compares the laws of `G(N, t, α)[J]` as `Option` values, where `none` means
+that the whole output failed to decode as an `N`-tuple: an event that depends on shares outside
+`J`. Together with `Correct`, which forces decoding, this is the book's notion; on its own it is
+slightly stronger. `Z` is not required to be finite (the book's secret space is); a non-finite `Z`
+is allowed but no scheme of the book is of that kind.
+
 **Cost.** The steps of one run each of `G` and `C` at their worst case, plus the description
 length of each machine.
 -/
