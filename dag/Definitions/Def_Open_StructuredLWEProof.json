@@ -1,0 +1,6 @@
+{
+  "name": "Open_StructuredLWEProof",
+  "title": "Structured-LWE Dual-Lattice and Hybrid Proof-Complexity Primitives",
+  "description": "Defines Params, linearMapEval, isNonzeroRow, l1Norm, dualRow, hasLargeDualMin, boundedDistinguisherAdv, and hybridChainBound in namespace OpenProblems.StructuredLWEProof to formalize worst-case dual-GapSVP Structured-LWE pseudorandomness and proof-size decoupling.",
+  "tags": ["open-problem", "lattice", "structured-lwe", "fourier", "proof-complexity", "hybrid-argument"]
+}
