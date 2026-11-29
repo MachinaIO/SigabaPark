@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.RandBoundary.gpv_preimage_leaks_H",
+  "title": "GPV preimage linking reduces LWE under A back to LWE under H",
+  "statement": "For any matrices R, A, H, Z, E over ZMod q, if R.transpose * A = H (isGPVPreimage R A H), then R.transpose * lweSample A Z E = lweSample H Z (R.transpose * E)."
+}
