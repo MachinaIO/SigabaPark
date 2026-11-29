@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.StructuredLWEProof.fiber_equidistribution_mod_q",
+  "proof_type": "prove",
+  "explanation": "Translation by a vector with image y2 - y1 gives a bijection between the fibers. A nonzero coordinate of v provides the translating vector."
+}
