@@ -28,11 +28,12 @@ Each receives first the parameters `(1^λ, 1^ℓ, msgLens)`.
 
 **The value `reject`.** The book's `D` outputs a message or a special value `reject`, distinct from
 all messages (Section 2.1.1, p. 14). Here `D` has two output variables: a verdict `ok` and a message
-`m`. `D` *accepts* with the message `m` when `ok = [true]` (the bit `1`), and *outputs `reject`*
-for every other `ok` (its `m` is then ignored). The book's `D(k, c) ≠ reject` is
-`Accepts (D(k, c))`. When a decryption is shown to the adversary (Attack Game 9.2), it is sent as
-the word `true :: m` for an accepted `m` and `[false]` for `reject`, an injective encoding of
-`M ∪ {reject}`.
+`m`. `D` *accepts* with the message `m` when `ok = [true]` (the bit `1`) and `m ∈ M`, and *outputs
+`reject`* otherwise (`AcceptsMsg`; an affirmative verdict on a word outside `M` is `reject`, since
+the book's `D` returns a message of `M` or `reject`). The book's `D(k, c) ≠ reject` is
+`AcceptsMsg p (D(k, c))`. When a decryption is shown to the adversary (Attack Game 9.2), it is sent
+as the word `true :: m` for an accepted `m ∈ M` and `[false]` for `reject` (`decAnswerIn`), an
+injective encoding of `M ∪ {reject}`.
 
 **Propositions.**
 

@@ -22,8 +22,8 @@ Definition 9.8, p. 379).
 | `D` | `k`, `c`, `d`, `N` | `ok`, `m` | no |
 
 Each receives first the parameters `(1^λ, 1^ℓ, msgLens, adLens, 1^n)`. As in `Foundations.AE`,
-`D` accepts with the message `m` when its verdict `ok` is `[true]` and outputs `reject` otherwise
-(`AE.Accepts`).
+`D` accepts with the message `m` when its verdict `ok` is `[true]` and `m ∈ M`, and outputs
+`reject` otherwise (`AE.Accepts` together with `IsMsg`).
 
 **Propositions.**
 

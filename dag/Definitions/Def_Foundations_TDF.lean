@@ -65,8 +65,9 @@ inside the implementation (for RSA, `ℓ` and `e`).
 **Obligations on consumers.** A trapdoor function proved one-way here is one-way for its own
 sampler `Samp`: a construction that draws `x` in another way (e.g. uniformly over a set it
 defines itself) cannot use the primitive directly, and must draw `x ← Samp(pk)`. The image oracle
-evaluates `F(pk, I(sk, ŷ))` also for `ŷ` outside `F(pk, supp Samp(pk))`, where `F` and `I` are
-unconstrained, so it may answer "yes" there; this is the book's test literally (`Y` is all words).
+applies the book's test `F(pk, I(sk, ŷ)) = ŷ` to every word `ŷ`; since `Correct` requires `I(sk, ·)`
+to map every word into `supp Samp(pk)` (Definition 10.2), the test answers "yes" exactly on the
+images `F(pk, supp Samp(pk))`.
 In `PartialOneWay f`, `f` reads the implementation's encoding of `x`, so the consuming
 construction must apply `f` to the same encoding (e.g. for OAEP, "the rightmost bits").
 
