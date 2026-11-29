@@ -1,0 +1,1 @@
+{"name": "AdvancedEncryption.WE.L1Homogenize.kannan_factor2_obstruction", "title": "Exact factor-2 arithmetic obstruction for naive Kannan weight D <= 2 * w", "statement": "For any r, D, w : Nat, if D <= 2 * w, then not (2 * (r + w) < D)."}

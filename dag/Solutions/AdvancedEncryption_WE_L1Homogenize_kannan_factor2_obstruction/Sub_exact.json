@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.L1Homogenize.kannan_factor2_obstruction", "proof_type": "prove", "explanation": "Direct linear arithmetic (omega): D <= 2 * w implies D <= 2 * w + 2 * r = 2 * (r + w), contradicting 2 * (r + w) < D."}
