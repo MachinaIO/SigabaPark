@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.StructuredLWEHardness.high_spark_nonlinear_lwe_hardness",
+  "proof_type": "disprove",
+  "explanation": "Over the prime field of order 769 the 128-row cyclic matrix has spark greater than 64 and no nonzero integer dual vector of L1 norm at most 64. Its column sums are zero. A permitted circuit sums one sample column and tests centered radius 128. The structured acceptance probability is one and the uniform acceptance probability is 257/769."
+}
