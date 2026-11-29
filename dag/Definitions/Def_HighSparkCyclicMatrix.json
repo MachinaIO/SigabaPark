@@ -1,0 +1,6 @@
+{
+  "name": "HighSparkCyclicMatrix",
+  "title": "A high-spark cyclic matrix with vanishing column sums",
+  "description": "The first 64 nonconstant powers at all 128 distinct powers of 5 in the field of order 769 give zero column sums, modular spark greater than 64, and integer dual L1 minimum greater than 64.",
+  "tags": ["linear-algebra", "vandermonde", "spark", "lattices"]
+}
