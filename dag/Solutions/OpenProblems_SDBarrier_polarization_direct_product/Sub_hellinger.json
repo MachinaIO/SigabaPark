@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.SDBarrier.polarization_direct_product",
+  "proof_type": "prove",
+  "explanation": "Convert each normalized finite real mass function into a PMF, preserving its total variation distance and the distances of its independent products. The sharp Le Cam inequality bounds single-copy Bhattacharyya affinity by the square root of one minus squared total variation. Affinity tensorizes, and one minus affinity is bounded by total variation on the product space."
+}
