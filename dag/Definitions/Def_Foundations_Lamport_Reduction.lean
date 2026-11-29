@@ -39,8 +39,10 @@ builds `B : Machine 1` from `A`, from the machine `g` of the one-way function an
 * `HandlerKit p`: handler routines of the joint oracle `jointO p` on the encoded states
   satisfying `InvSt p`, within `q₀ + q₁ |query|` steps (`SigabaNeo.HandlesP`).
 
-Both kits are independent of `A`, `g` and `f`; their existence is stated by the theorem nodes
-`Foundations.LamportR.qFetchKit_exists` and `Foundations.LamportR.handlerKit_exists`.
+Both kits are independent of `A`, `g` and `f`. They are built in `Def_Foundations_QFetch`
+(`QFetch.kit`) and `Def_Foundations_LamportR_Handler` (`LamportH.kit`); their existence is also
+stated by the theorem nodes `Foundations.LamportR.qFetchKit_exists` and
+`Foundations.LamportR.handlerKit_exists`.
 
 ## Main results
 
