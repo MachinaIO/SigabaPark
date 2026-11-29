@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.LOHE.cpa_without_zero_test_impossible",
+  "title": "Separation from plain CPA-LOHE without a zero-test",
+  "statement": "For any finite ciphertext space CT and any [0,1]-valued decoder dec : CT -> Q, if the ciphertext distributions p0 and p1 for beta = 0 and beta = 1 have L1 distance at most epsilon, then the decoder's distinguishing advantage |(sum_ct dec ct * p0 ct) - (sum_ct dec ct * p1 ct)| is at most epsilon."
+}

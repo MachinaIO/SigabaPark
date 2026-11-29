@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.LOHE.completeness",
+  "proof_type": "prove",
+  "explanation": "Distribute w^T over H*Z + E, exchange the finite sums to cancel w^T H = 0 via InDualLattice, cast the remaining integer sum to ZMod q, and bound its absolute value by l1Norm w * B_e <= tauY * B_e via the triangle inequality."
+}

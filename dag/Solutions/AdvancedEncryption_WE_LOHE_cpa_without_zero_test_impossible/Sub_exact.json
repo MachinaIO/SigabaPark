@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.LOHE.cpa_without_zero_test_impossible",
+  "proof_type": "prove",
+  "explanation": "Combine the two expectations into a single finite sum of dec ct * (p0 ct - p1 ct), apply the finite-sum triangle inequality Finset.abs_sum_le_sum_abs, pull out 0 <= dec ct <= 1, and conclude using the L1 distance bound hcpa."
+}
