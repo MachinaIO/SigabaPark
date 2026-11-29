@@ -247,9 +247,14 @@ theorem toyEC_valid : toyEC.Valid := ECParams.check_valid (by decide +kernel)
 /-- On the toy curve the claim is the generic preprocessing bound `⌊log₂ 9851 / 3⌋ = 4`. -/
 example : ecdl.H toyEC = 4 := by decide +kernel
 
-/-- `q + 1 = 9852 = 2² · 3 · 821`; with `d = 12` powers Cheon's `q + 1` variant applies
-(`s = 12`), but preprocessing stays cheaper. -/
-example : ecPowerDL.H { grp := toyEC, d := 12, qp1Factors := [2, 2, 3, 821] } = 4 := by
+/-- `q + 1 = 9852 = 2² · 3 · 821`; with `d = 12` powers Cheon's attack with precomputation
+applies (`s = 12`: `(q/12)^{1/3} + 12^{1/3} ≈ 2^{3.5}`) and is cheaper than generic
+preprocessing (`4`). -/
+example : ecPowerDL.H { grp := toyEC, d := 12, qp1Factors := [2, 2, 3, 821] } = 3 := by
+  decide +kernel
+
+/-- At `d = 0` the power problem is trivial (empty instance), and nothing is claimed. -/
+example : ecPowerDL.H { grp := toyEC, d := 0, qp1Factors := [2, 2, 3, 821] } = 0 := by
   decide +kernel
 
 end DLog

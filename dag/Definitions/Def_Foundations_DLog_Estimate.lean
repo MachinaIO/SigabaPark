@@ -284,20 +284,32 @@ structure PowParams (P : Type) where
 def qp1OK (cert : List PrattEntry) (q : ℕ) (fs : List ℕ) : Bool :=
   decide (fs.prod = q + 1) && fs.all (certifies cert)
 
-/-- Both Cheon variants. -/
+/-- **Cheon with precomputation**: both steps of Cheon's attack are discrete logarithms in
+subgroups of order `q/s` and `s` (of `Z_q^*` or `F_{q^2}^*`) with fixed bases, so the free
+precomputation of the generic preprocessing attack (Remark 16.3; Bernstein–Lange 2013;
+Corrigan-Gibbs–Kogan 2018), counted for plain DL in `preprocessing`, applies to each step:
+`(q/s)^{1/3} + s^{1/3}` group operations (only the advice is charged). Applied to every divisor
+`s ≤ d` of `q − 1` or `q + 1` (conservative for `q + 1`). -/
+def cheonPre (q d : ℕ) (fs : List ℕ) : Option Fx :=
+  listMin ((divisorsLE d fs).map fun s =>
+    Fx.log2Add (Fx.idiv (lg q - lg s) 3) (Fx.idiv (lg s) 3))
+
+/-- All Cheon variants. -/
 def cheon (cert : List PrattEntry) (q d : ℕ) (fqp1 : List ℕ) : Option Fx :=
-  optMin (cheonMinus q d (factorsPred cert q)) (cheonPlus q d fqp1)
+  optMin (optMin (cheonMinus q d (factorsPred cert q)) (cheonPlus q d fqp1))
+    (optMin (cheonPre q d (factorsPred cert q)) (cheonPre q d fqp1))
 
 /-- **The security function of the power problem in `Z_p^*`**: the DL attacks and Cheon's, on
-checked parameters with a checked factorization of `q + 1`; `0` otherwise. -/
+checked parameters with a checked factorization of `q + 1` and `d ≥ 1`; `0` otherwise
+(at `d = 0` the instance is empty and every exponent is a solution, so nothing is claimed). -/
 def zpPowH (X : PowParams ZpParams) : ℕ :=
-  if X.grp.check && qp1OK X.grp.cert X.grp.q X.qp1Factors then
+  if decide (1 ≤ X.d) && X.grp.check && qp1OK X.grp.cert X.grp.q X.qp1Factors then
     toBits (optMin (minBits zpAttacks X.grp) (cheon X.grp.cert X.grp.q X.d X.qp1Factors))
   else 0
 
 /-- **The security function of the power problem on a curve.** -/
 def ecPowH (X : PowParams ECParams) : ℕ :=
-  if X.grp.check && qp1OK X.grp.cert X.grp.q X.qp1Factors then
+  if decide (1 ≤ X.d) && X.grp.check && qp1OK X.grp.cert X.grp.q X.qp1Factors then
     toBits (optMin (minBits ecAttacks X.grp) (cheon X.grp.cert X.grp.q X.d X.qp1Factors))
   else 0
 
