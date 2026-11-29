@@ -258,7 +258,9 @@ def IterOneWay (p : IterOneWay.Params) : Primitive where
   sig := IterOneWay.sig
   PropIndex := Fin 2
   prop i p impl :=
-    if i = 0 then IterOneWay.WellDefined p impl else IterOneWay.OneWayOnIterates p impl
+    if i = 0 then IterOneWay.WellDefined p impl
+    -- at `d = 0` no challenge exists (Game 14.1 needs `1 ≤ j ≤ d`): the claim requires `d ≥ 1`
+    else 1 ≤ p.iters ∧ IterOneWay.OneWayOnIterates p impl
   cost _ impl := IterOneWay.cost impl
 
 end Foundations

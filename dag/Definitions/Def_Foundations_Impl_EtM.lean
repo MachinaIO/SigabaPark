@@ -392,6 +392,16 @@ theorem ciWin_le (h : IsEtMImpl secBits pE pM e mac impl) (ke km : List Bool)
     · rw [if_neg hc, PMF.pure_map]
       simp [AE.Accepts]
 
+/-- Winning with an accepted message of `M` is at most winning with any accepted output. -/
+theorem map_acceptsMsg_le (p : Cipher.Params) (μ : PMF (List Bool × List Bool)) :
+    (μ.map fun d => decide (AE.AcceptsMsg p d)) true ≤
+      (μ.map fun d => decide (AE.Accepts d)) true := by
+  simp only [PMF.map_apply]
+  refine ENNReal.tsum_le_tsum fun d => ?_
+  by_cases h : AE.AcceptsMsg p d
+  · simp [h, h.1]
+  · simp [h]
+
 /-- **`CIadv[A, E_EtM] ≤ MACadv[B, I]`** (as probabilities of the events, in `ℝ≥0∞`), for a MAC
 adversary `B` with the reduction law. -/
 theorem ciExp_le (h : IsEtMImpl secBits pE pM e mac impl) (hct : CtIsMsg pE pM e) (A B : Machine 1)
@@ -411,7 +421,11 @@ theorem ciExp_le (h : IsEtMImpl secBits pE pM e mac impl) (hct : CtIsMsg pE pM e
       (Cipher.paramsWord (params secBits pE pM)) []).bind _ true ≤ _
   rw [ciRun_eq h hct ke km hke' hkm' A, PMF.bind_map]
   refine bind_apply_le _ _ _ _ fun r _ => ?_
-  exact ciWin_le h ke km hke' hkm' r.2 r.1
+  refine le_trans ?_ (ciWin_le h ke km hke' hkm' r.2 r.1)
+  simp only [Function.comp]
+  split_ifs
+  · exact le_rfl
+  · exact map_acceptsMsg_le _ _
 
 /-- `CIadv[A, E_EtM] ≤ MACadv[B, I]` as real probabilities. -/
 theorem ciAdv_le (h : IsEtMImpl secBits pE pM e mac impl) (hct : CtIsMsg pE pM e) (A B : Machine 1)

@@ -68,8 +68,9 @@ changes nothing. "Messages of the same length" in encryption queries is required
 **Parameter conditions.** With `msgLens = ∅` or `adLens = ∅` no encryption query is well formed and
 the security notions are trivial. The instantiation must take both spaces nonempty.
 
-**Cost.** The steps of one run each of `G`, `E`, `D` and `C` at their worst case, plus the
-description length of each machine.
+**Cost.** The steps of one run each of `G`, `E` and `C` and of `t` runs of `D` (one decryption
+share per server of a `t`-subset) at their worst case, plus the description length of each
+machine (counted once).
 -/
 
 namespace Foundations
@@ -306,11 +307,12 @@ def ConWins (p : Params) (o : ConOutcome) : Prop :=
 def Consistent (p : Params) (impl : Impl sig) : Prop :=
   ∀ A : Machine, WinBits p.secBits A.cost (prob (conExp p impl A) (ConWins p))
 
-/-- The cost: one run each of `G`, `E`, `D` and `C` at their worst-case steps, plus the
-description length of each machine. -/
-def cost (impl : Impl sig) : ℕ :=
+/-- The cost of one threshold decryption with key generation and encryption: one run each of
+`G` and `E`, `t` runs of `D` (one decryption share per server of a `t`-subset), one run of `C`,
+at their worst-case steps, plus the description length of each machine (counted once). -/
+def cost (p : Params) (impl : Impl sig) : ℕ :=
   (impl.machine Alg.keyGen).time + (impl.machine Alg.enc).time +
-    (impl.machine Alg.dec).time + (impl.machine Alg.combine).time +
+    p.t * (impl.machine Alg.dec).time + (impl.machine Alg.combine).time +
     ((impl.machine Alg.keyGen).descLen + (impl.machine Alg.enc).descLen +
       (impl.machine Alg.dec).descLen + (impl.machine Alg.combine).descLen)
 
@@ -349,7 +351,7 @@ def ThresholdDec (p : ThresholdDec.Params) : Primitive where
   PropIndex := Fin 2
   prop i p impl :=
     if i = 0 then ThresholdDec.Correct p impl else ThresholdDec.ADOnlyCCASecure p impl
-  cost _ impl := ThresholdDec.cost impl
+  cost p impl := ThresholdDec.cost p impl
 
 /-- A CCA-secure `t`-out-of-`N` threshold decryption scheme at the parameters `p`: correctness
 (`0`) and CCA security (Remark 22.10, `1`). -/
@@ -362,7 +364,7 @@ def ThresholdDecCCA (p : ThresholdDec.Params) : Primitive where
   PropIndex := Fin 2
   prop i p impl :=
     if i = 0 then ThresholdDec.Correct p impl else ThresholdDec.CCASecure p impl
-  cost _ impl := ThresholdDec.cost impl
+  cost p impl := ThresholdDec.cost p impl
 
 /-- An AD-only CCA-secure and robust `t`-out-of-`N` threshold decryption scheme at the parameters
 `p`: correctness (`0`), AD-only CCA security (`1`), accurate blaming (Definition 22.13, `2`) and
@@ -379,6 +381,6 @@ def RobustThresholdDec (p : ThresholdDec.Params) : Primitive where
     else if i = 1 then ThresholdDec.ADOnlyCCASecure p impl
     else if i = 2 then ThresholdDec.AccurateBlaming p impl
     else ThresholdDec.Consistent p impl
-  cost _ impl := ThresholdDec.cost impl
+  cost p impl := ThresholdDec.cost p impl
 
 end Foundations

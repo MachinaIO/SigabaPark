@@ -298,9 +298,11 @@ noncomputable def oracle (p : Params) (impl : Impl sig) (atk : Attack) (vk sk : 
       | some j =>
         match s.verifiers.getD j none with
         | some (vst, isAttempt) =>
+          -- only the decision (accept iff `V` output `[true]`) reaches the adversary (§18.6)
           (verify2 p impl vk vst z).map fun b =>
-            (b, { s with verifiers := s.verifiers.set j none,
-                         won := s.won || (isAttempt && b == encBit true) })
+            (encBit (b == encBit true),
+              { s with verifiers := s.verifiers.set j none,
+                       won := s.won || (isAttempt && b == encBit true) })
         | none => none'
       | none => none'
     | _ => none'

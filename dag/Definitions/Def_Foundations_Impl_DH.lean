@@ -357,14 +357,15 @@ noncomputable def submission (p : KeyExchange.Params) (P : ZpParams) (impl : Imp
 fair-coin sampler `expSampler q t`: correct, and secure against an eavesdropper with `λ` bits
 when CDH has `k` bits at `P` and `2^λ (1 + q/2^t)² F ≤ 2^k`. -/
 theorem spec_of_laws (p : KeyExchange.Params) (P : ZpParams) (impl : Impl KeyExchange.sig)
-    (st : ℕ → List Bool) (t N k : ℕ) (hq : 1 ≤ P.q)
+    (st : ℕ → List Bool) (t N k : ℕ) (hq : 1 ≤ P.q) (hκ : 1 ≤ p.corrBits)
     (hlaws : Laws P p impl (expSampler P.q t) st) (hcost : KeyExchange.cost impl ≤ N)
     (hpar : (2 : ℝ) ^ p.secBits * ((1 + (P.q : ℝ) / 2 ^ t) ^ 2 * reformatFactor P p) ≤ 2 ^ k) :
     Spec (AnonKeyExchange p) cdhRegistry (submission p P impl N k) := by
   refine ⟨fun (i : Fin 2) hi => ?_, hcost⟩
-  show (if i = 0 then KeyExchange.Correct p impl else KeyExchange.EavesdropSecure p impl)
+  show (if i = 0 then 1 ≤ p.corrBits ∧ KeyExchange.Correct p impl
+    else KeyExchange.EavesdropSecure p impl)
   split_ifs with h0
-  · exact correct_of_laws hlaws
+  · exact ⟨hκ, correct_of_laws hlaws⟩
   · have hd : cdhPremise P k ∈ (submission p P impl N k).deps i := by
       simp [submission, h0]
     have hk : DLog.cdh.HardAt P k := hi _ hd

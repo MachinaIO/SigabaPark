@@ -75,9 +75,9 @@ the adversary chooses in Attack Games 22.1 and 22.2 are the fixed parameters of 
 **Parameter conditions.** With `msgLens = ∅` the notions are vacuous. The instantiation must take
 `M` nonempty.
 
-**Cost.** The steps of one run each of `G`, `S`, `V` and `C` at their worst case, plus the
-description length of each machine. (A use of the scheme runs `S` `t` times per signature; the
-cost counts one run, as for the other primitives.)
+**Cost.** The steps of one run each of `G`, `V` and `C` and of `t` runs of `S` (a use of the
+scheme runs `S` once per server of a `t`-subset for each signature) at their worst case, plus the
+description length of each machine (counted once).
 -/
 
 namespace Foundations
@@ -342,10 +342,11 @@ def ConWins (p : Params) (o : ConOutcome) : Prop :=
 def Consistent (p : Params) (impl : Impl sig) : Prop :=
   ∀ A : Machine, WinBits p.secBits A.cost (prob (conExp p impl A) (ConWins p))
 
-/-- The cost: one run each of `G`, `S`, `V` and `C` at their worst-case steps, plus the
-description length of each machine. -/
-def cost (impl : Impl sig) : ℕ :=
-  (impl.machine Alg.keyGen).time + (impl.machine Alg.sign).time +
+/-- The cost of one threshold signing operation with key generation: one run of `G`, `t` runs of
+`S` (one signature share per server of a `t`-subset), one run each of `V` and `C`, at their
+worst-case steps, plus the description length of each machine (counted once). -/
+def cost (p : Params) (impl : Impl sig) : ℕ :=
+  (impl.machine Alg.keyGen).time + p.t * (impl.machine Alg.sign).time +
     (impl.machine Alg.verify).time + (impl.machine Alg.combine).time +
     ((impl.machine Alg.keyGen).descLen + (impl.machine Alg.sign).descLen +
       (impl.machine Alg.verify).descLen + (impl.machine Alg.combine).descLen)
@@ -374,7 +375,7 @@ def ThresholdSig (p : ThresholdSig.Params) : Primitive where
   sig := ThresholdSig.sig
   PropIndex := Fin 2
   prop i p impl := if i = 0 then ThresholdSig.Correct p impl else ThresholdSig.Secure p impl
-  cost _ impl := ThresholdSig.cost impl
+  cost p impl := ThresholdSig.cost p impl
 
 /-- A secure and robust `t`-out-of-`N` threshold signature scheme at the parameters `p`:
 correctness (`0`), security (`1`), accurate blaming (Definition 22.5, `2`) and consistency
@@ -391,6 +392,6 @@ def RobustThresholdSig (p : ThresholdSig.Params) : Primitive where
     else if i = 1 then ThresholdSig.Secure p impl
     else if i = 2 then ThresholdSig.AccurateBlaming p impl
     else ThresholdSig.Consistent p impl
-  cost _ impl := ThresholdSig.cost impl
+  cost p impl := ThresholdSig.cost p impl
 
 end Foundations

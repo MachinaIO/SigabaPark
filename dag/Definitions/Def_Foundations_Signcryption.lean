@@ -55,8 +55,9 @@ than two elements (`idLens = ∅` or `idLens = {0}`) or `msgLens = ∅`, ciphert
 be won and the two CCA experiments have the same law, so every implementation is secure. The
 instantiation must take `|I| ≥ 2` (some positive length in `idLens`) and `M ≠ ∅`.
 
-**Cost.** The steps of one run each of `G`, `E` and `D` at their worst case, plus the description
-length of each machine.
+**Cost.** A cold start of one sender–receiver pair: the steps of two runs of `G` (the sender's and
+the receiver's key pairs) and one run each of `E` and `D` at their worst case, plus the description
+length of each machine (counted once).
 
 **Modelling choices.**
 
@@ -160,6 +161,14 @@ def Correct (p : Params) (impl : Impl sig) : Prop :=
 
 /-! ### The challenger of Attack Games 13.5 and 13.6 -/
 
+open Classical in
+/-- The answer to a decryption query: `true :: m` when `D` output a message `m ∈ M`, and the single
+canonical reject word `[false]` for every other output. The book's decryption oracle returns a
+message or the single symbol `reject`, so nothing else of `D`'s output word reaches the
+adversary. -/
+noncomputable def decAnswer (p : Params) (m : List Bool) : List Bool :=
+  if IsMsg p m then true :: m else [false]
+
 /-- The identity selection channel (answered with `(pk_S, pk_R)`). -/
 def selectOp : Fin 5 := 0
 
@@ -221,7 +230,7 @@ noncomputable def oracle (p : Params) (impl : Impl sig) (cca b : Bool) :
         | none => PMF.pure ([], s)
       else if q.1 = srDecOp then
         if cca = true ∧ q.2 ∉ s.srCts then
-          (dec p impl s.keyS.1 idS s.keyR.2 idR q.2).map fun m => (m, s)
+          (dec p impl s.keyS.1 idS s.keyR.2 idR q.2).map fun m => (decAnswer p m, s)
         else PMF.pure ([], s)
       else if q.1 = xyEncOp then
         match decodeArgs 4 q.2 with
@@ -236,7 +245,7 @@ noncomputable def oracle (p : Params) (impl : Impl sig) (cca b : Bool) :
         | some [idX, idY, pkX, c] =>
           if (idY = idS ∨ idY = idR) ∧ IsId p idX ∧ (idX, idY) ≠ (idS, idR) then
             (dec p impl pkX idX (if idY = idS then s.keyS.2 else s.keyR.2) idY c).map
-              fun m => (m, s)
+              fun m => (decAnswer p m, s)
           else PMF.pure ([], s)
         | _ => PMF.pure ([], s)
 
@@ -284,10 +293,12 @@ def CCASecure (p : Params) (impl : Impl sig) : Prop :=
     IndistBits p.secBits A.cost (outputsOne (ccaExp p impl false A))
       (outputsOne (ccaExp p impl true A))
 
-/-- The cost: one run each of `G`, `E` and `D` at their worst-case steps, plus the description
-length of each machine. -/
+/-- The cost of a cold start of one sender–receiver pair: two runs of `G` (the sender's and the
+receiver's independent key pairs) and one run each of `E` and `D`, at their worst-case steps, plus
+the description length of each machine (counted once). -/
 def cost (impl : Impl sig) : ℕ :=
-  (impl.machine Alg.keyGen).time + (impl.machine Alg.enc).time + (impl.machine Alg.dec).time +
+  2 * (impl.machine Alg.keyGen).time + (impl.machine Alg.enc).time +
+    (impl.machine Alg.dec).time +
     ((impl.machine Alg.keyGen).descLen + (impl.machine Alg.enc).descLen +
       (impl.machine Alg.dec).descLen)
 

@@ -137,11 +137,15 @@ noncomputable def samp (pk : List Bool) : PMF (List Bool) :=
 
 end Algorithms
 
-/-- Correctness: for every key pair `G` may output and every `x` in the domain of `F(pk, ·)` (the
-support of `Samp(pk)`), `I(sk, F(pk, x)) = x`. -/
+/-- Correctness: for every key pair `G` may output, (1) every `x` in the domain of `F(pk, ·)` (the
+support of `Samp(pk)`) has `I(sk, F(pk, x)) = x`, and (2) `I(sk, ·)` maps every word into the
+domain (Definition 10.2: `I` is a function `Y → X`). With (2), the image oracle's test
+`F(pk, I(sk, ŷ)) = ŷ` holds exactly when `ŷ` is an image of the domain. -/
 def Correct (p : Params) (impl : Impl sig) : Prop :=
-  ∀ pk sk x : List Bool, (pk, sk) ∈ (keyGen p impl).support → x ∈ (samp p impl pk).support →
-    ((eval p impl pk x).bind (invert p impl sk)) x = 1
+  (∀ pk sk x : List Bool, (pk, sk) ∈ (keyGen p impl).support → x ∈ (samp p impl pk).support →
+    ((eval p impl pk x).bind (invert p impl sk)) x = 1) ∧
+  (∀ pk sk y x : List Bool, (pk, sk) ∈ (keyGen p impl).support → x ∈ (invert p impl sk y).support →
+    x ∈ (samp p impl pk).support)
 
 /-- An instance of the one-wayness games. -/
 structure Instance where
@@ -193,7 +197,8 @@ def PartialOneWay (f : List Bool → List Bool) (p : Params) (impl : Impl sig) :
 /-! ### One-wayness given an image oracle (Attack Game 12.2) -/
 
 /-- The image oracle with the key pair `(pk, sk)`: a query `ŷ` is answered `[true]` if
-`F(pk, I(sk, ŷ)) = ŷ` and `[false]` otherwise. It keeps no state. -/
+`F(pk, I(sk, ŷ)) = ŷ` and `[false]` otherwise (the book's test; by `Correct` (2) it decides
+whether `ŷ` is an image). It keeps no state. -/
 noncomputable def imageOracle (p : Params) (impl : Impl sig) (pk sk : List Bool) :
     Fin 1 × List Bool → StateT Unit PMF (List Bool) := fun q s =>
   ((invert p impl sk q.2).bind (eval p impl pk)).map fun y' => (encBit (decide (y' = q.2)), s)

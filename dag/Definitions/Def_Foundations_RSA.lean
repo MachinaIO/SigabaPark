@@ -74,7 +74,7 @@ J. Cryptology 6, 1993; constants as in Al Aswad–Thomé–Pierrot, "Discrete lo
 IACR CiC 1(3), 2024, Table 3: precomputation `2.01`, per instance `1.64`; Bernstein–Lange, "Batch
 NFS", SAC 2014). The table lives in the attacker's states, costing about its size, so the cost is
 about `L^{1.638}` per instance. This is what makes `H` lower than the NIST figures: about 92
-instead of 112 bits at RSA-2048 (`H_rsa2048`; the GNFS alone gives 110, `gnfs_rsa2048`). Under an area–time metric the factory does not help
+instead of 112 bits at RSA-2048 (`estimate_rsa2048`; `H = estimate` once a key exists, `H_eq_estimate`; the GNFS alone gives 110, `gnfs_rsa2048`). Under an area–time metric the factory does not help
 (Bernstein–Lange: `L^{1.976}`), but this framework's metric is time plus description length.
 
 **Attacks the book lists that do not apply.** Shared or dependent primes, non-uniform primes
@@ -85,7 +85,9 @@ small-root attacks on small `e` need a small or stereotyped `x`; here `x` is uni
 
 **Guard.** `H = 0` unless `ℓ > 2`, `e` is odd and `2 < e < 2^256`. The upper bound is the one of
 FIPS 186-4 (Appendix B.3.1) and FIPS 186-5. A huge `e` can make RSA trivial: for `e = 1 + M` with `M` a common multiple of
-all `p − 1` (`p` an `ℓ`-bit prime), `x^e = x` for every key.
+all `p − 1` (`p` an `ℓ`-bit prime), `x^e = x` for every key. `H = 0` also when `RSAGen(ℓ, e)` has
+no key (no two distinct good primes; e.g. `ℓ = 3, e = 3`, `H_noKey`), where both problems would
+have empty solution sets; otherwise `H` is the computable `estimate` (`H_eq_estimate`).
 
 **Numerics.** The estimates are evaluated in the Lattice Estimator's 48-bit fixed-point arithmetic
 (`SigabaNeo.Lattices.Estimator.Fx`), with `ln n` and `ln p` replaced by their lower bounds
@@ -237,10 +239,25 @@ def Admissible (p : Params) : Prop :=
 instance (p : Params) : Decidable (Admissible p) := by
   unfold Admissible; infer_instance
 
-/-- The security function: the floor of the `log₂` cost of the cheapest attack, `0` outside the
+/-- The computable estimate: the floor of the `log₂` cost of the cheapest attack, `0` outside the
 admissible parameters. -/
-def H (p : Params) : ℕ :=
+def estimate (p : Params) : ℕ :=
   if Admissible p then (Fx.floor (cheapestBits p.primeBits - margin)).toNat else 0
+
+open Classical in
+/-- The security function: the estimate, but `0` when `RSAGen(ℓ, e)` has no key to choose (no two
+distinct `ℓ`-bit primes `p` with `gcd(e, p − 1) = 1`), where both problems would have an empty
+solution set and any strength would hold vacuously. A premise `k ≤ H p` is proved from
+`H_eq_estimate` and one witness pair. -/
+noncomputable def H (p : Params) : ℕ :=
+  if (primePairs p.primeBits p.e).Nonempty then estimate p else 0
+
+theorem H_eq_estimate {p : Params} (h : (primePairs p.primeBits p.e).Nonempty) :
+    H p = estimate p := by
+  simp [H, h]
+
+theorem H_le_estimate (p : Params) : H p ≤ estimate p := by
+  unfold H; split_ifs <;> simp
 
 end RSA
 
@@ -264,30 +281,37 @@ noncomputable def FactoringAssumption : Assumption where
 namespace RSA
 
 /-- No claim below the book's range: `H = 0` for `ℓ ≤ 2`. -/
-theorem H_small (e : ℕ) : H ⟨2, e⟩ = 0 := by
-  simp [H, Admissible]
+theorem H_small (e : ℕ) : H ⟨2, e⟩ = 0 :=
+  Nat.le_zero.mp ((H_le_estimate _).trans (by simp [estimate, Admissible]))
 
 /-- No claim for an even exponent. -/
-theorem H_even (ℓ : ℕ) : H ⟨ℓ, 4⟩ = 0 := by
-  simp [H, Admissible]
+theorem H_even (ℓ : ℕ) : H ⟨ℓ, 4⟩ = 0 :=
+  Nat.le_zero.mp ((H_le_estimate _).trans (by simp [estimate, Admissible]))
 
 /-- The GNFS alone reproduces NIST's calibration at a 2048-bit modulus (SP 800-57: 112 bits;
 the IG D.B formula gives 110.06 at the nominal size, here at `n ≥ 2^2046`). -/
 theorem gnfs_rsa2048 : Fx.floor (gnfsBits 1024 - margin) = 110 := by decide +kernel
 
 /-- RSA-2048 with `e = 65537`: `92` bits, set by the factorization factory. -/
-theorem H_rsa2048 : H ⟨1024, 65537⟩ = 92 := by decide +kernel
+theorem estimate_rsa2048 : estimate ⟨1024, 65537⟩ = 92 := by decide +kernel
 
 /-- RSA-3072 with `e = 65537`: `111` bits (NIST: 128 without the factory). -/
-theorem H_rsa3072 : H ⟨1536, 65537⟩ = 111 := by decide +kernel
+theorem estimate_rsa3072 : estimate ⟨1536, 65537⟩ = 111 := by decide +kernel
 
 /-- A toy size, a 64-bit modulus (`ℓ = 32`): `13` bits. -/
-theorem H_toy : H ⟨32, 3⟩ = 13 := by decide +kernel
+theorem estimate_toy : estimate ⟨32, 3⟩ = 13 := by decide +kernel
 
 /-- At `ℓ = 5`, `e = 3` the key generation has something to choose from (`17` and `23` are
 `5`-bit primes with `gcd(3, p − 1) = 1`), so the instance laws are not the empty fallback. -/
 theorem primePairs_nonempty_toy : (primePairs 5 3).Nonempty :=
   ⟨(17, 23), by decide +kernel⟩
+
+/-- A parameter with no key: `ℓ = 3`, `e = 3` (the 3-bit primes are 5 and 7, and `3 ∣ 7 − 1`), so
+only `5` is good and no pair exists; `H = 0` there although `ℓ > 2` and `e` is admissible. -/
+theorem H_noKey : H ⟨3, 3⟩ = 0 := by
+  have : ¬ (primePairs 3 3).Nonempty := by
+    rw [Finset.not_nonempty_iff_eq_empty]; decide +kernel
+  simp [H, this]
 
 end RSA
 

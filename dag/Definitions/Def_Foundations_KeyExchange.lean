@@ -164,7 +164,9 @@ def AnonKeyExchange (p : KeyExchange.Params) : Primitive where
   sig := KeyExchange.sig
   PropIndex := Fin 2
   prop i p impl :=
-    if i = 0 then KeyExchange.Correct p impl else KeyExchange.EavesdropSecure p impl
+    -- at `κ = 0` correctness is vacuous (independent keys pass): the claim requires `κ ≥ 1`
+    if i = 0 then 1 ≤ p.corrBits ∧ KeyExchange.Correct p impl
+    else KeyExchange.EavesdropSecure p impl
   cost _ impl := KeyExchange.cost impl
 
 end Foundations

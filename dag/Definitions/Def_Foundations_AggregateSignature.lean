@@ -69,8 +69,9 @@ the input vectors is less than some upper-bound parameter `N`").
 are empty, so `Correct` is vacuous and neither game can be won (secure aggregation needs a
 position `j`; binding needs two distinct pairs): the instantiation must take `M ≠ ∅` and `N ≥ 1`.
 
-**Cost.** The steps of one run each of `P`, `G`, `S`, `V`, `A` and `VA` at their worst case, plus the
-description length of each machine.
+**Cost.** A cold start of an aggregate of `N = maxSigners` signers: the steps of one run of `P`,
+`N` runs each of `G` and `S`, and one run each of `V`, `A` and `VA` at their worst case, plus the
+description length of each machine (counted once).
 
 **Modelling choices.**
 
@@ -294,11 +295,12 @@ def BindWins (p : Params) (o : BindOutcome) : Prop :=
 def StronglyBinding (p : Params) (impl : Impl sig) : Prop :=
   ∀ A : Machine, WinBits p.secBits A.cost (prob (bindExp p impl A) (BindWins p))
 
-/-- The cost: one run each of `P`, `G`, `S`, `V`, `A` and `VA` at their worst-case steps, plus
-the description length of each machine. -/
-def cost (impl : Impl sig) : ℕ :=
-  (impl.machine Alg.setup).time + (impl.machine Alg.keyGen).time +
-    (impl.machine Alg.sign).time + (impl.machine Alg.verify).time +
+/-- The cost of a cold start of an aggregate of `N = maxSigners` signers: one run of `P`, `N` runs
+each of `G` and `S` (the signers' keys and signatures), one run each of `V`, `A` and `VA`, at their
+worst-case steps, plus the description length of each machine (counted once). -/
+def cost (p : Params) (impl : Impl sig) : ℕ :=
+  (impl.machine Alg.setup).time + p.maxSigners * (impl.machine Alg.keyGen).time +
+    p.maxSigners * (impl.machine Alg.sign).time + (impl.machine Alg.verify).time +
     (impl.machine Alg.aggregate).time + (impl.machine Alg.aggVerify).time +
     ((impl.machine Alg.setup).descLen + (impl.machine Alg.keyGen).descLen +
       (impl.machine Alg.sign).descLen + (impl.machine Alg.verify).descLen +
@@ -336,7 +338,7 @@ def AggregateSignature (p : AggregateSignature.Params) : Primitive where
     if i = 0 then AggregateSignature.Correct p impl
     else if i = 1 then AggregateSignature.AggCorrect p impl
     else AggregateSignature.AggSecure p impl
-  cost _ impl := AggregateSignature.cost impl
+  cost p impl := AggregateSignature.cost p impl
 
 /-- A secure and strongly binding aggregate signature scheme at the parameters `p`: correctness of
 `(G, S, V)` (`0`), correctness of aggregation (`1`), secure aggregation (Definition 15.5, `2`) and
@@ -353,6 +355,6 @@ def StronglyBindingAggregateSignature (p : AggregateSignature.Params) : Primitiv
     else if i = 1 then AggregateSignature.AggCorrect p impl
     else if i = 2 then AggregateSignature.AggSecure p impl
     else AggregateSignature.StronglyBinding p impl
-  cost _ impl := AggregateSignature.cost impl
+  cost p impl := AggregateSignature.cost p impl
 
 end Foundations

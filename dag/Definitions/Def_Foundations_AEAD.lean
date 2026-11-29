@@ -176,13 +176,14 @@ noncomputable def ciOracle (p : Params) (impl : Impl sig) (k : List Bool) :
 
 /-- Whether the adversary's final output `w` wins against the key `k`, given the triples `ts`
 given out: `w` encodes a new triple `(c, d, N)` with `d ∈ D`, `N ∈ N`, and
-`D(k, c, d, N) ≠ reject`. -/
+`D(k, c, d, N) ≠ reject`, i.e. it accepts a message of `M` (an "accepted" output outside `M` is
+the single `reject`). -/
 noncomputable def ciWin (p : Params) (impl : Impl sig) (k : List Bool)
     (ts : List (List Bool × List Bool × List Bool)) (w : List Bool) : PMF Bool :=
   match decodeArgs 3 w with
   | some [c, d, N] =>
     if IsAD p d ∧ N.length = p.nonceLen ∧ (c, d, N) ∉ ts then
-      (dec p impl k c d N).map fun r => decide (AE.Accepts r)
+      (dec p impl k c d N).map fun r => decide (AE.Accepts r ∧ IsMsg p r.2)
     else PMF.pure false
   | _ => PMF.pure false
 

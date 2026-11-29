@@ -111,6 +111,19 @@ instance (r : List Bool × List Bool) : Decidable (Accepts r) :=
 def decAnswer (r : List Bool × List Bool) : List Bool :=
   if Accepts r then true :: r.2 else [false]
 
+/-- An output `(ok, m)` of `D` accepts a message of `M`: verdict `1` and `m ∈ M`. The games use
+this: an "accepted" output outside the message space is the book's single `reject` (Games 9.1,
+9.2 return a message of `M` or `reject`). -/
+def AcceptsMsg (p : Params) (r : List Bool × List Bool) : Prop := Accepts r ∧ IsMsg p r.2
+
+instance (p : Params) (r : List Bool × List Bool) : Decidable (AcceptsMsg p r) :=
+  inferInstanceAs (Decidable (Accepts r ∧ IsMsg p r.2))
+
+/-- The word showing an output of `D` to the adversary in the games: `true :: m` for an accepted
+message `m ∈ M`, `[false]` for everything else (`reject`). -/
+def decAnswerIn (p : Params) (r : List Bool × List Bool) : List Bool :=
+  if AcceptsMsg p r then true :: r.2 else [false]
+
 section Algorithms
 
 variable (p : Params) (impl : Impl sig)
@@ -152,7 +165,7 @@ result is whether it wins: `c` is new and `D(k, c) ≠ reject`. -/
 noncomputable def ciExp (p : Params) (impl : Impl sig) (A : Machine 1) : PMF Bool :=
   (uniformWord p.keyLen).bind fun k =>
     (A.runWith (ciOracle p impl k) (paramsWord p) []).bind fun r =>
-      if r.1 ∈ r.2 then PMF.pure false else (dec p impl k r.1).map fun d => decide (Accepts d)
+      if r.1 ∈ r.2 then PMF.pure false else (dec p impl k r.1).map fun d => decide (AcceptsMsg p d)
 
 /-- Ciphertext integrity with `λ` bits (Definition 9.1): every adversary has
 `cost / CIadv ≥ 2^λ`. -/
@@ -174,7 +187,7 @@ noncomputable def ccaOracle (p : Params) (impl : Impl sig) (oneTime b : Bool) (k
       | some m => (enc p impl k m).map fun c => (c, c :: cs)
       | none => PMF.pure ([], cs)
   else
-    if q.2 ∈ cs then PMF.pure ([], cs) else (dec p impl k q.2).map fun r => (decAnswer r, cs)
+    if q.2 ∈ cs then PMF.pure ([], cs) else (dec p impl k q.2).map fun r => (decAnswerIn p r, cs)
 
 /-- Experiment `b` of Attack Game 9.2 (one-time variant if `oneTime`): `k ←R K`, then the
 adversary runs on `(1^λ, 1^ℓ, msgLens)` against the challenger. -/
