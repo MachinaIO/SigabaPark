@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.QuantumCoset.quantum_indistinguishable_no_povm_dec", "proof_type": "prove", "explanation": "Rewrite povmExpect M rho0 - povmExpect M rho1 as the sum of M x * (rho0 x - rho1 x), apply Finset.abs_sum_le_sum_abs, bound each term using abs_mul, 0 <= M x <= 1, and mul_le_mul_of_nonneg_right to obtain l1DensityDist rho0 rho1 <= epsilon."}
