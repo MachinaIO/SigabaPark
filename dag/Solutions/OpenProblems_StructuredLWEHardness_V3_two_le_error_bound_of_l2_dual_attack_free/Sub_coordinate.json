@@ -1,0 +1,1 @@
+{"theorem": "OpenProblems.StructuredLWEHardness_V3.two_le_error_bound_of_l2_dual_attack_free", "proof_type": "prove", "explanation": "Apply the dual bound to the modulus times a coordinate vector and cancel its positive squared modulus."}
