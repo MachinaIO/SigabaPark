@@ -1,0 +1,1 @@
+{"name": "Foundations.KDF.eval_pure", "title": "A KDF implementation is deterministic: F(x, y) is a point mass", "statement": "For every KDF implementation h (whose machine for F is deterministic, as Impl requires for an algorithm without randomness), every parameter set p and all words x, y, the law KDF.eval p h x y of F(x, y) is a point mass PMF.pure z."}
