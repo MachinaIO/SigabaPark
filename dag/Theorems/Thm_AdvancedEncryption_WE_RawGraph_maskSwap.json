@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.RawGraph.maskSwap",
+  "title": "Coupling a tail-class mask with the payload preserves every joint view",
+  "statement": "Coupling a tail-class mask with the payload preserves every joint view"
+}

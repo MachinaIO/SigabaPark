@@ -1,0 +1,5 @@
+{
+  "name": "SerpentineRawRoles",
+  "title": "Raw NAND and witness adapters with in-place graph assembly",
+  "description": "Three-tape encoder and four-tape decoder with a conditional 42-layer graph program."
+}
