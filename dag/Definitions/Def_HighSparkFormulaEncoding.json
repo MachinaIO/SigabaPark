@@ -1,0 +1,6 @@
+{
+  "name": "HighSparkFormulaEncoding",
+  "title": "Injective arithmetic-circuit encoding of 3-CNF formulas",
+  "description": "An injective natural-number encoding reads all literal indicator bits. Three gates per bit and six additional gates compute the two affine matrix entries over any modulus.",
+  "tags": ["circuits", "encoding", "3-sat"]
+}
