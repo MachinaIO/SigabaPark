@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ClockToken.timed_issue", "proof_type": "prove", "explanation": "Run the fixed-width restoring divider on the timestamp and 30 while carrying the key, then reorder the frames and call the PRF on the standard parameter word, secret key and quotient."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CounterTrials.multiple_predictions", "proof_type": "prove", "explanation": "Prove that truncating a longer stream gives exactly the keyed shorter stream. Bound the first-success experiment by the sum of its single-attempt masses, then apply the machine-level fresh-token theorem to each prefix."}

@@ -1,0 +1,1 @@
+{"name": "Foundations.TokenWindow.cached_decision", "title": "Bit-machine decision over the TOTP window and live replay cache", "statement": "Given the prepared active cache and the padded list of valid slot tokens, the machine accepts exactly the tokens accepted by the reference TOTP verifier. The program and its polynomial bit-cost bound support all nonnegative clock skews."}

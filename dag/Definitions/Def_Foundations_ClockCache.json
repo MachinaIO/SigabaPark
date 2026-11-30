@@ -1,0 +1,1 @@
+{"name": "Foundations_ClockCache", "title": "Uniform replay-cache capacity for TOTP", "description": "A reachability invariant under nondecreasing clocks, a cardinality bound of four times the skew plus one, and correctness of the bounded bit-machine decision scan on all such executions.", "tags": ["foundations", "identification"]}

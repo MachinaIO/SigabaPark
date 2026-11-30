@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CounterToken.online_issue", "proof_type": "prove", "explanation": "Separate the runtime counter from the secret key, prepare the standard PRF request and increment a second copy by ripple carry. Run the PRF while retaining the successor state."}

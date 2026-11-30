@@ -1,0 +1,1 @@
+{"name": "Foundations_HashHistory", "title": "Reconstructing S/key histories on a tape machine", "description": "Fixed-width framed history reconstruction using a re-entrant hash machine, an append program and a bounded loader.", "tags": ["foundations", "identification"]}

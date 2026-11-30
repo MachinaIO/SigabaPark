@@ -1,0 +1,1 @@
+{"name": "Foundations_CounterToken", "title": "Online HOTP prover with a wrapped binary counter", "description": "A tape program increments a fixed-width little-endian counter, preserves the key, and calls the standard PRF at the original counter. Its run law includes wraparound.", "tags": ["foundations", "identification"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ClockToken", "title": "TOTP issuance from a binary timestamp and secret key", "description": "Tape-level thirty-second slot calculation, runtime key handling, standard PRF evaluation and concrete costs.", "tags": ["foundations", "identification"]}

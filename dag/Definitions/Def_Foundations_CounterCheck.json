@@ -1,0 +1,1 @@
+{"name": "Foundations_CounterCheck", "title": "Stateful HOTP verification on a bit machine", "description": "The verifier calls the counter-token prover internally and checks the submitted code, advancing only on success.", "tags": ["foundations", "identification"]}

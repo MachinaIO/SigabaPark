@@ -1,0 +1,1 @@
+{"name": "Foundations_TokenWindow", "title": "Replay-cache and clock-window decision scan", "description": "Optional fixed-width cells provide padded tables. The verifier scans the live replay cache and valid slot tokens, and decides the reference verifier with concrete bit costs.", "tags": ["foundations", "identification"]}
