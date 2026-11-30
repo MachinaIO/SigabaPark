@@ -1,0 +1,1 @@
+{"name":"Foundations_RevocationTreeBroadcast","title":"Subset-cover broadcast encryption and decryption laws","description":"Boneh-Shoup v0.6, construction (5.35). A uniform body key is independently wrapped under every selected node key. The device decrypts through its matching prefix.","tags":["foundations","broadcast-encryption","subset-cover"]}

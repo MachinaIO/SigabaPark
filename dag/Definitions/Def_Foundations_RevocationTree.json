@@ -1,0 +1,1 @@
+{"name":"Foundations_RevocationTree","title":"Subset cover on a complete binary revocation tree","description":"Boneh-Shoup v0.6, Section 5.6. Addresses and revoked-leaf counts for the binary broadcast tree and the recursive list of maximal clean prefixes.","tags":["foundations","broadcast-encryption","subset-cover"]}

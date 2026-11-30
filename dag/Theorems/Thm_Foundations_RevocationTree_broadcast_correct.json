@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RevocationTree.broadcast_correct",
+  "title": "Subset-cover broadcast correctness",
+  "statement": "Boneh-Shoup v0.6, Section 5.6, equation (5.35). Every supported ciphertext decrypts to the message at every authorized leaf and yields no matching header at every revoked leaf."
+}

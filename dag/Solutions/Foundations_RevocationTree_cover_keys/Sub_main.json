@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RevocationTree.cover_keys",
+  "proof_type": "prove",
+  "explanation": "Induct down the device path. In a clean subtree the root prefix serves every device. In a mixed subtree only the child in the device direction can contribute a matching prefix."
+}
