@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericLogRange.restrict_exact", "proof_type": "prove", "explanation": "Translate only valid labels through the fixed injection. Precomposing a uniform injection with an independent permutation preserves its distribution."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PasswordChannels.direct_secure_of_capture", "proof_type": "prove", "explanation": "Combine the game-level candidate upper bound with the supplied capture law, then apply the concrete search-reduction bit inequality."}
