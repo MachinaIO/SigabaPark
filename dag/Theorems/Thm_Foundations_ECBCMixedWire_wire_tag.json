@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCMixedWire.wire_tag",
+  "title": "Mixed-length ANSI ECBC tag",
+  "statement": "The packaged tag equals the truncated two-table construction simultaneously on all source words of length at most nL."
+}

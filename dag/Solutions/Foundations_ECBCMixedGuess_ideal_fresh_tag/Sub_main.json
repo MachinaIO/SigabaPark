@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCMixedGuess.ideal_fresh_tag",
+  "proof_type": "prove",
+  "explanation": "A clocked word adversary against a uniform mixed-length table forges with probability at most 2 to the minus tag width."
+}

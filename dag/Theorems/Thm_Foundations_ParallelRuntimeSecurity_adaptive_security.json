@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeSecurity.adaptive_security",
+  "title": "Adaptive PMAC with native component machines",
+  "statement": "Independent evaluator keys and one sampled mask give a two-primitive bound for adaptive indexed messages."
+}

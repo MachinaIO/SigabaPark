@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCMixedDomain.primitive_bounds",
+  "title": "Two primitive bounds for mixed-length ECBC",
+  "statement": "Every codec for a finite injectively padded message domain admits the two-primitive sharp CBC hybrid for a clocked machine."
+}

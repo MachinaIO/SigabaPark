@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeTag.whole_message_cost",
+  "title": "PMAC whole-message machine cost",
+  "statement": "Explicit loop time and description size include the address evaluator, accumulator and terminal evaluator."
+}

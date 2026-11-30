@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixEncoder.encoded_packet",
+  "proof_type": "prove",
+  "explanation": "A single composition invokes the supplied encoder on the runtime request and emits either the empty rejection or the host request and extended serialized history."
+}

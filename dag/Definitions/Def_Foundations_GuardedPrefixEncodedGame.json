@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixEncodedGame",
+  "title": "Guarded-prefix session with a native keyed encoder",
+  "description": "On every adaptive branch, the combined encoding and history machine reproduces the exact host trace and both fallback outcomes.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelAdaptiveExecution",
+  "title": "Adaptive PMAC schedule evaluator",
+  "description": "Native per-message schedules on an arbitrary adaptive tree return exactly the transcript of the indexed block hash and outer evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

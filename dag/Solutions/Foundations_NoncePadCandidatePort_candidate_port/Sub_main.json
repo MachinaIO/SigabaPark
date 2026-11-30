@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadCandidatePort.candidate_port",
+  "proof_type": "prove",
+  "explanation": "The compiled forwarding port decides admissibility on a hostile word."
+}

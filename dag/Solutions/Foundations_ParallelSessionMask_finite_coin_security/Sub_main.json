@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelSessionMask.finite_coin_security",
+  "proof_type": "prove",
+  "explanation": "A single t-bit modular draw adds p/2^t to the PMAC bound for the entire adaptive session."
+}

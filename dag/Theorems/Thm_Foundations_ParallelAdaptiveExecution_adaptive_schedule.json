@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelAdaptiveExecution.adaptive_schedule",
+  "title": "Adaptive PMAC schedule evaluator",
+  "statement": "Native per-message schedules on an arbitrary adaptive tree return exactly the transcript of the indexed block hash and outer evaluator."
+}

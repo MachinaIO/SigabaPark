@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadNativeTerminal.compiled_verdict",
+  "proof_type": "prove",
+  "explanation": "A single machine parses the raw candidate, checks signed triples, invokes the packaged verifier and masks rejected outputs, with the exact strong-forgery verdict."
+}

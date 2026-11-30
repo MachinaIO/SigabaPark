@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeStages",
+  "title": "PMAC runtime scanner initialization",
+  "description": "The clocked initialization machine extracts the first indexed block, separates the remaining bytes and initializes the XOR accumulator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

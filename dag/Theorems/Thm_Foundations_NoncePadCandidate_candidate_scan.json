@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadCandidate.candidate_scan",
+  "title": "Nonce-MAC candidate scan",
+  "statement": "A tape program checks terminal triple freshness against the complete signed history."
+}

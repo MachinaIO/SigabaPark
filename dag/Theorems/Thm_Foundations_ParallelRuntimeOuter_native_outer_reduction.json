@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeOuter.native_outer_reduction",
+  "title": "PMAC outer reduction on raw messages",
+  "statement": "The clocked outer reduction relays the variable-length inner hash for each request of a native adversary."
+}

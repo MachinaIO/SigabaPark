@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCMixedForgery",
+  "title": "Strong forgery of mixed-length packaged ECBC",
+  "description": "For any native forger on all lengths up to nL the bound separates both primitive advantages, the sharp CBC collision bound, the final-block birthday term and the truncated-tag guess.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
