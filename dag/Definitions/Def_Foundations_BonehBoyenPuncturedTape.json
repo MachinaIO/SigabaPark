@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPuncturedTape",
+  "title": "Five multiply-and-add calls for the two punctured key points",
+  "description": "The five curve tape calls produce a framed key from the public points and five signing-independent scalar coefficients.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.punctured_point_tape",
+  "proof_type": "prove",
+  "explanation": "The five curve tape calls produce a framed key from the public points and five signing-independent scalar coefficients."
+}

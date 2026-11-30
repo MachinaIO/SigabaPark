@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.off_target_extraction_tape",
+  "proof_type": "prove",
+  "explanation": "The complete native-output extraction program derives its coefficients from shifts, identities and fresh randomness, and returns the two public-point key components."
+}

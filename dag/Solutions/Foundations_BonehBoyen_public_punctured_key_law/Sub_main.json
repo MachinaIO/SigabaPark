@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.public_punctured_key_law",
+  "proof_type": "prove",
+  "explanation": "Using only the two DBDH source points, punctured off-target extraction has exactly the honest key distribution."
+}

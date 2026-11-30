@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_interpolation",
+  "title": "Adaptive interpolation",
+  "statement": "A field polynomial with uniformly random coefficients and a uniform function induce identical capped adaptive query transcripts."
+}

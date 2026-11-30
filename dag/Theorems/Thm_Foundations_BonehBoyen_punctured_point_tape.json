@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.punctured_point_tape",
+  "title": "Punctured point tape",
+  "statement": "The five curve tape calls produce a framed key from the public points and five signing-independent scalar coefficients."
+}

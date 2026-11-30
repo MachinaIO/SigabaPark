@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_selective_cipher_hybrid",
+  "title": "Native selective cipher hybrid",
+  "statement": "The selective hybrid invokes the installed native setup and extraction machines and passes its one legal message pair to the native cipher game."
+}

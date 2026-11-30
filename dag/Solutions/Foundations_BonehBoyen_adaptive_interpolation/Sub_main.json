@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_interpolation",
+  "proof_type": "prove",
+  "explanation": "A field polynomial with uniformly random coefficients and a uniform function induce identical capped adaptive query transcripts."
+}

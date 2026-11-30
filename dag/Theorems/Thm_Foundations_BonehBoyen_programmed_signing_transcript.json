@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.programmed_signing_transcript",
+  "title": "Programmed signing transcript",
+  "statement": "The public-power polynomial signing simulator and the planted scalar signer have equal adaptive journals."
+}

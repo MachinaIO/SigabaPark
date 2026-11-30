@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.framed_kdf_bits",
+  "title": "Framed kdf bits",
+  "statement": "The explicit KDF ticket adapter transfers indistinguishability bits to fixed-width twist headers and keys."
+}

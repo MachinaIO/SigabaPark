@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.programmed_signing_transcript",
+  "proof_type": "prove",
+  "explanation": "The public-power polynomial signing simulator and the planted scalar signer have equal adaptive journals."
+}

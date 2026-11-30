@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenAdaptivePolynomial",
+  "title": "Adaptive interpolation for a bounded field-query client",
+  "description": "A field polynomial with uniformly random coefficients and a uniform function induce identical capped adaptive query transcripts.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

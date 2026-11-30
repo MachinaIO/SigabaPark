@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.selective_header_error",
+  "proof_type": "prove",
+  "explanation": "The header reparametrization retains the public shift with coupling error at most one over the field order."
+}
