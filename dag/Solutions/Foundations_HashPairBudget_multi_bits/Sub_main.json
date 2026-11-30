@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashPairBudget.multi_bits",
+  "proof_type": "prove",
+  "explanation": "The tuple has at most one message per emitted bit. Expensive adversaries satisfy the bit bound immediately, and for cheaper ones the binomial loss is at most their cost times 2^lambda."
+}

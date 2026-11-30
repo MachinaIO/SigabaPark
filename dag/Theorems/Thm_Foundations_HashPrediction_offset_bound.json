@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashPrediction.offset_bound",
+  "title": "Uniform offset converts a DUF to a PUF (Lemma 7.11)",
+  "statement": "An exactly uniform additive offset over any nonzero residue modulus preserves the difference-prediction bound for adaptive second-message prediction."
+}
