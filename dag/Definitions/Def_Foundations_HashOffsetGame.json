@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashOffsetGame",
+  "title": "Costed prediction experiment for the dyadic offset",
+  "description": "Executes the two primitive hash evaluations and actual same-mask tape calls, with the exact joint law under a uniform binary mask.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

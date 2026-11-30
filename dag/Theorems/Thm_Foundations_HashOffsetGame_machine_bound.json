@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashOffsetGame.machine_bound",
+  "title": "Fair-bit additive masking for prediction universality (Lemma 7.11)",
+  "statement": "For modulus 2^n a uniform n-bit offset and two compiled mask calls give the same epsilon bound against an adaptive second-message prediction. The cost covers both calls to the hash and the mask."
+}

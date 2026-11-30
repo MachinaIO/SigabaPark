@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncodedPRFPadTape.encoding_cost",
+  "proof_type": "prove",
+  "explanation": "On every word up to nL bits the compiled encoder outputs the flattened injective block encoding, with an explicit uniform quadratic bound in its tape-program size and input bound."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFBudget",
+  "title": "Uniform polynomial cost of input forwarding",
+  "description": "Time and description length bound in the input program size, machine clock, and query and answer lengths.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

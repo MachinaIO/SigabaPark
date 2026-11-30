@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposeHybrid",
+  "title": "Switching a composed random function",
+  "description": "The ideal outer-function replacement costs at most the probability of a hash collision on the independent ideal transcript.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

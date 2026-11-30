@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashExtensionMulti",
+  "title": "Multi-query collision bound by pair tests",
+  "description": "Key-independent lists with at most Q distinct valid messages obey the two-query marginal bound times the unordered pair count.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

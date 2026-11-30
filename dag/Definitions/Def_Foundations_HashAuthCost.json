@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashAuthCost",
+  "title": "One-time MAC cost",
+  "description": "Uniform polynomial bound for the sum of both machine costs, including code length.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

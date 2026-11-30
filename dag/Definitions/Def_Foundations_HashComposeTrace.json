@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposeTrace",
+  "title": "Adaptive query transcripts",
+  "description": "The mass of each adaptive transcript agrees with that of an ideal function when the hash is injective on its distinct queries.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

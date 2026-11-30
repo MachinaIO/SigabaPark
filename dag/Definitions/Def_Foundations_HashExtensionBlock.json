@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashExtensionBlock",
+  "title": "Conflict-free common terminal block",
+  "description": "A concrete width-n terminal block prevents either of two distinct extended messages from being a proper prefix of the other.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

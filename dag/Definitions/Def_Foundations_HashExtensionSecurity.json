@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashExtensionSecurity",
+  "title": "Collision bound from prefix-free bit security",
+  "description": "Uses extendability to lift original collisions to the extended pair and bounds every key-independent pair distribution.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

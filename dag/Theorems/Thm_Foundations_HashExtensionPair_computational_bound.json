@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashExtensionPair.computational_bound",
+  "title": "Computational universal hashing from an extendable prefix-free PRF (Theorem 7.3)",
+  "statement": "Every key-independent pair distribution has collision probability bounded by the square root of the explicitly costed two-query reduction divided by the security factor, plus 2 to the negative output length."
+}

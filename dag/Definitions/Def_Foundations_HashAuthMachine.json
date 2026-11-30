@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashAuthMachine",
+  "title": "One-time MAC signing and verification machines",
+  "description": "Compiled signature and verification implementations with exact laws on all valid keys and messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

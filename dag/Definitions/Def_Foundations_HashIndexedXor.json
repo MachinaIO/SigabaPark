@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashIndexedXor",
+  "title": "Indexed XOR universal hash query reduction",
+  "description": "The indexed sum test makes one query per occupied position in each message. The ideal collision probability of distinct messages is exactly the reciprocal of the additive output group order.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

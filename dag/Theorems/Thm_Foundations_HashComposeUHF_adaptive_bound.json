@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashComposeUHF.adaptive_bound",
+  "title": "Composition with a computational UHF",
+  "statement": "A native clocked hash implementation supplies the digest, with fixed-pair reductions bounded by the explicit pair-printer budget."
+}
