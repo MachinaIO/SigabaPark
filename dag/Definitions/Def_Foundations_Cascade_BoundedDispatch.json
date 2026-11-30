@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_BoundedDispatch","title":"Clock-capped cascade dispatch with exact reduction output","description":"The compiled-cascade dispatch preserves key widths and has the exact private-state reduction law after capping history growth at the adversary clock.","tags":["foundations","cascade","prf"]}

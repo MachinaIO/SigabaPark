@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_ForwardPacket","title":"Cascade hybrid host-query decomposition","description":"Factors the capped hybrid oracle into a request chosen by the level and a resumption using the reply and saved context.","tags":["foundations","cascade","machines"]}

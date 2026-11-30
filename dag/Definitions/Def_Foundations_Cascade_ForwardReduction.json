@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_ForwardReduction","title":"Local packet-machine obligations for the full cascade adversary","description":"Lifts preparation and resumption packet laws and their state invariant to Cascade.ReductionLaw for the explicit two-pass forwarding machine.","tags":["foundations","cascade","reduction"]}

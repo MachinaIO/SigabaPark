@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_NodeDispatch","title":"Dispatching cascade cache hits and misses","description":"Relates insertion-order tape writes to the lazy node traversal and proves the exact keyed, random-child and planted-oracle branch laws using the bounded cascade machine.","tags":["foundations","cascade","machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_SplitQuery","title":"Splitting cascade queries at a sampled level on tape","description":"A bounded tape program handles short queries or returns the encoded node prefix, raw oracle block and encoded suffix, including zero-width blocks.","tags":["foundations","cascade","machines"]}
