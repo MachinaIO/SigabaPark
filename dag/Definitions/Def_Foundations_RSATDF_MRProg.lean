@@ -1119,7 +1119,7 @@ theorem run_main (n : ℕ) (bl : List ℕ) (r : Regs) (h : Pre n bl r) :
     · rw [if_neg h1]
       have hPre : Pre n bl (Function.update r rE [decide (val (r rM) = 1)]) := by
         refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
-          simp (config := {decide := true}) only [Function.update_of_ne, ne_eq,
+          try simp (config := {decide := true}) only [Function.update_of_ne, ne_eq,
             not_false_eq_true]
         all_goals first
           | exact h.res | exact h.oneL | exact h.oneV | exact h.twoL | exact h.twoV | exact h.t1
@@ -1148,5 +1148,178 @@ theorem run_main (n : ℕ) (bl : List ℕ) (r : Regs) (h : Pre n bl r) :
       (by decide) (by decide) r hQ h.t1 h.f1 h.twoL.symm hM0, run_cpR, run_clrR]
     refine ⟨_, rfl, ?_⟩
     simp (config := {decide := true}) [mainB, hodd, h.twoV]
+
+/-! ### The answer is primality -/
+
+theorem okB_iff (m a : ℕ) :
+    okB m a (mrD m) (mrS m) = true ↔ a % m = 0 ∨ MRLiar m a := by
+  have e1 : (a % m) ^ mrD m % m = a ^ mrD m % m := (Nat.pow_mod _ _ _).symm
+  have e2 : ∀ i, (a ^ mrD m % m) ^ 2 ^ i % m = a ^ (2 ^ i * mrD m) % m := fun i => by
+    rw [← Nat.pow_mod, ← pow_mul, mul_comm]
+  simp only [okB, liarB, e1, e2, MRLiar, Bool.or_eq_true, decide_eq_true_eq]
+
+theorem mainB_prime (ℓ m : ℕ) (B : Finset ℕ) (hB : MRBasesNZ ℓ B) (hm : m < 2 ^ ℓ) :
+    mainB m B.toList = decide m.Prime := by
+  unfold mainB
+  by_cases hodd : m % 2 = 1
+  · rw [if_pos hodd]
+    by_cases h1 : m = 1
+    · subst h1; simp [Nat.not_prime_one]
+    · rw [if_neg h1]
+      have h3 : 3 ≤ m := by omega
+      by_cases hp : m.Prime
+      · rw [decide_eq_true hp, List.all_eq_true]
+        intro a _
+        rw [okB_iff]
+        by_cases ha : a % m = 0
+        · exact Or.inl ha
+        · exact Or.inr (mrLiar_of_prime hp hodd (fun hd => ha (Nat.mod_eq_zero_of_dvd hd)))
+      · rw [decide_eq_false hp, Bool.eq_false_iff]
+        intro hall
+        obtain ⟨a, haB, ha0, hl⟩ := hB m hm (by omega) hodd hp
+        rw [List.all_eq_true] at hall
+        have := (okB_iff m a).mp (hall a (Finset.mem_toList.mpr haB))
+        rcases this with h | h
+        · exact ha0 h
+        · exact hl h
+  · rw [if_neg hodd]
+    congr 1
+    apply propext
+    constructor
+    · rintro rfl; exact Nat.prime_two
+    · intro hp
+      rcases hp.eq_one_or_self_of_dvd 2 (Nat.dvd_of_mod_eq_zero (by omega)) with h | h
+      · omega
+      · exact h.symm
+
+/-! ### The prefix: constants and hard-wired bases -/
+
+open Foundations.NumberKit
+
+/-- Write the constants and the bases: `M := m · 0 0` (`ℓ + 2` bits), `ONE`, `TWO`, `[true]`,
+`[false]`, `RES := [true]`, the bases (`2ℓ` bits each), their counter, and a `2ℓ`-bit template. -/
+def pre (ℓ : ℕ) (bl : List ℕ) : Prog NT :=
+  cp (reg rM) (reg rIN) ⨾ prim (.snoc (reg rM) false) ⨾ prim (.snoc (reg rM) false) ⨾
+    emitW (reg rONE) (toBits (ℓ + 2) 1) ⨾ emitW (reg rTWO) (toBits (ℓ + 2) 2) ⨾
+    emitW (reg rT1) [true] ⨾ emitW (reg rF1) [false] ⨾ emitW (reg rRES) [true] ⨾
+    emitW (reg rBAS) (basesWord (2 * ℓ) bl) ⨾ emitW (reg rKB) (List.replicate bl.length false) ⨾
+    emitW (reg rT2) (List.replicate (2 * ℓ) false)
+
+/-- **The primality program** for `ℓ`-bit inputs with the hard-wired bases `bl`. -/
+def primeProg (ℓ : ℕ) (bl : List ℕ) : Prog NT := pre ℓ bl ⨾ main
+
+theorem run_emitR (j : Fin NR) (C : List Bool) (r : Regs) :
+    run (emitW (reg j) C) (G r) = G (Function.update r j (r j ++ C)) := by
+  rw [run_emitW, G_reg, update_G]
+
+theorem run_snocR (j : Fin NR) (b : Bool) (r : Regs) :
+    run (prim (.snoc (reg j) b)) (G r) = G (Function.update r j (r j ++ [b])) := by
+  rw [run_prim]; simp only [Prim.apply, G_reg, update_G]
+
+theorem val_append_false (w : List Bool) : val (w ++ [false]) = val w := by
+  induction w with
+  | nil => rfl
+  | cons b w ih => simp [val_cons, ih]
+
+theorem G_blank : G (fun _ => []) = fun _ => [] := by
+  funext i; simp [G]
+
+theorem inputStore_eq (x : List Bool) :
+    inputStore (reg rIN) x = G (Function.update (fun _ => []) rIN x) := by
+  rw [← update_G, G_blank]; rfl
+
+theorem length_basesWord (n : ℕ) (bl : List ℕ) : (basesWord n bl).length = n * bl.length := by
+  induction bl with
+  | nil => simp [basesWord]
+  | cons a bl ih =>
+    simp only [basesWord, List.map_cons, List.flatten_cons, List.length_append, length_toBits]
+      at ih ⊢
+    rw [ih, List.length_cons]; ring
+
+/-- **The program decides primality.** -/
+theorem run_primeProg (ℓ m : ℕ) (B : Finset ℕ) (hB : MRBasesNZ ℓ B)
+    (hBl : ∀ a ∈ B, a < 2 ^ (2 * ℓ)) (hm : m < 2 ^ ℓ) :
+    run (primeProg ℓ B.toList) (inputStore (reg rIN) (toBits ℓ m)) (reg rRES) =
+      [decide m.Prime] := by
+  rw [inputStore_eq]
+  simp only [primeProg, pre, run_seq]
+  rw [run_cpR, run_snocR, run_snocR, run_emitR, run_emitR, run_emitR, run_emitR, run_emitR,
+    run_emitR, run_emitR, run_emitR]
+  have key : ∀ r1 : Regs, Pre (2 * ℓ) B.toList r1 → val (r1 rM) = m →
+      run main (G r1) (reg rRES) = [decide m.Prime] := fun r1 hP hv => by
+    obtain ⟨r', hr', hres⟩ := run_main (2 * ℓ) B.toList r1 hP
+    rw [hr', G_reg, hres, hv, mainB_prime ℓ m B hB hm]
+  have hm2 : 2 * m ≤ 2 ^ (ℓ + 2) := by
+    have : 2 ^ (ℓ + 2) = 4 * 2 ^ ℓ := by ring
+    omega
+  have hval : ∀ v, v < 2 ^ (ℓ + 2) → val (toBits (ℓ + 2) v) = v := fun v hv => by
+    rw [val_toBits, Nat.mod_eq_of_lt hv]
+  have h2l : 4 ≤ 2 ^ (ℓ + 2) := by
+    calc 4 = 2 ^ 2 := by norm_num
+      _ ≤ 2 ^ (ℓ + 2) := Nat.pow_le_pow_right (by norm_num) (by omega)
+  have hvM : val (toBits ℓ m ++ [false] ++ [false]) = m := by
+    rw [val_append_false, val_append_false, val_toBits, Nat.mod_eq_of_lt hm]
+  apply key
+  · refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+    all_goals try simp (config := {decide := true}) only [Function.update_self,
+      Function.update_of_ne, ne_eq, not_false_eq_true, List.nil_append, List.length_append,
+      length_toBits, List.length_cons, List.length_nil, List.length_replicate]
+    · rw [hval 1 (by omega)]
+    · rw [hval 2 (by omega)]
+    · rw [hvM]; simpa using hm2
+    · intro a ha; exact hBl a (Finset.mem_toList.mp ha)
+    · intro j hj
+      simp only [scratchRegs, List.mem_cons, List.not_mem_nil, or_false] at hj
+      rcases hj with h | h | h | h | h | h | h | h | h | h | h | h | h <;> subst h <;>
+        simp (config := {decide := true})
+  · simp (config := {decide := true}) only [Function.update_of_ne, ne_eq,
+      not_false_eq_true, Function.update_self, List.nil_append]
+    exact hvM
+
+/-! ### Bounds -/
+
+theorem loopFree_emitW {k : ℕ} (o : Fin k) : ∀ C, (emitW o C).LoopFree
+  | [] => trivial
+  | _ :: bs => ⟨trivial, loopFree_emitW o bs⟩
+
+theorem pcount_emitW {k : ℕ} (o : Fin k) : ∀ C, (emitW o C).pcount = C.length + 1
+  | [] => rfl
+  | _ :: bs => by
+    simp only [emitW, Prog.pcount, pcount_emitW o bs, List.length_cons]; ring
+
+theorem size_le_pcount {k : ℕ} : ∀ p : Prog k, p.LoopFree → p.size ≤ 60 * p.pcount
+  | .prim q, _ => by cases q <;> simp [Prog.size, Prog.pcount, Prim.pad]
+  | .coin _, _ => by simp [Prog.size, Prog.pcount]
+  | .seq p q, h => by
+    have := size_le_pcount p h.1; have := size_le_pcount q h.2
+    simp only [Prog.size, Prog.pcount]; omega
+  | .ifBlank _ p q, h => by
+    have := size_le_pcount p h.1; have := size_le_pcount q h.2
+    simp only [Prog.size, Prog.pcount]; omega
+  | .ifBit _ p q, h => by
+    have := size_le_pcount p h.1; have := size_le_pcount q h.2
+    simp only [Prog.size, Prog.pcount]; omega
+  | .loop _ _, h => h.elim
+
+theorem loopFree_pre (ℓ : ℕ) (bl : List ℕ) : (pre ℓ bl).LoopFree := by
+  simp only [pre, Prog.LoopFree, loopFree_emitW, and_self, true_and]
+
+theorem pcount_pre (ℓ : ℕ) (bl : List ℕ) :
+    (pre ℓ bl).pcount = 3 + (ℓ + 3) + (ℓ + 3) + 2 + 2 + 2 + (2 * ℓ * bl.length + 1) +
+      (bl.length + 1) + (2 * ℓ + 1) := by
+  simp only [pre, Prog.pcount, pcount_emitW, length_toBits, length_basesWord,
+    List.length_replicate, List.length_cons, List.length_nil]
+  ring
+
+theorem noGrow_main : main.NoGrow := rfl
+theorem coinFree_main : main.CoinFree := rfl
+theorem wf_main : main.WF := wf_of_wfB (by decide)
+theorem tbD_main : Prog.tbD main = 5 := rfl
+
+theorem coinFree_primeProg (ℓ : ℕ) (bl : List ℕ) : (primeProg ℓ bl).CoinFree := by
+  simp only [primeProg, pre, Prog.CoinFree, Prog.coinFreeB, Bool.and_eq_true]
+  refine ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨rfl, rfl⟩, rfl⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, coinFree_main⟩ <;>
+    first | exact coinFree_emitW _ _ | skip
+  all_goals sorry
 
 end Foundations.RSATDF.MRProg

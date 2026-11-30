@@ -345,6 +345,34 @@ theorem run_stB1 (b : Bool) (v : Store 42) (m₀ m₁ : List Bool)
     exact qb _ (by decide) (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
       (by decide) (by decide) (by decide) (by decide) (by decide)
 
+
+/-- **The law of stage B**: `x ←R {0,1}^n` and the view `VR m_b m_b x 0 []`. -/
+theorem law_stB (b : Bool) (v : Store 42) (m₀ m₁ : List Bool)
+    (h36 : v 36 = MultiTapeTM.frame (encodeTuple [m₀, m₁]))
+    (hblank : ∀ i : Fin 42, i ≠ 2 → i ≠ 29 → i ≠ 36 → v i = []) (hv2 : v 2 = [true])
+    (hq : (encodeTuple [m₀, m₁]).length < N) (h0 : m₀.length < N) (h1 : m₁.length < N) :
+    Prog.law (stB b n N) v = (uniformWord n).map fun x =>
+      VR n (if b then m₁ else m₀) (if b then m₁ else m₀) x 0 [] := by
+  obtain ⟨a30, a31, a4, a2, a3, a5, a6, a32, a33, a40⟩ := run_stB1 n N b v m₀ m₁ h36 hblank hq h0 h1
+  set s := run (stB1 b n N) v with hs
+  rw [stB, Prog.law_seq, law_cf _ (cf_stB1 b n N), PMF.pure_bind, Prog.law_seq,
+    law_coinsAt (by decide) (by decide) (by decide) (by decide) (by decide) _ a5 a6, a4,
+    List.length_replicate, PMF.bind_map]
+  rw [← PMF.bind_pure_comp]
+  apply Probability.PMF.bind_congr_on_support
+  intro x hx
+  have hxl : x.length = n := BitString.length_of_mem_support_uniformList hx
+  simp only [Function.comp_apply]
+  rw [law_cf _ (cf_stB2 n)]
+  congr 1
+  rw [stB2]
+  simp only [run_seq, run_prim, Prim.apply]
+  rw [run_revN (by decide), NumberKit.run_emitW]
+  funext i
+  rw [run_keepP]
+  fin_cases i <;> simp [VR_apply, Function.update_apply, a30, a31, a2, a32, a33, a40, a3, hv2,
+    ctrW_zero hxl, hxl, List.take_of_length_le]
+
 end Runs
 
 end Foundations.CTRR

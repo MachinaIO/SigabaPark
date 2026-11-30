@@ -2,6 +2,71 @@ import Definitions.Def_Foundations_MachineRoutine
 import Definitions.Def_Foundations_Iterate
 import Definitions.Def_Foundations_MachineKit
 import SigabaNeoStd.Machines.Prog.AppendWCost
+import SigabaNeoStd.Machines.Pack.Det
+
+/-!
+# A loop that re-enters one copy of an arbitrary machine
+
+`Def_Foundations_Iterate` composes `K` rounds "`M` on the first frame, then `R`" by unrolling them
+with `Machine.andThenLin`; the description of the result holds `K` copies of `M` and its cost
+bound is `iterFactor ^ K`. This file builds the **re-entrant loop**: one machine with **one copy**
+of each of the closed machines `M`, `R`, `Q` (known only by their run laws and clocks), whose
+control runs a counter loop. Its cost is linear in `K` and polynomial of a fixed degree in the
+costs of `M`, `R`, `Q`.
+
+## Building blocks
+
+* `CRuns m t P F` (closed phases on stores, for every input word): `CRuns.seq`, `CRuns.branch`,
+  `CRuns.mono`, `CRuns.congr`, `cruns_halt`, `cruns_prog`/`cruns_prog_ubp` (compiled framed tape
+  programs, with uniform bounds `Kit.XUBP`), `cruns_mach` (the tidy machine phase `machPhase` of
+  `Def_Foundations_MachineRoutine`: `M` run cleanly with an exact clock, its tapes cleared, so it
+  can be re-entered).
+* **`CRuns.loop`** (store-level law of the loop `loopPTM c m`, cslib-frontier's
+  `repeatUntilBlank` behind a blank test): if the body realizes `F` on the stores with `I` and a
+  non-blank counter `c`, keeps `I` and drops one counter bit per round, then from `I s` with
+  `|s c| ≤ K` the loop realizes `OracleComp.iterate |s c| F s` within `K · (t + 1) + 2` steps.
+
+## The loop machine `loopMachine M R Q N K`
+
+Tapes: the phases of `M`, `R`, `Q` (`2 · tapes + 3` each) and six loop tapes (state word `stT`,
+counter `cnT`, four scratch tapes): `2 (M.tapes + R.tapes + Q.tapes) + 15` tapes. The machine loads
+its input `x` on `stT`, writes `K` ones on `cnT` (`prog0`), and runs `K` rounds of the body
+`prog1 ; machPhase M ; prog2 ; machPhase R ; prog3`:
+
+* `prog1`: the state word `frame u ++ rest`: `u` to the input of `M` (`unfrP`);
+* `M` on `u`, output `w`;
+* `prog2`: `frame w ++ rest` to the input of `R` (`frP`, two `appT`), the other tapes cleared;
+* `R`, output `y`; `prog3`: `y` is the new state word, one counter bit dropped;
+
+then `prog4` moves the state word to `Q`, runs `Q` and emits its output.
+
+## Main results
+
+* **`run_loopMachine`**: with a kernel `step` and an *indexed* invariant `Inv j` (`j` rounds
+  left) such that every `x` with `Inv (j+1) x` is `frame u ++ rest` with
+  `(M.run u).bind (fun w => R.run (frame w ++ rest)) = step x`, and `step` maps `Inv (j+1)` into
+  `Inv j`: on `x` with `Inv K x` and `|x| ≤ N`,
+  `(loopMachine M R Q N K).run x = (kpow step K x).bind Q.run`. No length bound on the
+  intermediate words is needed (they are outputs of `R`, at most `R.time` long).
+* `run_loopMachine_eq_iterate`: a drop-in replacement for `Iterate.iterate M R Q n K` under the
+  hypotheses of `Iterate.run_iterate_of`.
+* `deterministic_loopMachine`.
+* **Cost.** `cost_loopMachine` (exact: `loopTime + 6 · loopStates · 3^tapes · entryBits`),
+  `states_loopMachine`, `loopStates_le` (`≤ 60 K + machStates M + machStates R + machStates Q +
+  4000`), **`loopTime_le`**: `loopTime ≤ K · (machTime M + machTime R + 7000 D²) + machTime Q +
+  100 D²` with `D = N + K + M.time + R.time + Q.time + 1` and
+  `machTime A ≤ (5 A.tapes + 8)(A.time + 1) + 10` (`machTime_le`): linear in `K` and in the clocks
+  of the machine phases, quadratic only through the tape programs that move the words.
+  `cost_loopMachine_le`: `cost ≤ loopTime + 6 S · 3^15 · (descLen M · descLen R · descLen Q)² ·
+  (64 + 8 (M.tapes + R.tapes + Q.tapes) + S)`. **`cost_loopMachine_le_pow`**:
+  `cost ≤ loopC R Q N K · cost(M)^6`, `loopC` explicit in `R, Q, N, K` (polynomial in `K`).
+
+**Why degree 6 and not 1.** The description of any machine running `M` as a sub-phase must hold
+`M`'s table; `machPhase` (the tidy run) needs `M.states · (M.time + 1)` control states (an exact
+clock) and `2 · M.tapes + 3` tapes, so `3^tapes` is squared: the description of the loop machine
+is `O(states(M) · time(M) · descLen(M)^2 · …)`. A cost linear in `cost(M)` would need a phase
+reusing `M`'s tapes without shadows and without a clock in the control.
+-/
 
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
@@ -110,7 +175,8 @@ noncomputable def loopPTM {S : Type} (c : Fin n) (m : MultiTapePTM n Bool S Empt
 bit, then the loop, from a store satisfying `I` with a counter of at most `K` bits, runs `F`
 `|s c|` times, within `K · (t + 1) + 2` steps. -/
 theorem CRuns.loop {S : Type} (c : Fin n) {m : MultiTapePTM n Bool S Empty} {t : ℕ}
-    {I : Store n → Prop} {F : Store n → ProbComp (Store n)} (h : CRuns m t I F)
+    {I : Store n → Prop} {F : Store n → ProbComp (Store n)}
+    (h : CRuns m t (fun s => I s ∧ s c ≠ []) F)
     (hdec : ∀ s, I s → s c ≠ [] → ∀ s' ∈ (ProbComp.eval (F s)).support,
       I s' ∧ (s' c).length + 1 = (s c).length)
     (K : ℕ) :
@@ -127,7 +193,10 @@ theorem CRuns.loop {S : Type} (c : Fin n) {m : MultiTapePTM n Bool S Empty} {t :
       (rounds := L - 1) (s₀ := s) (ws := id) Function.injective_id
       (step := fun u => ProbOracleComp.sample (F u)) (last := fun u => ProbOracleComp.sample (F u))
       (fun j u => I u ∧ (u c).length = L - j) ⟨hI, by simp [hL]⟩
-      (fun j _ u hu => h x o u hu.1) (fun u hu => h x o u hu.1)
+      (fun j _ u hu => h x o u ⟨hu.1, by
+        intro he; have := hu.2; rw [he] at this; simp at this; omega⟩)
+      (fun u hu => h x o u ⟨hu.1, by
+        intro he; have := hu.2; rw [he] at this; simp at this; omega⟩)
       (fun j hj u hu OS oracle st st' u' hu' => by
         have hu'' := mem_support_of_runWith_sample hu'
         have hne : u c ≠ [] := by
@@ -702,20 +771,20 @@ theorem length_le_of_mem_bind (u rest y : List Bool)
   exact length_le_time_of_mem_run R _ y hy
 
 variable {M R Q}
-variable (step : List Bool → PMF (List Bool)) (Inv : List Bool → Prop)
-  (hround : ∀ x, Inv x → ∃ u rest, x = MultiTapeTM.frame u ++ rest ∧
+variable (step : List Bool → PMF (List Bool)) (Inv : ℕ → List Bool → Prop)
+  (hround : ∀ j x, Inv (j + 1) x → ∃ u rest, x = MultiTapeTM.frame u ++ rest ∧
     ((M.run u).bind fun w => R.run (MultiTapeTM.frame w ++ rest)) = step x)
-  (hinv : ∀ x, Inv x → ∀ y ∈ (step x).support, Inv y)
+  (hinv : ∀ j x, Inv (j + 1) x → ∀ y ∈ (step x).support, Inv j y)
 
 include hround hinv in
 /-- **The law of the loop**: `K` rounds from the clean store of `x` are `K` steps of the kernel. -/
 theorem eval_iterate_bodyF (L : ℕ) (hL : R.time ≤ L) :
-    ∀ (K : ℕ) (x : List Bool), Inv x → x.length ≤ L →
+    ∀ (K : ℕ) (x : List Bool), Inv K x → x.length ≤ L →
       ProbComp.eval (OracleComp.iterate K (bodyF M R Q) (cl M R Q x K)) =
         (kpow step K x).map fun y => cl M R Q y 0
   | 0, x, _, _ => by simp [kpow]
   | K + 1, x, hx, hxL => by
-    obtain ⟨u, rest, rfl, hs⟩ := hround x hx
+    obtain ⟨u, rest, rfl, hs⟩ := hround K x hx
     rw [OracleComp.iterate_succ_bind, ProbComp.eval_bind, eval_bodyF]
     simp only [kpow]
     rw [← hs]
@@ -728,36 +797,45 @@ theorem eval_iterate_bodyF (L : ℕ) (hL : R.time ≤ L) :
     have hyS : y ∈ (step (MultiTapeTM.frame u ++ rest)).support := by
       rw [← hs]; exact (PMF.mem_support_bind_iff _ _ _).mpr ⟨w, hw, hy⟩
     simp only [Function.comp_apply, Nat.add_sub_cancel]
-    exact eval_iterate_bodyF L hL K y (hinv _ hx y hyS)
+    exact eval_iterate_bodyF L hL K y (hinv _ _ hx y hyS)
       ((length_le_time_of_mem_run R _ y hy).trans hL)
 
 include hround hinv in
 /-- **The phases after loading the input are a phase on stores.** -/
 theorem cruns_main (N K : ℕ) :
     CRuns (mainPTM M R Q K) (mainTime M R Q N K)
-      (fun s => ∃ x, s = inputStore (stT M R Q) x ∧ Inv x ∧ x.length ≤ N) (mainF M R Q K) := by
+      (fun s => ∃ x, s = inputStore (stT M R Q) x ∧ Inv K x ∧ x.length ≤ N) (mainF M R Q K) := by
   set L := N + R.time
   have hb := (cruns_body M R Q L K).mono le_rfl
-    (P' := fun s => ∃ x j, s = cl M R Q x j ∧ Inv x ∧ x.length ≤ L ∧ j ≤ K)
+    (P' := fun s => (∃ x j, s = cl M R Q x j ∧ Inv j x ∧ x.length ≤ L ∧ j ≤ K) ∧
+      s (cnT M R Q) ≠ [])
     (by
-      rintro s ⟨x, j, rfl, hx, hxL, hj⟩
-      obtain ⟨u, rest, rfl, -⟩ := hround x hx
-      exact ⟨u, rest, j, rfl, hxL, hj⟩)
+      rintro s ⟨⟨x, j, rfl, hx, hxL, hj⟩, hne⟩
+      rw [cl_cnt] at hne
+      obtain ⟨j, rfl⟩ : ∃ j', j = j' + 1 := ⟨j - 1, by
+        rcases j with _ | j
+        · exact absurd rfl hne
+        · omega⟩
+      obtain ⟨u, rest, rfl, -⟩ := hround j x hx
+      exact ⟨u, rest, j + 1, rfl, hxL, hj⟩)
   have hloop := hb.loop (cnT M R Q) (by
     rintro s ⟨x, j, rfl, hx, hxL, hj⟩ hne s' hs'
-    obtain ⟨u, rest, rfl, hs⟩ := hround x hx
+    rw [cl_cnt] at hne
+    obtain ⟨j, rfl⟩ : ∃ j', j = j' + 1 := ⟨j - 1, by
+      rcases j with _ | j
+      · exact absurd rfl hne
+      · omega⟩
+    obtain ⟨u, rest, rfl, hs⟩ := hround j x hx
     rw [eval_bodyF, PMF.mem_support_bind_iff] at hs'
     obtain ⟨w, hw, hs'⟩ := hs'
     obtain ⟨y, hy, rfl⟩ := (PMF.mem_support_map_iff _ _ _).mp hs'
     have hyS : y ∈ (step (MultiTapeTM.frame u ++ rest)).support := by
       rw [← hs]; exact (PMF.mem_support_bind_iff _ _ _).mpr ⟨w, hw, hy⟩
-    rw [cl_cnt] at hne ⊢
-    have hj0 : j ≠ 0 := by rintro rfl; exact hne rfl
-    refine ⟨⟨y, j - 1, rfl, hinv _ hx y hyS,
+    refine ⟨⟨y, j, by simp, hinv _ _ hx y hyS,
       (length_le_time_of_mem_run R _ y hy).trans (by omega), by omega⟩, ?_⟩
-    rw [cl_cnt]; simp; omega) K
+    rw [cl_cnt, cl_cnt]; simp) K
   have h0 := (cruns_prog_ubp (prog0 M R Q K) (wf_prog0 M R Q K) (xubp_prog0 M R Q N K)).mono le_rfl
-    (P' := fun s => ∃ x, s = inputStore (stT M R Q) x ∧ Inv x ∧ x.length ≤ N)
+    (P' := fun s => ∃ x, s = inputStore (stT M R Q) x ∧ Inv K x ∧ x.length ≤ N)
     (by
       rintro s ⟨x, rfl, -, hxN⟩ t
       simp only [inputStore, Function.update_apply]
@@ -796,18 +874,18 @@ theorem cruns_main (N K : ℕ) :
     induction K generalizing x with
     | zero => simp [kpow] at hy; subst hy; omega
     | succ K ih =>
-      obtain ⟨u, rest, rfl, hs⟩ := hround x hx
+      obtain ⟨u, rest, rfl, hs⟩ := hround K x hx
       rw [kpow, PMF.mem_support_bind_iff] at hy
       obtain ⟨z, hz, hy⟩ := hy
       rw [← hs] at hz
-      exact ih z (hinv _ hx z (by rw [← hs]; exact hz)) hy
+      exact ih z (hinv _ _ hx z (by rw [← hs]; exact hz)) hy
         ((length_le_of_mem_bind M R u rest z hz).trans (by omega)))
   refine (hall.mono le_rfl fun s hs => hs).congr ?_
   · intro s _; rfl
 
 include hround hinv in
 /-- **The law of the phases after loading the input.** -/
-theorem eval_mainF (N K : ℕ) (x : List Bool) (hx : Inv x) (hxN : x.length ≤ N) :
+theorem eval_mainF (N K : ℕ) (x : List Bool) (hx : Inv K x) (hxN : x.length ≤ N) :
     (ProbComp.eval (mainF M R Q K (inputStore (stT M R Q) x))).map (fun s => s (oQ M R Q)) =
       (kpow step K x).bind Q.run := by
   unfold mainF
@@ -857,7 +935,7 @@ variable {M R Q}
 include hround hinv in
 /-- **The output law of the loop machine**: on `x` with `Inv x` and `|x| ≤ N`, `K` steps of the
 kernel `step`, then `Q`. -/
-theorem run_loopMachine (N K : ℕ) (x : List Bool) (hx : Inv x) (hxN : x.length ≤ N) :
+theorem run_loopMachine (N K : ℕ) (x : List Bool) (hx : Inv K x) (hxN : x.length ≤ N) :
     (loopMachine M R Q N K).run x = (kpow step K x).bind Q.run := by
   have hload : (ofDeterministic (loadTM (stT M R Q)) :
       MultiTapePTM (nT M R Q) Bool Bool Empty).RunsWords x (fun _ => []) [] (2 * N + 2)
@@ -1087,14 +1165,154 @@ theorem run_loopMachine_eq_iterate (n N K : ℕ) (step : List Bool → PMF (List
     (hinv : ∀ x, Inv x → ∀ y ∈ (step x).support, Inv y) (x : List Bool) (hx : Inv x)
     (hxN : x.length ≤ N) :
     (loopMachine M R Q N K).run x = (Iterate.iterate M R Q n K).run x := by
-  have hr : ∀ x, Inv x → ∃ u rest, x = MultiTapeTM.frame u ++ rest ∧
+  have hr : ∀ (j : ℕ) x, (fun (_ : ℕ) x => Inv x) (j + 1) x → ∃ u rest,
+      x = MultiTapeTM.frame u ++ rest ∧
       ((M.run u).bind fun w => R.run (MultiTapeTM.frame w ++ rest)) = step x := by
-    intro x hx
+    intro _ x hx
     obtain ⟨u, rest, h1, -, h3⟩ := hround x hx
     exact ⟨u, rest, h1, h3⟩
-  rw [run_loopMachine step Inv hr hinv N K x hx hxN,
+  rw [run_loopMachine step (fun _ x => Inv x) hr (fun _ x hx => hinv x hx) N K x hx hxN,
     Iterate.run_iterate_of M R Q n step Inv hround hinv K x hx]
 
 end Cost
+
+/-! ### Determinism -/
+
+section Det
+
+theorem coinIndep_csPTM (A : Machine) (hA : A.Deterministic) : CoinIndep (csPTM A) := by
+  intro q a w o
+  rcases q with _ | ⟨q, n⟩
+  · rfl
+  · simp only [csPTM, csTr]
+    split_ifs
+    · rw [hA q a _ Fin.elim0]
+    · rfl
+
+theorem coinIndep_machPhase (A : Machine) (hA : A.Deterministic) {n : ℕ}
+    (e : Fin (mTapes A) ↪ Fin n) : CoinIndep (machPhase A e) :=
+  (((coinIndep_csPTM A hA).seq (coinIndep_ofDeterministic _)).onWords true).extendTapes e
+
+variable (M R Q : Machine)
+
+/-- **The loop machine of deterministic machines is deterministic.** -/
+theorem deterministic_loopMachine (hM : M.Deterministic) (hR : R.Deterministic)
+    (hQ : Q.Deterministic) (N K : ℕ) : (loopMachine M R Q N K).Deterministic := by
+  have hb : CoinIndep (bodyPTM M R Q) :=
+    (XProg.coinIndep_compile _ (coinFree_prog1 M R Q)).seq ((coinIndep_machPhase M hM _).seq
+      ((XProg.coinIndep_compile _ (coinFree_prog2 M R Q)).seq ((coinIndep_machPhase R hR _).seq
+        (XProg.coinIndep_compile _ (coinFree_prog3 M R Q)))))
+  have hm : CoinIndep (mainPTM M R Q K) :=
+    ((XProg.coinIndep_compile _ (coinFree_prog0 M R Q K)).seq
+      (CoinIndep.branch _ (CoinIndep.repeatUntilBlank _ hb) (coinIndep_ofDeterministic _))).seq
+      ((XProg.coinIndep_compile _ (coinFree_prog4 M R Q)).seq (coinIndep_machPhase Q hQ _))
+  exact deterministic_ofPTM (((coinIndep_ofDeterministic _).seq hm).seq
+    (coinIndep_ofDeterministic _)) _
+
+end Det
+
+/-! ### A bound of degree six in the cost of the iterated machine -/
+
+section Pow
+
+variable (M R Q : Machine)
+
+theorem tapes_le_cost (A : Machine) : A.tapes ≤ A.cost := by
+  have h1 := three_pow_tapes_le A
+  have h2 : A.tapes < 3 ^ A.tapes := Nat.lt_pow_self (by norm_num)
+  unfold Machine.cost; omega
+
+theorem descLen_le_cost (A : Machine) : A.descLen ≤ A.cost := by unfold Machine.cost; omega
+
+theorem time_le_cost (A : Machine) : A.time ≤ A.cost := by unfold Machine.cost; omega
+
+/-- The constant of the clock bound, from `R`, `Q`, `N`, `K`. -/
+def tC (N K : ℕ) : ℕ :=
+  K * (36 + machTime R + 7000 * (1 + (N + K + R.time + Q.time + 1)) ^ 2) + machTime Q +
+    100 * (1 + (N + K + R.time + Q.time + 1)) ^ 2
+
+/-- The constant of the description bound, from `R`, `Q`, `K`. -/
+def sC (K : ℕ) : ℕ := 60 * K + machStates R + machStates Q + 4000
+
+/-- **The constant of the cost bound**: depends on `R`, `Q`, `N`, `K` only. -/
+def loopC (N K : ℕ) : ℕ :=
+  tC R Q N K + 6 * (20 + sC R Q K) * 3 ^ 15 * (R.descLen * Q.descLen) ^ 2 *
+    (92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K)
+
+/-- **The cost of the loop machine is at most `loopC R Q N K · cost(M)^6`**: polynomial of a fixed
+degree in the cost of the iterated machine `M`, whatever the number of rounds `K`. -/
+theorem cost_loopMachine_le_pow (N K : ℕ) :
+    (loopMachine M R Q N K).cost ≤ loopC R Q N K * M.cost ^ 6 := by
+  set c := M.cost with hc
+  have c1 : 1 ≤ c := M.one_le_cost
+  have hk : M.tapes ≤ c := tapes_le_cost M
+  have ht : M.time ≤ c := time_le_cost M
+  have hd : M.descLen ≤ c := descLen_le_cost M
+  have hms : machStates M ≤ 20 * c ^ 2 := machStates_le M
+  have hc2 : 1 ≤ c ^ 2 := Nat.one_le_pow _ _ c1
+  -- the states
+  have hS : loopStates M R Q K ≤ (20 + sC R Q K) * c ^ 2 := by
+    have := loopStates_le M R Q K
+    unfold sC
+    nlinarith
+  -- the clock
+  set D0 := N + K + R.time + Q.time + 1
+  have hD : dPar M R Q N K ≤ (1 + D0) * c := by
+    have : D0 ≤ D0 * c := Nat.le_mul_of_pos_right _ c1
+    have e : (1 + D0) * c = c + D0 * c := by ring
+    rw [e]; unfold dPar; omega
+  have hD2 : dPar M R Q N K ^ 2 ≤ (1 + D0) ^ 2 * c ^ 2 := by
+    calc dPar M R Q N K ^ 2 ≤ ((1 + D0) * c) ^ 2 := Nat.pow_le_pow_left hD 2
+      _ = _ := by ring
+  have hmt : machTime M ≤ 36 * c ^ 2 := by
+    have := machTime_le M
+    have : (5 * M.tapes + 8) * (M.time + 1) ≤ (5 * c + 8) * (c + 1) := by gcongr
+    nlinarith
+  have hT : loopTime M R Q N K ≤ tC R Q N K * c ^ 2 := by
+    have h := loopTime_le M R Q N K
+    unfold tC
+    have e1 : K * (machTime M + machTime R + 7000 * dPar M R Q N K ^ 2) ≤
+        K * ((36 + machTime R + 7000 * (1 + D0) ^ 2) * c ^ 2) := by
+      apply Nat.mul_le_mul_left
+      nlinarith
+    have e2 : machTime Q + 100 * dPar M R Q N K ^ 2 ≤
+        (machTime Q + 100 * (1 + D0) ^ 2) * c ^ 2 := by nlinarith
+    calc loopTime M R Q N K ≤ _ := h
+      _ ≤ K * ((36 + machTime R + 7000 * (1 + D0) ^ 2) * c ^ 2) +
+          (machTime Q + 100 * (1 + D0) ^ 2) * c ^ 2 := by omega
+      _ = _ := by ring
+  -- the description
+  have hE : 64 + 8 * (M.tapes + R.tapes + Q.tapes) + loopStates M R Q K ≤
+      (92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K) * c ^ 2 := by
+    have : M.tapes ≤ c ^ 2 := hk.trans (by nlinarith)
+    nlinarith
+  have hDL : (M.descLen * R.descLen * Q.descLen) ^ 2 ≤ (R.descLen * Q.descLen) ^ 2 * c ^ 2 := by
+    calc (M.descLen * R.descLen * Q.descLen) ^ 2 = M.descLen ^ 2 * (R.descLen * Q.descLen) ^ 2 := by
+          ring
+      _ ≤ c ^ 2 * (R.descLen * Q.descLen) ^ 2 := by gcongr
+      _ = _ := by ring
+  have hcost := cost_loopMachine_le M R Q N K
+  have hdesc : 6 * loopStates M R Q K * 3 ^ 15 * (M.descLen * R.descLen * Q.descLen) ^ 2 *
+      (64 + 8 * (M.tapes + R.tapes + Q.tapes) + loopStates M R Q K) ≤
+      6 * ((20 + sC R Q K) * c ^ 2) * 3 ^ 15 * ((R.descLen * Q.descLen) ^ 2 * c ^ 2) *
+        ((92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K) * c ^ 2) := by gcongr
+  have hc6 : c ^ 2 ≤ c ^ 6 := Nat.pow_le_pow_right c1 (by norm_num)
+  calc (loopMachine M R Q N K).cost
+      ≤ tC R Q N K * c ^ 2 + 6 * ((20 + sC R Q K) * c ^ 2) * 3 ^ 15 *
+          ((R.descLen * Q.descLen) ^ 2 * c ^ 2) *
+          ((92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K) * c ^ 2) := by omega
+    _ ≤ tC R Q N K * c ^ 6 + 6 * (20 + sC R Q K) * 3 ^ 15 * (R.descLen * Q.descLen) ^ 2 *
+          (92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K) * c ^ 6 := by
+        have : c ^ 2 * c ^ 2 * c ^ 2 = c ^ 6 := by ring
+        have e : 6 * ((20 + sC R Q K) * c ^ 2) * 3 ^ 15 * ((R.descLen * Q.descLen) ^ 2 * c ^ 2) *
+            ((92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K) * c ^ 2) =
+            6 * (20 + sC R Q K) * 3 ^ 15 * (R.descLen * Q.descLen) ^ 2 *
+              (92 + 8 * R.tapes + 8 * Q.tapes + sC R Q K) * c ^ 6 := by ring
+        rw [e]
+        have := Nat.mul_le_mul_left (tC R Q N K) hc6
+        omega
+    _ = loopC R Q N K * c ^ 6 := by unfold loopC; ring
+
+end Pow
 
 end Foundations.MLoop
