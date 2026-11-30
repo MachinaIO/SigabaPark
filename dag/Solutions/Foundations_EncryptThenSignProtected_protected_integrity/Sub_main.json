@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignProtected.protected_integrity", "proof_type": "prove", "explanation": "Protected signcryption integrity against a raw strong-signature forger"}
