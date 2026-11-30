@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AuthenticatedRejection.advantage",
+  "proof_type": "prove",
+  "explanation": "Project the real flagged law to the existing CCA game. Each branch agrees with its rejecting version until the first valid decryption. Apply the difference lemma branchwise and the triangle inequality."
+}

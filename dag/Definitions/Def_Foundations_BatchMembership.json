@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BatchMembership",
+  "title": "Batch membership witnesses in a complete binary hash tree",
+  "description": "Construct and parse the ordered root digests of maximal unselected subtrees. Bound their number by an entropy estimate.",
+  "tags": [
+    "foundations",
+    "hashing",
+    "data-structure"
+  ]
+}
