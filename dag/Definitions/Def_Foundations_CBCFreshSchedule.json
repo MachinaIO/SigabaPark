@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCFreshSchedule",
+  "title": "Common-suffix CBC query batches",
+  "description": "An unused block exists under LQ < 2^n; its common extension preserves CBC collisions and makes the scheduled queries prefix-free.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_StandardMACPadding",
+  "title": "Block partition of the ANSI 10-star input encoding",
+  "description": "Splitting a bounded aligned bit vector into n-bit CBC input blocks preserves injectivity. The ansi definition composes this embedding with the native padding embedding.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

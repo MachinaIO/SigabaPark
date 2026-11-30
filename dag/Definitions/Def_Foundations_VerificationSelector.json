@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelector",
+  "title": "Signing-only query selection",
+  "description": "Stops before the selected verification and tracks signing history, replayed queries and malformed requests.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

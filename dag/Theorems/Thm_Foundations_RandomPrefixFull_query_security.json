@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomPrefixFull.query_security",
+  "title": "Randomized prefix encoding at arbitrary keyed maps",
+  "statement": "For adaptive testers making Q queries, two prefix-compatible oracle programs bracket the acceptance gap at additive cost choose(Q,2) times the pairwise prefix-conflict probability. Distinct messages may have equal encodings."
+}

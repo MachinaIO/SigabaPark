@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCTagMachine",
+  "title": "Uniform native CBC-MAC implementation cost",
+  "description": "The explicit bound covers the input converter, bounded chain, finalizer, and the time and description of the block evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

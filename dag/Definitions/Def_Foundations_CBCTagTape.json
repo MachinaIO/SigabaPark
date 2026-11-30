@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCTagTape",
+  "title": "Native CBC-MAC chaining loop",
+  "description": "The explicit CBC tape rounds maintain the current authentication tag, returned by a deterministic finalizer.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

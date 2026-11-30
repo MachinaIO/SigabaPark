@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_StandardMACModes",
+  "title": "Two independent CMAC masks with standard final-block padding",
+  "description": "Full blocks and incomplete 10-star padded blocks use separate masks and have a concrete adaptive prefix loss.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelMACGame",
+  "title": "PMAC0 adaptive PRF reduction",
+  "description": "The two typed oracle reductions make at most QL and Q calls. Their distinguishing gaps add to choose(QL,2)/p and choose(Q,2)/|Y|.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

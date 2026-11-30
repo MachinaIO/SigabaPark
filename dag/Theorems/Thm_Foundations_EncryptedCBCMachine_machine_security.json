@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.EncryptedCBCMachine.machine_security",
+  "title": "ECBC outer-machine and inner-query reduction",
+  "statement": "For a certified keyed CBC forwarding encoder the outer reduction pays a single native bit-security term. The inner block budget and statistical CBC and birthday terms are explicit."
+}

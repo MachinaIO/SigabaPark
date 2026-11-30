@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DualMaskPrefixGame",
+  "title": "Two-class CMAC prefix-encoding game",
+  "description": "On any finite set of distinct classified messages the two independent CMAC masks meet the adaptive prefix bound with loss choose(Q,2)/|X|.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

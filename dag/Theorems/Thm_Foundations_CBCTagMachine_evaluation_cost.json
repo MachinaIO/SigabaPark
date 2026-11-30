@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCTagMachine.evaluation_cost",
+  "title": "Uniform native CBC-MAC implementation cost",
+  "statement": "The explicit bound covers the input converter, bounded chain, finalizer, and the time and description of the block evaluator."
+}

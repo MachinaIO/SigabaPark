@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.StandardMACModes.cmac_query_bound",
+  "proof_type": "prove",
+  "explanation": "Full blocks and incomplete 10-star padded blocks use separate masks and have a concrete adaptive prefix loss."
+}

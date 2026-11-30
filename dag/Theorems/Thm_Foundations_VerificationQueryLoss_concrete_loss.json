@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationQueryLoss.concrete_loss",
+  "title": "Verification-query success loss",
+  "statement": "A uniform epsilon bound on the signing-only selector games yields native verification success at most A.time times epsilon."
+}

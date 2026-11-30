@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationReplay.native_replay",
+  "proof_type": "prove",
+  "explanation": "For every native probabilistic machine and MAC the true verification game has precisely the same law as recording the authentic result and replying reject on every valid fresh verification."
+}

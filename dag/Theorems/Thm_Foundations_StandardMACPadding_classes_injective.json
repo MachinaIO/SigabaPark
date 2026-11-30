@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.StandardMACPadding.classes_injective",
+  "title": "Unambiguous CMAC final-block classes",
+  "statement": "Full terminal blocks and incomplete 10-star-padded terminal blocks have an injective typed class representation, including the empty tail."
+}

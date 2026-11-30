@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DualMaskPrefixGame.query_security",
+  "title": "Two-class CMAC prefix-encoding game",
+  "statement": "On any finite set of distinct classified messages the two independent CMAC masks meet the adaptive prefix bound with loss choose(Q,2)/|X|."
+}

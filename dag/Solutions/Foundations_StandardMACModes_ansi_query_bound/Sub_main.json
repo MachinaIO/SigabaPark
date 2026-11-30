@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.StandardMACModes.ansi_query_bound",
+  "proof_type": "prove",
+  "explanation": "The adaptive PRF bound includes the extra 10-star padding block and truncation to any output width at most the block width."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCTagMachine.evaluation_cost",
+  "proof_type": "prove",
+  "explanation": "The explicit bound covers the input converter, bounded chain, finalizer, and the time and description of the block evaluator."
+}

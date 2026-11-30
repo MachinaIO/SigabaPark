@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncryptedCBCGame",
+  "title": "ECBC from two independent keyed functions",
+  "description": "The outer ECBC distinguisher uses at most Q queries. The bound adds the inner distinguishing loss for Q(L+1) queries and concrete CBC and birthday terms.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

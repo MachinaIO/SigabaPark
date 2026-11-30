@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncryptedCBCMachine.machine_security",
+  "proof_type": "prove",
+  "explanation": "For a certified keyed CBC forwarding encoder the outer reduction pays a single native bit-security term. The inner block budget and statistical CBC and birthday terms are explicit."
+}

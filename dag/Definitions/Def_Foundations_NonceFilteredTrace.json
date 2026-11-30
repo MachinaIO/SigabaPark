@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceFilteredTrace",
+  "title": "Nonce-filter transcript correctness",
+  "description": "The signed triples coincide with the typed signing history and all forwarded nonces are distinct.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
