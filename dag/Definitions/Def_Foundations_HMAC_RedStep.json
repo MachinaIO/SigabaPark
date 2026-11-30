@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_RedStep","title":"A complete NMAC keyed-oracle step","description":"The framed two-cascade evaluator, query validation and carry-along key implement the stateless keyed oracle for valid, invalid and zero-length inputs.","tags":["foundations","hmac","machines","reduction"]}

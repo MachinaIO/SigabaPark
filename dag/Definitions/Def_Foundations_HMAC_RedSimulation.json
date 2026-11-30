@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_RedSimulation","title":"The closed adaptive NMAC key-game simulator","description":"Compiles the keyed query handler to an inlined routine, supplies the raw key as initial state, and projects the simulated adversary output. The simulator has an explicit overhead bound.","tags":["foundations","hmac","machines","reduction"]}

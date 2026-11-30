@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_RedUniform","title":"Uniform polynomial cost of HMAC hybrid adversaries","description":"Combines the raw-key simulator, the two PRF hybrid wrappers, the PRG challenge wrapper, and the common forwarding adversary under a single cost bound with constants quantified before all parameters.","tags":["foundations","hmac","machines","reduction"]}
