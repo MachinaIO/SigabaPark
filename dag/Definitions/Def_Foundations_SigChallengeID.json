@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeID",
+  "title": "Challenge\u2013response identification using MACs or signatures",
+  "description": "Explicit tape programs implement all five ID algorithms with either the MAC or signature primitive.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

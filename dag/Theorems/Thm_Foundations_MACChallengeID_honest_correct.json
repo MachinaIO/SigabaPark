@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.honest_correct",
+  "title": "Honest correctness of MAC challenge\u2013response identification",
+  "statement": "For any correct MAC admitting n-bit messages, all honest runs of the concrete identification machines accept."
+}

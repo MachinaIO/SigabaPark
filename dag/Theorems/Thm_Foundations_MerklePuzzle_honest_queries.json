@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.honest_queries",
+  "title": "Honest query counts for Protocol 10.1",
+  "statement": "Alice uses exactly three forward cipher queries per public puzzle. Bob checks every key and makes two further inverse queries precisely on success."
+}

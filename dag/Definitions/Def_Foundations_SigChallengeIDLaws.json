@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDLaws",
+  "title": "Challenge\u2013response machine laws",
+  "description": "Uniform verifier challenges on arbitrary commitments, correct honest interaction and cost accounting for the shared tape construction.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.verifier_open_law",
+  "title": "Verifier-open law in the active identification games",
+  "statement": "For every reachable or arbitrary state and commitment, an enabled verifier-open operation returns an indexed fresh uniform challenge and records exactly that challenge and the impersonation flag. Disabled requests preserve state."
+}

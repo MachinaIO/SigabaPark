@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RainbowTable.storage_coverage",
+  "title": "Space and coverage of a rainbow table",
+  "statement": "A table of r pairs of n-bit endpoints occupies exactly 2nr bits. Its represented chain positions cover a uniformly random n-bit word with probability at most rt divided by 2^n, even with mergers."
+}
