@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_SCost", "title": "Hash-and-sign: constants of the cost of B_S", "description": "Constants depending only on the parameters and linear bounds in Y = cost s + cost hI + cost A of the bounds N, Nx, the primitive counts of B_S's routine programs.", "tags": ["foundations", "hash-and-sign", "reduction"]}
