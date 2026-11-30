@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisBlockEvaluation",
+  "title": "Concrete quotient-ring polynomial evaluation for streamed blocks",
+  "description": "Concrete quotient-ring polynomial evaluation for streamed blocks.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

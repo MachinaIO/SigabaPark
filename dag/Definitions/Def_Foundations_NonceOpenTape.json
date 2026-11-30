@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceOpenTape",
+  "title": "Decryption argument and verification tape programs",
+  "description": "Decryption argument and verification tape programs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

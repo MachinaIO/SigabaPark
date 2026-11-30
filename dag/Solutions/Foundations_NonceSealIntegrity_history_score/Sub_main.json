@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceSealIntegrity.history_score",
+  "proof_type": "prove",
+  "explanation": "Use the concrete encryption law on admitted queries and project the state through the full oracle execution. Split the final opening at the real parser limit and apply replay-preserving verification."
+}

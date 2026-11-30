@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisPolynomial",
+  "title": "Decoding into the quotient by the specified GCM polynomial",
+  "description": "Decoding into the quotient by the specified GCM polynomial.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

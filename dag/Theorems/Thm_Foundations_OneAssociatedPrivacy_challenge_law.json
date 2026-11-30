@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedPrivacy.challenge_law",
+  "title": "One-time associated-data rejection hybrid with one cipher challenge",
+  "statement": "The observable rejection hybrid equals a simulator that obtains at most one admitted left-or-right encryption, signs the ciphertext and associated data, and handles every decryption from the public transcript."
+}

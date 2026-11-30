@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealPrivacy",
+  "title": "Exact CPA forwarding law for the compiled nonce EtM cipher",
+  "description": "Exact CPA forwarding law for the compiled nonce EtM cipher.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceSealReduction.experiment_laws",
+  "title": "Nonce EtM privacy and integrity reductions at experiment level",
+  "statement": "The entire averaged privacy transcript equals forwarding to the nonce-cipher host. The complete ciphertext-integrity experiment is bounded by running the signing-host simulator and the explicit bounded final-submission machine. Both simulators use one host call per admitted query."
+}

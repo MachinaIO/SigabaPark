@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisByteTape",
+  "title": "GHASH padding and 64-bit byte-length fields on tapes",
+  "description": "GHASH padding and 64-bit byte-length fields on tapes.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

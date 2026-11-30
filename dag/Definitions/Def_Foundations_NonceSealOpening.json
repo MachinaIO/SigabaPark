@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealOpening",
+  "title": "Observable decryption law and malformed-ciphertext rejection",
+  "description": "Observable decryption law and malformed-ciphertext rejection.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

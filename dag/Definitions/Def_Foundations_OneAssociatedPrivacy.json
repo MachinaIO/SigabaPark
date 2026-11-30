@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OneAssociatedPrivacy",
+  "title": "Public simulation of the one-time rejection hybrid",
+  "description": "Public simulation of the one-time rejection hybrid.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

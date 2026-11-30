@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceSealPrivacy.oracle_law",
+  "proof_type": "prove",
+  "explanation": "Compare all admission branches and substitute the encryption machine law on admitted requests."
+}

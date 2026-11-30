@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisMultiplyTape",
+  "title": "Clocked shift-and-XOR multiplication on tapes",
+  "description": "Clocked shift-and-XOR multiplication on tapes.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

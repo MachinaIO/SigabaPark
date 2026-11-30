@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisByteTape.ghash",
+  "proof_type": "prove",
+  "explanation": "Verify block assembly and fixed-width chunking, then use the shift-and-XOR multiplier inside the compiled Horner loop and identify the resulting positive-power polynomial."
+}

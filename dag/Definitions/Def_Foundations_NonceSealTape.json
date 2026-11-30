@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealTape",
+  "title": "Encryption input, carry and output tape programs",
+  "description": "Encryption input, carry and output tape programs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}
