@@ -1,0 +1,1 @@
+{"name":"Foundations_ConversationHybridError","title":"Precision loss of local transcript synthesis","description":"For i real and j simulated local calls, the compiled one-conversation distinguishing advantage changes by at most twice i times the real error plus j times the simulation error.","tags":["foundations","identification","machines"]}

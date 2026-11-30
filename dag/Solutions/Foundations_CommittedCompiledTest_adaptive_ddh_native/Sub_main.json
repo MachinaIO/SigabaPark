@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CommittedCompiledTest.adaptive_ddh_native", "proof_type": "prove", "explanation": "Each gate-indexed distinguisher is a compiled DDH tester. The bound charges both pad blocks and the entire finite-precision terminal simulation."}

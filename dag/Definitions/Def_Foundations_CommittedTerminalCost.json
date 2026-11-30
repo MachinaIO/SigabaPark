@@ -1,0 +1,1 @@
+{"name":"Foundations_CommittedTerminalCost","title":"Joint polynomial cost of adaptive terminal simulation","description":"Charges the actual initial sampler, arithmetic and terminal adversary once, with polynomial bound uniform in the group size, dimensions, precision and tape width.","tags":["foundations","sigma-protocol","machines"]}

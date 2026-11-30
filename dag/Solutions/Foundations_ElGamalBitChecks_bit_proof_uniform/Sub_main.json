@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ElGamalBitChecks.bit_proof_uniform", "proof_type": "prove", "explanation": "Bounds the five native phases of the actual encrypted-bit OR protocol."}

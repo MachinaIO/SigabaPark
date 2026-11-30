@@ -1,0 +1,1 @@
+{"name": "Foundations.ElGamalBitChecks.bit_proof_uniform", "title": "Uniform cost of the encrypted-bit disjunction", "statement": "Bounds the five native phases of the actual encrypted-bit OR protocol."}

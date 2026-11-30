@@ -1,0 +1,1 @@
+{"name": "Foundations.CommittedCompiledTest.adaptive_ddh_native", "title": "Adaptive committed-circuit security from native DDH tests", "statement": "Each gate-indexed distinguisher is a compiled DDH tester. The bound charges both pad blocks and the entire finite-precision terminal simulation."}
