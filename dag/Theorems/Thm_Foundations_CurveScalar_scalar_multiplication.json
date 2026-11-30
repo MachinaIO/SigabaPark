@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CurveScalar.scalar_multiplication",
+  "title": "Costed scalar multiplication for certified curves",
+  "statement": "For a valid curve, any reduced base point and any scalar fitting the public bit width, the explicit machine returns the external encoding of the certified double-and-add algorithm. Its cost reuses a single fixed-width round implementation."
+}

@@ -44,5 +44,5 @@ theorem run_vertical (p : ℕ) (hp : 1<p) (x y v z : ℕ) (hx : x<p) (hy : y<p) 
   have hs' : ∀ t∈[(y+z)%p,x,y,v,z],t<p := by simpa using And.intro hmod ⟨hx,hy,hv,hz⟩
   have law := run_less p hp _ hs' (.r 0) (.c 1) (by simp [Arg.OK]) trivial
   change (less p [(y+z)%p,x,y,v,z].length (.r 0) (.c 1)).M.run (encodeTuple (fields p [(y+z)%p,x,y,v,z])) = _
-  simpa only [Arg.get,Nat.mod_eq_of_lt hp,List.getElem?_cons_zero,Option.getD_some,Nat.lt_one_iff] using law
+  simpa only [Arg.get_r,Arg.get_c,Nat.mod_eq_of_lt hp,List.getElem?_cons_zero,Option.getD_some,Nat.lt_one_iff] using law
 end Foundations.CurveCase

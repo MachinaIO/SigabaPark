@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RepresentationLog.extract",
+  "proof_type": "prove",
+  "explanation": "Use cancellation in the prime-order exponent field, then evaluate the four field instructions on the supplied scalar words."
+}

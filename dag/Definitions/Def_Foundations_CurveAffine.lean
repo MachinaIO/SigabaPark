@@ -60,7 +60,11 @@ theorem chord_run (P : EC) (hp : 3<P.p) (ha : P.a<P.p) (x y v z : ℕ)
     ModArith.take_toBits _ _ _ (width_le P (by omega))
   dsimp only
   apply (emit_run P (by omega) (chordCode P) [x,y,v,z] hw hs (pairExpr P 3 0)).trans
-  simp only [chordCode,execute,Instr.value,Op.get,Arg.get,List.getElem?_cons_zero,List.getElem?_cons_succ,
+  have plus (p a b : ℕ) : Op.plus.get p a b=(a+b)%p := rfl
+  have minus (p a b : ℕ) : Op.minus.get p a b=DLog.ECParams.subm p a b := rfl
+  have times (p a b : ℕ) : Op.times.get p a b=a*b%p := rfl
+  have inv (p a b : ℕ) : Op.fermat.get p a b=DLog.ECParams.invm p a := rfl
+  simp only [chordCode,execute,Instr.value,plus,minus,times,inv,Arg.get_r,Arg.get_c,List.getElem?_cons_zero,List.getElem?_cons_succ,
     Option.getD_some,fields,List.map_cons,List.map_nil,pairExpr,eval,List.map_id_fun,id_eq,
     DLog.ECParams.encPoint,DHM.bitsLE_eq_toBits,ht,List.cons_append,List.nil_append]
   simp [DLog.ECParams.subm,Nat.mod_mod,Nat.mod_mul_mod,Nat.mul_mod_mod,Nat.mod_add_mod,Nat.add_mod_mod,
@@ -95,7 +99,11 @@ theorem tangent_run (P : EC) (hp : 3<P.p) (ha : P.a<P.p) (x y v z : ℕ)
     ModArith.take_toBits _ _ _ (width_le P (by omega))
   dsimp only
   apply (emit_run P (by omega) (tangentCode P) [x,y,v,z] hw hs (pairExpr P 3 0)).trans
-  simp only [tangentCode,execute,Instr.value,Op.get,Arg.get,List.getElem?_cons_zero,List.getElem?_cons_succ,
+  have plus (p a b : ℕ) : Op.plus.get p a b=(a+b)%p := rfl
+  have minus (p a b : ℕ) : Op.minus.get p a b=DLog.ECParams.subm p a b := rfl
+  have times (p a b : ℕ) : Op.times.get p a b=a*b%p := rfl
+  have inv (p a b : ℕ) : Op.fermat.get p a b=DLog.ECParams.invm p a := rfl
+  simp only [tangentCode,execute,Instr.value,plus,minus,times,inv,Arg.get_r,Arg.get_c,List.getElem?_cons_zero,List.getElem?_cons_succ,
     Option.getD_some,fields,List.map_cons,List.map_nil,pairExpr,eval,List.map_id_fun,id_eq,
     DLog.ECParams.encPoint,DHM.bitsLE_eq_toBits,ht,List.cons_append,List.nil_append]
   simp [DLog.ECParams.subm,Nat.mod_mod,Nat.mod_mul_mod,Nat.mul_mod_mod,Nat.mod_add_mod,Nat.add_mod_mod,

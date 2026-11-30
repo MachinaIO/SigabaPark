@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CurvePoint.complete_addition",
+  "proof_type": "prove",
+  "explanation": "Read the two tags, decode coordinates, test for distinct abscissas or a vertical line, and invoke the verified straight-line field programs."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CurveScalar.scalar_multiplication",
+  "proof_type": "prove",
+  "explanation": "Loop on the scalar bits and maintain the power and accumulator coordinates. Prove the loop agrees with smulAux for the public fuel, then prove fuel independence for every sufficient bit width."
+}

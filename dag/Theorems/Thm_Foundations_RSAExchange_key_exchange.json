@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAExchange.key_exchange",
+  "title": "Anonymous RSA key exchange",
+  "statement": "Uniform polynomial-cost RSA trapdoor machines induce a key exchange with perfect agreement and concrete passive key-recovery security under RSA hardness, accounting for rejection sampling and both reduction costs."
+}

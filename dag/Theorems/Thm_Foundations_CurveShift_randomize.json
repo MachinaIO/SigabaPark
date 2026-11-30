@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CurveShift.randomize",
+  "title": "Compiled randomization of a certified elliptic-curve discrete logarithm",
+  "statement": "Given the raw challenge aG the machine samples T fair bits, evaluates (a+s)G, and retains its shift and the shifted point for the reduction. The stage bound charges all computations."
+}

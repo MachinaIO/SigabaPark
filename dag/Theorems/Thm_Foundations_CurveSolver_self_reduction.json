@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CurveSolver.self_reduction",
+  "title": "Costed random self-reduction of discrete logarithms on certified elliptic curves",
+  "statement": "For every valid curve and subgroup input, one explicit machine returns failure or the canonical logarithm. Its success differs from uniform-input average success by at most q divided by two to the number of random bits. The multiplicative cost bound is independent of the supplied discrete-log solver."
+}
