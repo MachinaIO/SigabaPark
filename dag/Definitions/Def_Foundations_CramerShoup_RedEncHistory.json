@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedEncHistory","title":"Local encryption replay history","description":"Relates the actual packed replay update to the Cramer–Shoup hybrid encryption oracle, including repeated and malformed requests.","tags":["foundations","cramer-shoup","reductions"]}

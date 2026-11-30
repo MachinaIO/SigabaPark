@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedDecProbe","title":"Packed decryption prefix test","description":"Proves a bounded machine reads the three challenge-prefix fields from either private layout, invokes the canonical ciphertext test and keeps the original query and private state.","tags":["foundations","cramer-shoup","reductions"]}

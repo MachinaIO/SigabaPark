@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedTableRun","title":"Exact runs for all four concrete reduction tables","description":"Discharges the inliner law for the DDH, KDF, TCR and AE wrapper machines against the exact private-state semantics of their installed query programs.","tags":["foundations","cramer-shoup","reductions"]}

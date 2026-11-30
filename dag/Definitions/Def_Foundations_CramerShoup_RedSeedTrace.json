@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedSeedTrace","title":"Reachable private state of the four reductions","description":"Relates the packed state to a sampled seed, a bounded collision witness and the last challenge ciphertext, including key, tag and view equations.","tags":["foundations","cramer-shoup","reductions"]}

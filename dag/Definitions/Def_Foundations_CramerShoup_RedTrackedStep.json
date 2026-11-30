@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedTrackedStep", "title": "Tracked decryption transition", "description": "The physical TCR decryption channel records the collision candidate while preserving the game answer and replay state.", "tags": ["foundations", "cramer-shoup", "reductions"]}

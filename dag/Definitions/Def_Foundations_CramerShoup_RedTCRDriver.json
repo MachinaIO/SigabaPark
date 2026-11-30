@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedTCRDriver", "title": "TCR driver distribution", "description": "Runs the external commitment, fetches the public view and executes the witness-returning driver on its sampled seed.", "tags": ["foundations", "cramer-shoup", "reductions"]}

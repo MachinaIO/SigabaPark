@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedAccess","title":"Access lemmas for flat and nested reduction states","description":"Proves exact indexed reads of complete framed tuples and of the witness, cached view, replay field and retained seed in the actual reduction packet.","tags":["foundations","cramer-shoup","reductions"]}

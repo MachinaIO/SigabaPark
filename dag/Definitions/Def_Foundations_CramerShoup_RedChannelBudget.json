@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedChannelBudget","title":"Combined time, control and padding for channel tables","description":"Builds a common layout from a finite table of costed local and external machine calls and bounds the resulting four-channel or six-channel inlined adversary uniformly.","tags":["foundations","cramer-shoup","reductions"]}

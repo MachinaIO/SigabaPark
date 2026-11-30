@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedInstalledEnc", "title": "Installed AE encryption", "description": "Executes the external encryption request and installs its wrapped result and replay state for arbitrary host oracles.", "tags": ["foundations", "cramer-shoup", "reductions"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedForwardRoutine","title":"Forwarding the AE challenge on the shared layout","description":"Connects admission testing, the external AE query, ciphertext wrapping and replay storage in a single forwarding routine with clock and state estimates.","tags":["foundations","cramer-shoup","reductions"]}

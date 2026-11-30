@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedSelectCall","title":"Selecting an encryption query while retaining private state","description":"The query machine reorders the actual simulated input, frames the selected query and runs the left/right parser while carrying the private packet unchanged.","tags":["foundations","cramer-shoup","reductions"]}

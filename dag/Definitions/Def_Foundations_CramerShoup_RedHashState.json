@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedHashState","title":"Target digest inside adaptive query processing","description":"Extracts the TCR hash key and target group words from the private state, then runs the supplied hash machine while carrying the request and private packet.","tags":["foundations","cramer-shoup","reductions"]}

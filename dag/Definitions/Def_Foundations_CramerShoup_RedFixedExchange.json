@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedFixedExchange","title":"Fixed private continuation for an external query","description":"Specializes the forwarding engine to deterministic preparation and return machines with the continuation retained through the oracle call.","tags":["foundations","cramer-shoup","reductions"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedDriverSeed", "title": "Sampled view-fetch driver", "description": "A driver with a sampled initial private state and deterministic public view runs the adversary on their joint distribution.", "tags": ["foundations", "cramer-shoup", "reductions"]}
