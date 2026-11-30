@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CRCombiner.spec_uniform",
+  "title": "The concatenation combiner is collision resistant if either component is",
+  "statement": "For fixed message and public-parameter widths and two append-style hash programs, the concatenated machine satisfies Spec if either component has src bits and the explicit polynomial reduction cost fits the gap to tgt bits. All coefficients are parameter-independent."
+}

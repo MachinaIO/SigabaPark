@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_NaorCommitment",
+  "title": "Naor's bit commitment and the double-opening game",
+  "description": "Construction laws, correctness and unconditional binding for every realization. An adversary that opens both bits puts the public mask in the XOR difference set of generator outputs.",
+  "tags": [
+    "foundations",
+    "commitment",
+    "prg",
+    "statistical-binding"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MatrixKDF.spec_uniform",
+  "proof_type": "prove",
+  "explanation": "Apply the leftover-hash statistical bound to the two-universal family of matrices under its exact public seed law, then use the five-tape program cost certificate."
+}
