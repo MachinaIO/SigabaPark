@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMHashMachine","title":"Uniform streaming oracle machine for hashing the concatenated arguments","description":"A fixed deterministic transition table processes the framed parameter and argument words, queries their concatenation and frames the reply.","tags":["foundations","random-oracle","machine"]}

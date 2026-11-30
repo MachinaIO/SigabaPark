@@ -1,0 +1,1 @@
+{"name": "Foundations.ROMModeMachine.domainSeparation_uniform", "title": "Two exact domain-separated ROM modes with uniform implementation cost", "statement": "The same machine on a mode bit and n-bit input realizes two independent ideal functions on n-bit messages. Equality holds for the entire output distribution of any adaptive client. The exact cost is per mode evaluation."}
