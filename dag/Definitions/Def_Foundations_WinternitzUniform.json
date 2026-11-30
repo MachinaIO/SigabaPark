@@ -1,0 +1,1 @@
+{"name":"Foundations_WinternitzUniform","title":"Uniform faithful Winternitz implementation","description":"Assembles key generation, encoder-backed signing and verification into a signature implementation. Proves all IsWinternitzN laws and a single fixed polynomial in the parameters and both supplied machine costs.","tags":["foundations","signatures","implementation","cost"]}

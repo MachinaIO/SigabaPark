@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Winternitz.impl_exists_uniform", "proof_type": "prove", "explanation": "The three concrete machines use batched re-entered chain evaluation, a supplied encoder and a bounded parser for arbitrary verification inputs. Their run and cost laws give the required implementation."}
