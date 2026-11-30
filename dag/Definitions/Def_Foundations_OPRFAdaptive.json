@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OPRFAdaptive",
+  "title": "Computational adaptive receiver simulation",
+  "description": "Adaptive computational composition of a bounded multiround OPRF. A one-session guarantee against machine tests suffices. The constant and degree cover both the inner dialogue and the outer adaptive continuation.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

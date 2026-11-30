@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderRoom",
+  "title": "Bounded replay log capacity check",
+  "description": "Detect whether the persistent encryption log has room for another entry. Every framed ciphertext counts, including an empty ciphertext.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

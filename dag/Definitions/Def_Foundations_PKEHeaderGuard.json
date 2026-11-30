@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderGuard",
+  "title": "Clocked authenticated-header request guard",
+  "description": "Complete eligibility program for both data channels, with the raw input and original private store retained for the selected branch.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

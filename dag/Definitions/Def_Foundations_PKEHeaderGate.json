@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderGate",
+  "title": "Header relay state parser and request admission",
+  "description": "Decode the persistent public key and replay indices, then determine whether the current query is eligible for forwarding. Encryption honors both the clock cap and the single-challenge restriction.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

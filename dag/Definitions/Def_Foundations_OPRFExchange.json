@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OPRFExchange",
+  "title": "Bounded multiround OPRF exchange",
+  "description": "Full alternating rounds from a stored receiver history. The sender starts each session with its persistent secret, and the application receives the receiver's local output only.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OPRFDialogue.sender_computational_uniform",
+  "proof_type": "prove",
+  "explanation": "A computational correct-or-random guarantee for the joint view and key yields adaptive sender simulation for a bounded delivery machine, with a per-session ciphertext-integrity loss."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderUniform",
+  "title": "Uniform cost of the combined header reduction",
+  "description": "Combined cost of the actual four-channel CCA reduction.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

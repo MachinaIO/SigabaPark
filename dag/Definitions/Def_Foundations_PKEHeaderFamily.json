@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderFamily",
+  "title": "Concrete four-channel authenticated-header reduction",
+  "description": "Four concrete header forwarding routines inlined into a single ordinary CCA adversary.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}
