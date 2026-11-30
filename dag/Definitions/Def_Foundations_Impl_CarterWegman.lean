@@ -1065,11 +1065,14 @@ theorem differenceLaw_apply (hdet : HashDet (dufParams pM pF hashKeyLen eps) hIm
         SigabaNeo.Lattices.Algo.dec pF.outLen
           (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₀) = δ := by
     rw [hdg, hdg]
+    exact Iff.rfl
   by_cases hc : SigabaNeo.Lattices.Algo.dec pF.outLen
       (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₁) -
     SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₀) = δ
-  · rw [ind_pos hc]; simp [hPQ.mpr hc]
-  · rw [ind_neg hc]; simp [fun h => hc (hPQ.mp h)]
+  · rw [ind_pos hc, if_pos]
+    exact Eq.symm (@decide_eq_true _ (ZMod.decidableEq _ _ _) (hPQ.mpr hc))
+  · rw [ind_neg hc, if_neg]
+    exact fun h => hc (hPQ.mp (@of_decide_eq_true _ (ZMod.decidableEq _ _ _) h.symm))
 
 /-- **The DUF bound on Game 2's transcript**: for every outcome `x` of Game 2, the DUF event
 holds for at most a fraction `ε` of the keys `k₁` (the book's `Pr[W₂'] ≤ DUFadv[B_H, H] ≤ ε`). -/
@@ -1181,6 +1184,187 @@ theorem prob_ideal_le (hdet : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
     one_div, inv_pow]
 
 end DUF
+
+/-! ### Theorem 7.9 -/
+
+section Main
+
+variable {pM : MAC.Params} {pF : PRF.Params} {hashKeyLen : ℕ} {eps : ℚ} {hImpl : Impl UHF.sig}
+  {fImpl : Impl PRF.sig} {impl : Impl MAC.sig}
+
+/-- **The bound (7.24) of Theorem 7.9**:
+`MACadv[A, I_CW] ≤ PRFadv[B, F] + C(T, 2)/2^n + ε + 2^{-m}` (`T = A.time`) for a PRF adversary
+`B` with the reduction law. -/
+theorem macAdv_le (h : IsCWImpl pM (dufParams pM pF hashKeyLen eps) pF hImpl fImpl impl)
+    (hkey : pM.keyLen = hashKeyLen + pF.keyLen) (hWF : PRF.WellFormed pF fImpl)
+    (hdetF : ∀ k x, ∃ y, PRF.eval pF fImpl k x = PMF.pure y)
+    (hdetH : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
+    (hDUF : UHF.EpsDUF (dufParams pM pF hashKeyLen eps) hImpl) (heps : 0 ≤ eps) (A B : Machine 1)
+    (hB : ReductionLaw pM (dufParams pM pF hashKeyLen eps) pF hImpl A B) :
+    prob (MAC.forgeExp pM impl A) (· = true) ≤
+      |outputsOne (PRF.prfExp pF (PRF.realFun pF fImpl) B) -
+          outputsOne (PRF.prfExp pF (PRF.idealFun pF) B)| +
+        ((A.time.choose 2 : ℝ) / 2 ^ pF.inLen + eps + (1 / 2) ^ pF.outLen) := by
+  rw [forgeExp_eq_real pM _ pF hImpl fImpl impl h hkey A,
+    ← outputsOne_prfExp pM _ pF hImpl A B hB _ (PRFMAC.detFun_real pF fImpl hWF hdetF)]
+  have hi : outputsOne (PRF.prfExp pF (PRF.idealFun pF) B) ≤
+      (A.time.choose 2 : ℝ) / 2 ^ pF.inLen + eps + (1 / 2) ^ pF.outLen := by
+    rw [outputsOne_prfExp pM _ pF hImpl A B hB _ (PRFMAC.detFun_ideal pF)]
+    exact prob_ideal_le hdetH hDUF heps A
+  have := le_abs_self (outputsOne (PRF.prfExp pF (PRF.realFun pF fImpl) B) -
+    outputsOne (PRF.prfExp pF (PRF.idealFun pF) B))
+  linarith
+
+theorem prob_le_one (μ : PMF Bool) : prob μ (· = true) ≤ 1 := by
+  rw [prob_true]
+  exact ENNReal.toReal_le_of_le_ofReal zero_le_one (by rw [ENNReal.ofReal_one]; exact PMF.coe_le_one _ _)
+
+/-- **Theorem 7.9 in bits, given the reduction.** If `F` is well formed, deterministic and secure
+with `λ'` bits, `H` is a deterministic `ε`-DUF over `Z_{2^m}`, and every MAC adversary `A` has a
+PRF adversary `B` with the reduction law and `cost B ≤ C · cost A`, then `I_CW` is a secure MAC
+with `λ` bits as soon as `2^(2λ + 4) · C ≤ 2^λ'`, `2^(λ + 2) · ε ≤ 1`, `λ + 2 ≤ m` (tags `v` of
+`m` bits) and `2λ + 1 ≤ n` (randomizers of `n` bits: the birthday bound). -/
+theorem secure_of_reduction (h : IsCWImpl pM (dufParams pM pF hashKeyLen eps) pF hImpl fImpl impl)
+    (hkey : pM.keyLen = hashKeyLen + pF.keyLen) (hWF : PRF.WellFormed pF fImpl)
+    (hdetF : ∀ k x, ∃ y, PRF.eval pF fImpl k x = PMF.pure y)
+    (hdetH : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
+    (hDUF : UHF.EpsDUF (dufParams pM pF hashKeyLen eps) hImpl) (heps : 0 ≤ eps)
+    (hSec : PRF.Secure pF fImpl) (C : ℕ)
+    (hC : 2 ^ (2 * pM.secBits + 4) * C ≤ 2 ^ pF.secBits)
+    (hε : 2 ^ (pM.secBits + 2) * eps ≤ 1) (hm : pM.secBits + 2 ≤ pF.outLen)
+    (hn : 2 * pM.secBits + 1 ≤ pF.inLen)
+    (hred : ∀ A : Machine 1, ∃ B : Machine 1,
+      ReductionLaw pM (dufParams pM pF hashKeyLen eps) pF hImpl A B ∧ B.cost ≤ C * A.cost) :
+    MAC.Secure pM impl := by
+  intro A
+  obtain ⟨B, hB, hc⟩ := hred A
+  have hadv := macAdv_le h hkey hWF hdetF hdetH hDUF heps A B hB
+  set l := pM.secBits
+  set a := outputsOne (PRF.prfExp pF (PRF.realFun pF fImpl) B) -
+    outputsOne (PRF.prfExp pF (PRF.idealFun pF) B)
+  set P := prob (MAC.forgeExp pM impl A) (· = true)
+  set c : ℝ := (A.cost : ℝ) with hcdef
+  set T : ℝ := (A.time : ℝ) with hTdef
+  have hc1 : (1 : ℝ) ≤ c := by rw [hcdef]; exact_mod_cast Machine.one_le_cost A
+  have hTc : T ≤ c := by
+    rw [hTdef, hcdef]; exact_mod_cast (show A.time ≤ A.cost from Nat.le_add_right _ _)
+  have hT0 : 0 ≤ T := by rw [hTdef]; positivity
+  have hpow : (0 : ℝ) < 2 ^ l := by positivity
+  unfold WinBits
+  by_cases hbig : (2 : ℝ) ^ l ≤ c
+  · calc (2 : ℝ) ^ l * P ≤ 2 ^ l * 1 :=
+          mul_le_mul_of_nonneg_left (prob_le_one _) hpow.le
+      _ ≤ c := by rw [mul_one]; exact hbig
+  push_neg at hbig
+  -- the PRF term
+  have hsec : (2 : ℝ) ^ pF.secBits * a ^ 2 ≤ C * c := by
+    have h1 := hSec B
+    unfold IndistBits at h1
+    exact h1.trans (by rw [hcdef]; exact_mod_cast hc)
+  have hCpos : (0 : ℝ) < C := by
+    have h1 : 1 ≤ B.cost := Machine.one_le_cost _
+    have : 0 < C * A.cost := by omega
+    exact_mod_cast Nat.pos_of_mul_pos_right this
+  have hC' : (2 : ℝ) ^ (2 * l) * 16 * C ≤ 2 ^ pF.secBits := by
+    have := (Nat.cast_le (α := ℝ)).mpr hC
+    push_cast at this
+    rw [pow_add] at this
+    linarith
+  have k1 : (2 : ℝ) ^ (2 * l) * 16 * a ^ 2 ≤ c := by
+    have h1 : (2 : ℝ) ^ (2 * l) * 16 * a ^ 2 * C ≤ c * C := by
+      have := mul_le_mul_of_nonneg_right hC' (sq_nonneg a)
+      nlinarith
+    exact le_of_mul_le_mul_right h1 hCpos
+  have kA : 4 * 2 ^ l * |a| ≤ c := by
+    have hsq : (4 * 2 ^ l * |a|) ^ 2 ≤ c ^ 2 := by
+      have e : (4 * (2 : ℝ) ^ l * |a|) ^ 2 = (2 : ℝ) ^ (2 * l) * 16 * a ^ 2 := by
+        rw [mul_pow, mul_pow, sq_abs, ← pow_mul, mul_comm l 2]
+        ring
+      rw [e]
+      nlinarith
+    have hnn : 0 ≤ 4 * (2 : ℝ) ^ l * |a| := by positivity
+    nlinarith
+  -- the DUF term
+  have kE : 4 * 2 ^ l * (eps : ℝ) ≤ 1 := by
+    have : ((2 ^ (l + 2) * eps : ℚ) : ℝ) ≤ 1 := by exact_mod_cast hε
+    push_cast at this
+    rw [pow_add] at this
+    linarith
+  -- the guessing term
+  have kG : 4 * 2 ^ l * (1 / 2 : ℝ) ^ pF.outLen ≤ 1 := by
+    have h1 : ((1 : ℝ) / 2) ^ pF.outLen ≤ (1 / 2) ^ (l + 2) :=
+      pow_le_pow_of_le_one (by norm_num) (by norm_num) hm
+    have h3 : (2 : ℝ) ^ l * (1 / 2) ^ l = 1 := by rw [← mul_pow]; norm_num
+    have h2 : 4 * (2 : ℝ) ^ l * (1 / 2) ^ (l + 2) = 1 := by
+      calc 4 * (2 : ℝ) ^ l * (1 / 2) ^ (l + 2) = 4 * (1 / 2) ^ 2 * (2 ^ l * (1 / 2) ^ l) := by
+            ring
+        _ = 1 := by rw [h3]; norm_num
+    calc _ ≤ 4 * (2 : ℝ) ^ l * (1 / 2) ^ (l + 2) := by gcongr
+      _ = 1 := h2
+  -- the birthday term
+  have kB : 4 * 2 ^ l * ((A.time.choose 2 : ℝ) / 2 ^ pF.inLen) ≤ c := by
+    have hch : (A.time.choose 2 : ℝ) * 2 ≤ T * T := by
+      rw [hTdef]
+      have : A.time.choose 2 * 2 ≤ A.time * A.time := by
+        rw [Nat.choose_two_right]
+        calc A.time * (A.time - 1) / 2 * 2 ≤ A.time * (A.time - 1) := Nat.div_mul_le_self _ _
+          _ ≤ A.time * A.time := Nat.mul_le_mul_left _ (Nat.sub_le _ _)
+      exact_mod_cast this
+    have hTT : T * T ≤ c * 2 ^ l := by nlinarith
+    have hn' : (2 : ℝ) ^ (2 * l + 1) ≤ 2 ^ pF.inLen := pow_le_pow_right₀ (by norm_num) hn
+    have hpn : (0 : ℝ) < 2 ^ pF.inLen := by positivity
+    rw [mul_div_assoc', div_le_iff₀ hpn]
+    calc 4 * 2 ^ l * (A.time.choose 2 : ℝ) = 2 * 2 ^ l * ((A.time.choose 2 : ℝ) * 2) := by ring
+      _ ≤ 2 * 2 ^ l * (c * 2 ^ l) :=
+          mul_le_mul_of_nonneg_left (hch.trans hTT) (by positivity)
+      _ = c * 2 ^ (2 * l + 1) := by rw [pow_succ, show 2 * l = l + l by ring, pow_add]; ring
+      _ ≤ c * 2 ^ pF.inLen := by gcongr
+  have hsum : 4 * 2 ^ l * P ≤ 4 * c := by
+    calc 4 * 2 ^ l * P ≤ 4 * 2 ^ l * (|a| + ((A.time.choose 2 : ℝ) / 2 ^ pF.inLen + eps +
+          (1 / 2) ^ pF.outLen)) := mul_le_mul_of_nonneg_left hadv (by positivity)
+      _ = 4 * 2 ^ l * |a| + 4 * 2 ^ l * ((A.time.choose 2 : ℝ) / 2 ^ pF.inLen) +
+          4 * 2 ^ l * (eps : ℝ) + 4 * 2 ^ l * (1 / 2) ^ pF.outLen := by ring
+      _ ≤ c + c + c + c := by linarith
+      _ = 4 * c := by ring
+  linarith
+
+/-- **Correctness**: an implementation with the laws of `I_CW`, for deterministic `H` and `F`, is
+correct. -/
+theorem correct_of_isCWImpl (h : IsCWImpl pM (dufParams pM pF hashKeyLen eps) pF hImpl fImpl impl)
+    (hdetF : ∀ k x, ∃ y, PRF.eval pF fImpl k x = PMF.pure y)
+    (hdetH : HashDet (dufParams pM pF hashKeyLen eps) hImpl) : MAC.Correct pM impl := by
+  intro k x hk hx
+  set pH := dufParams pM pF hashKeyLen eps
+  have hacc : MAC.accepts pM impl k x = accWith pF.inLen pF.outLen
+      (hashK pH hImpl (k.take pH.keyLen)) (PRF.eval pF fImpl (k.drop pH.keyLen)) x :=
+    funext (h k hk x hx).2
+  unfold MAC.honestLaw
+  rw [(h k hk x hx).1, hacc, hashK_eq hdetH]
+  have : (signWith pF.inLen pF.outLen (fun x => PMF.pure (hashFun pH hImpl (k.take pH.keyLen) x))
+      (PRF.eval pF fImpl (k.drop pH.keyLen)) x).bind
+      (accWith pF.inLen pF.outLen (fun x => PMF.pure (hashFun pH hImpl (k.take pH.keyLen) x))
+        (PRF.eval pF fImpl (k.drop pH.keyLen)) x) = PMF.pure true := by
+    unfold signWith
+    rw [PMF.bind_bind]
+    conv_rhs => rw [← PMF.bind_const (uniformWord pF.inLen) (PMF.pure true)]
+    refine Cslib.Probability.PMF.bind_congr_on_support _ _ _ fun r hr => ?_
+    have hr' := BitString.length_of_mem_support_uniformList hr
+    obtain ⟨y, hy⟩ := hdetF (k.drop pH.keyLen) r
+    rw [PMF.pure_bind, hy, PMF.pure_map, PMF.pure_bind]
+    unfold accWith
+    rw [if_pos (by rw [List.length_append, hr', length_addTag]), List.take_left' hr',
+      List.drop_left' hr', hy, PMF.pure_bind, PMF.pure_map]
+    simp
+  rw [this]
+  exact PMF.pure_apply_self true
+
+end Main
+
+/-- The message space of a MAC with `msgLens ∋ ℓ` is not empty (the word `0^ℓ`). -/
+theorem isMsg_replicate (pM : MAC.Params) (ℓ : ℕ) (h : ℓ ∈ pM.msgLens) :
+    MAC.IsMsg pM (List.replicate ℓ false) := by
+  show (List.replicate ℓ false).length ∈ pM.msgLens
+  rw [List.length_replicate]; exact h
 
 end CarterWegman
 

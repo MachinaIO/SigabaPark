@@ -738,7 +738,7 @@ theorem run_wit (r : Regs) (hA : ArInv (Function.update r rAR [])) (hX : r rX = 
 the liar check unless `AR = 0`. -/
 def baseBody : Prog NT :=
   cp (reg rCNT2) (reg rT2) ⨾ cp (reg rA) (reg rT2) ⨾ loop (reg rCNT2) extBody ⨾ map uRed mulModP ⨾
-    map (uLt rQ rAR rONE) ltP ⨾ ifBit (reg rQ) (nop (reg rRES)) wit ⨾ clr (reg rQ) ⨾
+    map (uLt rFB rAR rONE) ltP ⨾ ifBit (reg rFB) (nop (reg rRES)) wit ⨾ clr (reg rFB) ⨾
     clr (reg rAR) ⨾ clr (reg rA)
 
 /-- The base `a` passes for `m` (with `d`, `s`): a multiple of `m`, or a strong liar. -/
@@ -755,8 +755,7 @@ def baseStep (r : Regs) : Regs :=
     (if okB (val (r rM)) (val (heads (r rT2).length (r rBAS))) (val (r rD)) (r rS).length
       then r rRES else r rF1)
 
-theorem uLt_QAO_inj : Function.Injective (uLt rQ rAR rONE) := by decide
-theorem uLt_QOA_inj : Function.Injective (uLt rQ rONE rAR) := by decide
+theorem uLt_FAO_inj : Function.Injective (uLt rFB rAR rONE) := by decide
 
 theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseStep r) := by
   obtain ⟨hA, hX, hL, hC, hC2, hAa, hFB, hO, hOv, hM1, hMM⟩ := h
@@ -795,11 +794,11 @@ theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseSt
     rw [length_toBits, List.length_nil] at this
     exact hM0 (List.eq_nil_of_length_eq_zero this)
   set r2 := Function.update r1 rAR (toBits (r rM).length (a % val (r rM))) with hr2
-  rw [run_ltR (uLt rQ rAR rONE) uLt_QAO_inj rfl rfl rfl (uLt_hi _ _ _) r2
+  rw [run_ltR (uLt rFB rAR rONE) uLt_FAO_inj rfl rfl rfl (uLt_hi _ _ _) r2
     (by simp (config := {decide := true}) [hr2, hr1, hO])
     (by simp (config := {decide := true}) only [hr2, Function.update_self]; exact hlAR),
     run_ifBitR]
-  have eQ : (Function.update r2 rQ [decide (val (r2 rAR) < val (r2 rONE))]) rQ =
+  have eQ : (Function.update r2 rFB [decide (val (r2 rAR) < val (r2 rONE))]) rFB =
       [decide (a % val (r rM) < 1)] := by
     simp (config := {decide := true}) [hr2, hr1, hvAR, hOv]
   rw [eQ, hd_cons]
@@ -814,8 +813,8 @@ theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseSt
     · subst h1; simp (config := {decide := true}) [hr2, hr1, hAa]
     by_cases h2 : j = rAR
     · subst h2; simp (config := {decide := true}) [hr2, hr1, hAR]
-    by_cases h3 : j = rQ
-    · subst h3; simp (config := {decide := true}) [hr2, hr1, hQ]
+    by_cases h3 : j = rFB
+    · subst h3; simp (config := {decide := true}) [hr2, hr1, hFB]
     by_cases h4 : j = rCNT2
     · subst h4; simp (config := {decide := true}) [hr2, hr1, hC2]
     by_cases h5 : j = rBAS
@@ -824,11 +823,11 @@ theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseSt
     · subst h6; simp (config := {decide := true}) [hr2, hr1]
     simp [hr2, hr1, h1, h2, h3, h4, h5, h6]
   · rw [if_neg hz]
-    set r3 := Function.update r2 rQ [decide (val (r2 rAR) < val (r2 rONE))] with hr3
+    set r3 := Function.update r2 rFB [decide (val (r2 rAR) < val (r2 rONE))] with hr3
     have hw := run_wit r3
       (by
-        simp (config := {decide := true}) [ArInv, hr3, hr2, hr1, hE, hY, hT, hF, hMMl, hM0]
-        done)
+        simp (config := {decide := true}) [ArInv, hr3, hr2, hr1, hQ, hE, hY, hT, hF, hMMl, hM0]
+        exact hMv)
       (by simp (config := {decide := true}) [hr3, hr2, hr1, hX])
       (by simp (config := {decide := true}) [hr3, hr2, hr1, hL])
       (by simp (config := {decide := true}) [hr3, hr2, hr1, hC])
@@ -848,8 +847,8 @@ theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseSt
     · subst h1; simp (config := {decide := true}) [hr3, hr2, hr1, hAa]
     by_cases h2 : j = rAR
     · subst h2; simp (config := {decide := true}) [hr3, hr2, hr1, hAR]
-    by_cases h3 : j = rQ
-    · subst h3; simp (config := {decide := true}) [hr3, hr2, hr1, hQ]
+    by_cases h3 : j = rFB
+    · subst h3; simp (config := {decide := true}) [hr3, hr2, hr1, hFB]
     by_cases h4 : j = rCNT2
     · subst h4; simp (config := {decide := true}) [hr3, hr2, hr1, hC2]
     by_cases h5 : j = rBAS
@@ -857,5 +856,297 @@ theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseSt
     by_cases h6 : j = rRES
     · subst h6; simp (config := {decide := true}) [hr3, hr2, hr1, hvAR]
     simp [hr3, hr2, hr1, h1, h2, h3, h4, h5, h6]
+
+theorem baseStep_kb (r : Regs) (w : List Bool) :
+    baseStep (Function.update r rKB w) = Function.update (baseStep r) rKB w := by
+  simp (config := {decide := true}) only [baseStep, Function.update_of_ne, ne_eq,
+    not_false_eq_true]
+  rw [Function.update_comm (show rKB ≠ rBAS by decide), Function.update_comm
+    (show rKB ≠ rRES by decide)]
+
+theorem baseInv_kb {r : Regs} (h : BaseInv r) (w : List Bool) : BaseInv (Function.update r rKB w) := by
+  obtain ⟨⟨a1, a2, a3, a4, a5, a6, a7, a8, a9⟩, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10⟩ := h
+  refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+    simp (config := {decide := true}) only [Function.update_of_ne, ne_eq, not_false_eq_true] <;>
+    assumption
+
+theorem baseInv_step {r : Regs} (h : BaseInv r) : BaseInv (baseStep r) := by
+  obtain ⟨⟨a1, a2, a3, a4, a5, a6, a7, a8, a9⟩, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10⟩ := h
+  refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+    simp (config := {decide := true}) only [baseStep, Function.update_of_ne, ne_eq,
+      not_false_eq_true] <;>
+    assumption
+
+/-- The word of the bases, `n` bits each. -/
+def basesWord (n : ℕ) (bl : List ℕ) : List Bool := (bl.map (toBits n)).flatten
+
+/-- **The base loop**: over the word of the bases `bl`, `RES = [c]` becomes
+`[c ∧ every base of bl passes]`. -/
+theorem baseStep_list (n : ℕ) : ∀ (bl : List ℕ) (r : Regs) (rest : List Bool) (c : Bool),
+    BaseInv r → (r rT2).length = n → (∀ a ∈ bl, a < 2 ^ n) →
+    r rBAS = basesWord n bl ++ rest → r rRES = [c] →
+    baseStep^[bl.length] r = Function.update (Function.update r rBAS rest) rRES
+      [c && bl.all fun a => okB (val (r rM)) a (val (r rD)) (r rS).length]
+  | [], r, rest, c, _, _, _, hB, hR => by
+    simp only [basesWord, List.map_nil, List.flatten_nil, List.nil_append] at hB
+    simp only [List.length_nil, Function.iterate_zero, id, List.all_nil, Bool.and_true]
+    rw [← hB, ← hR, Function.update_eq_self, Function.update_eq_self]
+  | a :: bl, r, rest, c, hI, hn, ha, hB, hR => by
+    rw [List.length_cons, Function.iterate_succ_apply]
+    have hF := hI.1.2.2.2.2.2.1
+    have hBa : r rBAS = toBits n a ++ (basesWord n bl ++ rest) := by
+      rw [hB]; simp [basesWord]
+    have hh : heads (r rT2).length (r rBAS) = toBits n a := by
+      rw [hBa, hn]
+      have := heads_append (toBits n a) (basesWord n bl ++ rest)
+      rwa [length_toBits] at this
+    have hva : val (toBits n a) = a := by
+      rw [val_toBits, Nat.mod_eq_of_lt (ha a List.mem_cons_self)]
+    have hd' : (r rBAS).drop (r rT2).length = basesWord n bl ++ rest := by
+      rw [hBa, hn, List.drop_left' (length_toBits n a)]
+    set c' := c && okB (val (r rM)) a (val (r rD)) (r rS).length with hc'
+    have hs : baseStep r = Function.update (Function.update r rBAS (basesWord n bl ++ rest)) rRES
+        [c'] := by
+      simp only [baseStep, hh, hva, hd', hc', hR]
+      by_cases hok : okB (val (r rM)) a (val (r rD)) (r rS).length = true
+      · simp [hok]
+      · simp [hok, hF]
+    have e1 : ∀ j, j ≠ rBAS → j ≠ rRES → baseStep r j = r j := fun j h1 h2 => by
+      rw [hs, Function.update_of_ne h2, Function.update_of_ne h1]
+    rw [baseStep_list n bl (baseStep r) rest c' (baseInv_step hI)
+      (by rw [e1 _ (by decide) (by decide), hn]) (fun x hx => ha x (List.mem_cons_of_mem _ hx))
+      (by rw [hs, Function.update_of_ne (by decide), Function.update_self])
+      (by rw [hs, Function.update_self]),
+      e1 _ (by decide) (by decide), e1 _ (by decide) (by decide), e1 _ (by decide) (by decide), hs]
+    simp only [List.all_cons, hc', Bool.and_assoc]
+    rw [Function.update_comm (show rBAS ≠ rRES by decide), Function.update_idem,
+      Function.update_comm (show rRES ≠ rBAS by decide), Function.update_idem]
+
+/-! ### The split `m − 1 = 2^s d` -/
+
+theorem mrD_odd {m : ℕ} (hm : 2 ≤ m) : mrD m % 2 = 1 := by
+  have h := Nat.coprime_ordCompl Nat.prime_two (show m - 1 ≠ 0 by omega)
+  have : Odd (mrD m) := Nat.coprime_two_left.mp h
+  exact Nat.odd_iff.mp this
+
+/-- **The bits of `m − 1`**: `s` zeros, then the bits of `d` (which start with a one). -/
+theorem toBits_mm1 {m W : ℕ} (hm : 2 ≤ m) (hW : m < 2 ^ W) :
+    mrS m < W ∧ toBits W (m - 1) = List.replicate (mrS m) false ++ toBits (W - mrS m) (mrD m) ∧
+      hd (toBits (W - mrS m) (mrD m)) = true ∧ val (toBits (W - mrS m) (mrD m)) = mrD m := by
+  have hsd := two_pow_mrS_mul_mrD m
+  have hodd := mrD_odd hm
+  have hd1 : 1 ≤ mrD m := by omega
+  have hsW : mrS m < W := by
+    have : 2 ^ mrS m < 2 ^ W := by
+      calc 2 ^ mrS m ≤ 2 ^ mrS m * mrD m := Nat.le_mul_of_pos_right _ hd1
+        _ < 2 ^ W := by omega
+    exact (Nat.pow_lt_pow_iff_right (by norm_num)).mp this
+  have hdlt : mrD m < 2 ^ (W - mrS m) := by
+    by_contra hc
+    push_neg at hc
+    have : 2 ^ W ≤ 2 ^ mrS m * mrD m := by
+      calc 2 ^ W = 2 ^ mrS m * 2 ^ (W - mrS m) := by rw [← pow_add, Nat.add_sub_cancel' hsW.le]
+        _ ≤ 2 ^ mrS m * mrD m := Nat.mul_le_mul_left _ hc
+    omega
+  refine ⟨hsW, ?_, ?_, ?_⟩
+  · rw [← hsd, toBits_two_pow_mul _ _ _ hsW.le]
+  · obtain ⟨K, hK⟩ : ∃ K, W - mrS m = K + 1 := ⟨W - mrS m - 1, by omega⟩
+    rw [hK, toBits]; simp [hodd]
+  · rw [val_toBits, Nat.mod_eq_of_lt hdlt]
+
+/-! ### The Miller–Rabin block (odd `m ≥ 3`) -/
+
+/-- `MM1 := m − 1`, `D := d`, `S := 0^s`, then the base loop. -/
+def mr : Prog NT :=
+  clr (reg rE) ⨾ map uSub subP ⨾ cp (reg rD) (reg rMM1) ⨾ cp (reg rZ) (reg rF1) ⨾
+    cp (reg rCNT) (reg rMM1) ⨾ loop (reg rCNT) dropBody ⨾ cp (reg rS) (reg rMM1) ⨾
+    cp (reg rCNT) (reg rD) ⨾ loop (reg rCNT) (prim (.tail (reg rS))) ⨾ loop (reg rKB) baseBody
+
+/-- The scratch registers of the test (blank at the start). -/
+def scratchRegs : List (Fin NR) :=
+  [rMM1, rD, rS, rZ, rCNT, rCNT2, rA, rAR, rX, rL, rFB, rQ, rY]
+
+/-- The registers at the start of the test. -/
+structure Pre (n : ℕ) (bl : List ℕ) (r : Regs) : Prop where
+  res : r rRES = [true]
+  oneL : (r rONE).length = (r rM).length
+  oneV : val (r rONE) = 1
+  twoL : (r rTWO).length = (r rM).length
+  twoV : val (r rTWO) = 2
+  t1 : r rT1 = [true]
+  f1 : r rF1 = [false]
+  mV : 2 * val (r rM) ≤ 2 ^ (r rM).length
+  bas : r rBAS = basesWord n bl
+  kb : (r rKB).length = bl.length
+  t2 : (r rT2).length = n
+  lt : ∀ a ∈ bl, a < 2 ^ n
+  blank : ∀ j ∈ scratchRegs, r j = []
+
+theorem run_sStep (r : Regs) : run (prim (.tail (reg rS))) (G r) = G (sStep r) := run_tailR _ _
+
+theorem run_mr (n : ℕ) (bl : List ℕ) (r : Regs) (h : Pre n bl r) (hodd : val (r rM) % 2 = 1)
+    (h3 : 3 ≤ val (r rM)) :
+    ∃ r', run mr (G r) = G r' ∧
+      r' rRES = [bl.all fun a => okB (val (r rM)) a (mrD (val (r rM))) (mrS (val (r rM)))] := by
+  have hb := h.blank
+  simp only [scratchRegs, List.mem_cons, List.not_mem_nil, or_false, forall_eq_or_imp,
+    forall_eq] at hb
+  obtain ⟨bMM1, bD, bS, bZ, bCNT, bCNT2, bA, bAR, bX, bL, bFB, bQ, bY⟩ := hb
+  set m := val (r rM) with hm
+  set W := (r rM).length with hW
+  have hM0 : r rM ≠ [] := fun h0 => by rw [hm, h0] at h3; simp at h3
+  have hmW : m < 2 ^ W := val_lt _
+  obtain ⟨hsW, hbits, hhd, hvd⟩ := toBits_mm1 (show 2 ≤ m by omega) hmW
+  simp only [mr, run_seq]
+  rw [run_clrR, run_subR uSub uSub_inj rfl rfl rfl uSub_hi _
+    (by simp (config := {decide := true}) [h.oneL])]
+  have eMM : subW ((Function.update r rE []) rM) ((Function.update r rE []) rONE) =
+      toBits W (m - 1) := by
+    simp (config := {decide := true}) only [Function.update_of_ne, ne_eq, not_false_eq_true]
+    have hl : (subW (r rM) (r rONE)).length = W := by simp [hW]
+    have hv : val (subW (r rM) (r rONE)) = m - 1 := by
+      rw [val_subW_of_le h.oneL.symm (by rw [h.oneV]; omega), h.oneV]
+    rw [← hl, ← hv, toBits_val]
+  rw [eMM, run_cpR, run_cpR, run_cpR]
+  simp (config := {decide := true}) only [Function.update_self, Function.update_of_ne, ne_eq,
+    not_false_eq_true, h.f1]
+  set R1 := Function.update (Function.update (Function.update (Function.update r rE [])
+    rMM1 (toBits W (m - 1))) rD (toBits W (m - 1))) rZ [false] with hR1
+  have hloop1 := run_loopR rCNT dropBody dropStep (fun _ => True) (fun r _ => run_dropBody r)
+    dropStep_cnt (fun _ _ _ => trivial) (fun _ _ => trivial) (toBits W (m - 1)) R1 trivial
+  rw [hloop1, length_toBits]
+  rw [dropStep_iter R1 (mrS m) W (toBits (W - mrS m - 1) (mrD m / 2)) hsW
+    (by simp (config := {decide := true}) [hR1])
+    (by simp (config := {decide := true}) [hR1, h.t1])
+    (by
+      simp (config := {decide := true}) only [hR1, Function.update_of_ne, Function.update_self,
+        ne_eq, not_false_eq_true]
+      rw [hbits]
+      congr 1
+      obtain ⟨K, hK⟩ : ∃ K, W - mrS m = K + 1 := ⟨W - mrS m - 1, by omega⟩
+      rw [hK, toBits]
+      simp only [hK, Nat.add_sub_cancel, List.cons.injEq, and_true]
+      simpa [toBits, hK] using hhd)]
+  have hDw : true :: toBits (W - mrS m - 1) (mrD m / 2) = toBits (W - mrS m) (mrD m) := by
+    obtain ⟨K, hK⟩ : ∃ K, W - mrS m = K + 1 := ⟨W - mrS m - 1, by omega⟩
+    have hodd' := mrD_odd (show 2 ≤ m by omega)
+    rw [hK, toBits]; simp [hodd', hK]
+  rw [hDw, run_cpR, run_cpR]
+  simp (config := {decide := true}) only [Function.update_self, Function.update_of_ne, ne_eq,
+    not_false_eq_true]
+  have hR1M : R1 rMM1 = toBits W (m - 1) := by simp (config := {decide := true}) [hR1]
+  rw [hR1M]
+  set R2 := Function.update (Function.update (Function.update (Function.update R1 rD
+    (toBits (W - mrS m) (mrD m))) rZ [true]) rCNT []) rS (toBits W (m - 1)) with hR2
+  have hloop2 := run_loopR rCNT (prim (.tail (reg rS))) sStep (fun _ => True)
+    (fun r _ => run_sStep r) sStep_cnt (fun _ _ _ => trivial) (fun _ _ => trivial)
+    (toBits (W - mrS m) (mrD m)) R2 trivial
+  rw [hloop2, sStep_iter, length_toBits]
+  simp (config := {decide := true}) only [hR2, Function.update_self, Function.update_idem]
+  set R3 := Function.update (Function.update (Function.update (Function.update (Function.update
+    R1 rD (toBits (W - mrS m) (mrD m))) rZ [true]) rCNT []) rS
+    ((toBits W (m - 1)).drop (W - mrS m))) rCNT [] with hR3
+  have hS : (R3 rS).length = mrS m := by
+    simp (config := {decide := true}) [hR3]; omega
+  have hDv : val (R3 rD) = mrD m := by
+    simp (config := {decide := true}) [hR3, hR1, hvd]
+  have hMv : R3 rM = r rM := by simp (config := {decide := true}) [hR3, hR1]
+  have hvm1 : val (toBits W (m - 1)) = m - 1 := by
+    rw [val_toBits, Nat.mod_eq_of_lt (by omega)]
+  have hI3 : BaseInv R3 := by
+    refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+      simp (config := {decide := true}) [hR3, hR1, bQ, bY, bAR, bX, bL, bCNT2, bA, bFB, h.t1, h.f1,
+        h.oneL, h.oneV, hM0, hvm1] <;>
+      first | exact h.mV | omega
+  rw [← Function.update_eq_self rKB R3]
+  have hloop3 := run_loopR rKB baseBody baseStep BaseInv run_baseBody baseStep_kb
+    (fun r w h => baseInv_kb h w) (fun r h => baseInv_step h) (R3 rKB) R3 hI3
+  rw [hloop3]
+  have hKB : (R3 rKB).length = bl.length := by
+    simp (config := {decide := true}) [hR3, hR1, h.kb]
+  rw [hKB, baseStep_list n bl R3 [] true hI3
+    (by simp (config := {decide := true}) [hR3, hR1, h.t2]) h.lt
+    (by simp (config := {decide := true}) [hR3, hR1, h.bas])
+    (by simp (config := {decide := true}) [hR3, hR1, h.res])]
+  refine ⟨_, rfl, ?_⟩
+  simp (config := {decide := true}) only [Function.update_of_ne, Function.update_self, ne_eq,
+    not_false_eq_true, Bool.true_and, hS, hDv, hMv, hm]
+
+/-! ### The test -/
+
+/-- **The test** on `m` (in `M`): for even `m`, `RES := [m = 2]`; for `m = 1`, `RES := [false]`;
+for odd `m ≥ 3`, the Miller–Rabin block. -/
+def main : Prog NT :=
+  ifBit (reg rM)
+    (eqInto rE rM rONE ⨾ ifBit (reg rE) (cp (reg rRES) (reg rF1)) mr ⨾ clr (reg rE))
+    (eqInto rE rM rTWO ⨾ cp (reg rRES) (reg rE) ⨾ clr (reg rE))
+
+/-- What the test answers. -/
+def mainB (m : ℕ) (bl : List ℕ) : Bool :=
+  if m % 2 = 1 then (if m = 1 then false else bl.all fun a => okB m a (mrD m) (mrS m))
+  else decide (m = 2)
+
+theorem hd_eq_parity : ∀ (w : List Bool), w ≠ [] → hd w = decide (val w % 2 = 1)
+  | [], h => absurd rfl h
+  | b :: w, _ => by cases b <;> simp [val_cons, Nat.add_mod]
+
+theorem uLt_QMO_inj : Function.Injective (uLt rQ rM rONE) := by decide
+theorem uLt_QOM_inj : Function.Injective (uLt rQ rONE rM) := by decide
+theorem uLt_QMT_inj : Function.Injective (uLt rQ rM rTWO) := by decide
+theorem uLt_QTM_inj : Function.Injective (uLt rQ rTWO rM) := by decide
+
+/-- **The test computes `mainB`.** -/
+theorem run_main (n : ℕ) (bl : List ℕ) (r : Regs) (h : Pre n bl r) :
+    ∃ r', run main (G r) = G r' ∧ r' rRES = [mainB (val (r rM)) bl] := by
+  have hb := h.blank
+  simp only [scratchRegs, List.mem_cons, List.not_mem_nil, or_false, forall_eq_or_imp,
+    forall_eq] at hb
+  have hQ := hb.2.2.2.2.2.2.2.2.2.2.2.1
+  have hM0 : r rM ≠ [] := fun h0 => by
+    have := h.twoL; rw [h0, List.length_nil] at this
+    have h2 := h.twoV; rw [List.eq_nil_of_length_eq_zero this] at h2; simp at h2
+  simp only [main, run_ifBitR, hd_eq_parity _ hM0, decide_eq_true_eq]
+  by_cases hodd : val (r rM) % 2 = 1
+  · rw [if_pos hodd]
+    simp only [run_seq]
+    rw [run_eqInto rE rM rONE uLt_QMO_inj uLt_QOM_inj (by decide) (by decide) (by decide)
+      (by decide) (by decide) r hQ h.t1 h.f1 h.oneL.symm hM0, run_ifBitR]
+    simp only [Function.update_self, hd_cons, h.oneV, decide_eq_true_eq]
+    by_cases h1 : val (r rM) = 1
+    · rw [if_pos h1, run_cpR, run_clrR]
+      refine ⟨_, rfl, ?_⟩
+      simp (config := {decide := true}) [mainB, hodd, h1, h.f1]
+    · rw [if_neg h1]
+      have hPre : Pre n bl (Function.update r rE [decide (val (r rM) = 1)]) := by
+        refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;>
+          simp (config := {decide := true}) only [Function.update_of_ne, ne_eq,
+            not_false_eq_true]
+        all_goals first
+          | exact h.res | exact h.oneL | exact h.oneV | exact h.twoL | exact h.twoV | exact h.t1
+          | exact h.f1 | exact h.mV | exact h.bas | exact h.kb | exact h.t2 | exact h.lt
+          | skip
+        intro j hj
+        have hjE : j ≠ rE := by
+          simp only [scratchRegs, List.mem_cons, List.not_mem_nil, or_false] at hj
+          rcases hj with h | h | h | h | h | h | h | h | h | h | h | h | h <;> subst h <;> decide
+        rw [Function.update_of_ne hjE]; exact h.blank j hj
+      have h3 : 3 ≤ val (r rM) := by
+        rcases Nat.lt_or_ge (val (r rM)) 3 with hlt | hge
+        · interval_cases hv : val (r rM) <;> simp_all
+        · exact hge
+      obtain ⟨r', hr', hres⟩ := run_mr n bl _ hPre
+        (by simp (config := {decide := true}) [hodd]) (by simp (config := {decide := true}) [h3])
+      rw [hr', run_clrR]
+      refine ⟨_, rfl, ?_⟩
+      simp (config := {decide := true}) only [Function.update_of_ne, ne_eq, not_false_eq_true]
+        at hres ⊢
+      rw [hres]
+      simp [mainB, hodd, h1]
+  · rw [if_neg hodd]
+    simp only [run_seq]
+    rw [run_eqInto rE rM rTWO uLt_QMT_inj uLt_QTM_inj (by decide) (by decide) (by decide)
+      (by decide) (by decide) r hQ h.t1 h.f1 h.twoL.symm hM0, run_cpR, run_clrR]
+    refine ⟨_, rfl, ?_⟩
+    simp (config := {decide := true}) [mainB, hodd, h.twoV]
 
 end Foundations.RSATDF.MRProg
