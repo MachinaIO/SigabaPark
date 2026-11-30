@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiniteDist.distinguishing_bound",
+  "title": "Theorem 3.11 — Every randomized machine has advantage at most the statistical distance",
+  "statement": "Every randomized machine has advantage at most the statistical distance."
+}

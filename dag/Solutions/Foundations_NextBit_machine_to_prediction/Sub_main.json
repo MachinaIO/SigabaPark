@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.machine_to_prediction",
+  "proof_type": "prove",
+  "explanation": "Every distinguisher in the Foundations PRG decision game gives a fixed-position prediction strategy with the explicit output-length loss (Theorem 3.6)."
+}

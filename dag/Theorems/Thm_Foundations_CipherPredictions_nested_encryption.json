@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherPredictions.nested_encryption",
+  "title": "Theorem 2.12 — The hidden layer of any nested encryption has the exact one-challenge ciphertext law",
+  "statement": "The hidden layer of any nested encryption has the exact one-challenge ciphertext law."
+}

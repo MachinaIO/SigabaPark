@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DecayBudget",
+  "title": "DecayBudget",
+  "description": "Concrete dyadic losses and the real-degree negligibility criterion.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

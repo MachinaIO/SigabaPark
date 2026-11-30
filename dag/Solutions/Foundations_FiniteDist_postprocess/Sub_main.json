@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiniteDist.postprocess",
+  "proof_type": "prove",
+  "explanation": "Deterministic postprocessing contracts statistical distance (Theorem 3.13)."
+}

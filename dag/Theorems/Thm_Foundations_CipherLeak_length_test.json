@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherLeak.length_test",
+  "title": "Example 2.5 — Length leakage and an explicit test separating empty and nonempty ciphertexts",
+  "statement": "Length leakage and an explicit test separating empty and nonempty ciphertexts."
+}

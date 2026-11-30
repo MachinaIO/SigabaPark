@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FourSymbolState.second_symbol",
+  "proof_type": "prove",
+  "explanation": "Exact probability in the four-symbol specialization (Lemma 3.8)."
+}

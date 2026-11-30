@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommitCoinFlip.fork_bound",
+  "proof_type": "prove",
+  "explanation": "A sender forcing its preferred completed outcome against a fresh fair challenge yields two accepting openings with probability at least twice its excess over one half (§3.12)."
+}

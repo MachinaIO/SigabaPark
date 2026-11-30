@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.prediction_identity",
+  "proof_type": "prove",
+  "explanation": "Guessing success equals one half plus the signed gap for every joint law of the observation and hidden bit (Lemma 3.5)."
+}

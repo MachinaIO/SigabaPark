@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BirthdayBounds.uniform_collision",
+  "proof_type": "prove",
+  "explanation": "Collision probability bounds for uniform draws (Theorem B.1)."
+}

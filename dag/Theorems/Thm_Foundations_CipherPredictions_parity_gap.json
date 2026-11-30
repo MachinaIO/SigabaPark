@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherPredictions.parity_gap",
+  "title": "Theorem 2.8 — Flipping one challenge bit doubles the parity prediction advantage",
+  "statement": "Flipping one challenge bit doubles the parity prediction advantage."
+}

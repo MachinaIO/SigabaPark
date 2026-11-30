@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DecayBudget.negligible_precision",
+  "proof_type": "prove",
+  "explanation": "Dyadic precision for every positive real polynomial degree (Theorem 2.11)."
+}

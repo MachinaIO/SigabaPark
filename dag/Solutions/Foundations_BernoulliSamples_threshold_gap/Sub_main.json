@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BernoulliSamples.threshold_gap",
+  "proof_type": "prove",
+  "explanation": "The empirical threshold separates the two independent Bernoulli sources by more than one half (Theorem B.3)."
+}

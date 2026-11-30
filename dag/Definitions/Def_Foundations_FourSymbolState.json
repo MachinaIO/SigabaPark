@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FourSymbolState",
+  "title": "FourSymbolState",
+  "description": "Finite four-symbol permutation experiments for checking the printed bias formulas.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

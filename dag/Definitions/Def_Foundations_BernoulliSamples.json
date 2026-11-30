@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BernoulliSamples",
+  "title": "BernoulliSamples",
+  "description": "Empirical-threshold tape program, cost and Chernoff bounds for independent Bernoulli samples.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

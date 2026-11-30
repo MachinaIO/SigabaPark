@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.message_recovery",
+  "proof_type": "prove",
+  "explanation": "Uniform independent-message baseline and the exact left/right probability gap (Theorem 2.7)."
+}

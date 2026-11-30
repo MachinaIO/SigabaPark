@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DecayBudget.negligible_criterion",
+  "proof_type": "prove",
+  "explanation": "Negligible real sequences and convergence after polynomial scaling (Theorem 2.11)."
+}

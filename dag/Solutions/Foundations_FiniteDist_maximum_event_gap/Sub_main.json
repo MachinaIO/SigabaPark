@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiniteDist.maximum_event_gap",
+  "proof_type": "prove",
+  "explanation": "Statistical distance is the attained maximum absolute event gap (Theorem 3.10)."
+}

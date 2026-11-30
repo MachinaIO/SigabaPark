@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiniteDist.modulo_bias",
+  "title": "Examples 3.2–3.3 — Modulo conversion adds at most the exact remainder bound to any test’s source advantage",
+  "statement": "Modulo conversion adds at most the exact remainder bound to any test’s source advantage."
+}

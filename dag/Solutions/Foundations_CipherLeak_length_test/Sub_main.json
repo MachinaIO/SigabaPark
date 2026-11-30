@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherLeak.length_test",
+  "proof_type": "prove",
+  "explanation": "Length leakage and an explicit test separating empty and nonempty ciphertexts (Example 2.5)."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.parity_gap",
+  "proof_type": "prove",
+  "explanation": "Flipping one challenge bit doubles the parity prediction advantage (Theorem 2.8)."
+}
