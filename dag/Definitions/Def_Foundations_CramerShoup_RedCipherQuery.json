@@ -1,0 +1,6 @@
+{
+  "name": "Foundations_CramerShoup_RedCipherQuery",
+  "title": "Forwarding a Cramer–Shoup challenge query to the symmetric challenger",
+  "description": "Matching message domains identify the two parsers. Forwarding preserves the exact reply and ciphertext history for valid, malformed and repeated queries, including an empty symmetric ciphertext.",
+  "tags": ["foundations", "cramer-shoup", "reductions"]
+}
