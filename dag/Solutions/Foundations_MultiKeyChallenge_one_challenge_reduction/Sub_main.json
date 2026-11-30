@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyChallenge.one_challenge_reduction",
+  "proof_type": "prove",
+  "explanation": "Factor the fixed single-challenge key through the one-shot experiment. Interpret the stateful reduction at its position, average the resulting adjacent differences and telescope."
+}

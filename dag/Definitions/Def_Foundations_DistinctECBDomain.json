@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBDomain",
+  "title": "Distinct-block challenge domain",
+  "description": "Every ordered pair of internally distinct sequences of positive-width blocks with equal counts at most the capacity passes the runtime parser. Every accepted count is at most the capacity.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

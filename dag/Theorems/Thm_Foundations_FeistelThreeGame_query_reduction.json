@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelThreeGame.query_reduction",
+  "title": "Three-round Feistel distinguishing bound for a clocked word adversary",
+  "statement": "A concrete Foundations PRF evaluator gives the keyed round family. The three reductions each make at most three times the machine clock in external calls. The distinguishing gap includes the two explicit finite-domain terms from the PRF and PRP hybrids."
+}

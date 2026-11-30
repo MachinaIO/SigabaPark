@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECB.interactive_hybrids",
+  "title": "Interactive ECB hybrid bound",
+  "statement": "For an arbitrary one-shot semantic-security adversary with distinct-block messages up to a public capacity, the real experiment equals the block-function hybrid. The ideal branches coincide in full distribution and one branch witnesses the factor-two gap bound."
+}

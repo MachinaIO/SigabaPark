@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyAverage",
+  "title": "Random-position multi-key reduction",
+  "description": "Sampling a challenge position gives the exact Q-fold multi-key loss. The program makes at most one external challenge along any path, including malformed submissions.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

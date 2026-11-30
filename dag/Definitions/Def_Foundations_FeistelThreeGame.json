@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FeistelThreeGame",
+  "title": "Keyed three-round Feistel oracle experiment",
+  "description": "The round family agrees with the supplied deterministic PRF evaluator, and the two-half block codec runs the given clocked adversary. Gives a three-hybrid bound and exact finite-size terms.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

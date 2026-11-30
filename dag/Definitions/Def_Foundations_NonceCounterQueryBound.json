@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceCounterQueryBound",
+  "title": "Adaptive nonce-counter reduction",
+  "description": "The reduction makes at most the product of the public message capacity and the adversary query bound. Its advantage inequality has no collision term.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

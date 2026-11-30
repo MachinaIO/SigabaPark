@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECB.interactive_hybrids",
+  "proof_type": "prove",
+  "explanation": "Condition on the secret key and use the runtime cipher law. At the first valid query the two ordered block sequences have equal random-permutation ciphertext laws. Apply the one-shot factoring lemma and the triangle inequality."
+}
