@@ -1,0 +1,1 @@
+{"name":"Foundations_PKE_HybridCapped","title":"A clock-bounded ciphertext log for the PKE relay","description":"A cap of A.time ciphertexts preserves the adaptive relay law and every bounded history remains bounded under one call.","tags":["foundations","public-key-encryption","hybrid"]}

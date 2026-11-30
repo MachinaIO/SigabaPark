@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.hybridReductions_exist_polyE",
+  "proof_type": "prove",
+  "explanation": "Sketch using HybridRelay.routines_exist_polyE. The machine inlines the per-call programs around a clocked input-submitting copy of A. The exact adaptive law and polynomial conversion from raw routine resources to total wrapper cost are proved independently. Completing the sketch requires the remaining per-call routines and their raw resource certificates."
+}

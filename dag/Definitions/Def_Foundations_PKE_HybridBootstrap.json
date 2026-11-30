@@ -1,0 +1,1 @@
+{"name":"Foundations_PKE_HybridBootstrap","title":"Clocked PKE input submission and hybrid relay","description":"A four-channel driver passes the actual public key to forwarding routines, including variable-length keys. Its law simulates the bounded ciphertext-history relay.","tags":["foundations","public-key-encryption","machines"]}

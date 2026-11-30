@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridLocalEnc",
+  "title": "Local PKE encryption submachine for the single-challenge relay",
+  "description": "The local encryption machine extracts the ciphertext from the supplied encryption algorithm with a uniform cubic cost bound. The tape parser selects the designated message on valid pairs, rejects malformed pairs, and together with localEnc exactly implements encAnswer. A public field bound also suffices for the serialized ciphertext update.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}
