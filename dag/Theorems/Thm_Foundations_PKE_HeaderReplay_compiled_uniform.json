@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.HeaderReplay.compiled_uniform",
+  "title": "Uniform compiled replay classification for associated-data encryption",
+  "statement": "The replay classifier implements the exact-pair and ciphertext-only checks of the header decryption oracle and runs in uniformly bounded polynomial time on bounded logs."
+}

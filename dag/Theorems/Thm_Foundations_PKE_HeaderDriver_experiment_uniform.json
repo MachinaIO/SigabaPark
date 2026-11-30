@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.HeaderDriver.experiment_uniform",
+  "title": "Authenticated-header driver equivalence with uniform cost",
+  "statement": "The uniform-cost four-channel driver on the ordinary public-key view has exactly the authenticated-header experiment acceptance probability under the bounded joint oracle in either challenge world."
+}

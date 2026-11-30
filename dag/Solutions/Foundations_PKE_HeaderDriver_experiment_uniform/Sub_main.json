@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.HeaderDriver.experiment_uniform",
+  "proof_type": "prove",
+  "explanation": "The uniform-cost four-channel driver on the ordinary public-key view has exactly the authenticated-header experiment acceptance probability under the bounded joint oracle in either challenge world."
+}

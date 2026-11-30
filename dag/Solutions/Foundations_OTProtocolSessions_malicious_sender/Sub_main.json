@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OTProtocolSessions.malicious_sender",
+  "proof_type": "prove",
+  "explanation": "A joint correct-or-random guarantee on the machine transcript and receiver key and ciphertext integrity give an adaptive simulation bound for the decrypted sessions."
+}

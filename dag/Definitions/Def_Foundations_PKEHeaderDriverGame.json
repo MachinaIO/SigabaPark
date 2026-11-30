@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderDriverGame",
+  "title": "Authenticated-header game on the ordinary public-key input",
+  "description": "Equality between the authenticated-header experiment and the driver on the source public-key view under a bounded forwarding oracle. The physical driver uses the same code and clock in both challenge worlds.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

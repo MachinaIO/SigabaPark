@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTPublicationLayout",
+  "title": "Independent keys in the published database",
+  "description": "The block-table and independent-key presentations of the exposed encrypted database have the same joint law, including all revealed keys.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

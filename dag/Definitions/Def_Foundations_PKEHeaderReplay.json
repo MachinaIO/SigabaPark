@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderReplay",
+  "title": "Bounded replay checks for authenticated headers",
+  "description": "Replay classification for authenticated headers. The exact pair takes precedence over ciphertext-only membership, including when several log entries have the same ciphertext. Two bounded scans share the six working registers.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}
