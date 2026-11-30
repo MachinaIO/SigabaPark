@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQCheckedCost.verifier_uniform",
+  "title": "Verifier uniform",
+  "statement": "Uniform cost of total GQ verification in the binary operand width."
+}

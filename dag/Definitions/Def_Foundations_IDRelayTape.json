@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRelayTape",
+  "title": "IDRelayTape",
+  "description": "Four-to-three-channel machine relay with a private public-input tape and an impersonation flag.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

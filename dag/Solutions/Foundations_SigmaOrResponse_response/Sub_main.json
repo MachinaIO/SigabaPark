@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrResponse.response",
+  "proof_type": "prove",
+  "explanation": "The real branch receives the complementary challenge, and the saved simulated response is assembled with the disclosed left share."
+}

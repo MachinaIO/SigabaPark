@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndHonest.first_move",
+  "proof_type": "prove",
+  "explanation": "The joint law of the commitment and saved private state is the correctly reordered independent product."
+}

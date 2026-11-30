@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRelayLocal",
+  "title": "IDRelayLocal",
+  "description": "The tape routine that runs any public transcript simulator and suppresses its answer after impersonation begins.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaShares",
+  "title": "SigmaShares",
+  "description": "Shared-challenge AND and XOR-share OR machines that route the original packets to the component machines and combine their verdicts.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

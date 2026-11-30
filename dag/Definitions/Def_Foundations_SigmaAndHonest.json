@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndHonest",
+  "title": "AND prover first move",
+  "description": "Independent honest branch moves return the public commitments separately from the private states.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

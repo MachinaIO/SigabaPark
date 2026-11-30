@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQChecked",
+  "title": "GQChecked",
+  "description": "Total GQ verification on arbitrary strings, checking all field lengths, three unit memberships, the challenge range and the verification equation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

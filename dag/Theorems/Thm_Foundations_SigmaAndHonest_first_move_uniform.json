@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAndHonest.first_move_uniform",
+  "title": "Uniform AND commitment cost",
+  "statement": "The cost of the compiled AND first move is polynomial in widths and component costs."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaPacket",
+  "title": "SigmaPacket",
+  "description": "Canonical heterogeneous tuples with exact end-of-input checking and a uniformly polynomial rejection adapter.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQChecked.adversarial_verification",
+  "proof_type": "prove",
+  "explanation": "Total GQ verification on arbitrary strings, checking all field lengths, three unit memberships, the challenge range and the verification equation."
+}

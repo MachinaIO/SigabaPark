@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQCheckedCost.verifier_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform cost of total GQ verification in the binary operand width."
+}

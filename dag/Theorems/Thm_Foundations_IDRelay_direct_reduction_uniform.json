@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRelay.direct_reduction_uniform",
+  "title": "Generic direct identification relay",
+  "statement": "Theorem 19.3. For every public transcript simulator, a uniformly bounded direct adversary reproduces the simulated experiment and incurs at most the eavesdropper clock times the per-transcript statistical defect."
+}
