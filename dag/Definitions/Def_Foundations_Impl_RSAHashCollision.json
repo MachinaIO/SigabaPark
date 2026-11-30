@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashCollision",
+  "title": "Collision extraction for the RSA unit-group hash",
+  "description": "The extended Euclidean coefficients in Shamir’s trick convert a collision into an RSA root. The success event includes the collision event for every joint law of the challenge and the proposed inputs.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "reduction"
+  ]
+}

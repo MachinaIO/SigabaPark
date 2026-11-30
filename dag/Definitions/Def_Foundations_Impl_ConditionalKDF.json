@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_ConditionalKDF",
+  "title": "Repeated matrix key derivation with public side information",
+  "description": "An explicit security budget for t conditionally independent inputs with pointwise conditional min-entropy. The adversary receives the shared matrix, public information and complete vector of outputs.",
+  "tags": [
+    "foundations",
+    "kdf",
+    "min-entropy",
+    "side-information"
+  ]
+}

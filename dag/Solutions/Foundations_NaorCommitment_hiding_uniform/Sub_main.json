@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NaorCommitment.hiding_uniform",
+  "proof_type": "prove",
+  "explanation": "For each public mask, inline the one-shot handler and project the output. Replace the real pad in each game by a uniform pad and average the fixed-mask bounds."
+}

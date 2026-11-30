@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NaorCommitment.spec_uniform",
+  "title": "Naor bit commitment satisfies the full commitment specification",
+  "statement": "Given security of the compiled source PRG, the algorithm triple satisfies correctness, hiding and binding with its explicit joint cost. Hiding requires 2^(sec+2) times the reduction factor at most 2^src. Binding requires sec+2k at most n."
+}

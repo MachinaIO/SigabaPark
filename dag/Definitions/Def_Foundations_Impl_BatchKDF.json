@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_BatchKDF",
+  "title": "Public-seed hashing of multiple independent weak sources",
+  "description": "The hybrid argument for Theorem 8.11 allows distinct source distributions and an approximate universal family. The binary-matrix instance runs the actual KDF evaluator once per sample.",
+  "tags": [
+    "foundations",
+    "kdf",
+    "extraction",
+    "hybrid"
+  ]
+}

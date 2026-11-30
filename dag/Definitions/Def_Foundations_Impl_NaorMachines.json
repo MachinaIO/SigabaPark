@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_NaorMachines",
+  "title": "Tape implementation and joint resource bound for Naor commitment",
+  "description": "Nine-tape commitment and verification routines use a certified deterministic generator subroutine. The setup samples the public mask, and the verifier rejects precisely when the opening predicate fails, including for unbounded adversarial input lengths.",
+  "tags": [
+    "foundations",
+    "commitment",
+    "machine",
+    "cost"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NaorCommitment.spec_uniform",
+  "proof_type": "prove",
+  "explanation": "Use the compiled generator’s evaluation law, the fixed-mask distinguishers and uniform-pad hybrid, the XOR image cardinality bound, and the joint bound for the compiled machines."
+}
