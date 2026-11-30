@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAccountEmbedding.ordinary_signing_embedding", "proof_type": "prove", "explanation": "Giving away every nonvictim key and forwarding the victim signing oracle preserves the ordinary forgery event and the adaptive freshness log."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGAdaptiveExecution.adaptive_verification_loss", "proof_type": "prove", "explanation": "Adaptive board execution differs from relation-filtered delivery by at most the round count times the error on fresh eligible submissions."}

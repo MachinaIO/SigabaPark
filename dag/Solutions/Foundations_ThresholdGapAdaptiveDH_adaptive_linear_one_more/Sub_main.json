@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapAdaptiveDH.adaptive_linear_one_more", "proof_type": "prove", "explanation": "An ordinary linear one-more DH adversary embeds every adaptive exponentiation request and captures the entire underserved-tag success probability."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapMultiTape.bounded_multichallenge_privacy", "proof_type": "prove", "explanation": "Independent executions of bounded fair-coin Shamir dealer tapes hide both challenge vectors under interleaved adaptive openings up to twice the total sampling error."}

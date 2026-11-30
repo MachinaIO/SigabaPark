@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAccountCorrect.trace_correct", "proof_type": "prove", "explanation": "Public tracing recovers exactly the signer set on all honest coins of the independent-key threshold implementation."}

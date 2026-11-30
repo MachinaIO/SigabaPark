@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAccountTrace.traced_victim_extraction", "proof_type": "prove", "explanation": "Every named victim in an accepted bounded threshold signature yields its own verifying ordinary component."}
