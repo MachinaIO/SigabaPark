@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedQuery","title":"Yao authenticity query adapter","description":"A tape program extends the two-field authenticity request by one fixed frame. The existing three-field parser accepts exactly the same circuit and input for every query word.","tags":["foundations","garbling","machines"]}
