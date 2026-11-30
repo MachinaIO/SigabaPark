@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_Select","title":"Selecting fixed group operands from saved ciphertext state","description":"Fixed indices and public constants compile to bounded tape reads. Three selected operands are framed before the preserved state for a multiplication-and-power stage.","tags":["foundations","cramer-shoup","machines"]}

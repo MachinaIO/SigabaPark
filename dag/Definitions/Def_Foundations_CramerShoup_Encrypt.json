@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_Encrypt","title":"Cramer–Shoup encryption on tapes","description":"An explicit polynomial-cost encryption machine with exponent sampling, five modular power stages, the keyed hash, KDF and symmetric encryption, and its full ciphertext output law.","tags":["foundations","cramer-shoup","machines"]}

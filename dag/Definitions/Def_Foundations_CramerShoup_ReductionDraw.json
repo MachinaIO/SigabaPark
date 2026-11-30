@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_ReductionDraw", "title": "Cramer\u2013Shoup reduction secret-state sampler", "description": "Draw the independent keyed-hash key and six exponents while retaining the external challenge. The DDH input law and uniform running-time plus description-length bound are established.", "tags": ["foundations", "cramer-shoup", "reductions", "machines"]}

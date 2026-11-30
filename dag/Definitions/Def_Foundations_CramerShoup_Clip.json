@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_Clip","title":"Bounded loader for all Cramer–Shoup decryption queries","description":"Checks the exact outer length cutoff and maps oversized inputs to a dummy key and a rejecting ciphertext, preserving the required decryption law.","tags":["foundations","cramer-shoup","machines"]}
