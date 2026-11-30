@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_SecurityCostP", "title": "Uniform Merkle tree collision finder cost", "description": "Bounds the fully explicit two-climb collision finder and its wrapper by uniform public polynomials.", "tags": ["foundations", "merkle-tree", "security"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_TransferP", "title": "Merkle tree correctness and security transfer", "description": "Derives tree security from a concrete collision finder and the compression function security budget.", "tags": ["foundations", "merkle-tree", "security"]}

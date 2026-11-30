@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_MachineBoundsP", "title": "Uniform Merkle hash, proof and stack-machine costs", "description": "Bounds the complete honest hash and proof machines by a public polynomial times the twelfth power of the base cost, and both stack loops by the tenth power.", "tags": ["foundations", "hash", "cost"]}

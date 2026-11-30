@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleTree_PathRead","title":"Reading a Merkle authentication path by post-order indices","description":"A bounded tape program reads the public sibling positions from the post-order digest list with a law relating the output to pathPO.","tags":["foundations","hash","machines"]}

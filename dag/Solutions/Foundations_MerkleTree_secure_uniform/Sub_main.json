@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleTree.secure_uniform", "proof_type": "prove", "explanation": "The four explicit ADS machines satisfy the Merkle tree laws. Uniform coefficient bounds for the post-order tree interpreter, the two-climb collision extractor and its wrapper yield the advertised implementation costs and security budget."}

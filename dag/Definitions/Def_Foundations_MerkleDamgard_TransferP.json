@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleDamgard_TransferP", "title": "Closed Merkle\u2013Damg\u00e5rd security transfer", "description": "Combines the proved collision-extraction lemma and the concrete security transfer with no open theorem imports.", "tags": ["foundations", "hash", "security"]}
