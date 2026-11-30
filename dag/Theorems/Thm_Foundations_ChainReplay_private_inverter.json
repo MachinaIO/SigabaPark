@@ -1,0 +1,1 @@
+{"name": "Foundations.ChainReplay.private_inverter", "title": "Costed inversion replay with persistent adversary state", "statement": "At each guessed round, replay the original adversary with its public input and chronological honest tokens under one persistent machine run."}

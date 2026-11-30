@@ -1,0 +1,1 @@
+{"name": "Foundations.CounterOnline.weak_security", "title": "HOTP weak security with an online counter and persistent adversary", "statement": "For every persistent two-channel adversary with q listens and b verification calls, online HOTP impersonation succeeds with probability at most b/2^m plus the explicit PRF distinguishing loss under the no-wrap bound."}

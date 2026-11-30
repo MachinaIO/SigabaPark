@@ -1,0 +1,1 @@
+{"name": "Foundations.ClockBatch.evaluate_window", "title": "TOTP candidate tokens from raw seconds and a secret key", "statement": "For any continuation Q, compute all expected tokens from runtime time and key and pass Q the ordered sequence of actual PRF outputs with a uniform bit-machine cost bound."}

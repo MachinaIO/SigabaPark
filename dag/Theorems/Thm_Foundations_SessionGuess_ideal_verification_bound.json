@@ -1,0 +1,1 @@
+{"name": "Foundations.SessionGuess.ideal_verification_bound", "title": "Ideal HOTP win bound for a persistent machine", "statement": "A single persistent adversary making at most b adaptive verification queries wins with probability at most b/2^m in the ideal stream game, with an unconditional clock-budget corollary."}

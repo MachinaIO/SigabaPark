@@ -1,0 +1,1 @@
+{"name": "Foundations.ClockServer.online_verification", "title": "End-to-end TOTP verifier with reachable replay state", "statement": "From the timestamp, secret, submitted token and the cache from any timestamp-ordered history, the fixed-size machine produces the reference decision and next cache under the actual PRF. Its cost is independent of history length."}

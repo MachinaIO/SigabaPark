@@ -1,0 +1,1 @@
+{"name": "Foundations.ChainPrivate.persistent_security", "title": "Persistent S/key security on the corrected iterate levels", "statement": "For every randomized stateful machine with adaptive listen access, the n-use S/key protocol attains b bits under s-bit preimage hardness on exactly levels 1 through n, subject to an explicit adversary-independent cost sum."}

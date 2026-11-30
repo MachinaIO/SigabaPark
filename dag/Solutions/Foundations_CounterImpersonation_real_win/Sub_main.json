@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CounterImpersonation.real_win", "proof_type": "prove", "explanation": "Reverse and inspect the final four bits of the encoded machine output to identify the win flag. Apply the real-to-ideal bridge to this observer and combine its explicit cost with the ideal guessing theorem."}

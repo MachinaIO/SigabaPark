@@ -1,0 +1,1 @@
+{"name": "Foundations_ClockRouting", "title": "Runtime TOTP verifier routing", "description": "Bit machines preserve the current slot through PRF window evaluation and build the cache-pruning request together with the inputs consumed by the final verifier.", "tags": ["foundations", "identification"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ClockBatch", "title": "Costed TOTP window PRF evaluations from a timestamp", "description": "The tape machine parses runtime time and key, divides by 30, generates the clipped server window, frames each PRF request, and calls the same supplied evaluator for every slot.", "tags": ["foundations", "identification"]}

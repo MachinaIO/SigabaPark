@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ChainReplay.private_inverter", "proof_type": "prove", "explanation": "Compile the bounded chronological encoder, the input-fetch machine, and the listening oracle. Feed them with the output of the existing hash-forward reconstruction loop, then take the leading candidate word."}

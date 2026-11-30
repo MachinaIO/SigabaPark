@@ -1,0 +1,1 @@
+{"name": "Foundations_CounterOnline", "title": "HOTP online counter experiment", "description": "Infinite online counter semantics for persistent listen and verify sessions and a coupling to the precomputed PRF stream up to the explicit no-wrap horizon.", "tags": ["foundations", "identification"]}

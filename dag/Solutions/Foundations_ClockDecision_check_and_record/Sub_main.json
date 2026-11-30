@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ClockDecision.check_and_record", "proof_type": "prove", "explanation": "Scan the candidate token blocks and retained token fields separately. A prior match suppresses acceptance even when expected values collide. Emit the kept cache with the new tagged record precisely on success."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ChainPrivate.persistent_security", "proof_type": "prove", "explanation": "Partition wins by the number q of transcripts requested. Couple each exact-q event to replay on the reconstructed chronological prefix while passing the genuine public key as the adversary input. Sum the explicit inversion inequalities over the n possible final rounds."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ClockServer.online_verification", "proof_type": "prove", "explanation": "Preserve the server slot through window evaluation, retain the opaque cache through the divider and PRF loop, prune expired records, then execute the candidate and replay scans. Use exact component laws and the 4c+1 capacity invariant to establish equality."}
