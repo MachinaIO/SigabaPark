@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGSeq_GlueP","title":"Tape programs for sequential generator states","description":"Sequential preparation, generator step and finalization on the original accumulator, counter and seed encoding, including the adversary finalization form.","tags":["foundations","prg","machines"]}

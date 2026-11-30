@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGPar_LoopP","title":"Parallel PRG generator with a polynomial tape-program loop","description":"Proves the loop law on a queue of fixed-length seeds, including skipping hybrid outputs, and constructs the deterministic parallel generator.","tags":["foundations","prg","machines"]}

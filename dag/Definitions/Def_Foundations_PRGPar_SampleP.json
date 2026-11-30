@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGPar_SampleP","title":"Fair-coin sampler for the parallel hybrid","description":"Selects the hybrid by its coin word, writes the uniform prefix and challenge, and initializes the seed queue and skip count.","tags":["foundations","prg","machines"]}

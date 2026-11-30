@@ -1,0 +1,1 @@
+{"name":"Foundations_GlueP_Bounded","title":"Bounded-loader glue for arbitrary adversary outputs","description":"Compiles a loop-free tape program on a bounded prefix with quadratic cost. Provides all-input laws and costs for oversized-output rejection and fixed-word emission.","tags":["foundations","machines","complexity"]}

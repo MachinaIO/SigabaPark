@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleDamgard_PostP", "title": "Merkle\u2013Damg\u00e5rd post-processing with checked tape decoding", "description": "A deterministic explicit collision extractor satisfying the bounded post-processing specification.", "tags": ["foundations", "hash", "reduction"]}
