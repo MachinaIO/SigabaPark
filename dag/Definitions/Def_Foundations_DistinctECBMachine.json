@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBMachine",
+  "title": "Compiled ECB cipher",
+  "description": "Encryption and decryption on runtime messages with per-block semantics and explicit time plus description cost.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

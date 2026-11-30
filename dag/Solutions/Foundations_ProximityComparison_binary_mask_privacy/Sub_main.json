@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityComparison.binary_mask_privacy",
+  "proof_type": "prove",
+  "explanation": "Bound each mask using modular sampling distance, sum over independent rounds, and apply data processing to the ideal-mask transcript laws."
+}

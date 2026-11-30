@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCounterSchedule.fixed_schedule",
+  "title": "Nonce-based CTR for a public schedule of distinct nonces",
+  "statement": "The printed nonce times capacity counter addressing yields an injective schedule. The compiled real pad generator has a concrete PRF security and cost bound, and the ideal joint ciphertext is uniform with no collision error."
+}

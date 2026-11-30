@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityComparison.derived_mask_security",
+  "proof_type": "prove",
+  "explanation": "Compose the PRF evaluator with a challenge framer and the modulus converter, identify its law with the singleton generator and reindex uniform residues by pairs of field elements."
+}

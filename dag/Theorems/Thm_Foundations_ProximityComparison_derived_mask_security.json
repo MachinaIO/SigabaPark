@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityComparison.derived_mask_security",
+  "title": "A random-access PRF-derived pair of field masks",
+  "statement": "Bound the acceptance difference for any observer given a derived mask at a fixed public label and an encoded pair of independent field elements. The loss includes the PRF reduction and the explicit modulo sampling error."
+}
