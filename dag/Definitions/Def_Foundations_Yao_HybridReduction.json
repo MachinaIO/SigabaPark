@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridReduction","title":"Uniform Yao PRF reduction from a successful-query queue preparer","description":"Compiles the seeded kernel, all rejection paths and oracle reduction around a row-job queue preparer, with one uniform bound in its cost, PRF cost, adversary cost and public parameters.","tags":["foundations","garbling","reduction","cost"]}

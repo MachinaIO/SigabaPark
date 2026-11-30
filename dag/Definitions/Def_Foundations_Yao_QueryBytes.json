@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_QueryBytes","title":"Linear byte grammar for Yao's nested circuit frames","description":"Identifies the exact public query encoding with bounded unary runs and literal delimiter cells, including circuit outputs and both variable input words.","tags":["foundations","garbling","encoding"]}

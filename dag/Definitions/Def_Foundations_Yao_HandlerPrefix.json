@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HandlerPrefix","title":"Prefetch into the private state of a forwarding Yao handler","description":"Embeds the six host-query tapes in the compiled handler's register layout, appends the bounded response table after the state flag and proves its exact law and support bound.","tags":["foundations","garbling","reduction"]}

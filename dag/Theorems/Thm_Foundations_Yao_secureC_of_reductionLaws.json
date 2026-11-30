@@ -1,0 +1,1 @@
+{"name": "Foundations.Yao.secureC_of_reductionLaws", "title": "Security of the compiled Yao machines from both reduction laws", "statement": "For the explicit polynomial-cost machine implementation, deduces correctness, obliviousness, authenticity and output simulatability from the two polynomial reduction bounds and the concrete parameter inequalities."}

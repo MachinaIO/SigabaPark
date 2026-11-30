@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridBatch","title":"One-shot Yao row loop and final view","description":"Runs one shared hybrid row machine for all four physical rows of each gate and serializes the resulting view and consumed-state bit; accepts arbitrary host and decoded mask lengths.","tags":["foundations","garbling","reduction","machines"]}

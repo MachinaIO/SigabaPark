@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridGroup","title":"Regrouping variable-length Yao hybrid rows","description":"A tape program takes four possibly truncated framed rows per gate and serializes the nested gate tables, with an operation count.","tags":["foundations","garbling","machines"]}

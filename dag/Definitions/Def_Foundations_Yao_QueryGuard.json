@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_QueryGuard","title":"An explicit streaming shape validator for Yao one-shot queries","description":"Reads the canonical circuit and both inputs directly from the nested framing, checking all gate indices, output indices and lengths with polynomially many tape instructions.","tags":["foundations","garbling","machines"]}
