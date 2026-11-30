@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PRFOutputBlocks.oracle_views",
+  "proof_type": "prove",
+  "explanation": "Evaluate the explicit query sequence against the existing PRF oracle. Associate the real experiment around the shared key and use distinct-point uniformity in the ideal branch."
+}

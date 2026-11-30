@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RevocationTree.Receiver.header_machine",
+  "proof_type": "prove",
+  "explanation": "Prove prefix testing and the bounded sequential scan by induction. Derive bounds on the lengths of computed node labels and supported cipher outputs. Apply the bounded tape compiler cost and run laws."
+}

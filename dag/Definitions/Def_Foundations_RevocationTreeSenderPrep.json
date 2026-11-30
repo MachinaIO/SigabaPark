@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeSenderPrep",
+  "title": "Subset-cover sender input preparation",
+  "description": "A coin program samples the content key, reads node keys from the setup input by public slot, and packs the cipher call arguments.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

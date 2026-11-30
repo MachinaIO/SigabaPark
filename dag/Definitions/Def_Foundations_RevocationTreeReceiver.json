@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeReceiver",
+  "title": "Compiled subset-cover device",
+  "description": "A composite tape machine using a path-key array and public cover metadata to realize the receiver decryption law and reject revoked devices.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

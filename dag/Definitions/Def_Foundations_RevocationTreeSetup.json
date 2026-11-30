@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeSetup",
+  "title": "Independent node-key setup for broadcast encryption",
+  "description": "An explicit tape sampler for the packed node-key table, its joint law, exact node count and supported key widths, and its use with a fresh content-key sampler in the broadcast experiment.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

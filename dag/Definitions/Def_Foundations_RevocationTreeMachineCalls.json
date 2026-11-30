@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeMachineCalls",
+  "title": "Clocked broadcast cipher invocation schedules",
+  "description": "Exact aggregate of executed machine clocks for the content-key sampler, node-wrap calls, payload call, receiver header selector and two-stage decryption.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

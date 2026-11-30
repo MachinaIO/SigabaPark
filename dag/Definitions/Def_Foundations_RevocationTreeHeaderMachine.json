@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeHeaderMachine",
+  "title": "Receiver tape machine for subset-cover header selection",
+  "description": "Explicit prefix matching and bounded frame scanning on actual broadcast headers with a uniform polynomial bound on time plus description length.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

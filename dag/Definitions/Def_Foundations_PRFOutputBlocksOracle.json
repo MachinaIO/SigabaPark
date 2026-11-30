@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PRFOutputBlocksOracle",
+  "title": "Fixed-schedule PRF-to-PRG oracle program",
+  "description": "An explicit sequence of valid queries and the exact output laws seen by any supplied decision machine in the two PRF experiments.",
+  "tags": [
+    "foundations",
+    "prf",
+    "reduction"
+  ]
+}
