@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Yao.correct_outputSimulatable", "proof_type": "prove", "explanation": "Yao.correct and Yao.outputSimulatable (Def_Foundations_Impl_Yao_Correct: honest evaluation gate by gate, evalFn_garble), with the lengths of F from PRF well-formedness (Yao.fLen_of)."}
