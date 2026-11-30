@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHash.spec_uniform",
+  "title": "RSA-based collision-resistant compression with a uniform cost bound",
+  "statement": "For a prime public exponent and 3<B≤log₂(e), the actual dyadic setup and binary compression machine satisfy both CRHash properties under the all-residue RSA assumption and the two explicit bit gates."
+}

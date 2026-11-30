@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashFactorBranch",
+  "title": "Recovering RSA roots from a nonunit base",
+  "description": "Given the publicly extracted prime divisor, exact division supplies the complementary factor. The finalizer derives the private exponent and the modular power program returns the preimage.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

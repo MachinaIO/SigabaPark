@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashSort",
+  "title": "Ordering the two RSA collision inputs",
+  "description": "A binary comparison and a bounded permutation put the smaller exponent first, retaining both associated group elements.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

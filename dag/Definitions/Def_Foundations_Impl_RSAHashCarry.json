@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashCarry",
+  "title": "Formatting public RSA challenges for a collision finder",
+  "description": "A deterministic five-tape transducer emits the framed collision-finder input and retains the public key for root recovery.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

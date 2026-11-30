@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashGCD",
+  "title": "Costed gcd extraction from RSA message words",
+  "description": "The output register of the 47-tape Euclidean program gives the full gcd of a message base with the public modulus; a nonunit base gives a factor.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "euclidean-algorithm"
+  ]
+}

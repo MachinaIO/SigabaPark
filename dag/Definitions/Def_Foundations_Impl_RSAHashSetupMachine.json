@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashSetupMachine",
+  "title": "Executable public RSA hash setup",
+  "description": "The prime-pair generator and the bounded unit sampler output a single framed modulus and unit.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

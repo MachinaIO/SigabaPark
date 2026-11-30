@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashSetupCost",
+  "title": "Joint cost of RSA public parameter generation",
+  "description": "One polynomial in modulus width, exponent width and trial count bounds the complete setup clock and description for every certified base list of the specified size.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

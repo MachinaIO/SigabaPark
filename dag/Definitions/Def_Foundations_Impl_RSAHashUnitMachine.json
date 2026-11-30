@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashUnitMachine",
+  "title": "Unit sampling with explicit bounded rejection",
+  "description": "An inverse test and comparison accept a fixed-width candidate exactly when it represents a unit below the modulus.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

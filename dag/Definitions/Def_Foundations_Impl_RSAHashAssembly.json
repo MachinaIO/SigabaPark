@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashAssembly",
+  "title": "Costed binary RSA hash with public setup",
+  "description": "The assembled setup and evaluator satisfy the collision-resistant hash specification given a root-recovery postprocessor and the explicit concrete security inequality.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

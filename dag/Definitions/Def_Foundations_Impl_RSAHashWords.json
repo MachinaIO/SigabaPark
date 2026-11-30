@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashWords",
+  "title": "RSA compression on fixed-length binary messages",
+  "description": "A bounded-loader 42-tape machine computes the natural residue of a^e y^b on every message. Its complete clock plus description has a uniform quartic bound.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance"
+  ]
+}

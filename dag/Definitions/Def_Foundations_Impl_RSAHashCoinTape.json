@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashCoinTape",
+  "title": "Exact fair-coin law of the RSA hash sampler",
+  "description": "Realizes the joint public parameter law as a deterministic scan of a single tape of independent fair bits with an explicit length.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance"
+  ]
+}

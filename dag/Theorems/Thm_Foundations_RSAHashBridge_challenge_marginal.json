@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashBridge.challenge_marginal",
+  "title": "Distribution of RSA unit challenge images",
+  "statement": "Identifies the uniform-unit setup law with the public marginal of the experiment which samples a uniform unit preimage and raises it to the RSA exponent."
+}
