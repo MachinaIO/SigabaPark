@@ -1,0 +1,12 @@
+{
+ "name": "Foundations_WinternitzR_Handler",
+ "title": "Winternitz reduction: handler routines",
+ "description": "Handler routines (table-lookup tape programs) realizing the joint oracle of the Winternitz reduction on the encoded simulation states, with per-query halting bounds (handlesPW).",
+ "tags": [
+  "foundations",
+  "signature",
+  "winternitz",
+  "reduction",
+  "machines"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Foundations_WinternitzR_DZero",
+ "title": "ReductionLaw1 is impossible for d = 0",
+ "description": "For chains of length d = 0 Attack Game 14.1 has no index query, so the challenger state stays none, while ReductionLaw1 puts some (f x) in every outcome; not_reduction_exists_one refutes Foundations.Winternitz.reduction_exists_one at d = 0 with the identity on {0,1}^1.",
+ "tags": [
+  "foundations",
+  "signature",
+  "winternitz",
+  "counterexample"
+ ]
+}
