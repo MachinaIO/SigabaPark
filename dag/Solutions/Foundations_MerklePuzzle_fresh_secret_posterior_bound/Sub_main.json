@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.fresh_secret_posterior_bound",
+  "proof_type": "prove",
+  "explanation": "Given the full actual public transcript, either abort or the selected label, and the log of Q adaptive bidirectional ideal-cipher queries, a guess absent from zero, labels and logged plaintexts has conditional success at most one over the number of unexposed plaintexts, with the stated explicit lower bound on that number. The joint-mass formulation also covers zero-probability views."
+}

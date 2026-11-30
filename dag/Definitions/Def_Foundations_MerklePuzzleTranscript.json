@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleTranscript",
+  "title": "Public Merkle puzzle transcripts under ideal-cipher key renaming",
+  "description": "The public puzzles and Bob\u2019s public label or abort remain invariant under simultaneous relabeling of the ideal-cipher family and the sampled puzzle keys.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

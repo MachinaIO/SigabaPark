@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.unexposed_guess_probability",
+  "proof_type": "prove",
+  "explanation": "After at most Q adaptive ideal-cipher queries the probability of correctly guessing an unexposed secret multiplied by the number of guaranteed unexposed plaintexts is at most one."
+}

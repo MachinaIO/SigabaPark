@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.active_session_simulation",
+  "title": "Exact active identification session simulation",
+  "statement": "For every adaptive adversary the simulated and real experiments have equal joint laws of machine output and final session state at fixed keys."
+}

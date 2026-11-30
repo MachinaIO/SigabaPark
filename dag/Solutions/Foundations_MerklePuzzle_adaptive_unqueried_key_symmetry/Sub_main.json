@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.adaptive_unqueried_key_symmetry",
+  "proof_type": "prove",
+  "explanation": "For any adaptive bidirectional observer and any complete public view, every key absent from the query log has identical joint mass with that view as the selected puzzle key. This is an exact transcript statement for a uniformly sampled ideal cipher and uniformly sampled puzzle keys."
+}

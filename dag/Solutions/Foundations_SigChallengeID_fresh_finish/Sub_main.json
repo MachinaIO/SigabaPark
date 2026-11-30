@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.fresh_finish",
+  "proof_type": "prove",
+  "explanation": "At an enabled impersonation session a fresh accepted message induces the ordinary signature forgery predicate with the public input cutoff."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MACChallengeIDTrace",
+  "title": "Active challenge-response transcript and adaptive replay bound",
+  "description": "Erase the replay monitor to recover the entire ID game and bound the additive replay probability by the number of pairs of machine steps divided by the challenge space size.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}
