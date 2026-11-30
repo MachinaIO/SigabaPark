@@ -1,0 +1,1 @@
+{"name": "Foundations.GeneralLamport.compressed_oneTime_secure", "title": "Asymptotic one-time security of PRF-compressed general Lamport signatures", "statement": "For a family of finite one-time games, polynomial position count and negligible advantages of the explicit one-way inverter and PRF distinguisher imply negligible forgery probability."}

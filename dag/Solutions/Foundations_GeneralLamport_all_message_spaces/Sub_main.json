@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GeneralLamport.all_message_spaces", "proof_type": "prove", "explanation": "For every containment-free encoding, either the message space contains just one message with an empty support, or the concrete one-time PRF and inversion bound holds for all adaptive attackers."}

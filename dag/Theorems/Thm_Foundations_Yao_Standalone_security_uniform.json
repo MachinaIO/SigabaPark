@@ -1,0 +1,1 @@
+{"name": "Foundations.Yao.Standalone.security_uniform", "title": "Standalone security and uniform cost of Yao garbling", "statement": "Combines the compiled garbling machines and both uniform reductions under the PRF assumption and explicit computational and statistical budgets."}

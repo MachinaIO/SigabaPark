@@ -1,0 +1,1 @@
+{"name": "Foundations_GeneralLamportBound", "title": "Concrete reduction for PRF-compressed Lamport signatures", "description": "Exact finite games for PRF-compressed keys and independently sampled entries and a concrete success bound for explicit oracle and inversion wrappers.", "tags": ["foundations", "signatures", "cryptography"]}

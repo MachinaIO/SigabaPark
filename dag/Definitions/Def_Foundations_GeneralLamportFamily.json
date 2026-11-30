@@ -1,0 +1,1 @@
+{"name": "Foundations_GeneralLamportFamily", "title": "Asymptotic transfer for compressed Lamport signatures", "description": "Correct signing from a single seed and the asymptotic security consequence of the exact PRF and inversion bound.", "tags": ["foundations", "signatures", "cryptography"]}
