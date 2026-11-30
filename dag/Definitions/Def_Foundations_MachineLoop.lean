@@ -1,6 +1,7 @@
 import Definitions.Def_Foundations_MachineRoutine
 import Definitions.Def_Foundations_Iterate
 import Definitions.Def_Foundations_MachineKit
+import SigabaNeoStd.Machines.Prog.AppendWCost
 
 set_option linter.unusedSectionVars false
 set_option linter.unusedSimpArgs false
@@ -154,5 +155,163 @@ theorem CRuns.loop {S : Type} (c : Fin n) {m : MultiTapePTM n Bool S Empty} {t :
     omega
 
 end Loop
+
+/-! ### Helpers on programs -/
+
+section Progs
+
+variable {k : ℕ}
+
+theorem length_le_time_of_mem_run (M : Machine) (x w : List Bool) (hw : w ∈ (M.run x).support) :
+    w.length ≤ M.time := by
+  refine length_le_of_sampleRun M noO () x w () ?_
+  rw [runWith_sampleRun]
+  exact (PMF.mem_support_map_iff _ _ _).mpr ⟨w, hw, rfl⟩
+
+/-- `appT` relabelled: append tape `u 1` to tape `u 0` through the scratch tapes `u 2`, `u 3`. -/
+def appP : Prog 4 := Prog.appT 0 1 2 3
+
+theorem run_map_appP {u : Fin 4 → Fin k} (hu : Function.Injective u) (s : Store k) :
+    Prog.run (Prog.map u appP) s =
+      Function.update (Function.update (Function.update s (u 0) (s (u 0) ++ s (u 1))) (u 2) [])
+        (u 3) [] := by
+  rw [Prog.run_map hu, appP, Prog.run_appT (by decide) (by decide) (by decide) (s ∘ u),
+    extend_update hu, extend_update hu, extend_update hu, extend_comp_self]
+  rfl
+
+theorem wf_appP : appP.WF := Prog.wf_appT (by decide) (by decide)
+
+theorem coinFree_appP : appP.CoinFree := Prog.coinFree_appT _ _ _ _
+
+/-- The time of `appP` from tapes at most `M`. -/
+def appTime (M : ℕ) : ℕ := (4 * M + 6) * (2 * (2 * M) + 5)
+
+theorem ubp_appP (M : ℕ) : Prog.UBP appP M (appTime M) (2 * M) := by
+  intro ℓ hℓ
+  have h := Prog.appT_bounds (o := (0 : Fin 4)) (x := 1) (a := 2) (b := 3) (by decide) (by decide)
+    (by decide) (by decide) (by decide) ℓ (S := 2 * M) (fun t => by have := hℓ t; omega)
+    (by have := hℓ 0; have := hℓ 1; omega)
+  refine ⟨h.1.trans ?_, fun t => (h.2 t).trans ?_⟩
+  · unfold appTime; have := hℓ 1; gcongr
+  · split_ifs
+    · have := hℓ 0; have := hℓ 1; omega
+    · have := hℓ 1; omega
+    · omega
+    · have := hℓ t; omega
+
+theorem denote_frame {m : ℕ} (e : Fin m ↪ Fin k) (p : Prog m) (hp : p.CoinFree) (s : Store k) :
+    (XProg.frame e (.prog p)).denote s = pure (Prog.run (Prog.map e p) s) :=
+  Kit.denote_eq_run_flat_of_coinFree (XProg.frame e (.prog p)) hp s
+
+theorem denote_prog (p : Prog k) (hp : p.CoinFree) (s : Store k) :
+    (XProg.prog p).denote s = pure (Prog.run p s) :=
+  Kit.denote_eq_run_flat_of_coinFree (XProg.prog p) hp s
+
+theorem xubp_frame' {m : ℕ} (e : Fin m ↪ Fin k) {p : Prog m} {M T M' : ℕ} (h : Prog.UBP p M T M')
+    (hM : M ≤ M') : Kit.XUBP (XProg.frame e (.prog p)) M T M' :=
+  Kit.xubp_frame e (Kit.xubp_prog h) hM
+
+end Progs
+
+/-! ### The layout of the loop machine -/
+
+section Layout
+
+variable (M R Q : Machine)
+
+/-- The tapes: those of the phases of `M`, `R`, `Q`, then six tapes of the loop (the state word,
+the counter, four scratch tapes). -/
+abbrev nT : ℕ := mTapes M + mTapes R + mTapes Q + 6
+
+/-- The six tapes of the loop. -/
+def tX (i : Fin 6) : Fin (nT M R Q) := ⟨mTapes M + mTapes R + mTapes Q + i, by omega⟩
+
+/-- The tapes of the phase of `M`. -/
+def eM : Fin (mTapes M) ↪ Fin (nT M R Q) :=
+  ⟨fun j => ⟨j, by omega⟩, fun i j h => by simpa [Fin.ext_iff] using h⟩
+
+/-- The tapes of the phase of `R`. -/
+def eR : Fin (mTapes R) ↪ Fin (nT M R Q) :=
+  ⟨fun j => ⟨mTapes M + j, by omega⟩, fun i j h => by
+    simp only [Fin.mk.injEq] at h; exact Fin.ext (by omega)⟩
+
+/-- The tapes of the phase of `Q`. -/
+def eQ : Fin (mTapes Q) ↪ Fin (nT M R Q) :=
+  ⟨fun j => ⟨mTapes M + mTapes R + j, by omega⟩, fun i j h => by
+    simp only [Fin.mk.injEq] at h; exact Fin.ext (by omega)⟩
+
+theorem val_inW (A : Machine) : (inW A).val = 2 * A.tapes + 1 := by
+  simp [inW]; omega
+
+theorem val_outW (A : Machine) : (outW A).val = 2 * A.tapes := by
+  simp [outW]; omega
+
+theorem val_tX (i : Fin 6) : (tX M R Q i).val = mTapes M + mTapes R + mTapes Q + i := rfl
+theorem val_eM (j : Fin (mTapes M)) : (eM M R Q j).val = j := rfl
+theorem val_eR (j : Fin (mTapes R)) : (eR M R Q j).val = mTapes M + j := rfl
+theorem val_eQ (j : Fin (mTapes Q)) : (eQ M R Q j).val = mTapes M + mTapes R + j := rfl
+
+/-- The state word. -/
+abbrev stT : Fin (nT M R Q) := tX M R Q 0
+/-- The counter. -/
+abbrev cnT : Fin (nT M R Q) := tX M R Q 1
+
+/-- The clean store: the word `x` on the state tape, `j` ones on the counter, blank elsewhere. -/
+def cl (x : List Bool) (j : ℕ) : Store (nT M R Q) :=
+  Function.update (Function.update (fun _ => []) (stT M R Q) x) (cnT M R Q)
+    (List.replicate j true)
+
+/-- The frame reader: from the state tape to the input of `M` (counter and flag: scratch). -/
+def u1 : Fin 4 ↪ Fin (nT M R Q) :=
+  ⟨![stT M R Q, eM M R Q (inW M), tX M R Q 2, tX M R Q 3], by
+    intro i j h
+    fin_cases i <;> fin_cases j <;>
+      simp_all [Fin.ext_iff, val_tX, val_eM, val_inW] <;> omega⟩
+
+/-- Framing the output of `M`. -/
+def u2 : Fin 3 ↪ Fin (nT M R Q) :=
+  ⟨![eM M R Q (outW M), tX M R Q 2, tX M R Q 3], by
+    intro i j h
+    fin_cases i <;> fin_cases j <;>
+      simp_all [Fin.ext_iff, val_tX, val_eM, val_outW] <;> omega⟩
+
+/-- Appending the framed output of `M` to the input of `R`. -/
+def u3 : Fin 4 ↪ Fin (nT M R Q) :=
+  ⟨![eR M R Q (inW R), eM M R Q (outW M), tX M R Q 4, tX M R Q 5], by
+    intro i j h
+    fin_cases i <;> fin_cases j <;>
+      simp_all [Fin.ext_iff, val_tX, val_eM, val_eR, val_outW, val_inW] <;> omega⟩
+
+/-- Appending the rest of the state word to the input of `R`. -/
+def u4 : Fin 4 ↪ Fin (nT M R Q) :=
+  ⟨![eR M R Q (inW R), stT M R Q, tX M R Q 4, tX M R Q 5], by
+    intro i j h
+    fin_cases i <;> fin_cases j <;>
+      simp_all [Fin.ext_iff, val_tX, val_eR, val_inW] <;> omega⟩
+
+/-- **Before `M`**: move the first frame of the state word to the input of `M`. -/
+def prog1 : XProg (nT M R Q) := .frame (u1 M R Q) (.prog Prog.unfrP)
+
+/-- **Between `M` and `R`**: the input of `R` is `frame w ++ rest`; clear the other tapes. -/
+def prog2 : XProg (nT M R Q) :=
+  .seq (.frame (u2 M R Q) (.prog Prog.frP)) <|
+  .seq (.frame (u3 M R Q) (.prog appP)) <|
+  .seq (.frame (u4 M R Q) (.prog appP)) <|
+  .prog (.prim (.clear (stT M R Q)) ⨾ .prim (.clear (eM M R Q (outW M))) ⨾
+    .prim (.clear (eM M R Q (inW M))))
+
+/-- **After `R`**: its output is the new state word; drop one bit of the counter. -/
+def prog3 : XProg (nT M R Q) :=
+  .prog (.prim (.copy (stT M R Q) (eR M R Q (outW R))) ⨾ .prim (.clear (eR M R Q (outW R))) ⨾
+    .prim (.clear (eR M R Q (inW R))) ⨾ .prim (.tail (cnT M R Q)))
+
+/-- **Setup**: write `K` ones on the counter. -/
+def prog0 (K : ℕ) : XProg (nT M R Q) := .prog (Prog.snocN (cnT M R Q) true K)
+
+/-- **After the loop**: move the state word to the input of `Q`. -/
+def prog4 : XProg (nT M R Q) :=
+  .prog (.prim (.copy (eQ M R Q (inW Q)) (stT M R Q)) ⨾ .prim (.clear (stT M R Q)))
+
+end Layout
 
 end Foundations.MLoop

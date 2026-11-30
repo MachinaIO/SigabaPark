@@ -732,4 +732,130 @@ theorem run_wit (r : Regs) (hA : ArInv (Function.update r rAR [])) (hX : r rX = 
     · subst h5; simp (config := {decide := true}) [hr2]
     simp [hr2, h1, h2, h3, h4, h5]
 
+/-! ### One base -/
+
+/-- Process the next base: extract its `2ℓ` bits into `A`, reduce it mod `m` into `AR`, and run
+the liar check unless `AR = 0`. -/
+def baseBody : Prog NT :=
+  cp (reg rCNT2) (reg rT2) ⨾ cp (reg rA) (reg rT2) ⨾ loop (reg rCNT2) extBody ⨾ map uRed mulModP ⨾
+    map (uLt rQ rAR rONE) ltP ⨾ ifBit (reg rQ) (nop (reg rRES)) wit ⨾ clr (reg rQ) ⨾
+    clr (reg rAR) ⨾ clr (reg rA)
+
+/-- The base `a` passes for `m` (with `d`, `s`): a multiple of `m`, or a strong liar. -/
+def okB (m a d s : ℕ) : Bool := decide (a % m = 0) || liarB m ((a % m) ^ d % m) s
+
+/-- The invariant of the base loop. -/
+def BaseInv (r : Regs) : Prop :=
+  ArInv r ∧ r rX = [] ∧ r rL = [] ∧ r rCNT = [] ∧ r rCNT2 = [] ∧ r rA = [] ∧ r rFB = [] ∧
+    (r rONE).length = (r rM).length ∧ val (r rONE) = 1 ∧ 1 < val (r rM) ∧
+    val (r rMM1) = val (r rM) - 1
+
+def baseStep (r : Regs) : Regs :=
+  Function.update (Function.update r rBAS ((r rBAS).drop (r rT2).length)) rRES
+    (if okB (val (r rM)) (val (heads (r rT2).length (r rBAS))) (val (r rD)) (r rS).length
+      then r rRES else r rF1)
+
+theorem uLt_QAO_inj : Function.Injective (uLt rQ rAR rONE) := by decide
+theorem uLt_QOA_inj : Function.Injective (uLt rQ rONE rAR) := by decide
+
+theorem run_baseBody (r : Regs) (h : BaseInv r) : run baseBody (G r) = G (baseStep r) := by
+  obtain ⟨hA, hX, hL, hC, hC2, hAa, hFB, hO, hOv, hM1, hMM⟩ := h
+  have hA' := hA
+  obtain ⟨hQ, hE, hY, hAR, hT, hF, hMMl, hM0, hMv⟩ := hA'
+  have hm0 : 0 < val (r rM) := by omega
+  have hmW : val (r rM) < 2 ^ (r rM).length := val_lt _
+  simp only [baseBody, run_seq]
+  rw [run_cpR, run_cpR, Function.update_of_ne (show rT2 ≠ rCNT2 by decide),
+    Function.update_comm (show rCNT2 ≠ rA by decide)]
+  have hloop := run_loopR rCNT2 extBody extStep (fun r => r rFB = []) (fun r h => run_extBody r h)
+    extStep_cnt (fun r w h => by rw [Function.update_of_ne (by decide)]; exact h)
+    (fun r h => by
+      simp only [extStep]
+      rw [Function.update_of_ne (by decide), Function.update_of_ne (by decide)]; exact h)
+    (r rT2) (Function.update r rA (r rT2))
+    (by rw [Function.update_of_ne (by decide)]; exact hFB)
+  rw [hloop, extStep_iter (r rT2) (r rBAS) (r rT2).length _ (by rw [Function.update_of_ne (by decide)])
+    (Function.update_self _ _ _), List.drop_left' rfl]
+  set a := val (heads (r rT2).length (r rBAS)) with ha
+  set r1 := Function.update (Function.update (Function.update (Function.update r rA (r rT2)) rBAS
+    ((r rBAS).drop (r rT2).length)) rA (heads (r rT2).length (r rBAS))) rCNT2 [] with hr1
+  rw [run_mulR uRed uRed_inj rfl rfl rfl rfl uRed_hi r1
+    (by simp (config := {decide := true}) [hr1, hO])
+    (by simp (config := {decide := true}) [hr1, hM0])
+    (by simp (config := {decide := true}) [hr1, hOv]; omega)
+    (by simp (config := {decide := true}) [hr1]; exact hMv)]
+  have eRed : mulModW (r1 rM) (r1 rONE) (r1 rA) = toBits (r rM).length (a % val (r rM)) := by
+    simp (config := {decide := true}) [hr1, mulModW, hOv, ha]
+  rw [eRed]
+  have hvAR : val (toBits (r rM).length (a % val (r rM))) = a % val (r rM) := by
+    rw [val_toBits, Nat.mod_eq_of_lt (lt_trans (Nat.mod_lt _ hm0) hmW)]
+  have hlAR : toBits (r rM).length (a % val (r rM)) ≠ [] := by
+    intro h0
+    have := congrArg List.length h0
+    rw [length_toBits, List.length_nil] at this
+    exact hM0 (List.eq_nil_of_length_eq_zero this)
+  set r2 := Function.update r1 rAR (toBits (r rM).length (a % val (r rM))) with hr2
+  rw [run_ltR (uLt rQ rAR rONE) uLt_QAO_inj rfl rfl rfl (uLt_hi _ _ _) r2
+    (by simp (config := {decide := true}) [hr2, hr1, hO])
+    (by simp (config := {decide := true}) only [hr2, Function.update_self]; exact hlAR),
+    run_ifBitR]
+  have eQ : (Function.update r2 rQ [decide (val (r2 rAR) < val (r2 rONE))]) rQ =
+      [decide (a % val (r rM) < 1)] := by
+    simp (config := {decide := true}) [hr2, hr1, hvAR, hOv]
+  rw [eQ, hd_cons]
+  simp only [decide_eq_true_eq]
+  by_cases hz : a % val (r rM) < 1
+  · rw [if_pos hz, run_nopR, run_clrR, run_clrR, run_clrR]
+    have hz' : a % val (r rM) = 0 := by omega
+    have hok : okB (val (r rM)) a (val (r rD)) (r rS).length = true := by simp [okB, hz']
+    congr 1; funext j
+    simp only [baseStep, ← ha, hok, if_true]
+    by_cases h1 : j = rA
+    · subst h1; simp (config := {decide := true}) [hr2, hr1, hAa]
+    by_cases h2 : j = rAR
+    · subst h2; simp (config := {decide := true}) [hr2, hr1, hAR]
+    by_cases h3 : j = rQ
+    · subst h3; simp (config := {decide := true}) [hr2, hr1, hQ]
+    by_cases h4 : j = rCNT2
+    · subst h4; simp (config := {decide := true}) [hr2, hr1, hC2]
+    by_cases h5 : j = rBAS
+    · subst h5; simp (config := {decide := true}) [hr2, hr1]
+    by_cases h6 : j = rRES
+    · subst h6; simp (config := {decide := true}) [hr2, hr1]
+    simp [hr2, hr1, h1, h2, h3, h4, h5, h6]
+  · rw [if_neg hz]
+    set r3 := Function.update r2 rQ [decide (val (r2 rAR) < val (r2 rONE))] with hr3
+    have hw := run_wit r3
+      (by
+        simp (config := {decide := true}) [ArInv, hr3, hr2, hr1, hE, hY, hT, hF, hMMl, hM0]
+        done)
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hX])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hL])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hC])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hO])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hOv])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1]; exact hM1)
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hMM])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1])
+      (by simp (config := {decide := true}) [hr3, hr2, hr1, hvAR]; exact Nat.mod_lt _ hm0)
+    rw [hw, run_clrR, run_clrR, run_clrR]
+    have hok : okB (val (r rM)) a (val (r rD)) (r rS).length =
+        liarB (val (r rM)) ((a % val (r rM)) ^ val (r rD) % val (r rM)) (r rS).length := by
+      simp [okB, show a % val (r rM) ≠ 0 by omega]
+    congr 1; funext j
+    simp only [baseStep, ← ha, hok]
+    by_cases h1 : j = rA
+    · subst h1; simp (config := {decide := true}) [hr3, hr2, hr1, hAa]
+    by_cases h2 : j = rAR
+    · subst h2; simp (config := {decide := true}) [hr3, hr2, hr1, hAR]
+    by_cases h3 : j = rQ
+    · subst h3; simp (config := {decide := true}) [hr3, hr2, hr1, hQ]
+    by_cases h4 : j = rCNT2
+    · subst h4; simp (config := {decide := true}) [hr3, hr2, hr1, hC2]
+    by_cases h5 : j = rBAS
+    · subst h5; simp (config := {decide := true}) [hr3, hr2, hr1]
+    by_cases h6 : j = rRES
+    · subst h6; simp (config := {decide := true}) [hr3, hr2, hr1, hvAR]
+    simp [hr3, hr2, hr1, h1, h2, h3, h4, h5, h6]
+
 end Foundations.RSATDF.MRProg

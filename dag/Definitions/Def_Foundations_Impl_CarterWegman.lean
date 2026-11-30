@@ -1010,6 +1010,178 @@ theorem fixedKey_le (A : Machine 1) :
 
 end FixedKey
 
+/-! ### Games 1–2 with a random key `k₁`: the DUF -/
+
+/-- `H` is deterministic: `H(k₁, m)` is a point mass for every key and message. -/
+def HashDet (pH : UHF.DUFParams) (hImpl : Impl UHF.sig) : Prop :=
+  ∀ k x : List Bool, ∃ y, UHF.hash hImpl (UHF.dufParamsWord pH) k x = PMF.pure y
+
+open Classical in
+/-- The digest `H(k₁, m)` of a deterministic hash, as a function. -/
+noncomputable def hashFun (pH : UHF.DUFParams) (hImpl : Impl UHF.sig) (k x : List Bool) :
+    List Bool :=
+  if h : ∃ y, UHF.hash hImpl (UHF.dufParamsWord pH) k x = PMF.pure y then Classical.choose h
+  else []
+
+theorem hashK_eq {pH : UHF.DUFParams} {hImpl : Impl UHF.sig} (hdet : HashDet pH hImpl)
+    (k : List Bool) : hashK pH hImpl k = fun x => PMF.pure (hashFun pH hImpl k x) := by
+  funext x
+  have h := hdet k x
+  unfold hashFun
+  rw [dif_pos h]
+  exact Classical.choose_spec h
+
+theorem prob_true (μ : PMF Bool) : prob μ (fun b => b = true) = (μ true).toReal := by
+  unfold prob
+  have hset : {b : Bool | b = true} = {true} := rfl
+  rw [hset, PMF.toOuterMeasure_apply_singleton]
+
+section DUF
+
+variable {pM : MAC.Params} {pF : PRF.Params} {hashKeyLen : ℕ} {eps : ℚ} {hImpl : Impl UHF.sig}
+
+/-- The probability of the DUF event `H(k₁, m₁) − H(k₁, m₀) = δ` over `k₁ ←R {0,1}^κ_H`. -/
+theorem differenceLaw_apply (hdet : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
+    (m₀ m₁ : List Bool) (δ : ZMod (2 ^ pF.outLen)) :
+    UHF.differenceLaw (dufParams pM pF hashKeyLen eps) hImpl m₀ m₁ δ true =
+      ∑' k, uniformWord hashKeyLen k *
+        ind (SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₁) -
+          SigabaNeo.Lattices.Algo.dec pF.outLen
+            (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₀) = δ) := by
+  unfold UHF.differenceLaw
+  rw [PMF.bind_apply]
+  refine tsum_congr fun k => ?_
+  have e : UHF.hash hImpl (UHF.dufParamsWord (dufParams pM pF hashKeyLen eps)) k =
+      hashK (dufParams pM pF hashKeyLen eps) hImpl k := rfl
+  rw [e, hashK_eq hdet, PMF.pure_bind, PMF.pure_map, PMF.pure_apply]
+  congr 1
+  have hdg : ∀ w, UHF.digest (dufParams pM pF hashKeyLen eps).modulus w =
+      SigabaNeo.Lattices.Algo.dec pF.outLen w := fun w => digest_eq_dec pF.outLen w
+  have hPQ : UHF.digest (dufParams pM pF hashKeyLen eps).modulus
+        (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₁) -
+      UHF.digest (dufParams pM pF hashKeyLen eps).modulus
+        (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₀) = δ ↔
+      SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₁) -
+        SigabaNeo.Lattices.Algo.dec pF.outLen
+          (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₀) = δ := by
+    rw [hdg, hdg]
+  by_cases hc : SigabaNeo.Lattices.Algo.dec pF.outLen
+      (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₁) -
+    SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun (dufParams pM pF hashKeyLen eps) hImpl k m₀) = δ
+  · rw [ind_pos hc]; simp [hPQ.mpr hc]
+  · rw [ind_neg hc]; simp [fun h => hc (hPQ.mp h)]
+
+/-- **The DUF bound on Game 2's transcript**: for every outcome `x` of Game 2, the DUF event
+holds for at most a fraction `ε` of the keys `k₁` (the book's `Pr[W₂'] ≤ DUFadv[B_H, H] ≤ ε`). -/
+theorem avg_duf (hdet : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
+    (hDUF : UHF.EpsDUF (dufParams pM pF hashKeyLen eps) hImpl)
+    (x : List Bool × List (List Bool × List Bool)) :
+    ∑' k, uniformWord hashKeyLen k *
+        ind (dufEvent pM pF.inLen pF.outLen (hashFun (dufParams pM pF hashKeyLen eps) hImpl k) x) ≤
+      ENNReal.ofReal eps := by
+  set pH := dufParams pM pF hashKeyLen eps
+  by_cases hex : ∃ k, dufEvent pM pF.inLen pF.outLen (hashFun pH hImpl k) x
+  · obtain ⟨k₀, mm, t, hd, e, hfind, hmm, he1, hne, -⟩ := hex
+    set δ : ZMod (2 ^ pF.outLen) := SigabaNeo.Lattices.Algo.dec pF.outLen (t.drop pF.inLen) -
+      SigabaNeo.Lattices.Algo.dec pF.outLen (e.2.drop pF.inLen)
+    have hle : ∀ k, ind (dufEvent pM pF.inLen pF.outLen (hashFun pH hImpl k) x) ≤
+        ind (SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun pH hImpl k mm) -
+          SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun pH hImpl k e.1) = δ) := by
+      intro k
+      refine ind_mono ?_
+      rintro ⟨mm', t', hd', e', hfind', -, -, -, heq⟩
+      rw [hd] at hd'
+      simp only [Option.some.injEq, List.cons.injEq, and_true] at hd'
+      obtain ⟨rfl, rfl⟩ := hd'
+      rw [hfind] at hfind'
+      cases hfind'
+      exact heq
+    have hD := hDUF e.1 mm he1 hmm hne δ
+    rw [prob_true] at hD
+    calc ∑' k, uniformWord hashKeyLen k *
+          ind (dufEvent pM pF.inLen pF.outLen (hashFun pH hImpl k) x)
+        ≤ ∑' k, uniformWord hashKeyLen k *
+          ind (SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun pH hImpl k mm) -
+            SigabaNeo.Lattices.Algo.dec pF.outLen (hashFun pH hImpl k e.1) = δ) :=
+          ENNReal.tsum_le_tsum fun k => mul_le_mul_of_nonneg_left (hle k) zero_le
+      _ = UHF.differenceLaw pH hImpl e.1 mm δ true := (differenceLaw_apply hdet e.1 mm δ).symm
+      _ ≤ ENNReal.ofReal eps := by
+          rw [← ENNReal.ofReal_toReal (PMF.apply_ne_top _ _)]
+          exact ENNReal.ofReal_le_ofReal hD
+  · push_neg at hex
+    have : ∀ k, uniformWord hashKeyLen k *
+        ind (dufEvent pM pF.inLen pF.outLen (hashFun pH hImpl k) x) = 0 := fun k => by
+      rw [ind_neg (hex k), mul_zero]
+    simp only [this, tsum_zero]
+    exact zero_le
+
+/-- **Games 1–2**: against `f ←R Funs[{0,1}^n, {0,1}^m]` and `k₁ ←R {0,1}^κ_H`, every adversary
+wins with probability at most `C(T, 2)/2^n + ε + 2^{-m}` (`T = A.time`). -/
+theorem ideal_le (hdet : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
+    (hDUF : UHF.EpsDUF (dufParams pM pF hashKeyLen eps) hImpl) (A : Machine 1) :
+    ((PRF.idealFun pF).bind fun g =>
+        gameWith pM (dufParams pM pF hashKeyLen eps) pF.inLen pF.outLen hImpl g A) true ≤
+      ((A.time.choose 2 : ℕ) : ℝ≥0∞) * (2 ^ pF.inLen)⁻¹ + ENNReal.ofReal eps +
+        (2 ^ pF.outLen)⁻¹ := by
+  set pH := dufParams pM pF hashKeyLen eps
+  set n := pF.inLen
+  set m := pF.outLen
+  set c := (Fintype.card (PRF.Funs n m) : ℝ≥0∞)
+  set μ2 := A.runWith (oracle2 pM n m) (MAC.paramsWord pM) []
+  set Cb := ((A.time.choose 2 : ℕ) : ℝ≥0∞) * (2 ^ n)⁻¹
+  rw [PRF.idealFun, PMF.bind_map, PMF.bind_apply, tsum_fintype]
+  simp only [Function.comp, Cslib.Probability.PMF.uniformOfFintype_apply]
+  calc ∑ F : PRF.Funs n m, c⁻¹ * (gameWith pM pH n m hImpl (PRF.applyFun F) A) true
+      = ∑' k, uniformWord pH.keyLen k * ∑ F : PRF.Funs n m, c⁻¹ *
+          PRFMAC.forgeWith pM (signWith n m (fun x => PMF.pure (hashFun pH hImpl k x))
+            (PRF.applyFun F)) (accWith n m (fun x => PMF.pure (hashFun pH hImpl k x))
+              (PRF.applyFun F)) A true := by
+        simp only [gameWith, PMF.bind_apply, hashK_eq hdet]
+        simp only [← ENNReal.tsum_mul_left, Finset.mul_sum]
+        rw [← PRFMAC.tsum_finsum_comm]
+        exact tsum_congr fun k => Finset.sum_congr rfl fun F _ => by ring
+    _ ≤ ∑' k, uniformWord pH.keyLen k * (Cb + ∑' x, μ2 x *
+          ind (dufEvent pM n m (hashFun pH hImpl k) x) + (2 ^ m)⁻¹) :=
+        ENNReal.tsum_le_tsum fun k => mul_le_mul_of_nonneg_left (fixedKey_le A) zero_le
+    _ = Cb + ∑' x, μ2 x * ∑' k, uniformWord pH.keyLen k *
+          ind (dufEvent pM n m (hashFun pH hImpl k) x) + (2 ^ m)⁻¹ := by
+        simp only [mul_add]
+        rw [ENNReal.tsum_add, ENNReal.tsum_add, ENNReal.tsum_mul_right, ENNReal.tsum_mul_right,
+          PMF.tsum_coe, one_mul, one_mul]
+        congr 2
+        simp only [← ENNReal.tsum_mul_left]
+        rw [ENNReal.tsum_comm]
+        exact tsum_congr fun x => tsum_congr fun k => by ring
+    _ ≤ Cb + ∑' x, μ2 x * ENNReal.ofReal eps + (2 ^ m)⁻¹ := by
+        gcongr with x
+        exact avg_duf hdet hDUF x
+    _ = Cb + ENNReal.ofReal eps + (2 ^ m)⁻¹ := by
+        rw [ENNReal.tsum_mul_right, PMF.tsum_coe, one_mul]
+
+/-- Games 1–2 as a real probability. -/
+theorem prob_ideal_le (hdet : HashDet (dufParams pM pF hashKeyLen eps) hImpl)
+    (hDUF : UHF.EpsDUF (dufParams pM pF hashKeyLen eps) hImpl) (heps : 0 ≤ eps) (A : Machine 1) :
+    prob ((PRF.idealFun pF).bind fun g =>
+        gameWith pM (dufParams pM pF hashKeyLen eps) pF.inLen pF.outLen hImpl g A) (· = true) ≤
+      (A.time.choose 2 : ℝ) / 2 ^ pF.inLen + eps + (1 / 2) ^ pF.outLen := by
+  rw [prob_true]
+  have h := ideal_le hdet hDUF A
+  have hI : ∀ k : ℕ, ((2 : ℝ≥0∞) ^ k)⁻¹ ≠ ⊤ := fun k =>
+    ENNReal.inv_ne_top.mpr (pow_ne_zero _ (by norm_num))
+  have hCb : ((A.time.choose 2 : ℕ) : ℝ≥0∞) * (2 ^ pF.inLen)⁻¹ ≠ ⊤ :=
+    ENNReal.mul_ne_top (ENNReal.natCast_ne_top _) (hI _)
+  have hne : ((A.time.choose 2 : ℕ) : ℝ≥0∞) * (2 ^ pF.inLen)⁻¹ + ENNReal.ofReal eps +
+      (2 ^ pF.outLen)⁻¹ ≠ ⊤ :=
+    ENNReal.add_ne_top.mpr ⟨ENNReal.add_ne_top.mpr ⟨hCb, ENNReal.ofReal_ne_top⟩, hI _⟩
+  refine (ENNReal.toReal_mono hne h).trans (le_of_eq ?_)
+  rw [ENNReal.toReal_add (ENNReal.add_ne_top.mpr ⟨hCb, ENNReal.ofReal_ne_top⟩) (hI _),
+    ENNReal.toReal_add hCb ENNReal.ofReal_ne_top, ENNReal.toReal_mul, ENNReal.toReal_inv,
+    ENNReal.toReal_inv, ENNReal.toReal_pow, ENNReal.toReal_pow, ENNReal.toReal_ofReal
+      (by exact_mod_cast heps), ENNReal.toReal_natCast, ENNReal.toReal_ofNat, div_eq_mul_inv,
+    one_div, inv_pow]
+
+end DUF
+
 end CarterWegman
 
 end Foundations
