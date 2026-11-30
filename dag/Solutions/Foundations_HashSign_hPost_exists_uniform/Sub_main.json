@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashSign.hPost_exists_uniform", "proof_type": "prove", "explanation": "Proved in Def_Foundations_HashSign_Uniform (hPost_uniform): HashSignHQ.postSpec with postK = const (Pp 0 pS0 pH + 6)^14 and postK_ub (Pp 0 pS0 pH <= 16 (|pwH| + 1)); degree 28."}

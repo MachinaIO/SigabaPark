@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashSign.impl_exists_poly_uniform", "proof_type": "prove", "explanation": "Proved in Def_Foundations_HashSign_Uniform (impl_uniform): HashSignM.impl with isHashSignImpl and cost_le (cost <= costK (cost s + cost hI)^16), costK = 3 KE (Pp + 3)^16 <= K size^D by costK_ub (Pp <= 22 size)."}
