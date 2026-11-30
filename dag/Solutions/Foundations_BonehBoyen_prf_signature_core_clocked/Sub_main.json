@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.prf_signature_core_clocked",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.PRFSigner.run law."
+}

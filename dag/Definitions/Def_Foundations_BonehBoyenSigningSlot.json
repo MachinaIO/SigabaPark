@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenSigningSlot","title":"Clocked signing slots for Signature","description":"Installs either signing stage in the existing primitive interface and proves its decoded output law and uniform clock-plus-description bound.","tags":["foundations","pairing","signature","machine"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.signer_observation_bound",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.SignerLoss.observation law."
+}

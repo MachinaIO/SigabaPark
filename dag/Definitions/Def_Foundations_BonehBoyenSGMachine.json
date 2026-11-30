@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenSGMachine","title":"Clocked SG signing with a supplied PRF","description":"Feeds a canonical message to the PRF, reduces its output modulo the certified group order, and executes the strong signature signer including the exceptional case.","tags":["foundations","pairing","signature","machine"]}

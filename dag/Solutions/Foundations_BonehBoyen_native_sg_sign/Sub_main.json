@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_sg_sign",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.SigningSlot.sg law."
+}

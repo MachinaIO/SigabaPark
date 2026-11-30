@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenSignMachine","title":"Compiled nonce and point arithmetic for Boneh–Boyen signing","description":"Clocked programs for both signing scalars and the source-point multiplication, including wire routing and actual stage costs.","tags":["foundations","pairing","machine","signature"]}

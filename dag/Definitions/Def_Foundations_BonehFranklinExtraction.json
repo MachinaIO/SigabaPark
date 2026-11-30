@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehFranklinExtraction","title":"Clocked unmarked IBE key extraction","description":"On a certified curve a scalar-multiplication program produces the honest unmarked extraction response from the public DBDH source point and the stored hash mask.","tags":["foundations","ibe","reduction","machine"]}
