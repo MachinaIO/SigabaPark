@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureParameters","title":"Supported-key instantiation of the signature simulator","description":"Instantiates all source, view, state, key and packet capacities and proves equality in the real ordinary signing experiment for every supported auxiliary and challenge key.","tags":["threshold","signature","machines"]}
