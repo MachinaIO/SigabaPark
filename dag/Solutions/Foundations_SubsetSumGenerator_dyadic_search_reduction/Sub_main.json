@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.dyadic_search_reduction",
+  "proof_type": "prove",
+  "explanation": "Bounded distinguisher reduction under the small-unit hypothesis with a single joint-sampler loss (Section 3.7.2)."
+}

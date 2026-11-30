@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.compiled_search_cost",
+  "proof_type": "prove",
+  "explanation": "Every finite seed yields an explicit inverter with the same parameter-only cost bound (Section 3.7.2)."
+}

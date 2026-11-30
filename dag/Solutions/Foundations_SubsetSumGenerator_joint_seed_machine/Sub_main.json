@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.joint_seed_machine",
+  "proof_type": "prove",
+  "explanation": "Law and cost of the joint residue and index sampler (Section 3.7.2)."
+}

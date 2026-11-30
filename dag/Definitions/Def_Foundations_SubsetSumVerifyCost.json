@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumVerifyCost",
+  "title": "SubsetSumVerifyCost",
+  "description": "Concrete machine cost of the list verifier.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

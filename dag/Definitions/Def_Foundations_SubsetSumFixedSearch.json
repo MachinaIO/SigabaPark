@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumFixedSearch",
+  "title": "SubsetSumFixedSearch",
+  "description": "Fixing the finite advice yields one cost-bounded machine on runtime public instances.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

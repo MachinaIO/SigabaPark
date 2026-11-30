@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumCoinTape",
+  "title": "SubsetSumCoinTape",
+  "description": "A costed tape machine for the packed joint draw.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumQueryLoop",
+  "title": "SubsetSumQueryLoop",
+  "description": "Full fixed-seed tape inverter composing instance translation, observer calls, listing and verification.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

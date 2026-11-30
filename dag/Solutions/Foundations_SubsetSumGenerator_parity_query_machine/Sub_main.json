@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.parity_query_machine",
+  "proof_type": "prove",
+  "explanation": "Costed batched preprocessing produces exactly the framed parity challenges for runtime weights and target (Section 3.7.2)."
+}

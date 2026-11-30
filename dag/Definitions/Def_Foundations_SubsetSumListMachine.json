@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumListMachine",
+  "title": "SubsetSumListMachine",
+  "description": "Composition of candidate listing and verification on one tape machine.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

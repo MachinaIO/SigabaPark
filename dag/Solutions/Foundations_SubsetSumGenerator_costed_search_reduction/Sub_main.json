@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.costed_search_reduction",
+  "proof_type": "prove",
+  "explanation": "One bounded tape machine inverts random public subset sums at the distinguishing-gap bound minus a single dyadic sampling loss (Section 3.7.2)."
+}

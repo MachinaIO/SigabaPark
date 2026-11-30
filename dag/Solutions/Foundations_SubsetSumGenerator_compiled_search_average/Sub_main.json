@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.compiled_search_average",
+  "proof_type": "prove",
+  "explanation": "Finite average success of the fully compiled fixed-seed inverters on canonically encoded public instances (Section 3.7.2)."
+}
