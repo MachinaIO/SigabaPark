@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.complete_response_port",
+  "title": "Complete response port",
+  "statement": "Specialize the full response port to the actual signature and MAC signers and their signing journals."
+}

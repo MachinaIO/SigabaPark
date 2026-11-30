@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDJournalPorts",
+  "title": "MACChallenge IDJournal Ports",
+  "description": "Realize insertion and membership as forwarding routines on the serialized MAC host journal.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

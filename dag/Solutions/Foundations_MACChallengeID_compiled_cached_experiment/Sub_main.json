@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.compiled_cached_experiment",
+  "proof_type": "prove",
+  "explanation": "Identify execution of the native cached adapter inside the actual MAC verification-query experiment."
+}

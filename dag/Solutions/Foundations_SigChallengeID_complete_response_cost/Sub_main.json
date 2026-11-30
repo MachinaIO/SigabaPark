@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.complete_response_cost",
+  "proof_type": "prove",
+  "explanation": "Bound the clock and state count of the complete prover-response port."
+}

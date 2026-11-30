@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.assembled_host_cost",
+  "proof_type": "prove",
+  "explanation": "Bound the cost of the assembled signing-and-verification-channel host by explicit public resource terms."
+}

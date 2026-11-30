@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostFamily",
+  "title": "Sig Challenge IDHost Family",
+  "description": "Assemble the five session ports, input fetch, terminal extraction and initialization on twenty-four tapes.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

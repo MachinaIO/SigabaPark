@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDDispatchCost",
+  "title": "Sig Challenge IDDispatch Cost",
+  "description": "Bound compiled packet dispatch and the eight-port inliner in terms of its aggregate local resources.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

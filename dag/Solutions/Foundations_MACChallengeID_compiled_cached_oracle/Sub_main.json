@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.compiled_cached_oracle",
+  "proof_type": "prove",
+  "explanation": "Compile a complete two-channel adaptive signing and verification adapter with private storage."
+}

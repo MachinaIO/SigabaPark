@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.complete_verifier_cost",
+  "title": "Complete verifier cost",
+  "statement": "Bound the clock and state count of the verifier completion port including witness storage."
+}

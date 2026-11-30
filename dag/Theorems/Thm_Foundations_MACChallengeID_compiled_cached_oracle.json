@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.compiled_cached_oracle",
+  "title": "Compiled cached oracle",
+  "statement": "Compile a complete two-channel adaptive signing and verification adapter with private storage."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDCachedCost",
+  "title": "MACChallenge IDCached Cost",
+  "description": "Bound the cost of the entire compiled MAC adapter by its input-machine cost, clock, signing clock and cutoff.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

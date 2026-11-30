@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostRun",
+  "title": "Sig Challenge IDHost Run",
+  "description": "Execute the assembled host under step-indexed port invariants.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

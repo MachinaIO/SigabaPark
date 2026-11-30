@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.compiled_packet_retirement",
+  "title": "Compiled packet retirement",
+  "statement": "Run decoded retirement from the ordinary machine layout."
+}

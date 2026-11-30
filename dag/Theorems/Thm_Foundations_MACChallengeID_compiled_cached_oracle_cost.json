@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.compiled_cached_oracle_cost",
+  "title": "Compiled cached oracle cost",
+  "statement": "Bound the cost of the entire compiled MAC adapter by its input-machine cost, clock, signing clock and cutoff."
+}

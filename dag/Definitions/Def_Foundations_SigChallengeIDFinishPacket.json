@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDFinishPacket",
+  "title": "Sig Challenge IDFinish Packet",
+  "description": "Prepare the primitive verification query and process its reply on the complete session packet.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

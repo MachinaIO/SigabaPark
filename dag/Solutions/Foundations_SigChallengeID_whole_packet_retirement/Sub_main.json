@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.whole_packet_retirement",
+  "proof_type": "prove",
+  "explanation": "Retire the selected session on an arbitrary request, preserving phase, public key, witness and all other rows."
+}

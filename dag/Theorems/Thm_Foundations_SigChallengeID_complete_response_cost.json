@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.complete_response_cost",
+  "title": "Complete response cost",
+  "statement": "Bound the clock and state count of the complete prover-response port."
+}

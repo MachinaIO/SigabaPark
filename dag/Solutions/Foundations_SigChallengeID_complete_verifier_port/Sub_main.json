@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.complete_verifier_port",
+  "proof_type": "prove",
+  "explanation": "Execute the complete verifier port on live and rejected requests against a verification channel."
+}
