@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSInteractiveSound.reduction_uniform",
+  "title": "Fiat–Shamir ROM soundness from statistical interactive soundness",
+  "statement": "An upper bound on the success of every unbounded interactive strategy gives ROM soundness against each clocked machine with the exact verifier-inclusive factor time plus one."
+}

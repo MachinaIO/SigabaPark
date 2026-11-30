@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSElGamalBatch",
+  "title": "Signed ElGamal batch decryption from a list of accepting Schnorr forks",
+  "description": "Every paired valid transcript is processed by the concrete Schnorr witness extractor. The resulting list has exactly the secret-key decryption law, including for empty and repeated entries.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

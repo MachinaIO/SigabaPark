@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSForgeExtraction.schnorr_uniform",
+  "title": "Schnorr ROM forgery bound via native replay",
+  "statement": "Uses the concrete Schnorr algorithm tapes, finite nonce sampler and public-key-only extractor. The bound includes nonce entropy, finite sampling error, hash collisions and extraction probability."
+}

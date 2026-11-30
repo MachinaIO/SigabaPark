@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSignatureReplay",
+  "title": "Fiat–Shamir signature forking and extraction for a typed ROM client",
+  "description": "A lazy ROM forger with pre-sampled signing conversations gives a witness finder using the committed Sigma extractor. The success bound contains the verifier-inclusive challenge collision and square-root forking terms.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

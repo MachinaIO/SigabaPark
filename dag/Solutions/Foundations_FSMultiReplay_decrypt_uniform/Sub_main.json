@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSMultiReplay.decrypt_uniform",
+  "proof_type": "prove",
+  "explanation": "Every batch of successful replay responses satisfies the distinct challenge and acceptance conditions of the concrete Schnorr extractor and decrypts exactly under the original ElGamal secret key."
+}

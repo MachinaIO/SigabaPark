@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSElGamalBatch.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Every paired valid transcript is processed by the concrete Schnorr witness extractor. The resulting list has exactly the secret-key decryption law, including for empty and repeated entries."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSElGamalBatch.reduction_uniform",
+  "title": "Signed ElGamal batch decryption from a list of accepting Schnorr forks",
+  "statement": "Every paired valid transcript is processed by the concrete Schnorr witness extractor. The resulting list has exactly the secret-key decryption law, including for empty and repeated entries."
+}

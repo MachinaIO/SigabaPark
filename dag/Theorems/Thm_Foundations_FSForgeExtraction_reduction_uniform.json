@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSForgeExtraction.reduction_uniform",
+  "title": "Stable ROM forgery bound via native replay and Sigma witness extraction",
+  "statement": "For the stable EUF-CMA game the upper bound is the signing-programming error plus the key-average of the challenge-collision and square-root extraction terms. The concrete native attacker is replayed on a saved coin tape and program-generated signing samples."
+}

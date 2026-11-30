@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSMultiReplay",
+  "title": "Quantitative parallel replay in the random oracle model",
+  "description": "For a batch of saved verifier positions, a bounded number of independent retries per slot gives a union of failure powers with the explicit inverse challenge-space collision term.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSOneShotTest.reduction_uniform",
+  "title": "Adaptive ROM advantage with a stateful single-use computational-HVZK oracle",
+  "statement": "The actual challenger flag is carried through the adaptive run. The ROM advantage is bounded by the commitment-programming term and the dyadic hybrid factor times this stateful test advantage."
+}

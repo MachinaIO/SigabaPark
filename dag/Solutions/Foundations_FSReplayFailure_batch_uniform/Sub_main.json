@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSReplayFailure.batch_uniform",
+  "proof_type": "prove",
+  "explanation": "The original saved prefixes and replies can be arbitrarily correlated. Under the per-position prefix-resampling laws the chance of losing any selected slot is at most the number of positions times the sum of inverse challenge space and inverse retry budget plus one."
+}

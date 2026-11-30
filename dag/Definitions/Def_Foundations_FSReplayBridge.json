@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSReplayBridge",
+  "title": "Signature replay preserves the stable ROM cache and signed-message log",
+  "description": "For every adaptive native machine the word-valued experiment and the replay interpreter agree jointly on the final output, lazy cache, and the signed messages. The transcript source may be the actual honest Sigma conversation.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

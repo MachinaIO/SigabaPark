@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSClockedReplay.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "A native two-channel attacker is evaluated with a fresh transcript source. Presampling its coin tape and a clock-sized independent transcript bank gives the explicit verifier-inclusive forking bound."
+}
