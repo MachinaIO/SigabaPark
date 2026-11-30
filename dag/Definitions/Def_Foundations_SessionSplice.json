@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SessionSplice",
+  "title": "Computational session hybrid with explicit transcript insertion machines",
+  "description": "Builds the one-session observer by hardwiring bounded surrounding words, inserting the challenge and running the supplied observer. Proves the concrete multi-session hybrid for independent fixed-input sessions.",
+  "tags": [
+    "foundations",
+    "oblivious-prf"
+  ]
+}

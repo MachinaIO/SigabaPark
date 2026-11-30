@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IntersectionSimulator",
+  "title": "Compiled batch of honest OPRF simulators",
+  "description": "Uses a re-entrant tape-machine loop on the session simulator, passes the full tag vector to the supplied public view encoder, and joins the canonical tag header with the serialized session transcripts.",
+  "tags": [
+    "foundations",
+    "oblivious-prf"
+  ]
+}

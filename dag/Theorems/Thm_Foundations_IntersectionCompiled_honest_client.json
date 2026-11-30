@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionCompiled.honest_client",
+  "title": "Private set intersection from computational OPRF and PRF security",
+  "statement": "The honest client sees only its own identifiers, overlap and the number of Bob-only identifiers, up to u single-session computational terms and one PRF advantage term with explicit machine costs."
+}

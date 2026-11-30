@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionCompiled.honest_client",
+  "proof_type": "prove",
+  "explanation": "Real session transcripts are replaced one at a time with fixed-key computational privacy. The fixed-schedule PRF oracle reduction invokes a re-entrant batch of individual OPRF simulators and the supplied public encoder of the unordered tag view."
+}

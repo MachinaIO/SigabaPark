@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RSAUnitLift",
+  "title": "Lossless concrete reduction for unstructured RSA inversion",
+  "description": "Decode the raw challenge, compute its gcd and restore the unit challenge for the given adversary or recover the unique nonunit root using the factor. Compare failure mass at each modulus, then average over modulus generation.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}
