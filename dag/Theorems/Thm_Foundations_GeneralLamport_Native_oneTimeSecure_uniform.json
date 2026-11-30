@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GeneralLamport.Native.oneTimeSecure_uniform",
+  "title": "Uniform native one-time security for compressed general Lamport signatures",
+  "statement": "For every costed nonempty containment-free encoding the concrete native construction is one-time secure, given sufficient PRF and one-way bit-security budgets. The polynomial constants precede the encoding, machines, message space and all security parameters."
+}

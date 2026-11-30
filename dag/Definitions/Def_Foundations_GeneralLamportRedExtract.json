@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedExtract",
+  "title": "A fixed-clock tape program consumes one framed preimage per selected preceding coordinate and extracts the newly revealed word",
+  "description": "A fixed-clock tape program consumes one framed preimage per selected preceding coordinate and extracts the newly revealed word.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

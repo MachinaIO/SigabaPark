@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedInline",
+  "title": "Installation of the signing and public-key ports into an arbitrary clocked machine, with a joint output and log law",
+  "description": "Installation of the signing and public-key ports into an arbitrary clocked machine, with a joint output and log law.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedScanCost",
+  "title": "Polynomial clock for strict validation of variable-length native signature output shapes",
+  "description": "Polynomial clock for strict validation of variable-length native signature output shapes.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

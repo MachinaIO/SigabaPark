@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedPlant",
+  "title": "A clocked image-preparation machine independently samples the table, computes public images and plants the challenge at the selected coordinate",
+  "description": "A clocked image-preparation machine independently samples the table, computes public images and plants the challenge at the selected coordinate.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

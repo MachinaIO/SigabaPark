@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedLength",
+  "title": "A costed tape predicate for the exact finite family of permitted native message lengths",
+  "description": "A costed tape predicate for the exact finite family of permitted native message lengths.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

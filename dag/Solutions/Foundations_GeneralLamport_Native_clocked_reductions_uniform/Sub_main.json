@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GeneralLamport.Native.clocked_reductions_uniform",
+  "proof_type": "prove",
+  "explanation": "A single resource polynomial times the native attacker cost bounds both explicit machines at every planted position. Their native PRF advantage and summed inversion probabilities bound the native forgery probability."
+}
