@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDExtractedGame",
+  "title": "Whole-run fresh response extraction",
+  "description": "Bounds honest-game impersonation by successful extraction of a well-sized fresh accepted challenge-response pair plus explicit replay loss.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

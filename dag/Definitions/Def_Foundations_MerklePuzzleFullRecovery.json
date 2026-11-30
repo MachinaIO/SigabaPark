@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleFullRecovery",
+  "title": "Full recovery in the shared ideal-cipher model",
+  "description": "Bounds all correct guesses over a complete uniform Merkle puzzle experiment with independently randomized observers.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

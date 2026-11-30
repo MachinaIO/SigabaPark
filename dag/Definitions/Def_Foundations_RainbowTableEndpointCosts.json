@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RainbowTableEndpointCosts",
+  "title": "Online endpoint match multiplicity",
+  "description": "Counts candidate rows with multiplicity for any list of endpoint lookups and exhibits positive-length precomputed tables achieving the sharp maximum.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

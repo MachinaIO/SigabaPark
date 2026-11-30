@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.keyed_session_law",
+  "title": "Key-averaged MAC active session law",
+  "statement": "The full five-channel adversary sees the prescribed native ID input and session effects under exactly the key distribution of the authentication primitive."
+}

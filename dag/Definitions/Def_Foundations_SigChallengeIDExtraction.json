@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDExtraction",
+  "title": "Whole-run capture of accepted responses",
+  "description": "Projects to the original machine and replay trace while preserving the first winning verifier completion and its accepting response.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

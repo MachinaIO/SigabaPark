@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDPrimitiveWitness",
+  "title": "Primitive re-verification of terminal witnesses",
+  "description": "Every valid retained witness is accepted again by the deterministic primitive verifier and satisfies the correct MAC pair or signature message freshness predicate for every compatible signing history.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleRecovery",
+  "title": "Recovery before selected-key exposure",
+  "description": "On runs that miss the selected key, the guessing bound covers every secret outside the public marker and labels, including plaintexts occurring in the oracle log.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}
