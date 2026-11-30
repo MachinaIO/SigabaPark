@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ChecksumSupport.containment_free",
+  "proof_type": "prove",
+  "explanation": "Containment gives inclusion of the message supports and bitwise domination of the zero counts. Strict support inclusion makes the first zero count larger, a contradiction."
+}

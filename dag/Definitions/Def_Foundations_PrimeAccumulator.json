@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PrimeAccumulator",
+  "title": "Prime-product group accumulator",
+  "description": "Commitments and Bézout nonmembership witnesses from Boneh–Shoup §10.9.",
+  "tags": [
+    "foundations",
+    "accumulator"
+  ]
+}
