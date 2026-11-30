@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQIDVerifier.malformed_responses",
+  "title": "Malformed responses",
+  "statement": "The checked decision machine implements the exact GQ relation for every raw response."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDAcceptance",
+  "title": "GQIDAcceptance",
+  "description": "The GQ verifier accepts exactly the valid canonical RSA responses.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

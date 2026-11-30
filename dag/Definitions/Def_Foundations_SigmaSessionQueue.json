@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSessionQueue",
+  "title": "SigmaSessionQueue",
+  "description": "Load the actual selected jobs and charge their success-dependent fair-challenge replay rates.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

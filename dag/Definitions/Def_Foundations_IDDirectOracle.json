@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectOracle",
+  "title": "IDDirectOracle",
+  "description": "Operational verifier laws for an arbitrary three-channel direct attacker.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

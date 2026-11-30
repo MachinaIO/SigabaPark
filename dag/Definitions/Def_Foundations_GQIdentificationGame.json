@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIdentificationGame",
+  "title": "GQIdentificationGame",
+  "description": "The concrete finite-bit key sampler incurs its bounded defect in the actual identification experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

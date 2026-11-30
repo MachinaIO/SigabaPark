@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQIDImpl.completeness",
+  "proof_type": "prove",
+  "explanation": "Every honestly generated key and every supported honest interaction ends in acceptance when the binary challenge space fits inside the public exponent."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDirectWitness.native_inversion",
+  "proof_type": "prove",
+  "explanation": "For any finite key generator and response-pair extractor, a machine inverts a public key with probability at least the squared real-game advantage minus its challenge collision term."
+}

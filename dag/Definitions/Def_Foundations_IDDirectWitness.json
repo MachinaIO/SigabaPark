@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectWitness",
+  "title": "Three-channel identification witness extractor",
+  "description": "Compile a public-key extractor for two distinct accepting challenge-response packets into the actual three-channel game.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

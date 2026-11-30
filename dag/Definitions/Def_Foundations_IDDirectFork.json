@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectFork",
+  "title": "IDDirectFork",
+  "description": "Compute the real-game rewind probability for the three-channel attacker.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

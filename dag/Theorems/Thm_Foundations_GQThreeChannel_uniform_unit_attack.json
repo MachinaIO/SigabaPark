@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQThreeChannel.uniform_unit_attack",
+  "title": "Uniform unit attack",
+  "statement": "An arbitrary three-channel impersonator in the honestly keyed direct game gives an actual inverter on uniform RSA units."
+}

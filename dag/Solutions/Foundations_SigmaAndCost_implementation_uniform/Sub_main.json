@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndCost.implementation_uniform",
+  "proof_type": "prove",
+  "explanation": "The sum of the five AND machine costs has one fixed polynomial bound in the two component implementations and field widths."
+}
