@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedExchangeRoutine","title":"Machine–oracle–machine forwarding on the reduction tapes","description":"A local preprocessing machine builds an external request and saved continuation. The forwarding routine queries the selected host channel and executes a second local machine on the joint input.","tags":["foundations","cramer-shoup","reductions"]}

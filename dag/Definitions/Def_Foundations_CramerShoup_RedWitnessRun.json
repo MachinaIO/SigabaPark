@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedWitnessRun","title":"Coupling the TCR collision flag to the stored witness","description":"An adaptive run records the first winning witness. Its two projections recover the game and the wrapper, and the flag implies a winning saved witness throughout.","tags":["foundations","cramer-shoup","reductions"]}

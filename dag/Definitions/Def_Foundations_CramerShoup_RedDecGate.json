@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedDecGate","title":"Computing the AE decryption request","description":"A bounded tape machine scans a candidate payload, re-encodes the challenge prefix and payload, and returns the framed AE request exactly on a complete matching ciphertext.","tags":["foundations","cramer-shoup","reductions"]}

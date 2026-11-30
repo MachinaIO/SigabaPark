@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedQueryPhase","title":"Query phases on common reduction tapes","description":"Prefix, tape-program, padded machine and external call phases have exact laws for any number of host channels. They compose on one store while preserving the original query.","tags":["foundations","cramer-shoup","reductions"]}

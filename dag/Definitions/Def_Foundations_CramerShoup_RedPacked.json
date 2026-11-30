@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedPacked","title":"Packing private state for all four reductions","description":"The machine prepares the witness, cached public view and replay fields from either initializer format and preserves the seed. Its cost is polynomial in the common component-size expression.","tags":["foundations","cramer-shoup","reductions"]}
