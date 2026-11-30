@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdOracleClock","title":"Preserving adaptive oracle executions at timeout","description":"A finite control countdown preserves the joint output and host state even when the last adversary step makes a query. The clock wrapper always halts and has a uniform polynomial cost.","tags":["threshold","oracle","machine"]}

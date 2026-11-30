@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdOracleBatch","title":"Stateful single-query simulation of a threshold batch","description":"One external base-oracle call supplies a designated component and updates the host state. Projection preserves the ordered reply distribution jointly with the visible host history, including repeated signing messages.","tags":["threshold","oracle","security"]}

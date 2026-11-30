@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSigHonestRun","title":"Honest target branches of adaptive signing","description":"Projecting the eager threshold run onto surviving honest-index transcripts gives exactly the stopped reference game, even when subsequent adversary behavior differs after corrupt setup.","tags":["threshold","oracle","security"]}
