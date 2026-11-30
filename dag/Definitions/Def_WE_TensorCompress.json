@@ -1,0 +1,6 @@
+{
+  "name": "WE_TensorCompress",
+  "title": "Rectangular 3-tensor and matrix-code compression primitives for algebraic witness encryption",
+  "description": "Core algebraic definitions for square matrix-code equivalence, rectangular 2x2 tensor compression A * M_j * B, MinRank-1 linear combinations, stacked left-compressed rows, and the 2x2 adjugate-trace Jacobian pairing.",
+  "tags": ["witness-encryption", "minrank", "tensor-compression", "matrix-code-equivalence"]
+}
