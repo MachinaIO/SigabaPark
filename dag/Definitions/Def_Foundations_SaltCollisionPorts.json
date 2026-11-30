@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltCollisionPorts", "title": "Tape ports for a fixed-slot salted collision adversary", "description": "The post-query tape machine processes a challenger salt while retaining the private countdown", "tags": ["foundations", "cryptography", "signatures"]}

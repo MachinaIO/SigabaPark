@@ -1,0 +1,18 @@
+import Definitions.Def_Foundations_EnhancedSaltNative
+
+open Foundations Foundations.EnhancedSaltNative SigabaNeo Cslib SaltedTargetRelay EnhancedSaltKeys
+open Foundations.SaltedNativeBridge (signer)
+open Foundations.SaltedKeyGame (publicWord verdict)
+open Foundations.EnhancedSaltRaw (valid)
+open Foundations.MerkleSlotExtraction (test)
+
+theorem Foundations.EnhancedSaltNative.query_loss (p : TCRHash.Params) (h : Impl TCRHash.sig) (b : Signature.Params) (s : Impl Signature.sig)
+    (hw : TCRHash.WellDefined p h) (hm : p.digestLen∈b.msgLens) (A : Machine 1)
+    (Q : ℕ) [NeZero Q] (hq : ∀ k∈(Signature.keyGen b s).support, ∀ z∈(A.runWith (honest p (fun r m => signer b s k.2 (NativeSaltedSignature.digest p h r m))) (publicWord b k.1) []).support, z.2.length≤Q) :
+    let H := NativeSaltedSignature.digest p h
+    let real := (Signature.keyGen b s).bind fun k =>
+      (A.runWith (honest p (fun r m => signer b s k.2 (H r m))) (publicWord b k.1) []).map
+        (test (valid p H (verdict b s k.1)))
+    real true ≤ ((Signature.forgeExp b s none (reducer p h s A)).map (test (Signature.Wins b))) true +
+      (Q:ENNReal)*(EnhancedSaltTarget.game p h (challenger p h b s A Q)) true := by
+  sorry

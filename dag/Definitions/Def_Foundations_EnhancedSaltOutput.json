@@ -1,0 +1,1 @@
+{"name": "Foundations_EnhancedSaltOutput", "title": "Tape extraction of the forged salt and message", "description": "The raw enhanced terminal port extracts the forged salt as well as its message", "tags": ["foundations", "cryptography", "signatures"]}

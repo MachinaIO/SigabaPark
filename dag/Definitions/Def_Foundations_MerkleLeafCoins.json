@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleLeafCoins", "title": "Fair-coin tape implementation of the stateless Merkle leaf draw", "description": "Compiling dyadic Merkle leaf sampling preserves the joint stateful run", "tags": ["foundations", "cryptography", "signatures"]}
