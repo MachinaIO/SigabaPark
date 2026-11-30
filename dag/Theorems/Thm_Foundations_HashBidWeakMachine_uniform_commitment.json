@@ -1,0 +1,1 @@
+{"name": "Foundations.HashBidWeakMachine.uniform_commitment", "title": "Uniform native two-hash commitment", "statement": "Section 8.12. Both supplied hash machines receive the same random opening. The tape program adds the second hash modulo q, carries the first hash, and returns the commitment with the opening. Its uniform cost polynomial is explicit."}

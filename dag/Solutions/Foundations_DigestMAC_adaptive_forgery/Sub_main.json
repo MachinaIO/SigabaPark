@@ -1,0 +1,1 @@
+{"theorem": "Foundations.DigestMAC.adaptive_forgery", "proof_type": "prove", "explanation": "Boneh\u2013Shoup Theorem 8.1. The same signing requests are forwarded on their digests. Every strong forgery gives either a fresh base message-tag pair or an explicit hash collision recovered by a single scan of the signing log."}

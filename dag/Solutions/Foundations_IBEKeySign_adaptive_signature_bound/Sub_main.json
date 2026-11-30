@@ -1,0 +1,1 @@
+{"theorem": "Foundations.IBEKeySign.adaptive_signature_bound", "proof_type": "prove", "explanation": "Theorem 15.9. Each signing query is forwarded to extraction and the forged fresh identity receives one left/right challenge. The independent plaintext can match the verifier output with probability at most the reciprocal of the plaintext-space size."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HKDFChain.extract_expand_bound", "proof_type": "prove", "explanation": "Section 8.10.5. The distinguishing advantage of the truncated, counter-separated feedback output is bounded by the extractor and HMAC PRF tests. Independent ideal rows yield exactly uniform output bytes."}

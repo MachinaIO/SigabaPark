@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SafePrimeDigest.uniform_parameters", "proof_type": "prove", "explanation": "Exercise 10.22. The explicit square-root and sign maps transport a uniform subgroup generator and a uniform subgroup element to independent hash bases in the required integer ranges."}

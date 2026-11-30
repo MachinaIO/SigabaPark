@@ -1,0 +1,1 @@
+{"name": "Foundations.SaltedDigestMAC.strong_forgery_bound", "title": "Strong randomized hash-then-MAC security", "statement": "Theorem 8.14. With up to Q adaptive queries the strong forgery advantage is at most the strong underlying MAC forgery advantage plus Q times the two-stage TCR success probability. Salts are independent of each committed target."}

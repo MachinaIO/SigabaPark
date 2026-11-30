@@ -1,0 +1,1 @@
+{"name": "Foundations.CHKTranscript.single_challenge_cca", "title": "Selective IBE and strong signatures for one CCA challenge", "statement": "The single-challenge game hop in Theorem 15.8. The selective simulation never extracts its target identity, and every change in the guessing result yields an explicit valid tag on a fresh ciphertext/signature pair under the one-time key."}

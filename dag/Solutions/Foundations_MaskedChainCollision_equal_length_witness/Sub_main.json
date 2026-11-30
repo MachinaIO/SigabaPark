@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MaskedChainCollision.equal_length_witness", "proof_type": "prove", "explanation": "Structural step of Theorem 8.13. A collision of two distinct equal-length masked chains exposes a pair of distinct colliding compression inputs on the original transcripts."}
