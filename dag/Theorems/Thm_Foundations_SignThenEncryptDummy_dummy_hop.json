@@ -1,0 +1,1 @@
+{"name": "Foundations.SignThenEncryptDummy.dummy_hop", "title": "Dummy hop", "statement": "Exact PKE CCA simulation of the two ciphertext-integrity games using real or dummy protected signatures."}

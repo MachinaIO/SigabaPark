@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignDifference.confidentiality_hop", "proof_type": "prove", "explanation": "The identical-until-bad confidentiality games and extraction on a protected decryption discrepancy."}

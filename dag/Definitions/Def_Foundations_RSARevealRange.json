@@ -1,0 +1,1 @@
+{"name": "Foundations_RSARevealRange", "title": "The restricted image sampler for repeated RSA", "description": "RSA image permutation on all residues, exact finite timeout probability, and at most four mean draws for the book interval.", "tags": ["foundations", "cryptography", "signatures"]}

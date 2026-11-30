@@ -1,0 +1,1 @@
+{"name": "Foundations.RSARevealDivisor.blinder_machine", "title": "Blinder machine", "statement": "A tape gcd, division, factoring-key and decryption machine for a nonzero nonunit blinder and the original RSA challenge."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealDivisor.blinder_machine", "proof_type": "prove", "explanation": "A tape gcd, division, factoring-key and decryption machine for a nonzero nonunit blinder and the original RSA challenge."}

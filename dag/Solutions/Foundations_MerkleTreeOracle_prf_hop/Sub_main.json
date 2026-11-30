@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleTreeOracle.prf_hop", "proof_type": "prove", "explanation": "Adaptive signing through a key-derivation oracle, its exact transcript law and per-path query count."}
