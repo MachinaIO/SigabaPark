@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_ChaumPedersen_Verify",
+  "title": "ChaumPedersen Verify implementation",
+  "description": "Recompute both DH commitments, compare canonical transcript frames, and reject malformed and overlong encodings.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

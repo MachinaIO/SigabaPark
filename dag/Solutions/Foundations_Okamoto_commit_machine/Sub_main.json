@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.Okamoto.commit_machine",
+  "proof_type": "prove",
+  "explanation": "Use the explicit bounded-loader tape program and its ModArith run and cost theorems."
+}

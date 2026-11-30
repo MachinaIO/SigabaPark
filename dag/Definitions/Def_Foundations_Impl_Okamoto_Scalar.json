@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto_Scalar",
+  "title": "Okamoto Scalar implementation",
+  "description": "Register programs implementing coordinatewise responses and extraction with one shared inverse, and uniform quartic clock and description bounds.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

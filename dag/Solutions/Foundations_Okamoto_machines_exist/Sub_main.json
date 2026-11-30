@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Okamoto.machines_exist", "proof_type": "prove", "explanation": "Apply the five explicit machine laws and their uniform quartic bounds, with two independent dyadic samples."}

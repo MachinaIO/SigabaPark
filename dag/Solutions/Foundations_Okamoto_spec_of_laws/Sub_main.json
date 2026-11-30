@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.Okamoto.spec_of_laws",
+  "proof_type": "prove",
+  "explanation": "Apply the linear protocol completeness and extraction proofs and the dyadic shift bound, then package the given implementation with its exact cost."
+}

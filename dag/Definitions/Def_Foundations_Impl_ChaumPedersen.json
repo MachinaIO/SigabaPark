@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_ChaumPedersen",
+  "title": "Chaum–Pedersen DH-triple protocol",
+  "description": "Equality of logs for general triples of subgroup elements, with statistical special HVZK error at most q/2^t.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

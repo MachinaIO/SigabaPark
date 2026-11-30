@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto_Linear",
+  "title": "Linear Sigma protocol laws and proofs",
+  "description": "Exponent-coordinate encodings, five algorithm laws, completeness, extraction from a challenge difference, and translation of the simulator distribution.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

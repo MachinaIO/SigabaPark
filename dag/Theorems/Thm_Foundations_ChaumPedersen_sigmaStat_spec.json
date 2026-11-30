@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ChaumPedersen.sigmaStat_spec",
+  "title": "ChaumPedersen sigmaStat spec",
+  "statement": "A premise-free SigmaStat submission of uniformly polynomial cost."
+}

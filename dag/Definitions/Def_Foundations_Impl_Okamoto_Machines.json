@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto_Machines",
+  "title": "Okamoto Machines implementation",
+  "description": "Five explicit programs, their implementation laws and the total uniform quartic cost for the Okamoto representation protocol.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

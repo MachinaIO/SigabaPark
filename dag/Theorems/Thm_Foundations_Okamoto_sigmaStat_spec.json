@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.Okamoto.sigmaStat_spec",
+  "title": "Okamoto sigmaStat spec",
+  "statement": "A premise-free SigmaStat submission of uniformly polynomial cost."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto",
+  "title": "Okamoto representation protocol",
+  "description": "Double independent dyadic sampling and statistical special HVZK with event error at most 2q/2^t.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

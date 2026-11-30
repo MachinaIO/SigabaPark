@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_ChaumPedersen_Machines",
+  "title": "ChaumPedersen Machines implementation",
+  "description": "Five explicit programs, their implementation laws and the total uniform quartic cost for the Chaum–Pedersen DH-triple protocol.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}
