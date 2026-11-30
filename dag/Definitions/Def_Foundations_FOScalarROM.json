@@ -1,0 +1,1 @@
+{"name":"Foundations_FOScalarROM","title":"Scalar-valued Fujisaki–Okamoto random oracle at finite precision","description":"Derives the modulo-q law and explicit distance on a fresh ROM call; no decoder of one fixed-width random-oracle reply realizes exact uniform ternary output.","tags":["foundations","rom","encryption"]}

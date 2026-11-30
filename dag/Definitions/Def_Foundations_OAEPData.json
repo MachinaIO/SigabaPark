@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPData","title":"Canonical OAEP message format","description":"Checks the associated-data digest, delimiter, padding, byte length, and outer zero byte, with a characterization of accepted data blocks.","tags":["foundations","encryption","rom"]}

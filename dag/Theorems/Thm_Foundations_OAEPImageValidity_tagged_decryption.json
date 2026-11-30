@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPImageValidity.tagged_decryption", "title": "Relative obstruction for unguarded OAEP and OAEP+", "statement": "For any honest ROM unpadding law, changing the ignored tag preserves the decrypted bit."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HybridROMExtraction.recognized_query_bound", "proof_type": "prove", "explanation": "Uses the trapdoor instance distribution, a single-use symmetric encryption challenge, and publicly recognizable preimage logs."}

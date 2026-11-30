@@ -1,0 +1,1 @@
+{"name":"Foundations.OAEPGuardedGame.cca_secure","title":"Guarded OAEP security from partial one-wayness in the ROM","statement":"The byte-formatted construction with invert-and-re-encrypt validation is CCA secure against polynomial-cost adversaries under partial one-wayness on uniform padded-domain inputs and negligible inverse seed-space size."}

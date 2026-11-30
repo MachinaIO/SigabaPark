@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPPlusRSA.cca_secure", "title": "RSA-SAEP+ in the ROM", "statement": "CCA security under RSA inversion hardness with the checked tag and a fixed fractional margin below half the modulus width."}

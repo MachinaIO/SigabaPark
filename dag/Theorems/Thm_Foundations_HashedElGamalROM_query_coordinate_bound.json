@@ -1,0 +1,1 @@
+{"name": "Foundations.HashedElGamalROM.query_coordinate_bound", "title": "Hashed ElGamal public query coordinate bound", "statement": "The ordinary public transcript yields a Diffie-Hellman guess with one factor of the query bound."}

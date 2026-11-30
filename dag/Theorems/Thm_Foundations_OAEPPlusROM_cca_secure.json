@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPPlusROM.cca_secure", "title": "Guarded OAEP+ in the ROM", "statement": "CCA security from one-wayness on uniform padded words, with negligible inverse seed and tag spaces."}

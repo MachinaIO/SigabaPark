@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPImageValidity.tagged_inverter_cost", "proof_type": "prove", "explanation": "A single tape preprocessing phase adds the honest tag and preserves partial inversion with quadratic overhead."}

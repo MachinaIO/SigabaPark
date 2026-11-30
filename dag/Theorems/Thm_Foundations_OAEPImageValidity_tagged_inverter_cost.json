@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPImageValidity.tagged_inverter_cost", "title": "Cost of reducing partial inversion for the tagged family", "statement": "A single tape preprocessing phase adds the honest tag and preserves partial inversion with quadratic overhead."}

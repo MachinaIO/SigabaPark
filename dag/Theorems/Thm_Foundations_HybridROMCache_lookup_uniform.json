@@ -1,0 +1,1 @@
+{"name": "Foundations.HybridROMCache.lookup_uniform", "title": "Uniform cost for the simulated ROM dictionary lookup", "statement": "The bounded dictionary lives on tape and its first-match lookup costs a uniform quartic in both ROM widths and query capacity."}
