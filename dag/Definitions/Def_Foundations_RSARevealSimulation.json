@@ -1,0 +1,1 @@
+{"name": "Foundations_RSARevealSimulation", "title": "Adaptive unit-group RSA inversion with multiple planted slots", "description": "An adaptive multiple-slot unit-group RSA simulator, its public-image permutation and successful unblinding on every eligible transcript.", "tags": ["foundations", "signatures", "cryptography"]}

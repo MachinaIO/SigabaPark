@@ -1,0 +1,1 @@
+{"name": "Foundations_IdentitySigncryption", "title": "Encrypt-then-sign and sign-then-encrypt with bound identities", "description": "The identity-bound encrypt-then-sign and sign-then-encrypt algorithms, honest correctness and local forgery criteria.", "tags": ["foundations", "signatures", "cryptography"]}

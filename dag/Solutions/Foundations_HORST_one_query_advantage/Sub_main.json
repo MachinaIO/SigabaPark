@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HORST.one_query_advantage", "proof_type": "prove", "explanation": "The success probability of the planted-slot one-query HORS inverter times the support universe size equals the probability of a verifying forgery with an unopened index."}
