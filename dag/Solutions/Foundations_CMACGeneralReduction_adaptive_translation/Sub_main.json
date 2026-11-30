@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACGeneralReduction.adaptive_translation",
+  "proof_type": "prove",
+  "explanation": "Arbitrary aligned, short, mixed, empty and multiblock CMAC requests share one zero call and use at most one additional call per data block."
+}

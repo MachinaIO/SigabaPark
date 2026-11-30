@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACShiftFibre.at_most_two",
+  "title": "At most two preimages for the XOR of a block with its CMAC double",
+  "statement": "Each effective mask for CMAC after a full zero prefix has at most two seed preimages."
+}

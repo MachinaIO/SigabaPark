@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCBranchSecurity.native_security",
+  "title": "Native block PRF reduction for pathwise prefix-free CBC (Theorem 6.3)",
+  "statement": "Native block PRF reduction for pathwise prefix-free CBC (Theorem 6.3)."
+}

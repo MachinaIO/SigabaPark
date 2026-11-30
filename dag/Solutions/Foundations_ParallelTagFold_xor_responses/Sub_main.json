@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelTagFold.xor_responses",
+  "proof_type": "prove",
+  "explanation": "A native clocked machine XORs the entire vector of PRF replies and returns a full binary block."
+}

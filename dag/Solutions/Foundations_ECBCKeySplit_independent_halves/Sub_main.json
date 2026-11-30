@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCKeySplit.independent_halves",
+  "proof_type": "prove",
+  "explanation": "The two halves of a uniform concatenated ECBC key give the independent inner and outer tables in the native checker."
+}

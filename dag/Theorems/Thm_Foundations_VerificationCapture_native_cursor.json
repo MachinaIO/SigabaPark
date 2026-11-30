@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationCapture.native_cursor",
+  "title": "Native countdown and absorbing capture for a verification selector (Theorem 6.1)",
+  "statement": "Theorem 6.1 selection cursor charges clock and description size and captures the specified verification packet."
+}

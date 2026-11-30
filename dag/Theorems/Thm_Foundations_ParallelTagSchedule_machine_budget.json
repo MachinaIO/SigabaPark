@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelTagSchedule.machine_budget",
+  "title": "Native parallel block query schedules allowing repeated masked addresses",
+  "statement": "The public query schedule permits repeated masked addresses and charges its complete description."
+}

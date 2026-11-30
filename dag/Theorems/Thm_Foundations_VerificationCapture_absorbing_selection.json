@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationCapture.absorbing_selection",
+  "title": "Native countdown and absorbing capture for a verification selector (Theorem 6.1)",
+  "statement": "The captured candidate survives every later signing and verification call."
+}

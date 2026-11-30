@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadAdmission.fresh_packet",
+  "proof_type": "prove",
+  "explanation": "A native signing router suppresses repeated nonces and prepares a fresh pad query with updated serialized nonce history."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadTerminal.terminal_law",
+  "proof_type": "prove",
+  "explanation": "For arbitrary final words the native replay scan and nonce-pad comparison agree with packaged nonce-MAC forgery verification."
+}

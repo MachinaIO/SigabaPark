@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACTwoBlock.zero_prefix_security",
+  "title": "Concrete single-key CMAC bound for two full blocks with zero first block",
+  "statement": "For two full blocks with zero first block and arbitrary second block, adaptive single-key CMAC has ideal loss at most 2Q/2\u207f."
+}

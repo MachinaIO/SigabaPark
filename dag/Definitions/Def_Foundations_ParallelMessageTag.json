@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelMessageTag",
+  "title": "Whole-message PMAC evaluation for a public message and offset key",
+  "description": "Whole-message PMAC evaluation for a public message and offset key.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

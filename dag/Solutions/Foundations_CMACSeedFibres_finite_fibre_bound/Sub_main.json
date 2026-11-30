@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACSeedFibres.finite_fibre_bound",
+  "proof_type": "prove",
+  "explanation": "For a seed mask with at most D preimages per point, the ideal-function loss is at most QD/2\u207f."
+}

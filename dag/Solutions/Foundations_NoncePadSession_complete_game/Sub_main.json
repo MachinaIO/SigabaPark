@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadSession.complete_game",
+  "proof_type": "prove",
+  "explanation": "The entire packaged nonce-MAC experiment agrees with the no-reuse router, sampled independent keys, block-pad backend and freshness check."
+}

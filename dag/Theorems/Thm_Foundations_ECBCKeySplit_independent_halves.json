@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCKeySplit.independent_halves",
+  "title": "Independent halves of the packaged ECBC key in the native PRF experiment",
+  "statement": "The two halves of a uniform concatenated ECBC key give the independent inner and outer tables in the native checker."
+}

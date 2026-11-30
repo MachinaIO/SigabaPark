@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixSession.adaptive_game",
+  "proof_type": "prove",
+  "explanation": "Both guarded games preserve the full transcript with repeated or empty words and suppress the first conflicting host query."
+}

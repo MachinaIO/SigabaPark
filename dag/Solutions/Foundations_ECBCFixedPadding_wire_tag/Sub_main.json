@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCFixedPadding.wire_tag",
+  "proof_type": "prove",
+  "explanation": "Native padded and truncated ECBC tags implement the independently keyed two-function table."
+}

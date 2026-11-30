@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCWireCodec.wire_domain",
+  "proof_type": "prove",
+  "explanation": "A raw word represents a positive CBC input exactly when it is nonempty, aligned, and within the block cap."
+}

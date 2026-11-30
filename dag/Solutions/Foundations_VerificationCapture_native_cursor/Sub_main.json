@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationCapture.native_cursor",
+  "proof_type": "prove",
+  "explanation": "Theorem 6.1 selection cursor charges clock and description size and captures the specified verification packet."
+}

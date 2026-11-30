@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadSigning",
+  "title": "Agreement between the nonce-pad reduction and the packaged nonce signer",
+  "description": "Agreement between the nonce-pad reduction and the packaged nonce signer.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

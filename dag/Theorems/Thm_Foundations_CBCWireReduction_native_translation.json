@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCWireReduction.native_translation",
+  "title": "Native block-oracle compiler for the complete variable-length CBC domain",
+  "statement": "The tape compiler runs CBC for every admitted query and rejects malformed words."
+}

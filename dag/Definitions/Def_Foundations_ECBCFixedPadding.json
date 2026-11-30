@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCFixedPadding",
+  "title": "Identifying padded and truncated native ECBC with a two-function table",
+  "description": "Identifying padded and truncated native ECBC with a two-function table.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

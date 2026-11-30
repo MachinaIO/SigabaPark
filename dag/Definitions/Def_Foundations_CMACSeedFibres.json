@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACSeedFibres",
+  "title": "Single-key hidden-seed security for a possibly many-to-one address mask",
+  "description": "Single-key hidden-seed security for a possibly many-to-one address mask.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

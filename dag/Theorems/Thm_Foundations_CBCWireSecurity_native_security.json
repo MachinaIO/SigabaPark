@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCWireSecurity.native_security",
+  "title": "CBC is a PRF for adaptive prefix-free adversaries (Boneh\u2013Shoup Theorem 6.3, p. 226)",
+  "statement": "Theorem 6.3 for arbitrary word machines with branch-dependent prefix-free queries, with loss Q\u00b2L\u00b2/(2\u00b72\u207f)."
+}
