@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericLog.symbolic_bound", "proof_type": "prove", "explanation": "Condition on the complete symbolic transcript and bound the number of evaluation points at which two distinct labels agree. Add one for the guess and average over transcripts."}
