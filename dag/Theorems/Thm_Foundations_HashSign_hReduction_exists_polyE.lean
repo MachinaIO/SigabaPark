@@ -1,0 +1,10 @@
+import Definitions.Def_Foundations_Impl_HashSign
+
+open SigabaNeo Foundations
+
+theorem Foundations.HashSign.hReduction_exists_polyE (secBits : ℕ) (pS : Signature.Params)
+    (pH : CRHash.Params) :
+    ∃ K d e : ℕ, ∀ (s : Impl Signature.sig) (hI : Impl CRHash.sig) (A : Machine 1), ∃ B : Machine,
+      HashSign.HReductionLaw secBits pS pH s hI A B ∧
+        B.cost ≤ K * (Signature.cost s + CRHash.cost hI) ^ d * A.cost ^ e := by
+  sorry
