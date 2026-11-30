@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionGuess.cca_bound",
+  "title": "CCA advantage with the explicit CPA machine and the 2Qd CI selection loss",
+  "statement": "The original CCA advantage is bounded by the CPA advantage of the compiled single-channel simulator plus 2 Qd times any upper bound on the stopped CI oracle-program success probabilities. Covers zero decryption calls and both query regimes."
+}

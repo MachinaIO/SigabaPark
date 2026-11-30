@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionBudget",
+  "title": "Finite routing history and explicit resource bounds",
+  "description": "Cap the history at the adversary clock without changing its run and bound the state counts and clocks of compiled routing paths.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

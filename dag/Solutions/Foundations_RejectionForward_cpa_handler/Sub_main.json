@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionForward.cpa_handler",
+  "proof_type": "prove",
+  "explanation": "Frame the host request and the read limit, issue the query, then frame its reply and prefix the old log. The compiler bounds follow from the primitive counts."
+}

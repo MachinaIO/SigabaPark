@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionGuess.selection_bound",
+  "proof_type": "prove",
+  "explanation": "The stopped program forwards selected plaintexts to the existing CI oracle, and stops on the selected decryption request before any later encryption can affect freshness. Induction on the cost-bounded source program gives the bound, with zero cost for internal coins and encryption queries."
+}

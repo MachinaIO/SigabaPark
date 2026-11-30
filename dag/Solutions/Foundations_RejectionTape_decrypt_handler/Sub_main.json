@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionTape.decrypt_handler",
+  "proof_type": "prove",
+  "explanation": "Apply the lookup scan law, restore the interface tapes, and use the loop-free program-size certificate."
+}

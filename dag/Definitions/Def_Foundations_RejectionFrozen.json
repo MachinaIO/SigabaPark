@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionFrozen",
+  "title": "Freeze the CI host at the selected decryption query",
+  "description": "Stateful relay whose final candidate and host state agree jointly with the stopped selection program.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

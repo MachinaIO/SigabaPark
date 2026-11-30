@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionGuess.cca_bound",
+  "proof_type": "prove",
+  "explanation": "Use the exact CPA simulation in both branches, the rejecting-game difference lemma, and the per-branch union bound over decryption indices. This node measures CI oracle-program success; a costed CI machine realizing each stopped program is a separate obligation."
+}

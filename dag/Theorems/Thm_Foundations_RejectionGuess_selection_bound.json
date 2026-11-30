@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionGuess.selection_bound",
+  "title": "CI bound by stopping at a selected decryption request",
+  "statement": "Under a Qd decryption-call budget, the probability of a fresh accepted ciphertext in the rejecting game is at most the sum of Qd concrete success probabilities of stopped CI oracle programs."
+}

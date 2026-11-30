@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionSelected.ci_handler",
+  "title": "Compiled CI encryption handler for left-or-right queries",
+  "statement": "For an admitted two-frame query, forward the plaintext chosen by the experiment bit to the CI host, relay the ciphertext, and prepend it to the history within explicit time and state bounds."
+}

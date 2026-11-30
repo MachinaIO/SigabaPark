@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionAdmission",
+  "title": "Parsing and history admission for the CPA reduction",
+  "description": "Compile six-tape tests for two canonical frames of equal allowed length, one-time query discipline and ciphertext-log capacity. Prove the canonical parser and scanner laws.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

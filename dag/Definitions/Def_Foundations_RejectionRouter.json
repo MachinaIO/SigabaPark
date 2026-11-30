@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionRouter",
+  "title": "CPA and CI host routing for AE rejection",
+  "description": "Define a key-independent router for the rejection game. Prove its full-run laws against the original CPA and ciphertext-integrity oracles.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}
