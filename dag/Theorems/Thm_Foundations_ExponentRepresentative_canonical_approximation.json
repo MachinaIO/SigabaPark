@@ -1,0 +1,1 @@
+{"name": "Foundations.ExponentRepresentative.canonical_approximation", "title": "Canonical exponent approximation for balanced RSA factors", "statement": "Boneh\u2013Shoup (16.13), corrected representative hypothesis. For ordered balanced factors, e below the totient, and (3d)^4<pq, the distance from e/(pq) to k/d is strictly below 1/(2d\u00b2)."}
