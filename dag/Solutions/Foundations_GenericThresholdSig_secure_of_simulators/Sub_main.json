@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdSig.secure_of_simulators", "proof_type": "prove", "explanation": "Threshold signature security with the server-index loss assuming fixed-index simulators."}

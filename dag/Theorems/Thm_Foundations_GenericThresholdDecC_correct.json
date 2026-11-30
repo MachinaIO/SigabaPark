@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericThresholdDecC.correct", "title": "Correctness of canonical threshold decryption", "statement": "Correct sharing and PKE decryption recover every supported threshold plaintext."}
