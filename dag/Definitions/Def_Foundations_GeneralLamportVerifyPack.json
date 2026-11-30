@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportVerifyPack",
+  "title": "An explicit writer compiles a variable-size candidate and its public targets to a fixed-size Lamport verification request",
+  "description": "An explicit writer compiles a variable-size candidate and its public targets to a fixed-size Lamport verification request.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

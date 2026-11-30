@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GeneralLamport.Native.oneTime_advantage",
+  "title": "One-time forgery bound for the native general Lamport signature",
+  "statement": "The success probability of each native forger is bounded by the number of positions times average single-image inversion success plus the PRF distinguishing advantage of the explicit oracle program."
+}

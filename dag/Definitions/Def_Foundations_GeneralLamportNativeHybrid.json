@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportNativeHybrid",
+  "title": "A PRF oracle program simulates the native attacker in the keyed and uniform-table experiments",
+  "description": "A PRF oracle program simulates the native attacker in the keyed and uniform-table experiments.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

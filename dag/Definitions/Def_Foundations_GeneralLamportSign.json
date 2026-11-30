@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportSign",
+  "title": "A native signing machine carries the secret seed through encoding, expands it and emits exactly the frames selected by the message",
+  "description": "A native signing machine carries the secret seed through encoding, expands it and emits exactly the frames selected by the message.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

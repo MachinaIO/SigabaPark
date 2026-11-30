@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportNative",
+  "title": "An explicit compressed general Lamport signature implementation with native key generation, signing, verification, correctness and uniform cost",
+  "description": "An explicit compressed general Lamport signature implementation with native key generation, signing, verification, correctness and uniform cost.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}
