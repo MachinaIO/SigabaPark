@@ -1,0 +1,1 @@
+{"name": "Foundations_CyclicParity", "title": "Half-order powering and parity in cyclic groups", "description": "Generic instrumented exponentiation, modular-unit tape machine for half-order powering and identity comparison, and correctness and cost laws.", "tags": ["foundations", "groups"]}

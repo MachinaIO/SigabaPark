@@ -1,0 +1,1 @@
+{"theorem": "Foundations.IteratePassword.adaptive_stopping", "proof_type": "prove", "explanation": "Every successful stopping event yields a preimage at its chosen level. Starting from the inversion target, compute the preceding public values by forward iteration. Sum the probabilities of the n levelwise events."}

@@ -1,0 +1,1 @@
+{"name": "Foundations.CyclicParity.exponent_parity", "title": "Exponent parity by half-order powering (Lemma 16.1)", "statement": "The generic test is exact with at most two group multiplications per exponent bit. For a generated subgroup of modular units, an explicit uniformly costed tape machine outputs the exact exponent parity indicator."}

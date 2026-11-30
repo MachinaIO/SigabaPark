@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CyclicParityPair.modular_product", "proof_type": "prove", "explanation": "Run the single-input evaluator on each frame using carry-along composition. Rotate a three-bit decision frame between the calls and disjoin the resulting bits."}

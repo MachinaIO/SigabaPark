@@ -1,0 +1,1 @@
+{"name": "Foundations.CyclicParityPair.modular_product", "title": "Bit-machine implementation of Lemma 16.2", "statement": "For even-order modular-unit subgroups, the combined tape machine returns the exact product parity with probability one. Its explicit polynomial cost includes both submachine clocks, frame rotation, output and description length."}
