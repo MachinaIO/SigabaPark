@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CarterWegman.reduction_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the explicit three-layer oracle machine and apply its law and uniform cost bounds."}

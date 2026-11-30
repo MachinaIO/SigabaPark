@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PRFMAC.reduction_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the explicit tape relay, its reduction law, and its cost theorem."}

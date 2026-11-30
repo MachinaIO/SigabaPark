@@ -1,0 +1,1 @@
+{"name": "Foundations.CarterWegmanPoly.secure_full_uniform", "title": "Uniform Carter-Wegman security for the polynomial hash", "statement": "Specializes the tape reduction to the Mersenne-prime polynomial hash with its concrete hash cost and fixed coefficient and degree before all parameters."}

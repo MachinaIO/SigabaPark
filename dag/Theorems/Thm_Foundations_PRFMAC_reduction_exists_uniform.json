@@ -1,0 +1,1 @@
+{"name": "Foundations.PRFMAC.reduction_exists_uniform", "title": "Uniform PRF-to-MAC reduction", "statement": "Every adversary has a tape reduction with overhead at most 2^40 times the sixth power of one plus the sum of MAC security, key, message and tag lengths."}
