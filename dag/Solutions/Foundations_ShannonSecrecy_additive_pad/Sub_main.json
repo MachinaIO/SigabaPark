@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShannonSecrecy.additive_pad",
+  "proof_type": "prove",
+  "explanation": "Perfect secrecy of the additive one-time pad (Example 2.7)."
+}

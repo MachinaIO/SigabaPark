@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SemanticGuess.advantage_identity",
+  "title": "The semantic-security bit-guessing advantage identity (Theorem 2.10)",
+  "statement": "For every cipher implementation and every oracle adversary the difference between the two output probabilities in absolute value equals twice the absolute bias in guessing a uniform hidden bit."
+}

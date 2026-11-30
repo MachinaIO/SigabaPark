@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShannonSecrecy.key_cardinality",
+  "proof_type": "prove",
+  "explanation": "Shannon’s key cardinality lower bound (Theorem 2.5)."
+}

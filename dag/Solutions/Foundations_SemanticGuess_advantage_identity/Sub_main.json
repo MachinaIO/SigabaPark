@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SemanticGuess.advantage_identity",
+  "proof_type": "prove",
+  "explanation": "Condition on the fair bit, sum both branches and identify their probabilities in the existing semantic-security game."
+}

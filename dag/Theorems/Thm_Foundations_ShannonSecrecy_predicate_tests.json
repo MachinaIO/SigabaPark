@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShannonSecrecy.predicate_tests",
+  "title": "Perfect secrecy and arbitrary ciphertext tests (Theorem 2.3)",
+  "statement": "(p : Cipher.Params) (I : Impl Cipher.sig) :\n    Cipher.PerfectlySecure p I ↔ ∀ m n, Cipher.IsMsg p m → Cipher.IsMsg p n →\n      ∀ S : Set (List Bool), (Cipher.cipherLaw p I m).toOuterMeasure S =\n        (Cipher.cipherLaw p I n).toOuterMeasure S"
+}

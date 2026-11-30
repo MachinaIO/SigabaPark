@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShannonSecrecy.key_fibers",
+  "title": "Equal key counts characterize perfect secrecy (Theorem 2.1)",
+  "statement": "{K M C : Type} [Fintype K] [Nonempty K] [Nonempty M] (E : K → M → C) :\n    ((∀ m n c, encryptLaw E m c = encryptLaw E n c) ↔ Perfect (encryptLaw E)) ∧\n    (Perfect (encryptLaw E) ↔ ∀ c, ∃ N : ℕ, ∀ m, (fiber E m c).card = N)"
+}
