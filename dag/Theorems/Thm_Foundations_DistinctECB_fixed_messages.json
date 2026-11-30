@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECB.fixed_messages",
+  "title": "Theorem 4.1 for a fixed distinct-block pair",
+  "statement": "The acceptance gap on the two fixed ECB messages is bounded by twice the advantage of one of two explicitly costed block-cipher distinguishers."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECB",
+  "title": "Distinct-block ECB for fixed plaintext pairs",
+  "description": "Two ordered messages of distinct blocks have identical ideal ciphertext distributions when evaluated by a random permutation. For each fixed pair there is a concrete block-cipher distinguisher with the factor-two advantage bound.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

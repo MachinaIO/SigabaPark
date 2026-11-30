@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PRFOutputBlocksGenerator",
+  "title": "The compiled fixed-schedule PRF generator",
+  "description": "The generator runs one copy of the supplied PRF evaluator in a bounded loop over a public injective schedule. Includes an explicit cost bound, output width, per-seed law and exact real challenge distribution.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

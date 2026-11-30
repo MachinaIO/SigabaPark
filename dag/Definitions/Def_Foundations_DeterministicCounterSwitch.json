@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DeterministicCounterSwitch",
+  "title": "Switching on the fixed counter schedule",
+  "description": "The statistical difference for any decision machine following a fixed t-query schedule is bounded by choose(t,2)/2^n. The proof applies switching to the schedule and postprocesses the transcript.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

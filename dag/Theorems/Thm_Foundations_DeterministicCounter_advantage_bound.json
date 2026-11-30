@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DeterministicCounter.advantage_bound",
+  "title": "Deterministic counter mode, Equation (4.23)",
+  "statement": "One of two explicitly costed block-cipher adversaries realizes SSadv \u2264 2 BCadv + t\u00b2/2\u207f."
+}
