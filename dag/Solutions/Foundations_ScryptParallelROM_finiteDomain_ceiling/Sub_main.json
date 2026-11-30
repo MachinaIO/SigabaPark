@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ScryptParallelROM.finiteDomain_ceiling", "proof_type": "prove", "explanation": "With unrestricted parallel width, querying the entire finite domain in a single packet computes Figure 18.6 exactly. For each inverse constant some difficulty exceeds the proposed all-parameter cumulative-memory lower bound."}

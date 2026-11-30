@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFReadHandler","title":"Closed tape implementation of the terminal query-log service","description":"Returns the bounded public-log prefix together with the unmodified encoded cache state, with a polynomial clock and description cost.","tags":["foundations","random-oracle","machines"]}

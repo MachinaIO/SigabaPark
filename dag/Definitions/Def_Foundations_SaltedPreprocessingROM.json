@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedPreprocessingROM", "title": "Salted inversion with arbitrary preprocessing", "description": "Definition 18.3 over finite ideal tables with fixed-length advice and an adaptive online oracle program. Includes the exact zero-query singleton case.", "tags": ["foundations", "random-oracle"]}

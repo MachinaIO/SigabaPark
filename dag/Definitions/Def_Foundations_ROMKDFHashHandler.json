@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFHashHandler","title":"Closed tape implementation of the bounded KDF hash service","description":"The explicit stateful handler implements lazy sampling, cache hits, validity checking, complete public logging and query saturation, with a polynomial clock and table size.","tags":["foundations","random-oracle","machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFDHTranscript","title":"DH OPRF blinding and one-more extraction","description":"Proves honest unblinding, the error for a modified sender response, exact translation masking, and preservation of the number of correct pairs under challenge-index extraction.","tags":["foundations","random-oracle","oprf"]}

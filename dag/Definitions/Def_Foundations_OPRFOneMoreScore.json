@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFOneMoreScore","title":"Exact one-more DH winning law for adaptive DH OPRF receivers","description":"Counts distinct successful second-hash inputs in the receiver game and distinct correct challenge pairs in the target game. The adaptive wrapper has exactly the same winning distribution.","tags":["foundations","oprf","random-oracle"]}

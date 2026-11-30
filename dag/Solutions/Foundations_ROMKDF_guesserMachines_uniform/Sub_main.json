@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ROMKDF.guesserMachines_uniform", "proof_type": "prove", "explanation": "Explicit bounded tape programs compile the lazy hash, full query-history recorder and slot decoder with one uniform polynomial for all parameters."}

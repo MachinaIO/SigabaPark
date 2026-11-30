@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFRecorderCost","title":"Uniform clock and description costs for KDF guessing","description":"Bounds both instantiated closed guessing machines by one polynomial fixed independently of hash parameters, adversary and selected index.","tags":["foundations","random-oracle","machines"]}
