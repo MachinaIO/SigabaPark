@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.five_channel_host_cost",
+  "proof_type": "prove",
+  "explanation": "Charges the forwarding machines and establishes the run law conditional on their physical implementations and state invariant."
+}

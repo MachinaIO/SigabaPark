@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.physical_phase_change",
+  "title": "Native identification control routines",
+  "statement": "Six-tape programs retrieve a public input or saved answer and set the phase bit while preserving the session tail."
+}

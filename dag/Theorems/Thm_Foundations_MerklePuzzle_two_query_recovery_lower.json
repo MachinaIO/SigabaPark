@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.two_query_recovery_lower",
+  "title": "Two observations in the shuffled puzzle experiment",
+  "statement": "A lower bound for recovery at two ideal queries accounting for collisions between distinct keys."
+}

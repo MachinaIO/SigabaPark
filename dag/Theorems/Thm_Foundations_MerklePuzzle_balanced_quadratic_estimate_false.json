@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.balanced_quadratic_estimate_false",
+  "title": "Balanced counterexample to quadratic recovery",
+  "statement": "For every uniform constant there are balanced parameters and arbitrarily large block spaces violating the quadratic estimate at two ideal queries."
+}

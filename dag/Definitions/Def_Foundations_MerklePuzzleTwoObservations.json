@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleTwoObservations",
+  "title": "Two observations in the shuffled puzzle experiment",
+  "description": "A lower bound for recovery at two ideal queries accounting for collisions between distinct keys.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

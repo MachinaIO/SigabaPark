@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.two_query_recovery_lower",
+  "proof_type": "prove",
+  "explanation": "A lower bound for recovery at two ideal queries accounting for collisions between distinct keys."
+}

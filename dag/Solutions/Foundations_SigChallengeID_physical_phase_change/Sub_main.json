@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.physical_phase_change",
+  "proof_type": "prove",
+  "explanation": "Six-tape programs retrieve a public input or saved answer and set the phase bit while preserving the session tail."
+}
