@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepGates","title":"Compiled successful Yao gate-queue preparation","description":"Traverses the canonical circuit, routing each pair of wire indices and consuming eight prefetched host replies per gate to emit the full hybrid row queue with a uniform polynomial operation count.","tags":["foundations","garbling","machines"]}

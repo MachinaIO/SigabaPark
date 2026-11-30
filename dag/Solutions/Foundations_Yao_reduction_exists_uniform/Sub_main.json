@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Yao.reduction_exists_uniform", "proof_type": "prove", "explanation": "Apply the explicit polynomial queue compiler and the verified forwarding reduction."}

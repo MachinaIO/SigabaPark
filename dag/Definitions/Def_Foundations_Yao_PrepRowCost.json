@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepRowCost","title":"Uniform operation bounds for Yao job serialization","description":"Bounds every physical job and active token's serialization by public lengths, including worst-case offsets into the ideal-word bank.","tags":["foundations","garbling","cost"]}

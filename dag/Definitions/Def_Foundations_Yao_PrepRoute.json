@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepRoute","title":"Three-record gate routing for Yao preparation","description":"Compiles both dynamic predecessor-wire reads and the next-wire target read from the fixed-stride bank, preserving the fallback for forward references.","tags":["foundations","garbling","machines"]}
