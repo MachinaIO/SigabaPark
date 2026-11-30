@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDTranscriptError.adaptive_eavesdrop_bound",
+  "title": "Adaptive eavesdropping transcript error",
+  "statement": "Accumulation of transcript sampling error in an adaptive identification experiment."
+}

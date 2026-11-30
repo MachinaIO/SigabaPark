@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaParallel.parallel_uniform",
+  "title": "Uniform parallel compiler cost",
+  "statement": "A single polynomial in the four interface widths and both input machine costs bounds the compiled parallel machine."
+}

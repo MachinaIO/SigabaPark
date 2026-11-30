@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQExtractCost.extractor_uniform",
+  "title": "Uniform GQ extractor cost",
+  "statement": "Uniform polynomial cost of the compiled GQ root extractor."
+}

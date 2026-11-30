@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQCost.algorithms_uniform",
+  "title": "Uniform GQ algorithm costs",
+  "statement": "Uniform polynomial cost of the GQ protocol algorithms in binary widths and sampling precision."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaParallel",
+  "title": "Parallel Sigma tape compiler",
+  "description": "A shared-challenge AND stage runs two fixed-width branch algorithms with independent coins, additive simulation error and uniform polynomial cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

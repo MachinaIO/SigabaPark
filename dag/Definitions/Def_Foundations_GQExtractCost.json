@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQExtractCost",
+  "title": "GQExtractCost",
+  "description": "Uniform polynomial cost of the compiled GQ root extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDTranscriptError.adaptive_eavesdrop_bound",
+  "proof_type": "prove",
+  "explanation": "Accumulation of transcript sampling error in an adaptive identification experiment."
+}
