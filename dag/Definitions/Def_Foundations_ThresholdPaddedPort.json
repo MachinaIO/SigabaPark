@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdPaddedPort","title":"Threshold ports on a shared machine layout","description":"Embeds 42-tape setup and finalization programs into the forwarding layout used by the signing and decryption machines, preserving the query and oracle state with explicit resource bounds.","tags":["threshold","machines","cost"]}

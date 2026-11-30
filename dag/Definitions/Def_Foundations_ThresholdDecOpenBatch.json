@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecOpenBatch","title":"Compiled auxiliary decryption batch","description":"A closed loop runs the corrected threshold decryption machine for each auxiliary indexed server key on the same arbitrary ciphertext and associated data, with uniform polynomial cost.","tags":["threshold","decryption","machines"]}

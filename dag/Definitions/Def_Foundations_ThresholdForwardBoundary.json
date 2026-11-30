@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdForwardBoundary","title":"Compiled threshold boundary routines","description":"Explicit input and output forwarding routines with exact clocks, state counts and joint host-state laws. Copying the first two output bits preserves the base CCA acceptance event.","tags":["threshold","machines","cost"]}

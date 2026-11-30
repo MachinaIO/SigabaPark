@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSetupPort","title":"Polynomial compiled threshold setup port","description":"A forwarding routine validates the corruption query, gathers shares, emits the setup packet and installs its private state, with an explicit polynomial clock and state count.","tags":["threshold","security","machines"]}

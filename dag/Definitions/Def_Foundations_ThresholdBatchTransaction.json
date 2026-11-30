@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdBatchTransaction","title":"Compiled local transitions surrounding the ordinary oracle","description":"Two machine phases materialize auxiliary signatures, save the message and private state, then insert the host reply and return the ordered vector. Their costs admit uniform polynomial bounds.","tags":["threshold","signature","machines"]}

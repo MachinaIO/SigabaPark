@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecLogClock","title":"Clock-bounded adaptive CCA history","description":"Every challenge transition appends exactly one component ciphertext and its associated data. Capping the private log at the adversary clock preserves the full adaptive run.","tags":["threshold","decryption","cost"]}

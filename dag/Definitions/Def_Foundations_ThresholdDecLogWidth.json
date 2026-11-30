@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecLogWidth","title":"Encoded sizes of challenge records","description":"Every real ordinary challenge reply and all local ciphertexts satisfy the base encryption width. These bounds control both the simulator's ciphertext vector and its encoded private history.","tags":["threshold","decryption","cost"]}

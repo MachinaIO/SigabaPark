@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecReplace","title":"Replacing the embedded ciphertext","description":"Overwriting the target of an independently sampled auxiliary ciphertext batch with the actual host reply preserves the joint law of the ciphertext vector and the host state.","tags":["threshold","decryption","machines"]}

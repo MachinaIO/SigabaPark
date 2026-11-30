@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureGate","title":"Canonical forgery parsing on the output channel","description":"The compiled parser reconstructs the encoded pair and tests equality before extraction, giving the exact ordinary submission for every output including malformed encodings.","tags":["threshold","signature","machines"]}

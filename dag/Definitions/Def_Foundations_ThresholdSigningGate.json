@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSigningGate","title":"Compiled eligibility test for signing","description":"Tests activation and true message length on the forwarding tapes, clears the query buffer, and records the routing decision with linear control size.","tags":["threshold","signature","machines"]}

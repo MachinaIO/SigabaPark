@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSplice","title":"Insert the base reply into a threshold batch","description":"Splits the stateful challenge draw from all independently sampled auxiliary replies and copies the target prefix using a bounded tape loop.","tags":["threshold","machines","reductions"]}
