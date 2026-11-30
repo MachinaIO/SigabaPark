@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_GroupPower","title":"Cramer–Shoup modular product-of-power stage","description":"A deterministic tape machine replaces the multiplier, base and exponent frames by their modular product, retaining the suffix. It accepts variable-length exponents and has a uniform quartic cost bound.","tags":["foundations","cramer-shoup","machines"]}

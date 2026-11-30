@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_KeyDraw","title":"Cramer–Shoup key sampling on tapes","description":"A bounded tape machine appends an independently sampled exponent in secret-key register format, with the exact exponent law and a uniform quartic cost bound.","tags":["foundations","cramer-shoup","machines"]}
