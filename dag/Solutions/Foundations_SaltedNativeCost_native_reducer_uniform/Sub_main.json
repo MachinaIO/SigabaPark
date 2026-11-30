@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedNativeCost.native_reducer_uniform", "proof_type": "prove", "explanation": "The native salted signature reducer has uniform polynomial machine cost including the hash evaluator and both signing ports."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedAdaptiveSecurity.adaptive_forgery_bound", "proof_type": "prove", "explanation": "Bounded fresh-message forgery against randomized digest signing pays one base-signature forgery term and Q times success in the native TCR game."}

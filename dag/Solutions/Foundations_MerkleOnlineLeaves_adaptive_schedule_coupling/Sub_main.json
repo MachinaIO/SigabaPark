@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleOnlineLeaves.adaptive_schedule_coupling", "proof_type": "prove", "explanation": "An adaptive signer drawing each leaf online has the same joint transcript as consuming an independent pre-sampled schedule."}

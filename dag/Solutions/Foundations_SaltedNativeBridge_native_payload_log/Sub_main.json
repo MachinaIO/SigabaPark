@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedNativeBridge.native_payload_log", "proof_type": "prove", "explanation": "The actual compiled signature reducer projects to the native salted experiment, including its full payload log and extraction law."}

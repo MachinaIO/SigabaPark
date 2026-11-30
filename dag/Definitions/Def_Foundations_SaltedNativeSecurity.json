@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedNativeSecurity", "title": "Native TCR hashing in the randomized digest security reduction", "description": "The native hash evaluator instantiates the randomized signature bound under well-defined hashing and the base payload length condition.", "tags": ["foundations", "cryptography", "signatures"]}

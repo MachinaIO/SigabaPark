@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleStatelessSecurity", "title": "The ordinary stateless Merkle signer under a query bound", "description": "The standard stateless signature oracle has the birthday bound for every structurally query-bounded adaptive caller.", "tags": ["foundations", "cryptography", "signatures"]}

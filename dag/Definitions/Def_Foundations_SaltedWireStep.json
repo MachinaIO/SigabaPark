@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedWireStep", "title": "Native challenger transaction for the raw commitment tape", "description": "The raw commitment packet routes one guessed legal query, and the dummy-query transaction preserves the native challenger state on every other slot.", "tags": ["foundations", "cryptography", "signatures"]}

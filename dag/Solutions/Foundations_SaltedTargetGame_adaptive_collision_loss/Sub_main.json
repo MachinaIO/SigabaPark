@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedTargetGame.adaptive_collision_loss", "proof_type": "prove", "explanation": "Repeated-payload forgery is bounded by Q times success of the planted challenger adversary."}

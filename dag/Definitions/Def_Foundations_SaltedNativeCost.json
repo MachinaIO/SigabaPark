@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedNativeCost", "title": "Uniform native salted signature reducer cost", "description": "The native salted signature reducer has uniform polynomial machine cost including the hash evaluator and both signing ports.", "tags": ["foundations", "cryptography", "signatures"]}

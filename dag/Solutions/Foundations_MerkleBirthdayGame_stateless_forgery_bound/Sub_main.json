@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleBirthdayGame.stateless_forgery_bound", "proof_type": "prove", "explanation": "Fresh-message forgery for stateless Merkle signatures is bounded by the concrete PRF gap, Qd times indexed-signature forgery, and the birthday term."}
