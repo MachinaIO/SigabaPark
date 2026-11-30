@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSemantic.challenge_quota",
+  "title": "One-challenge simulator encryption query bound",
+  "statement": "Route the rejection experiment to the one-challenge cipher oracle with local MAC signing and prove the single-query budget."
+}

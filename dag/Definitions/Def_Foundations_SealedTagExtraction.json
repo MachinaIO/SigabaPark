@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagExtraction",
+  "title": "Costed selected-IV payload extraction",
+  "description": "The tape program decrypts a variable-length payload under the retained pad, extracts the fixed-width tag from the end and emits a canonical MAC candidate, at an explicit uniform bit cost.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

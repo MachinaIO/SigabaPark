@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagSwitch",
+  "title": "Keyed sealed-tag integrity experiment and birthday hop",
+  "description": "For the real MAC signing implementation, bound the gap to independent scheduled pads by the explicit observer distinguishing gap and choose(T,2)/2^v, including a final adaptively chosen IV.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisBlockQueries.operation_queries",
+  "title": "GCM primitive call bound and encrypt/decrypt interpretation",
+  "statement": "Compile the bounded GCM encrypt and decrypt interfaces to a block-evaluation oracle program and count its calls."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagFinalPad.terminal_birthday",
+  "title": "Birthday bound including the final IV lookup",
+  "statement": "Analyze adaptively selected final IVs by separating used coordinates from untouched table coordinates, with a concrete birthday bound."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisHashedIV.hashed_nonce_collision",
+  "proof_type": "prove",
+  "explanation": "For two distinct fixed non-96-bit byte IVs, bound equality of their derived initial counter blocks by (max(Bx,By)+1)/2^128 under a uniform GHASH key."
+}

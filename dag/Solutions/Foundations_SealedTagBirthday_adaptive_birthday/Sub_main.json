@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagBirthday.adaptive_birthday",
+  "proof_type": "prove",
+  "explanation": "Compare the sealed-tag table transcript and independent-pad transcript under a clock-bounded machine and arbitrary terminal test."
+}

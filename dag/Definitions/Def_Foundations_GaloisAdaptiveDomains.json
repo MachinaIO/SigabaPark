@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisAdaptiveDomains",
+  "title": "Galois Adaptive Domains",
+  "description": "Split the legal block addresses into reserved, mask and payload coordinates and transport uniform tables across the split.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisConcreteEncoding.serialized_coordinates",
+  "title": "GHASH wire bits and polynomial basis coordinates",
+  "statement": "Identify first-bit constant-coefficient decoding, big-endian byte blocks and the encoded length trailer with the field representation."
+}

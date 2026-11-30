@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagFreshSecurity",
+  "title": "Sealed Tag Fresh Security",
+  "description": "Bound the fresh independent pad branch by a one-time MAC forgery with an explicit uniform bit-cost budget.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

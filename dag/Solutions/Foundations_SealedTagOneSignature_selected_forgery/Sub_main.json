@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagOneSignature.selected_forgery",
+  "proof_type": "prove",
+  "explanation": "For each selected encryption position, the simulator runs the clocked source adversary and forwards at most one message to the real signing host. Its terminal MAC forgery probability equals the selected trial with zeroed unselected tags."
+}

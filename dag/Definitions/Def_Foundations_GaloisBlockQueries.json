@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisBlockQueries",
+  "title": "Galois Block Queries",
+  "description": "Compile the bounded GCM encrypt and decrypt interfaces to a block-evaluation oracle program and count its calls.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

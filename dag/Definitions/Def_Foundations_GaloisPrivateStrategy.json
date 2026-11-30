@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisPrivateStrategy",
+  "title": "GCM integrity with shared private randomness",
+  "description": "A single observer samples the private strategy once for all encryption queries and the final forgery. Its PRP gap, the switching term and the concrete GHASH term bound success.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

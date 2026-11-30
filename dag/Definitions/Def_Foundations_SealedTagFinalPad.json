@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagFinalPad",
+  "title": "Sealed Tag Final Pad",
+  "description": "Analyze adaptively selected final IVs by separating used coordinates from untouched table coordinates, with a concrete birthday bound.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

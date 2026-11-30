@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPRF.terminal_observer",
+  "proof_type": "prove",
+  "explanation": "The adaptive observer runs the original adversary on its input and looks up the final chosen IV with at most one extra primitive query."
+}

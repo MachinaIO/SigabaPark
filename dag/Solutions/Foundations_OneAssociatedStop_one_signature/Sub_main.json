@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedStop.one_signature",
+  "proof_type": "prove",
+  "explanation": "Local encryption uses the cipher machine and the adversary makes at most one signing call before returning the selected decryption-query candidate."
+}
