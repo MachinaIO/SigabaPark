@@ -1,0 +1,1 @@
+{"theorem": "Foundations.FractionSearch.enumeration_bound", "proof_type": "prove", "explanation": "A two-by-two integer matrix accumulates the convergents, which are reduced. Cross multiplication tests the inequality and Legendre\u2019s theorem proves completeness. Two Euclidean steps halve the denominator, bounding traversal length and the instrumented cost."}
