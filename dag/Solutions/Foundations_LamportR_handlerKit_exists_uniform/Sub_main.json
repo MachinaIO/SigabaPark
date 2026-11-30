@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LamportR.handlerKit_exists_uniform", "proof_type": "prove", "explanation": "Use the explicit tape handler for both channels. Its running-time and state bounds follow from the polynomial instruction counts of the scanner, guarded selector, state parser, and state writer."}
