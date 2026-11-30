@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_MaskLoop","title":"Re-entrant machine for a queue of Yao mask requests","description":"A four-tape program appends a framed PRF mask to the rear of the pending request queue. MachineLoop processes requests in order with a shared PRF machine and runs the continuation on the resulting mask tuple.","tags":["foundations","garbling","machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_DecodeMachine","title":"Tape decoding of Yao output tokens","description":"A compiled scan compares fixed-size candidate slices with the framed false and true tokens and rejects mismatches or extra bits.","tags":["foundations","garbling","machines"]}
