@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMSound.bits_uniform",
+  "title": "Concrete ROM soundness of Fiat–Shamir under special soundness",
+  "statement": "A clocked adaptive adversary gains at most one extra challenge trial in final verification. A k-bit challenge gives k bits in the framework cost metric for the bounded-domain transcript game."
+}

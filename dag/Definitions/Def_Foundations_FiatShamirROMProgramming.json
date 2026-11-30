@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMProgramming",
+  "title": "Fiat–Shamir proof simulation and shared-table programming",
+  "description": "Compares the honest proof and witness-free programmed proof, retaining the entire shared oracle state and charging the collision probability of unpredictable commitments.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

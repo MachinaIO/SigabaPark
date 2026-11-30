@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMProgramming.bits_uniform",
+  "proof_type": "prove",
+  "explanation": "An exact special-HVZK Sigma protocol with 2b bits of commitment min-entropy yields b bits of indistinguishability for every adaptive machine in the shared-ROM proof simulation experiment."
+}

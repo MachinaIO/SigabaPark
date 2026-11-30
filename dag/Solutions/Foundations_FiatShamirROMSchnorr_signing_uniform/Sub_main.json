@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMSchnorr.signing_uniform",
+  "proof_type": "prove",
+  "explanation": "The concrete Schnorr machines induce the fixed-key message/signature transcript hybrid with explicit finite-coin error and uniformly quartic component costs."
+}

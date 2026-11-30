@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMComputational",
+  "title": "Exact embedding of a computational-HVZK transcript into a programmed proof",
+  "description": "The existing one-conversation computational-HVZK challenger followed by common tuple postprocessing produces the honest programmed proof or the witness-free simulated proof, including its shared ROM state.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

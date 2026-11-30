@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMParallelCCA",
+  "title": "Single-batch chosen ciphertext game with a shared random oracle",
+  "description": "Defines the parallel one-challenge game of Theorem 19.25 using ROMPKE encryption and decryption. One batch replacement incurs its joint statistical error once, even for an adaptive machine making arbitrarily many later hash queries.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

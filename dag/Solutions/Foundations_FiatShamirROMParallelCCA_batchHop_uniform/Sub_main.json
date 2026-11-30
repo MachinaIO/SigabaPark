@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMParallelCCA.batchHop_uniform",
+  "proof_type": "prove",
+  "explanation": "A public-key-only batch simulator within joint error ε of real batch decryption changes the entire parallel 1CCA experiment by at most ε for either challenge bit. A second batch is rejected."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMSchnorr.signing_uniform",
+  "title": "Schnorr ROM signing hybrid with explicit sampler loss",
+  "statement": "The concrete Schnorr machines induce the fixed-key message/signature transcript hybrid with explicit finite-coin error and uniformly quartic component costs."
+}
