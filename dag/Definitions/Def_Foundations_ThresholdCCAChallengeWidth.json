@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAChallengeWidth","title":"Uniform widths for the adaptive encryption transaction","description":"Derives a common capacity for every supported fixed-width sharing and auxiliary ciphertext vector and proves polynomial closure for that capacity.","tags":["threshold","decryption","cost"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAReplyWidth","title":"CCA opening reply width","description":"Bounds the complete encoded threshold opening vector on every supported transcript, for canonical and malformed ciphertexts and arbitrary admissible ordinary host replies.","tags":["threshold","decryption","cost"]}

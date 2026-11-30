@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAResume","title":"Compiled threshold LR continuation","description":"Overwrites the target ciphertext with the ordinary challenger response, records the associated data and emits the full ciphertext and new private state at polynomial cost.","tags":["threshold","decryption","machines"]}

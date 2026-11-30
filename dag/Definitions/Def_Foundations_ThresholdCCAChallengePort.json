@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAChallengePort","title":"Ordinary CCA forwarding of an adaptive threshold challenge","description":"Runs the actual stateful LR oracle once, preserving the sharing, correlated ciphertext vector, challenge history and host state.","tags":["threshold","decryption","machines"]}

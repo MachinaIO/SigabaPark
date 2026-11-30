@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCASessionInit","title":"Canonical insertion of the ordinary public-key field","description":"Parses and reframes the embedded public key on every initialization request so that even malformed inputs produce the correct number of canonical public-key slots.","tags":["threshold","decryption","machines"]}

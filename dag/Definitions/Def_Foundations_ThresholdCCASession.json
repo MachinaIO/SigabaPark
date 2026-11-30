@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCASession","title":"Clocked CCA session transcript","description":"Stores the public key across adaptive calls and caps only challenge growth, proving equality with the original ordinary-oracle transcript after projecting the physical session.","tags":["threshold","decryption","games"]}

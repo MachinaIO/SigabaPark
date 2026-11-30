@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAPackets","title":"Physical CCA challenge transaction packets","description":"Six bounded tape circuits assemble the LR request, ciphertext jobs, saved continuation, replacement, updated AD history and returned vector.","tags":["threshold","decryption","machines"]}

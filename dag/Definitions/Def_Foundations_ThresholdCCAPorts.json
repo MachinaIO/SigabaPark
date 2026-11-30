@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAPorts","title":"Five-port ordinary CCA forwarding adversary","description":"Fixes a common workspace for setup, challenge, opening, decision and initialization and instantiates the joint challenge transcript against the ordinary oracle.","tags":["threshold","decryption","machines"]}

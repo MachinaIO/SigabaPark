@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCARequest","title":"Compiled threshold CCA challenge request","description":"Selects the embedded share from the original sampled sharing and forms both tagged ordinary PKE challenge messages with a polynomial clock.","tags":["threshold","decryption","machines"]}

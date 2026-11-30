@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureBudget","title":"Uniform family of supported-key signing budgets","description":"Derives uniform bounds from the original simulation size and adversary cost for every phase, key tuple, tape machine and forwarding port.","tags":["threshold","signature","machines"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdCCAParameters", "title": "Instantiated CCA handler capacities", "description": "Instantiates the handler at a supported tuple of auxiliary keys and proves its static invariants and ordinary host bounds.", "tags": ["threshold", "decryption", "complexity"]}

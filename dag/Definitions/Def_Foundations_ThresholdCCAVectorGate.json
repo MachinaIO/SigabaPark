@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAVectorGate","title":"Threshold ciphertext validation on the session tapes","description":"Reads the opening's first field, checks its exact bounded vector encoding and yields a branch marker while preserving the session state.","tags":["threshold","decryption","machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAOpenPrepare","title":"Preparation of an ordinary opening transaction","description":"Runs the bounded ciphertext selector and auxiliary decryption machines on the original request and prepares the single target query and continuation state with a uniform polynomial cost.","tags":["threshold","decryption","machines"]}

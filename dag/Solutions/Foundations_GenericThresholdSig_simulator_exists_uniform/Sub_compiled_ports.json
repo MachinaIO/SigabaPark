@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdSig.simulator_exists_uniform", "proof_type": "prove", "explanation": "Compiles the adaptive four-port transcript into the ordinary signing game and bounds the machine uniformly in the original simulation size and adversary cost."}

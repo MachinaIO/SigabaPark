@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdCCABudget", "title": "Uniform CCA machine budgets", "description": "Bounds the physical framing, auxiliary keys, journals and transaction machines polynomially in the construction and adversary costs.", "tags": ["threshold", "decryption", "complexity"]}
