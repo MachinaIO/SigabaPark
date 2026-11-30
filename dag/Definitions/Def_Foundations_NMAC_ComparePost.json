@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ComparePost", "title": "The bounded two-query comparison driver on the selected pair word", "description": "Handles empty pair encodings and executes the comparison driver on prepared pairs.", "tags": ["foundations", "prf", "nmac", "machine"]}

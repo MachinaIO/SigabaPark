@@ -1,0 +1,1 @@
+{"name": "Foundations_Cascade_LevelSample", "title": "Sampling the cascade hybrid level within its polynomial clock", "description": "Samples and caps the hybrid level with a polynomial clock and proves its exact contribution to the reduction law.", "tags": ["foundations", "prf", "cascade", "machine"]}

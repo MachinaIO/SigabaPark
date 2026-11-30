@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_CollisionFinder", "title": "The NMAC prefix-free collision finder with uniform polynomial cost", "description": "Constructs the prefix-free oracle collision finder and proves its exact law and uniform polynomial cost.", "tags": ["foundations", "prf", "nmac", "machine"]}

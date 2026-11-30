@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_CompareMachine", "title": "A collision finder from the closed NMAC pair-preparation machine", "description": "Composes the closed preparation machine with the physical comparison driver.", "tags": ["foundations", "prf", "nmac", "machine"]}
