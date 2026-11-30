@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardCheck", "title": "Preparing a checked cascade call on tape", "description": "Checks the block encoding on tape and prepares the cascade input while retaining the key and validity flag.", "tags": ["foundations", "prf", "nmac", "machine"]}

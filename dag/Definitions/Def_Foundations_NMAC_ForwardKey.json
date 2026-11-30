@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardKey", "title": "Key selection for the NMAC forwarding handler", "description": "Samples the initial inner key and parses its saved frame on subsequent queries with an exact law and cost bound.", "tags": ["foundations", "prf", "nmac", "machine"]}
