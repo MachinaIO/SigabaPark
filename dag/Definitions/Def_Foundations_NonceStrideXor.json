@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceStrideXor",
+  "title": "Uniform tape XOR response for nonce counter mode with a partial final block",
+  "description": "Uniform tape XOR response for nonce counter mode with a partial final block.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

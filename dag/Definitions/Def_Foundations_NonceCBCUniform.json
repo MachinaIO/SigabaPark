@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCUniform",
+  "title": "Uniform bit security for nonce CBC",
+  "description": "Uniform bit security for nonce CBC.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

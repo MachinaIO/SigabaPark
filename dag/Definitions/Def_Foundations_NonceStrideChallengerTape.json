@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceStrideChallengerTape",
+  "title": "Counter initialization and pad extraction on a bounded nonce challenger tape",
+  "description": "Counter initialization and pad extraction on a bounded nonce challenger tape.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

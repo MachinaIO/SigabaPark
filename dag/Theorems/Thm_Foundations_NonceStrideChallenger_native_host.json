@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceStrideChallenger.native_host",
+  "title": "Native adaptive nonce counter mode host simulation",
+  "statement": "The uniform tape challenger realizes the full counter schedule on every admissible PRF host law and for arbitrary message lengths."
+}

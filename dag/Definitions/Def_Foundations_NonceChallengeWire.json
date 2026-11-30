@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeWire",
+  "title": "Concrete cost and request law of the nonce challenger preprocessor",
+  "description": "Concrete cost and request law of the nonce challenger preprocessor.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

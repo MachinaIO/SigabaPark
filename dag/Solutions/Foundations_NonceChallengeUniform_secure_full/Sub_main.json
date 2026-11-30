@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceChallengeUniform.secure_full",
+  "proof_type": "prove",
+  "explanation": "Theorem 5.5 for every native adversary, including zero clocks, with explicit sufficient inequalities on the two input security bit levels."
+}

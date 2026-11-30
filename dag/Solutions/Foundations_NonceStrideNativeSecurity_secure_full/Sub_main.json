@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceStrideNativeSecurity.secure_full",
+  "proof_type": "prove",
+  "explanation": "Boneh\u2013Shoup Theorem 5.6 for legal plaintexts up to the pad length, including a partial final block."
+}

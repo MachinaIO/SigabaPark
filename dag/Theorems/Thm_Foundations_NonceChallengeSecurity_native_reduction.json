@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceChallengeSecurity.native_reduction",
+  "title": "Native nonce-derived-key encryption reductions",
+  "statement": "Boneh\u2013Shoup Theorem 5.5 with two explicit native reductions, concrete cost bounds and advantage loss twice the PRF advantage plus the original query clock times the semantic-security advantage."
+}

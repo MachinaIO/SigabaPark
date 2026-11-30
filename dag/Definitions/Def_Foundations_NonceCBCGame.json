@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCGame",
+  "title": "Coupling native CBC encryption with the PRF experiment",
+  "description": "Coupling native CBC encryption with the PRF experiment.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeSchedule",
+  "title": "Single-challenge simulator preserving the submitted adversary query bound",
+  "description": "Single-challenge simulator preserving the submitted adversary query bound.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

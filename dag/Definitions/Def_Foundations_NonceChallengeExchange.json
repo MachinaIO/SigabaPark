@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeExchange",
+  "title": "One clocked external call for nonce-derived-key or fresh-key encryption",
+  "description": "One clocked external call for nonce-derived-key or fresh-key encryption.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

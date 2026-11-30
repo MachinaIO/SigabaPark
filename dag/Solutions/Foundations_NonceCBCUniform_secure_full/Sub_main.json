@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCBCUniform.secure_full",
+  "proof_type": "prove",
+  "explanation": "Concrete source security budgets and a collision inequality imply nonce-based CPA security."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengePacket",
+  "title": "Nonce extraction, plaintext selection and serialization of the private continuation",
+  "description": "Nonce extraction, plaintext selection and serialization of the private continuation.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

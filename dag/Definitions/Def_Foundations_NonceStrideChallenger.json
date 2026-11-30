@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceStrideChallenger",
+  "title": "Native adaptive general-stride nonce counter mode challenger and host experiment identity",
+  "description": "Native adaptive general-stride nonce counter mode challenger and host experiment identity.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

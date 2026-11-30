@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCBCHybrids.native_reductions",
+  "proof_type": "prove",
+  "explanation": "Two tape challengers bound nonce CBC distinguishing advantage by PRF and block cipher advantages and an explicit collision term."
+}
