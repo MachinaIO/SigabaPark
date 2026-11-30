@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaProverFork.fair_bit_reduction",
+  "proof_type": "prove",
+  "explanation": "An actual two-stage prover gives a special-soundness inverter with loss determined by its fair challenge bits."
+}

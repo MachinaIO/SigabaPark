@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDClosedRewind",
+  "title": "IDClosedRewind",
+  "description": "State-marked simulation and explicit two-pass inverter for any three-channel impersonator on a fixed-width, arbitrary public verification key.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

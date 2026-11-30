@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQMachineRewind",
+  "title": "GQMachineRewind",
+  "description": "Actual replay on a binary RSA challenge followed by checked two-packet GQ extraction.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

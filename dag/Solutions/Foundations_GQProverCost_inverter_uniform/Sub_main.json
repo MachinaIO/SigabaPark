@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQProverCost.inverter_uniform",
+  "proof_type": "prove",
+  "explanation": "The cost polynomial accounts for both malicious prover machines and the binary RSA parameters."
+}

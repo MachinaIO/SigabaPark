@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaProverFork",
+  "title": "Two-stage shared-commitment tape inverter",
+  "description": "Two-stage shared-commitment tape inverter.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

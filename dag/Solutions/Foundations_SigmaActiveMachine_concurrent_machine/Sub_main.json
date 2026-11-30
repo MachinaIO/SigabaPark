@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveMachine.concurrent_machine",
+  "proof_type": "prove",
+  "explanation": "A witness-independent two-channel probing phase followed by the compiled replay machine has the fair-bit rewind and hidden-witness separation bounds."
+}

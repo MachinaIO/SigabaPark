@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAcceptedRewind.accepted_bound",
+  "proof_type": "prove",
+  "explanation": "Accepted bound for the compiled machine."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveMachine",
+  "title": "Concurrent probing with a physical extractor",
+  "description": "Resume the concrete two-channel probing output by replaying its saved commitment and private state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

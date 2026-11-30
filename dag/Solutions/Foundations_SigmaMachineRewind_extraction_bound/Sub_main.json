@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaMachineRewind.extraction_bound",
+  "proof_type": "prove",
+  "explanation": "The clocked two-pass tape extractor, its original one-pass marginal, exact execution law, cost and atom-sensitive security."
+}

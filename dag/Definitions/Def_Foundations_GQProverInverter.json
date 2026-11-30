@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQProverInverter",
+  "title": "RSA inversion from a two-stage GQ prover",
+  "description": "RSA inversion from a two-stage GQ prover.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

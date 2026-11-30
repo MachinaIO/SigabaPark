@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayCost",
+  "title": "SigmaReplayCost",
+  "description": "A fixed polynomial in replay budget, capacity, job and witness widths, and replay machine cost bounds the global queue clock.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
