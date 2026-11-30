@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedChannels","title":"Forwarding the ordinary and public Yao authenticity channels","description":"The guarded ordinary handler and both public handlers implement their stateful channel laws against a single PRF oracle.","tags":["foundations","garbling","reductions"]}

@@ -1,0 +1,1 @@
+{"theorem":"Foundations.Yao.authReduction_exists_uniform","proof_type":"prove","explanation":"Use the explicit stateful ordinary and terminal channel implementations, padded channel installation, and uniform cost of the resulting single-oracle machine."}

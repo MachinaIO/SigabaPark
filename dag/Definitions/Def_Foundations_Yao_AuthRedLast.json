@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedLast","title":"The Yao authenticity terminal channel","description":"Checks the terminal event against the fetched reference and preserves the state, including an absent snapshot.","tags":["foundations","garbling","reductions"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedOrdinary","title":"Stateful ordinary query for the Yao authenticity reduction","description":"A guarded hybrid kernel uses one sampled seed for both the answer and its retained snapshot, including rejected and repeated queries.","tags":["foundations","garbling","reductions"]}
