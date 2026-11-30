@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AccumulatorBinding.strong_rsa_bits",
+  "title": "Concrete binding of the RSA prime accumulator under strong RSA",
+  "statement": "For arbitrary distributions on admissible moduli and unit-group bases, every machine returning contradictory prime-labelled openings yields a root finder with at least the same success probability. The explicit uniform cost factor turns k-bit root hardness into s-bit binding when 2^s times the factor is at most 2^k."
+}

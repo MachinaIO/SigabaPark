@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionTagView.perfect_simulation",
+  "title": "Perfect simulation of the unordered ideal PSI tag transcript",
+  "statement": "In the uniform-function hybrid of §12.9, Alice’s own tags and Bob’s full multiset of tags have the exact joint law produced using the set sizes and intersection indices. The simulator draws (u + v) times m fair bits."
+}

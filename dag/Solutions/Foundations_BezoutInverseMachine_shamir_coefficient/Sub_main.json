@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BezoutInverseMachine.shamir_coefficient",
+  "proof_type": "prove",
+  "explanation": "Apply the verified extended Euclidean tape machine to binary f and e. Euclidean division of ft supplies q, whose range follows from the widths, and the power identity follows in any commutative group."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionTagView.perfect_simulation",
+  "proof_type": "prove",
+  "explanation": "The union of Alice’s identifiers and Bob’s nonoverlapping identifiers has distinct entries. Restricting a uniform function to these positions gives a uniform vector, including its genuine tag collisions."
+}

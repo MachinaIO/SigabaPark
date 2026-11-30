@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AccumulatorSignedPower.extract",
+  "proof_type": "prove",
+  "explanation": "Euclid supplies the modular inverse when the coefficient is negative. The second machine computes the signed group product, and raising it to p gives the generator by the two verifier equations."
+}

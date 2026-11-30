@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AccumulatorPower.unsigned_extraction",
+  "proof_type": "prove",
+  "explanation": "Decode all four runtime frames, execute the existing modular exponentiation program with its accumulator initialized to b, and check the resulting power against the two opening equations."
+}
