@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSKeyEncoding","title":"Uniqueness of certified BLS public-key encodings","description":"Proves canonical twist coordinates under scalar multiplication and injectivity of encoded subgroup keys using certified pairing bilinearity and target order.","tags":["foundations","signature","pairing","encoding"]}

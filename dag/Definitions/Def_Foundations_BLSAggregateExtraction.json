@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateExtraction","title":"Aggregate extraction with multiple marked entries and foreign keys","description":"Proves extraction for either hash convention over lists with repetitions, using verified foreign proofs for the possession scheme and the nonzero bounded multiplicity of the challenge contribution.","tags":["foundations","signature","pairing"]}
