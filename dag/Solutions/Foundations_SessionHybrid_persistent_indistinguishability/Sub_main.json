@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SessionHybrid.persistent_indistinguishability", "proof_type": "prove", "explanation": "Split the PRG challenge into the exact counter-token blocks, tag them in one tape pass, and invoke the persistent oracle compiler. Apply the costed PRF-output-blocks theorem to the resulting closed tester."}

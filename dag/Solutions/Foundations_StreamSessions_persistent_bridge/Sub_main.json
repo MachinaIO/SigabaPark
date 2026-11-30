@@ -1,0 +1,1 @@
+{"theorem": "Foundations.StreamSessions.persistent_bridge", "proof_type": "prove", "explanation": "Check each branch of a five-tape deterministic handler, including empty tokens, exhaustion, and previous wins. Establish the per-query cost and encoded-length invariant and apply the initialized oracle inliner."}
