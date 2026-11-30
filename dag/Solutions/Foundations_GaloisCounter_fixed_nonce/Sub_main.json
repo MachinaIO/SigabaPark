@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisCounter.fixed_nonce",
+  "proof_type": "prove",
+  "explanation": "Verify the full tag before decryption, cancel the same XOR stream twice and show that all payload counter suffixes lie between two and 2^32\u22121."
+}

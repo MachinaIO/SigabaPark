@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AssociatedEtMHost.integrity_score",
+  "proof_type": "prove",
+  "explanation": "Align the nonce and freshness predicates and note that successful nonce-EtM decryption requires the nonce-MAC verifier to accept."
+}

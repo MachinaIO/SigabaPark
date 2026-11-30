@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AssociatedEtMHost",
+  "title": "Relate nonce-EtM integrity queries to the nonce signing host",
+  "description": "Align the two histories in their native orders and identify the exact law of an admissible query to the signing oracle.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

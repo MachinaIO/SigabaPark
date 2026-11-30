@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BirthdayCR.attack",
+  "proof_type": "prove",
+  "explanation": "Draw independent uniform messages, evaluate the supplied hash machine on each one, search for a pair of distinct messages with matching digests, and serialize it for the collision game. Condition on setup, apply the finite birthday bound, and average over all setup keys."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AssociatedEtMHost.integrity_score",
+  "title": "Nonce-EtM candidate acceptance is bounded by nonce-MAC forgery acceptance",
+  "statement": "For any transcript and a canonical candidate in the MAC domain, acceptance in the Foundations AEAD integrity game is bounded with factor one by the nonce-MAC forgery score of the regrouped submission."
+}

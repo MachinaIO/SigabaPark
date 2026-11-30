@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdaySearchMachine",
+  "title": "Compiled search for a collision in the birthday table",
+  "description": "Compile all upper-triangular comparisons and bound the complete running time and machine description in bits.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

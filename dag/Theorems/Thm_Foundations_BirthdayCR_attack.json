@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BirthdayCR.attack",
+  "title": "Birthday collision adversary with an explicit machine and concrete bit cost",
+  "statement": "Boneh\u2013Shoup Lemma 8.2 in Attack Game 8.1. For any supported n-bit message length with at least 100 times as many messages as t-bit digests, the explicit machine wins with probability at least one half at the rounded birthday sample count, and rules out security exceeding its concrete budget."
+}

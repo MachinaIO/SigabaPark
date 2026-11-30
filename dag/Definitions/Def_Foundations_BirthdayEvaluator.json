@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayEvaluator",
+  "title": "One machine for sampling, hashing and witness extraction",
+  "description": "Execute the supplied deterministic CR hash implementation on all sampled inputs and prove the complete independent-sample output law for the composed machine.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

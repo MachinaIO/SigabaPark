@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisCounter.fixed_nonce",
+  "title": "Fixed 96-bit nonce GCM correctness and exact primitive call count",
+  "statement": "The \u00a79.7 byte-level fixed-nonce transform decrypts its authentic ciphertext and uses exactly two plus the number of padded payload blocks in primitive calls, all at distinct 128-bit addresses under the nonwrapping payload bound."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BirthdayPacked.compiled_search",
+  "proof_type": "prove",
+  "explanation": "Project the fixed-width rows at both indices, test each upper triangular pair and write a two-frame witness. Bound the compiled clock and transition-table size from the loop-free primitive count."
+}
