@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceDerivedReduction.adaptive_bound",
+  "title": "Nonce-based encryption under derived keys",
+  "statement": "Theorem 5.5 interactive advantage bound for the compiled cipher with a fixed-index single-challenge program and a PRF oracle program."
+}

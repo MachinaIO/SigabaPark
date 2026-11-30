@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceStrideMultiply",
+  "title": "Tape multiplication by a public counter stride",
+  "description": "Tape multiplication by a public counter stride.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

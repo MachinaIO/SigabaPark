@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceDerivedReduction",
+  "title": "Native nonce-based encryption advantage against PRF and single-challenge oracle programs",
+  "description": "Native nonce-based encryption advantage against PRF and single-challenge oracle programs.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

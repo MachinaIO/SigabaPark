@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceCollision",
+  "title": "Joint statistical distance for random nonces and derived keys",
+  "description": "Joint statistical distance for random nonces and derived keys.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

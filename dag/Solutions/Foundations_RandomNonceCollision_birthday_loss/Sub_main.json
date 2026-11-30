@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomNonceCollision.birthday_loss",
+  "proof_type": "prove",
+  "explanation": "Birthday loss for random-nonce derived keys."
+}

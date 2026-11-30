@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyLocalTape",
+  "title": "Complete fresh-key left-or-right local challenger on bounded raw requests",
+  "description": "Complete fresh-key left-or-right local challenger on bounded raw requests.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBAdmission",
+  "title": "Tape decision for complete pairwise distinct ECB blocks",
+  "description": "Tape decision for complete pairwise distinct ECB blocks.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

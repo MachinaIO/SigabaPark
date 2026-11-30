@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceStrideCipher.compiled",
+  "title": "Nonce CTR with a general public stride",
+  "statement": "Theorem 5.6 construction. The compiled cipher is correct on arbitrary allowed message lengths, including a short final block, with a uniform implementation cost."
+}

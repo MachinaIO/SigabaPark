@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelNativeGame.native_bound",
+  "title": "Native three-round Feistel permutation advantage",
+  "statement": "Theorem 4.9 game bound for the compiled Feistel cipher with three typed PRF reductions and explicit finite birthday terms."
+}

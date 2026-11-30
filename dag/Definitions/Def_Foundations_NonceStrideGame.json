@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceStrideGame",
+  "title": "Native nonce CTR game equivalence for adaptive challengers",
+  "description": "Native nonce CTR game equivalence for adaptive challengers.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyProgramHybrid.fixed_index",
+  "title": "Fixed-index single-challenge hybrid",
+  "statement": "Theorem 5.1 typed oracle reduction for arbitrary bounded adaptive adversaries with a concrete factor Q."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceMaskReduction.derived_challenger",
+  "title": "Single-call adaptive PRF challenger for nonce-derived keys",
+  "statement": "Theorem 5.5. The oracle program uses local encryption and at most one PRF call per adversary step, with an exact experiment equality for every PRF oracle law."
+}

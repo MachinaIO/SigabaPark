@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceStrideCipher.compiled",
+  "proof_type": "prove",
+  "explanation": "Nonce CTR with a general public stride."
+}

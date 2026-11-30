@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelNativeGame.native_bound",
+  "proof_type": "prove",
+  "explanation": "Native three-round Feistel permutation advantage."
+}

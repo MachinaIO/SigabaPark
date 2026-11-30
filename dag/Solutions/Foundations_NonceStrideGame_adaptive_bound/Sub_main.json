@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceStrideGame.adaptive_bound",
+  "proof_type": "prove",
+  "explanation": "Adaptive nonce CTR reduction for arbitrary stride and final block length."
+}

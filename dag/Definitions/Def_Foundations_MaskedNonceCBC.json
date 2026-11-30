@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MaskedNonceCBC",
+  "title": "Nonce-based CBC and the independent random-IV game",
+  "description": "Nonce-based CBC and the independent random-IV game.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceHistoryTape.membership",
+  "proof_type": "prove",
+  "explanation": "Nonce reuse detection on a bounded tape history."
+}

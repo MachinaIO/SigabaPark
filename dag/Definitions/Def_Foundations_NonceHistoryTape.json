@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceHistoryTape",
+  "title": "Bounded tape membership in a framed nonce history",
+  "description": "Bounded tape membership in a framed nonce history.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}
