@@ -1,0 +1,1 @@
+{"name": "Foundations_CTR_RedMain", "title": "Randomized counter mode: reduction machine", "description": "The PRF adversaries B_0, B_1 of the counter-mode reduction built with the forwarding-inlining kit, and their run law.", "tags": ["implementation", "foundations", "symmetric-encryption"]}
