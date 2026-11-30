@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.sg_extract",
+  "proof_type": "prove",
+  "explanation": "A fresh nonce in a valid signature yields the reciprocal exponent by subtracting the divided difference. Pairing against the shifted high power and subtracting a degree-d tail recovers the missing target exponent."
+}

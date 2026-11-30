@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.public_power_evaluation",
+  "title": "Synthetic division and evaluation on published group powers",
+  "statement": "Synthetic division gives the remainder and quotient coefficients. The latter evaluate on a prefix of the public challenge powers to the requisite source-group element without the hidden scalar."
+}

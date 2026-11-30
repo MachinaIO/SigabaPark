@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_BonehBoyen",
+  "title": "Scalar formulas for pairing-based signatures and selective IBE",
+  "description": "Signing exponents, quotient evaluation, and punctured key exponents for the Boneh-Shoup constructions.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "signature",
+    "ibe"
+  ]
+}
