@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PreimageSigma.gq_transcripts",
+  "title": "Guillou\u2013Quisquater Sigma protocol",
+  "statement": "Theorem 19.13. The RSA-root protocol on units has completeness, special soundness and exact special HVZK for a prime public exponent."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ActiveIdentification.or_active_security",
+  "title": "Active security of OR identification",
+  "statement": "Theorem 19.22. For concurrent one-response sessions of the honest OR protocol, the external-key inverter succeeds with probability at least one half times epsilon squared minus epsilon over N, with the factor applied to the entire difference."
+}

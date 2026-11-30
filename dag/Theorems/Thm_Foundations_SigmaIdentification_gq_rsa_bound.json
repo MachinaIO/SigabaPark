@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaIdentification.gq_rsa_bound",
+  "title": "GQ identification from RSA inversion",
+  "statement": "Examples 19.5\u201319.6. A GQ eavesdropping adversary yields an explicit inverter on a uniformly sampled RSA unit with the square-root loss."
+}

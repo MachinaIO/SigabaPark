@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PreimageSigma.homomorphism_transcripts",
+  "title": "Preimage Sigma protocol",
+  "statement": "Theorem 19.12. Honest transcripts are accepting, distinct accepting challenges extract a preimage, and simulation is exact under uniform group sampling."
+}

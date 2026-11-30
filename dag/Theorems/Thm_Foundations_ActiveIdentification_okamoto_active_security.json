@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ActiveIdentification.okamoto_active_security",
+  "title": "Active security of Okamoto identification",
+  "statement": "Theorem 19.23. The discrete-log inverter on a uniform group challenge succeeds with probability at least the rewinding bound times one minus the inverse group order."
+}

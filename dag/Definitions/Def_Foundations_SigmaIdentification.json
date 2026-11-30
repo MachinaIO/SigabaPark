@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaIdentification",
+  "title": "SigmaIdentification",
+  "description": "Identification games for the typed protocols, including GQ eavesdropping and inversion of a uniform RSA challenge.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

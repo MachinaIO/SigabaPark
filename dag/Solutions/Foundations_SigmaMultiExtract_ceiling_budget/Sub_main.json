@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaMultiExtract.ceiling_budget",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.24. For positive B and tolerance at least 2B/N, the global ceiling of 2B divided by the tolerance bounds the replay budget for simultaneous extraction."
+}

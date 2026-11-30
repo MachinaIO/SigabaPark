@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RepeatedID.schnorr_fork_bound",
+  "title": "Tight repeated Schnorr identification",
+  "statement": "Lemma 19.8. Forking the same Schnorr impersonator on a shared prefix recovers a discrete logarithm with the tight repeated-game probability."
+}

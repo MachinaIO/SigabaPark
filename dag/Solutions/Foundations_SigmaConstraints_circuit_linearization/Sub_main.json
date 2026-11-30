@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaConstraints.circuit_linearization",
+  "proof_type": "prove",
+  "explanation": "Section 20.2.1. For any gate-indexed family with auxiliary encryptions, all multiplication constraints hold exactly when the linear replacement admits a witness extension."
+}

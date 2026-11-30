@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIdentification.passive_reduction",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.15. Independently simulated honest views preserve the complete eavesdropping game law for valid keys."
+}

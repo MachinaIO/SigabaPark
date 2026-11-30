@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIdentification.gq_rsa_bound",
+  "proof_type": "prove",
+  "explanation": "Examples 19.5\u201319.6. A GQ eavesdropping adversary yields an explicit inverter on a uniformly sampled RSA unit with the square-root loss."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIdentification.direct_extraction",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.14. The explicit two-run extractor wins the one-way key game with probability at least epsilon squared minus epsilon over the challenge-space size."
+}

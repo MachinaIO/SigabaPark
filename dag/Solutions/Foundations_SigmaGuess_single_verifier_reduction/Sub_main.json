@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaGuess.single_verifier_reduction",
+  "proof_type": "prove",
+  "explanation": "Lemma 19.6. The single-verifier wrapper embeds the external challenge in the guessed position and achieves exactly one r-th of the repeated success probability."
+}

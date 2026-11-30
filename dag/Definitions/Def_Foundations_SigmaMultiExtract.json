@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaMultiExtract",
+  "title": "Simultaneous special-sound extraction",
+  "description": "Adaptive statements and commitments, a bounded replay trace, and extracted witnesses for every selected accepting position.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

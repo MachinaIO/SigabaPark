@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_TranscriptHybrid",
+  "title": "TranscriptHybrid",
+  "description": "Single-transcript distinguishers and finite computational hybrid bounds.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

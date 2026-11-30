@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBudget",
+  "title": "Replay scheduling with a decreasing counter",
+  "description": "Tests fresh challenges one at a time and stops each row on success or exhaustion of the remaining global counter.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

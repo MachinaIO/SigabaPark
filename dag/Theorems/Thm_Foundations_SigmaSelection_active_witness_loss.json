@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaSelection.active_witness_loss",
+  "title": "Concurrent witness separation",
+  "statement": "Theorems 19.22\u201319.23, witness-independence step. A uniformly indexed witness independent of the transcript differs from a valid output index with the exact one-minus-inverse-cardinality factor."
+}

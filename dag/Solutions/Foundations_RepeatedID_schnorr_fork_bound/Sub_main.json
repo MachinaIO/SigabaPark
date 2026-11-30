@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RepeatedID.schnorr_fork_bound",
+  "proof_type": "prove",
+  "explanation": "Lemma 19.8. Forking the same Schnorr impersonator on a shared prefix recovers a discrete logarithm with the tight repeated-game probability."
+}

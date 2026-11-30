@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TranscriptHybrid.replacement_bound",
+  "title": "Computational transcript hybrid",
+  "statement": "Section 20.4.2. Replacing Q conversations changes the final success probability by at most Q times the worst of the explicit one-transcript distinguishing advantages."
+}

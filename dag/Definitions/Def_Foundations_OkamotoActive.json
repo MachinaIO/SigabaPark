@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoActive",
+  "title": "Discrete-log inversion through active Okamoto probing",
+  "description": "Samples both representation coordinates, answers the probe, forks the impersonator and computes the challenger-supplied base logarithm from a distinct representation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

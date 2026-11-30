@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSchedule",
+  "title": "Global replay budget",
+  "description": "Bounds the expected number of shared-budget replays over an adaptive challenge vector and fresh independent tapes.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
