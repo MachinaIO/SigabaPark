@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LinearSigma.sigmaStat_spec", "proof_type": "prove", "explanation": "The five compiled phases achieve completeness, special soundness and statistical special HVZK, with uniformly polynomial total machine cost in the charged arithmetic interface and public sizes."}

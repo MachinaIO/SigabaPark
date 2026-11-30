@@ -1,0 +1,1 @@
+{"name": "Foundations_LinearSigma_PipelineSimulate", "title": "Generic linear Sigma simulate machine", "description": "Composes the indicated elementary arithmetic machines with certified routing stages and proves the complete output law and uniform cost.", "tags": ["foundations", "sigma protocols"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LeftoverHash.shared_seed_machine", "proof_type": "prove", "explanation": "Boneh\u2013Shoup Theorem 8.11. The m independent inputs may have different distributions of guessing probability at most gamma. The common public seed is retained and the total charge for m evaluator invocations is explicit."}
