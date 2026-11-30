@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapFresh.fresh_forgery_loss", "proof_type": "prove", "explanation": "Generic threshold gap-signature success with a valid signer list is bounded by the sum of fresh per-victim ordinary forgery events."}

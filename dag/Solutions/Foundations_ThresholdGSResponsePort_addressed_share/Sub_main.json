@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSResponsePort.addressed_share", "proof_type": "prove", "explanation": "A concrete pairing-free tape program computes the addressed GS decryption share from an ordinary decryption reply and the corrupted scalar shares."}

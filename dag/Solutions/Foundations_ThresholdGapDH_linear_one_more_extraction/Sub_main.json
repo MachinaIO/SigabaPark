@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapDH.linear_one_more_extraction", "proof_type": "prove", "explanation": "A correct full exponentiation on an underserved message supplies a winning matrix and group element for linear one-more DH."}

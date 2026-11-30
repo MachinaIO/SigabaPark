@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAWordSecurity.single_adversary_uniform", "proof_type": "prove", "explanation": "A single bounded-mask ordinary RSA adversary satisfies the uniform cost bound and captures the threshold advantage up to the stated losses."}

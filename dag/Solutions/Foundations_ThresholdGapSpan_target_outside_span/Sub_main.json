@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapSpan.target_outside_span", "proof_type": "prove", "explanation": "An underserved target message has a Vandermonde output row outside the span of all prior message-indexed exposure rows."}
