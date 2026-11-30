@@ -1,0 +1,1 @@
+{"name":"Foundations_ROM","title":"Shared bounded random oracle for explicit scheme and adversary machines","description":"A lazy table with separate query histories, programming laws, a machine difference lemma, stateful algorithm calls preserving existing signatures, and a last-channel ROM game adapter.","tags":["foundations","random-oracle","primitive"]}
