@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ShamirQuotient",
+  "title": "Bounded restoring division for Shamir extraction",
+  "description": "A runtime binary divider using the Euclidean register machine with a dyadic accumulator wider than the dividend, including an explicit worst-case clock and description bound.",
+  "tags": [
+    "foundations",
+    "arithmetic",
+    "machine"
+  ]
+}

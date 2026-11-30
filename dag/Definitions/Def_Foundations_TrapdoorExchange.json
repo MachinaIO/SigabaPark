@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_TrapdoorExchange",
+  "title": "Trapdoor-function key exchange machines",
+  "description": "Implements both parties of the two-message protocol, with a transcript reformatter for the one-wayness game and bounds on all three protocol machine costs.",
+  "tags": [
+    "foundations",
+    "key-exchange",
+    "trapdoor-functions"
+  ]
+}

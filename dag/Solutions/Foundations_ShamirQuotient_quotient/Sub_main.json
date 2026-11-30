@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShamirQuotient.quotient",
+  "proof_type": "prove",
+  "explanation": "Initialize the restoring-division registers with a shifted divisor and a power-of-two accumulator modulus, then apply the loop invariant and discharge the clock and state-count bounds."
+}

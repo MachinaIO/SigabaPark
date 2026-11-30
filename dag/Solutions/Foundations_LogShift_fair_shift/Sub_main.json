@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.LogShift.fair_shift",
+  "proof_type": "prove",
+  "explanation": "Characterize the verifier by canonical scalar equality, translate the uniform exponent by the target exponent, and apply data processing to the statistical error of the dyadic residue sampler."
+}

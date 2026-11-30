@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionSessions.client_privacy",
+  "title": "Client-view hybrid for honest OPRF intersection",
+  "statement": "The full client-view distinguishing advantage is at most u times the per-session statistical simulation error plus the advantage of an explicit PRF oracle experiment with u+v scheduled queries. The simulator uses the client identifiers, overlap and the count of server-only identifiers."
+}

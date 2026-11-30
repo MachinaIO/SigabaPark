@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShamirQuotient.quotient",
+  "title": "Runtime quotient machine for binary Bézout coefficients",
+  "statement": "On two W-bit operands, the machine returns their integer quotient in 2W+2 bits when the divisor is positive. Its worst-case time plus description length has an explicit polynomial bound."
+}

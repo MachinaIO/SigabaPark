@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.LogShift.fair_shift",
+  "title": "Every verified logarithm is correct; finite-coin loss is at most q/2^T",
+  "statement": "For every fixed group element, the bounded-shift procedure returns either failure or its true logarithm. Its success probability differs from the average-case solver probability by at most q/2^T for T random bits."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionSessions.server_privacy",
+  "proof_type": "prove",
+  "explanation": "Bind sequential kernels over their running transcript and sum the per-session error bounds. The ideal kernel ignores the identity at each position, so repeating a unit input produces exactly the same law."
+}
