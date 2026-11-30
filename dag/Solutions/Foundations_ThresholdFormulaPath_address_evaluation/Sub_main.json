@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdFormulaPath.address_evaluation", "proof_type": "prove", "explanation": "Comparing leaf and gate addresses and taking the child power computes every matrix entry."}

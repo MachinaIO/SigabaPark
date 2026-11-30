@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAdaptivePrecision.adaptive_residue_sampling", "proof_type": "prove", "explanation": "Replacing ideal field coins by bounded coins throughout an adaptive two-mode word-oracle machine costs at most its clock times the per-call sampling error."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdFormulaMatrix.column_bound", "proof_type": "prove", "explanation": "The secret column and all randomness columns fit within the number of leaves."}
