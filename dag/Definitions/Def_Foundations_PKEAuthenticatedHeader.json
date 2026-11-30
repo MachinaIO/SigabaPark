@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEAuthenticatedHeader",
+  "title": "Correctness and replay rejection for encrypted headers",
+  "description": "Boneh–Shoup §12.7, pp. 501–502, Definition 12.7. This standard-model construction uses a fixed-width header inside the ordinary CCA plaintext. Left and right messages receive the same header, preserving admissible length. The simulator records ciphertext/header pairs. A repeated ciphertext with a different header receives canonical rejection even though the ordinary CCA oracle prohibits submitting that ciphertext again.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

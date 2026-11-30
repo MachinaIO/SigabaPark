@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.HeaderMachines.encrypt_run",
+  "title": "Tape evaluation of encryption with associated data",
+  "statement": "Tape evaluation of encryption with associated data."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderExperiment",
+  "title": "Associated-data CCA games over ordinary public key generation",
+  "description": "Key generation and the final decision for the §12.7 associated-data game. The reduction has identical acceptance probability in both challenge worlds. The ordinary CCA oracle retains its own serialized-ciphertext replay rule.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

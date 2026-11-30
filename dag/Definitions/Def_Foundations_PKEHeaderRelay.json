@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderRelay",
+  "title": "Adaptive fixed-width associated-data CCA oracle reduction",
+  "description": "Full adaptive experiments for fixed-width associated data. Forwarded encryption uses the ordinary PKE query format. Only fresh ciphertexts are submitted for ordinary decryption. Malformed tuples preserve both logs.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

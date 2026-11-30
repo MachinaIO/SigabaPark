@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AdaptiveOTSessions.wrong_key_integrity",
+  "title": "Wrong-key acceptance is a zero-query ciphertext forgery",
+  "statement": "Wrong-key acceptance is a zero-query ciphertext forgery."
+}

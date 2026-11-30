@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AdaptiveOTSessions.ideal_oprf_database",
+  "proof_type": "prove",
+  "explanation": "Apply the verified construction and game law at the stated parameters."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEPublicComparison",
+  "title": "Support separation and the public comparison experiment",
+  "description": "Boneh–Shoup §11.3.1, p. 438. The comparison samples a fresh public encryption of the left message. Only that message needs a point-mass encryption law. In the right experiment correctness alone gives disjoint ciphertext supports.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

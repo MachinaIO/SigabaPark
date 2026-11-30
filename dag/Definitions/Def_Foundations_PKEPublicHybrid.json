@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEPublicHybrid",
+  "title": "Adaptive CPA hybrid endpoints and single-challenge pivot",
+  "description": "Boneh–Shoup Theorem 11.1 (pp. 439–440). A hybrid counts valid left/right requests. At the pivot the relay delegates to its single SS challenge, and uses the public encryption law locally before and after it. The endpoints use the actual adversary clock, including when it makes zero admissible requests.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

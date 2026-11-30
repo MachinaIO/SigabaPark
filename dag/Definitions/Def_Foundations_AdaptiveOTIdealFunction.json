@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AdaptiveOTIdealFunction",
+  "title": "Persistent ideal OPRF key table on distinct item labels",
+  "description": "The ideal OPRF uses one persistent random function for the database. Restriction to distinct public item labels gives independent, fixed-width keys. This identifies its full exposed-database experiment with the one-time AE experiment even when the receiver obtains all other function evaluations.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}
