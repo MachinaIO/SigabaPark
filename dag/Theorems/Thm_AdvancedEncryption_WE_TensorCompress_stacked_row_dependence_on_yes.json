@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.TensorCompress.stacked_row_dependence_on_yes",
+  "title": "Stacked left-compressed rows are always linearly dependent on MinRank-1 YES instances",
+  "statement": "If a nonzero linear combination sum_j w_j M_j equals u v^T, then for every 2xd matrix A over an integral domain K, the 2L stacked rows (A * M_j)_t satisfy a nontrivial linear dependence, forcing BPP collapse whenever 2L <= d."
+}

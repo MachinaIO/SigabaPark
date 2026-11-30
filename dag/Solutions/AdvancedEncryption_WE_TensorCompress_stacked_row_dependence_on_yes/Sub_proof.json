@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.TensorCompress.stacked_row_dependence_on_yes",
+  "proof_type": "prove",
+  "explanation": "Pick a nonzero 2-vector alpha orthogonal to A * u, form c(t, j) = alpha_t * w_j, swap the finite sums, and substitute sum_j w_j M_j = u v^T."
+}

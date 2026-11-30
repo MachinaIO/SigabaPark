@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.TensorCompress.rect_yes_det_zero",
+  "title": "Noise-free zero-test completeness for rectangular 2x2 tensor compression on MinRank-1 YES instances",
+  "statement": "If a linear combination sum_j w_j M_j equals a rank-one outer product u v^T, then the determinant of sum_j w_j (A M_j B) vanishes identically for all 2xd matrices A and dx2 matrices B."
+}
