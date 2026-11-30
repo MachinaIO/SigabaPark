@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NestedCipherTransfer",
+  "title": "NestedCipherTransfer",
+  "description": "Computational security of nested plaintext views under equal-length legality at the hidden challenge.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

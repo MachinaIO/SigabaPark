@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FourSymbolTests",
+  "title": "FourSymbolTests",
+  "description": "Finite tape tests for one or two symbols of a four-symbol observation.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

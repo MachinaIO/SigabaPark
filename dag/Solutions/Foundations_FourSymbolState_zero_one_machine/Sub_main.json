@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FourSymbolState.zero_one_machine",
+  "proof_type": "prove",
+  "explanation": "Exact acceptance of the zero-one test at the admissible index three (Lemma 3.9)."
+}
