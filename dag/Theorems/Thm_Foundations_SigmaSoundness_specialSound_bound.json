@@ -1,0 +1,1 @@
+{"name": "Foundations.SigmaSoundness.specialSound_bound", "title": "Special soundness bounds statistical soundness error (Boneh-Shoup Theorem 20.1)", "statement": "For any distribution on prover strategies, the probability of acceptance on a false statement is at most the reciprocal of two raised to the challenge length, independently of prover cost."}

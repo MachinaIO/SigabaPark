@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigmaWitness.conditional_independence", "proof_type": "prove", "explanation": "Witness independence makes the output kernel constant on the conditional witness space. Binding any conditional witness distribution to this constant kernel preserves the output law."}

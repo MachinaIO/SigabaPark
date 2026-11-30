@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigmaWitness.adaptive_transcript", "proof_type": "prove", "explanation": "At a transcript with commitment t, the adaptive experiment has the same mass as the fixed challenge experiment at challenge(t). Apply special HVZK to both witnesses at that challenge."}
