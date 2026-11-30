@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNamedFork.named_extraction",
+  "proof_type": "prove",
+  "explanation": "Native clocked commitment machine in a replay experiment with named response and shared commitment prefix."
+}

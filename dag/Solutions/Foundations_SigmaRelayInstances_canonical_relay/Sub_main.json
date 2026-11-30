@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaRelayInstances.canonical_relay",
+  "proof_type": "prove",
+  "explanation": "Both canonical Sigma simulators can be used as the transcript generator of the explicit adaptive direct adversary."
+}

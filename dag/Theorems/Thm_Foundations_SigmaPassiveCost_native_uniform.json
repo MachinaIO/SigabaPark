@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaPassiveCost.native_uniform",
+  "title": "Native passive reduction cost",
+  "statement": "A single polynomial bounds the complete simulated direct adversary, charging its subroutines and the ordinary attacker."
+}

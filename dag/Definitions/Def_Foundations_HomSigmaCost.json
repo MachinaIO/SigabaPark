@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomSigmaCost",
+  "title": "HomSigmaCost",
+  "description": "Uniform cost of the five homomorphism entries charging the supplied machines.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

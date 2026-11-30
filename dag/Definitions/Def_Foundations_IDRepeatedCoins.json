@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRepeatedCoins",
+  "title": "IDRepeatedCoins",
+  "description": "Dyadic loss for the bounded fair-bit marked-verifier sampler.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

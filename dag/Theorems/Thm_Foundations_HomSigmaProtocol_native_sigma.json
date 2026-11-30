@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HomSigmaProtocol.native_sigma",
+  "title": "Homomorphism Sigma compiler",
+  "statement": "Completeness, special soundness and special HVZK of the five-entry homomorphism compiler."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomSigmaStat",
+  "title": "Statistical homomorphism Sigma protocol",
+  "description": "Special statistical HVZK from the error guarantee of the supplied sampler.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

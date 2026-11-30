@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNativeInstances.schnorr_game",
+  "proof_type": "prove",
+  "explanation": "The actual Schnorr named-verifier game admits the discrete-logarithm fork bound."
+}

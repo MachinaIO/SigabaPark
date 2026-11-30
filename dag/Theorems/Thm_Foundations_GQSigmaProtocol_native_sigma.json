@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQSigmaProtocol.native_sigma",
+  "title": "RSA Sigma protocol on tape machines",
+  "statement": "Native RSA special statistical honest-verifier zero knowledge from finite-bit sampling."
+}

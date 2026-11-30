@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HomSigmaProtocol.native_statistical",
+  "proof_type": "prove",
+  "explanation": "One extra bit of sampler precision gives special statistical HVZK."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRepeatedHost.public_embedding",
+  "title": "Public repeated-verifier coupling",
+  "statement": "The local bank and one external verifier exactly preserve every concurrent trace and output."
+}

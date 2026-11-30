@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaIDSimulation.passive_relay",
+  "title": "Sigma simulator transcript relay",
+  "statement": "An explicit tape adapter and the direct-game relay preserve every game event up to the clock times the per-transcript error."
+}

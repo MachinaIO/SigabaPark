@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HomSigmaProtocol.native_statistical",
+  "title": "Finite-bit homomorphism Sigma simulation",
+  "statement": "One extra bit of sampler precision gives special statistical HVZK."
+}

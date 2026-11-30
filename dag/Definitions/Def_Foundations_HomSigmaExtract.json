@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomSigmaExtract",
+  "title": "HomSigmaExtract",
+  "description": "Signed B\u00e9zout extraction by tape composition.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
