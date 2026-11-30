@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAResidueTape.full_reconstruction_uniform", "proof_type": "prove", "explanation": "For all plaintext residues of every admissible RSA key and any two distinct servers, one polynomially bounded machine recovers the plaintext from the ciphertext and both responses, including zero and nonunits."}

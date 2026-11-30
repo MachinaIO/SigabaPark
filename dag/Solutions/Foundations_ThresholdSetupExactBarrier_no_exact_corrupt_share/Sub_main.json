@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdSetupExactBarrier.no_exact_corrupt_share", "proof_type": "prove", "explanation": "For two-of-two Shamir over F\u2083, no clocked fair-bit machine implements the exact zero-secret corrupt-share law used by the ideal reductions."}

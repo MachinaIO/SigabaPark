@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdElGamalInterpolationTape.group_interpolation_uniform", "proof_type": "prove", "explanation": "Interpolation in the exponent on runtime group-element words has a uniform polynomial machine cost, including the public coefficients, for both ElGamal combination and CPA public-share simulation."}
