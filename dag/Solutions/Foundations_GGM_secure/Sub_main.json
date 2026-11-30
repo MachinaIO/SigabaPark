@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GGM.secure", "proof_type": "prove", "explanation": "Sketch: GGM.secure_of_reduction_exists (Def_Foundations_Impl_GGM_Secure: the machine ggmImpl with GGM.secure_of_reductionLaw, F' = F * cost(g)^e) applied to the open node Foundations.GGM.reduction_exists (the reduction machine B with the law GGM.ReductionLaw and cost <= F * (cost g * cost A)^e)."}
