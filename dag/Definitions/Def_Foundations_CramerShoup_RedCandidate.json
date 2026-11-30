@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedCandidate","title":"A bounded TCR collision extractor for arbitrary Cramer–Shoup queries","description":"The tape extractor copies a fixed prefix. Every flagged decryption query yields a valid distinct message with the committed digest for every ciphertext length.","tags":["foundations","cramer-shoup","reductions"]}

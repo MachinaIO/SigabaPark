@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_RedCoordinates",
+  "title": "Computing the public coordinates of the KDF and cipher reductions",
+  "description": "The initializer retains the sampled line exponent, the secret key and any externally supplied KDF key. It computes only the group powers required by each reduction.",
+  "tags": [
+    "foundations",
+    "cramer-shoup",
+    "reductions"
+  ]
+}

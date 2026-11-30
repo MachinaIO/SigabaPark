@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_RedChallengeFields",
+  "title": "Routing challenge coordinates and retained state through the hash and KDF calls",
+  "description": "Two bounded tape programs prepare the keyed hash input and extract the KDF input and authentication tag from a saved-state exponentiation.",
+  "tags": [
+    "foundations",
+    "cramer-shoup",
+    "reductions"
+  ]
+}

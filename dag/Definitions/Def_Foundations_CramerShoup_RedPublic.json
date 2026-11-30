@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_RedPublic",
+  "title": "Computing the Cramer\u2013Shoup public key on a raw DDH instance",
+  "description": "The initializer retains the secret key and the two challenge coordinates and uses the exponentiation pipeline to compute three public group elements from the first coordinate.",
+  "tags": [
+    "foundations",
+    "cramer-shoup",
+    "reductions"
+  ]
+}

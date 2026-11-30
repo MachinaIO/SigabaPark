@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLocalRule","title":"Bounded line and collision checks for the local decryption rule","description":"The line-power test and keyed digest comparison agree with the extra rejections on every ciphertext passing the real decryption gate. Invalid and oversized ciphertexts already reject.","tags":["foundations","cramer-shoup","reductions"]}

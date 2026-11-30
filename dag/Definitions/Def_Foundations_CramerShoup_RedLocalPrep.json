@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_RedLocalPrep",
+  "title": "Preparing the two game-5 rejection tests and real decryption on tape",
+  "description": "The query scanner obtains the candidate coordinates, clips and pads the TCR candidate, and prepares both decryption inputs. All fields have uniform bounds, including those from malformed queries.",
+  "tags": [
+    "foundations",
+    "cramer-shoup",
+    "reductions"
+  ]
+}

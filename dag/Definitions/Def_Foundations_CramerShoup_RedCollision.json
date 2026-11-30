@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_RedCollision",
+  "title": "Recognizing a successful TCR output on tape",
+  "description": "The machine hashes a fixed-length candidate and compares the result against the saved digest. The output signals a collision exactly when the candidate differs from the target and their digests agree.",
+  "tags": [
+    "foundations",
+    "cramer-shoup",
+    "reductions"
+  ]
+}
