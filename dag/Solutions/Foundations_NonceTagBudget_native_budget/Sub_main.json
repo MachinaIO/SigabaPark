@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceTagBudget.native_budget",
+  "proof_type": "prove",
+  "explanation": "The combined signer and verifier costs are bounded explicitly in terms of parameter lengths and the underlying hash and pad machines."
+}

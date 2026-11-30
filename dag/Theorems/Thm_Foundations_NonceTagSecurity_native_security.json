@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceTagSecurity.native_security",
+  "title": "Native Carter\u2013Wegman nonce-MAC security with implemented algorithms (native security)",
+  "statement": "For a difference-universal hash, native nonce-forgery probability is at most the induced pad-function distinguishing gap plus max(\u03b5,2\u207b\u02b7)."
+}

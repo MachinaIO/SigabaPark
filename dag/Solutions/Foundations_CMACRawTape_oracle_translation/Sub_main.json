@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACRawTape.oracle_translation",
+  "proof_type": "prove",
+  "explanation": "The compiled six-tape final-mask encoder forwards bounded queries with the same stateful game law and the indicated machine cost."
+}

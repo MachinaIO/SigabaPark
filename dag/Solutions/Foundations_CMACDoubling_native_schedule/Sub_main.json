@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACDoubling.native_schedule",
+  "proof_type": "prove",
+  "explanation": "After obtaining the framed encryption of zero, the native scheduler returns its two successive finite-field doublings."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PolyKeyedRelay.native_security",
+  "proof_type": "prove",
+  "explanation": "For prime 2\u1d37\u22121, the compiled Mersenne polynomial hash incurs the outer square-root cost loss plus choose(Q,2)(\u2113+1)/2\u1d37."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BlockModeBudget.ansi_budget",
+  "proof_type": "prove",
+  "explanation": "The padded ECBC evaluator clock plus description length is bounded by the stated costs of preparation, chaining, final encryption and truncation."
+}

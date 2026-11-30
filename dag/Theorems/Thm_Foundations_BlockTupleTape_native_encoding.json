@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BlockTupleTape.native_encoding",
+  "title": "Serialize equal-width raw blocks for a Foundations prefix-free PRF call (native encoding)",
+  "statement": "On valid fixed-width block lists, the native tape converter emits the tuple encoding of the original consecutive blocks."
+}

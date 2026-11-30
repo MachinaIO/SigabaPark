@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceTagMachine",
+  "title": "Deterministic nonce-based Carter\u2013Wegman signing and verification",
+  "description": "The first stage routes the caller-supplied nonce to the PRF. The existing arithmetic tail adds the hash and PRF outputs modulo two to the tag width.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

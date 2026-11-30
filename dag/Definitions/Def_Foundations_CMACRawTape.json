@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACRawTape",
+  "title": "Six-tape CMAC final-block encoder",
+  "description": "The length scan distinguishes positive block multiples from short final blocks, including the empty input. Only the second branch adds a 10-star suffix.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

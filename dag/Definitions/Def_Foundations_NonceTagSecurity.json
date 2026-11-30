@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceTagSecurity",
+  "title": "Native Carter\u2013Wegman nonce-MAC security with implemented algorithms",
+  "description": "For binary tags, modulus 2^w includes the zero-width case. The bound charges the distinguishing gap of the induced nonce-pad adversary and the one-guess difference-universality or uniform-tag error.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

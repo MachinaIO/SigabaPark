@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCSharpCollision.collision_bound",
+  "proof_type": "prove",
+  "explanation": "When LQ < 2\u207f, CBC collision probability is at most the common-suffix distinguisher gap plus Q\u00b2(L+1)\u00b2/(2\u00b72\u207f) and choose(Q,2)/2\u207f."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ExtendableKeyedRelay.native_security",
+  "proof_type": "prove",
+  "explanation": "Encrypted extendable PRF security follows for the instantiated native tuple encoder and common-suffix reduction with explicit outer cost and inner error."
+}

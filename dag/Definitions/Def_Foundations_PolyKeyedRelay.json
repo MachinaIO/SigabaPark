@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PolyKeyedRelay",
+  "title": "The native polynomial hash-then-PRF reduction, Boneh\u2013Shoup \u00a77.3.2",
+  "description": "Every admitted polynomial message length is supported. The concrete evaluator runs the Mersenne-field polynomial machine on its normal parameter/key/message frames; the relay preserves the host state and rejects malformed requests.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

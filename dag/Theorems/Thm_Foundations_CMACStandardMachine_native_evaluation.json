@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACStandardMachine.native_evaluation",
+  "title": "CMAC at a fixed key, including the standard subkey schedule (native evaluation)",
+  "statement": "At a fixed cipher key, the native CMAC evaluator derives its subkeys, masks the final block, chains from zero, and frames the truncated tag on every bounded input."
+}

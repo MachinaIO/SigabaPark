@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ANSIRawMachine.native_evaluation",
+  "title": "Padded and truncated ECBC on raw words, Boneh\u2013Shoup \u00a76.9 (native evaluation)",
+  "statement": "For two keyed block evaluators, the compiled native machine computes padded ECBC and frames the truncated result."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ExtendableKeyedRelay.native_security",
+  "title": "Encrypted extendable PRF with an instantiated native encoder (Theorem 6.5) (native security)",
+  "statement": "Encrypted extendable PRF security follows for the instantiated native tuple encoder and common-suffix reduction with explicit outer cost and inner error."
+}

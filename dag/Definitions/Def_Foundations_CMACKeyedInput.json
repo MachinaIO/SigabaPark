@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACKeyedInput",
+  "title": "CMAC preprocessing after the zero-block call",
+  "description": "CMAC preprocessing after the zero-block call.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

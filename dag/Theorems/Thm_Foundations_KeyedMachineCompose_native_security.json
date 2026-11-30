@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.KeyedMachineCompose.native_security",
+  "title": "Concrete clock-and-description loss for hash-then-PRF (native security)",
+  "statement": "Native hash-then-PRF advantage is at most a square-root term from the compiled outer adversary cost plus a birthday term from hash collisions."
+}

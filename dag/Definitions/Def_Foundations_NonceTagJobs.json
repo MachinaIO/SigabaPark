@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceTagJobs",
+  "title": "Prepare the hash and nonce-pad jobs from a single nonce-signing request",
+  "description": "Prepare the hash and nonce-pad jobs from a single nonce-signing request.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

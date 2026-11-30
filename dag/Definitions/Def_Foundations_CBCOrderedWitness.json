@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCOrderedWitness",
+  "title": "Orient the first CBC internal collision by length and a fixed tie order",
+  "description": "Orient the first CBC internal collision by length and a fixed tie order.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

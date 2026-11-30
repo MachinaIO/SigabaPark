@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BlockModeBudget",
+  "title": "Concrete time and description budgets for the standard-mode evaluators",
+  "description": "All tape stages are loop-free; pcount includes every branch of the generated straight-line program. Every underlying block-machine call includes its clock and description.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

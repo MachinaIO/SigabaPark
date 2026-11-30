@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_KeyedRelayPacket",
+  "title": "Package a closed keyed evaluator for an oracle relay",
+  "description": "The transformer extracts the raw query, executes the supplied machine, and frames its result with a public reply limit and an empty local state.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
