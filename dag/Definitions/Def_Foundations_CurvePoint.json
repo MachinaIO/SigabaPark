@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurvePoint",
+  "title": "Complete affine point addition and doubling machine",
+  "description": "Parses the two external certified point encodings. The identity, distinct coordinates, vertical lines, and tangent cases are covered, including order-two points.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveRound",
+  "title": "State transition for elliptic-curve scalar multiplication",
+  "description": "Computes a doubling, conditionally adds into the accumulator, and shifts a fixed-width runtime scalar. Proves reduction of both output coordinates in all cases.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}
