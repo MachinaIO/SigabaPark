@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCFixedSecurity",
+  "title": "Fixed-block CBC-MAC forgery reduced to the native block-function experiment",
+  "description": "Fixed-block CBC-MAC forgery reduced to the native block-function experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

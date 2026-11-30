@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSignHistory.forward_and_record",
+  "title": "Forward a signing request and record its message and actual returned tag together",
+  "statement": "Forward a signing request and record its message and actual returned tag together."
+}

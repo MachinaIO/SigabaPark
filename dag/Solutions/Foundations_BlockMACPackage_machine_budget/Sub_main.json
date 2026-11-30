@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BlockMACPackage.machine_budget",
+  "proof_type": "prove",
+  "explanation": "A serialized signer and verifier around a deterministic keyed tag evaluator."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCCallerMachine",
+  "title": "Padded and truncated two-key ECBC with a serialized key argument",
+  "description": "Padded and truncated two-key ECBC with a serialized key argument.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

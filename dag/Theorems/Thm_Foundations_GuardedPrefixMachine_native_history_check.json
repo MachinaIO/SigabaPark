@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedPrefixMachine.native_history_check",
+  "title": "Bounded native detector for distinct requests with prefix-comparable encodings",
+  "statement": "Bounded native detector for distinct requests with prefix-comparable encodings."
+}

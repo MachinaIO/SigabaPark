@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BlockMACForgery.native_forgery",
+  "proof_type": "prove",
+  "explanation": "Concrete strong-forgery bound for the packaged fixed-length block MAC."
+}

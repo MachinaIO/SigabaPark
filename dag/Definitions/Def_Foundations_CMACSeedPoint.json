@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACSeedPoint",
+  "title": "Adaptive reprogramming of a hidden uniform point (the CMAC seed query)",
+  "description": "Adaptive reprogramming of a hidden uniform point (the CMAC seed query).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

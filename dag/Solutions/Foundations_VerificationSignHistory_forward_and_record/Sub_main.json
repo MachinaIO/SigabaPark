@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSignHistory.forward_and_record",
+  "proof_type": "prove",
+  "explanation": "Forward a signing request and record its message and actual returned tag together."
+}

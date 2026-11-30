@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCOracleTagPhases",
+  "title": "Clocked CBC tag forwarding routine with zero IV and a raw-word length gate",
+  "description": "Clocked CBC tag forwarding routine with zero IV and a raw-word length gate.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

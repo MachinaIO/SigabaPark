@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BlockMACPackageCorrect",
+  "title": "Correctness for a dynamic-key evaluator with framed deterministic output",
+  "description": "Correctness for a dynamic-key evaluator with framed deterministic output.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelOffsetCompiler.native_translation",
+  "proof_type": "prove",
+  "explanation": "Full native query translation for the PMAC0 position-mask layer."
+}

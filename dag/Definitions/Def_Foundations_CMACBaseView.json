@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACBaseView",
+  "title": "Single-key complete-block CMAC forgery in terms of the underlying block function",
+  "description": "Single-key complete-block CMAC forgery in terms of the underlying block function.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelOffsetRelay.native_forwarding",
+  "proof_type": "prove",
+  "explanation": "Native PMAC0 inner-oracle handler for a canonical indexed block."
+}

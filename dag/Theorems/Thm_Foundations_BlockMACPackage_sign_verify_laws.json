@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BlockMACPackage.sign_verify_laws",
+  "title": "A serialized signer and verifier around a deterministic keyed tag evaluator",
+  "statement": "A serialized signer and verifier around a deterministic keyed tag evaluator."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BlockMACPackage",
+  "title": "A serialized signer and verifier around a deterministic keyed tag evaluator",
+  "description": "A serialized signer and verifier around a deterministic keyed tag evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACCallerCorrect.native_correctness",
+  "proof_type": "prove",
+  "explanation": "Packaged CMAC verification and complete-block forgery with the single-key tag table."
+}

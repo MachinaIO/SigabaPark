@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BlockMACForgery.native_forgery",
+  "title": "Concrete strong-forgery bound for the packaged fixed-length block MAC",
+  "statement": "Concrete strong-forgery bound for the packaged fixed-length block MAC."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCFixedSecurity.native_forgery",
+  "proof_type": "prove",
+  "explanation": "Fixed-block CBC-MAC forgery reduced to the native block-function experiment."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixTape",
+  "title": "Compare two encoded queries for a prefix conflict on the actual bit tapes",
+  "description": "Compare two encoded queries for a prefix conflict on the actual bit tapes.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

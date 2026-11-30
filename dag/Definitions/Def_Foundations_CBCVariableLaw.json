@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCVariableLaw",
+  "title": "The CBC oracle routine queries exactly the chained inputs of an arbitrary admitted multi-block message",
+  "description": "The CBC oracle routine queries exactly the chained inputs of an arbitrary admitted multi-block message.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

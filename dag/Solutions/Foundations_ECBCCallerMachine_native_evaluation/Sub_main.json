@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCCallerMachine.native_evaluation",
+  "proof_type": "prove",
+  "explanation": "Padded and truncated two-key ECBC with a serialized key argument."
+}

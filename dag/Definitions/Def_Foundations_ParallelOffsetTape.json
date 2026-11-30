@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelOffsetTape",
+  "title": "Native modular multiply-add for PMAC0 position masks",
+  "description": "Native modular multiply-add for PMAC0 position masks.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

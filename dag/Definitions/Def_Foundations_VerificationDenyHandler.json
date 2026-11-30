@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationDenyHandler",
+  "title": "Stateful verification denial with a bounded native clock",
+  "description": "Stateful verification denial with a bounded native clock.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

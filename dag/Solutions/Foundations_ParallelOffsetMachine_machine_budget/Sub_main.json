@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelOffsetMachine.machine_budget",
+  "proof_type": "prove",
+  "explanation": "Serialized PMAC0 position-mask evaluator with a uniform machine budget."
+}

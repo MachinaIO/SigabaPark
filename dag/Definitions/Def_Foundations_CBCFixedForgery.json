@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCFixedForgery",
+  "title": "Strong unforgeability reduction for serialized fixed-block-count CBC-MAC",
+  "description": "Strong unforgeability reduction for serialized fixed-block-count CBC-MAC.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

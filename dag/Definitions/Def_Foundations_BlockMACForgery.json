@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BlockMACForgery",
+  "title": "Concrete strong-forgery bound for the packaged fixed-length block MAC",
+  "description": "Concrete strong-forgery bound for the packaged fixed-length block MAC.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACPackagedBound.one_key_forgery",
+  "title": "Single-key complete-block CMAC forgery against the underlying block function",
+  "statement": "Single-key complete-block CMAC forgery against the underlying block function."
+}
