@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_RSAFDHBranch",
+  "title": "Hidden signing bit for randomized RSA-FDH",
+  "description": "An adaptive reveal transcript and an involution on secret signing-bit tables that preserves every fresh forgery at the flipped message.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "RSA"
+  ]
+}

@@ -1,0 +1,10 @@
+import Definitions.Def_Foundations_FDHROM
+
+open Foundations SigabaNeo Cslib ROM FDHROM
+
+/-- In the random-oracle model, the public images of the simulated preimage table and both query histories have precisely the real joint law for any adaptive signing and hash adversary. This fixed-key simulation has zero statistical loss. -/
+theorem Foundations.FDHROM.preimageSimulation (h : ROM.Params) (allowed : Word → Bool) (f inv : Word → Word)
+    (pres : Winternitz.LenPres h.outLen f) (inverse : Function.LeftInverse inv f)
+    (A : Machine 2) (input : Word) :
+    (A.runWith (simulated h allowed f) input empty).map (Prod.map id (visible f)) =
+      A.runWith (real h allowed inv) input empty := by sorry

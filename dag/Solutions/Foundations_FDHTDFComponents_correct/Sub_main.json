@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHTDFComponents.correct",
+  "proof_type": "prove",
+  "explanation": "For every generated TDF key whose sampled images have the full uniform ROM law, the FDH signing and verification component calls accept every honest signature from every well-sized shared state. The KDF component has the displayed uniform cost."
+}

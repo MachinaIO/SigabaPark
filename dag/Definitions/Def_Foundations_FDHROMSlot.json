@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHROMSlot",
+  "title": "Full-domain hash programming slot",
+  "description": "The ROM signature forgery experiment with its pre-verification public query history and canonical forgery index.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature"
+  ]
+}
