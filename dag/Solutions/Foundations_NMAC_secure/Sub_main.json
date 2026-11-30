@@ -1,0 +1,1 @@
+{"theorem": "Foundations.NMAC.secure", "proof_type": "prove", "explanation": "Sketch: NMAC.secure_node_of (Def_Foundations_NMAC_Final) applied to Foundations.NMAC.secure_uniform (constants chosen before all parameters), specialized to fixed kappa, n, l, fpad."}
