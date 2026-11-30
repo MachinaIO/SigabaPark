@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridMappedPhases",
+  "title": "History updates on the shared PKE register layout",
+  "description": "A register embedding relocates the eight-tape history updater, exposing its exact state update and cleanup on the shared forwarding tapes.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

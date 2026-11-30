@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridEncPrep",
+  "title": "Routing PKE challenge queries on the shared tapes",
+  "description": "The parser validates query pairs, checks the countdown and history cap, and prepares either a local machine input or a single-challenge host request.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

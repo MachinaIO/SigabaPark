@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridInitRoutine",
+  "title": "Public-key initialization on the PKE forwarding tapes",
+  "description": "The input channel copies the capped query, checks the two-frame view, extracts the public key and resets the private state. Its law covers malformed views and arbitrary old histories.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridPhase",
+  "title": "Composition of PKE forwarding phases",
+  "description": "Exact-store rules compose deterministic view programs, bounded input submission and host queries on the common forwarding layout.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}
