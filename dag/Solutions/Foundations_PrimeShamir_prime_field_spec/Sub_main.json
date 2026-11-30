@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeShamir.prime_field_spec", "proof_type": "prove", "explanation": "Prime-field Shamir sharing at points 1 through N reconstructs on every authorized coalition and has exact privacy below threshold."}

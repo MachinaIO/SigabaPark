@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdFormulaSharing.formula_span_program", "proof_type": "prove", "explanation": "Every monotone threshold formula is recognized by one row per labelled leaf occurrence with dimension at most the number of leaves over any larger prime field."}

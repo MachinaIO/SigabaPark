@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSReduction.strong_cca_reduction", "proof_type": "prove", "explanation": "The reduction exactly preserves the threshold GS challenge output and associated-data history relative to ordinary AD-only strong-CCA decryption with the same validity predicate."}

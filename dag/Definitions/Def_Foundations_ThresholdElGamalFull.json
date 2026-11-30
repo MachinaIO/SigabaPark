@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdElGamalFull","title":"Prime-field threshold hybrid ElGamal","description":"Key generation, encryption, partial decryption and combination, the correctness law, and recovery of all public share commitments using the ordinary public key and the corrupt shares.","tags":["foundations","threshold","elgamal"]}

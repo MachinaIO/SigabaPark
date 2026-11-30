@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdElGamalFull.decrypt_correct", "title": "Every authorized coalition decrypts every supported threshold hybrid ElGamal ciphertext correctly.", "statement": "Every authorized coalition decrypts every supported threshold hybrid ElGamal ciphertext correctly."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdFeldmanSharing.public_verification", "proof_type": "prove", "explanation": "Feldman verification accepts exactly the committed polynomial evaluation and dealer shares sum to the aggregate polynomial evaluation."}

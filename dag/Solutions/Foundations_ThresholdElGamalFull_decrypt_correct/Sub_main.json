@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdElGamalFull.decrypt_correct", "proof_type": "prove", "explanation": "Every authorized coalition decrypts every supported threshold hybrid ElGamal ciphertext correctly."}

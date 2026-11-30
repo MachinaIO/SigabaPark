@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAThreeResidues.full_cpa_reduction", "proof_type": "prove", "explanation": "Any two RSA servers recover every residue for valid prime factors and exponent, and the ordinary adaptive CPA simulation incurs at most twice the single-mask statistical loss."}

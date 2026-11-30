@@ -1,0 +1,1 @@
+{"name": "Foundations_PrimeShamir", "title": "Prime-field Shamir sharing at the numbered evaluation points", "description": "Specializes finite-field Shamir sharing to the book parameters and proves interpolation at any evaluation point, including interpolation in the exponent.", "tags": ["foundations", "threshold", "secret-sharing"]}

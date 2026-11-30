@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeShamirCoins.bounded_coin_privacy_uniform", "proof_type": "prove", "explanation": "A single cost constant bounds the fair-bit seed generator for all prime-field Shamir parameters, and unauthorized joint-view distance is at most two to the minus security parameter."}

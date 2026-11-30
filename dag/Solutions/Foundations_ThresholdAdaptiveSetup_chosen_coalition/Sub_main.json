@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAdaptiveSetup.chosen_coalition", "proof_type": "prove", "explanation": "Both adaptive reductions preserve challenge laws after adversarial randomized coalition selection, including private state correlated with the chosen coalition."}

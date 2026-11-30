@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdRSAThreeFullCPA", "title": "Adaptive CPA reduction for all-residue threshold RSA", "description": "The bit-independent simulation covers zero, nonunits and units under uniform residue sampling and bounds the effect of both exponent masks.", "tags": ["foundations", "threshold", "rsa"]}

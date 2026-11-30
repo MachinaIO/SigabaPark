@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdRSAThreeResidues", "title": "Two-of-three RSA on all residues", "description": "A proper gcd publicly recovers the RSA factors on nonzero nonunits. Any two servers therefore invert on every residue, including zero.", "tags": ["foundations", "threshold", "rsa"]}
