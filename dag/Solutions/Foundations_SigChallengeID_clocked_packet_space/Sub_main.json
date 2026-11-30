@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.clocked_packet_space",
+  "proof_type": "prove",
+  "explanation": "Every execution allocates at most as many combined sessions as the adversary clock, giving an explicit bound on the entire packet."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.clocked_packet_space",
+  "title": "Clock bound on session allocation and serialized space",
+  "statement": "Every execution allocates at most as many combined sessions as the adversary clock, giving an explicit bound on the entire packet."
+}

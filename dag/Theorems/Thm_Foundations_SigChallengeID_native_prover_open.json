@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.native_prover_open",
+  "title": "Native prover opening on the shared packet",
+  "statement": "Preserves the verifier journal and all header fields across successful and denied prover opening."
+}

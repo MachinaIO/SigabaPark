@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.shared_prover_open_cost",
+  "title": "Prover and verifier openings on one physical host",
+  "statement": "Refines the actual active handler on the same twelve tapes and serialized game state, selecting both parsing and write limits from the incoming size and challenge width."
+}

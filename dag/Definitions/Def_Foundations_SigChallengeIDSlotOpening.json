@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSlotOpening",
+  "title": "Open a native session slot",
+  "description": "Emits the framed allocated index and opening message, retaining all prior live and closed indices.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}
