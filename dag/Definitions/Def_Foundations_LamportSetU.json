@@ -1,0 +1,1 @@
+{"name":"Foundations_LamportSetU","title":"Tape substitution of a Lamport public-key entry","description":"A bounded scan consumes a unary index and copies fixed-width key frames, replaces the selected frame by a challenge and copies the suffix. Proves the entire resulting tape store and the exact instruction count.","tags":["foundations","signatures","machines"]}

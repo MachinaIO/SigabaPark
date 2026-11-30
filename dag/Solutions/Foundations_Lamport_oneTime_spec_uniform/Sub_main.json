@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Lamport.oneTime_spec_uniform", "proof_type": "prove", "explanation": "Apply the corrected one-time security theorem to the explicit polynomial-cost key generator, signer, verifier and reduction. Both sets of polynomial constants are independent of the parameters, evaluator, and forger."}

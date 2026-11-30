@@ -1,0 +1,1 @@
+{"name":"Foundations_LamportEntryU","title":"Loading a list of words into a Lamport evaluation loop","description":"An explicit framed tape initializer, with the full entry law and instruction count, plus the run and determinism laws of the shared evaluator on constant-length auxiliary data.","tags":["foundations","signatures","machines"]}

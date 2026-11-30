@@ -1,0 +1,1 @@
+{"name": "Foundations_LamportKeysU", "title": "Framed independent one-time secret keys", "description": "Each bounded tape-program round appends one framed uniformly sampled secret word. Proves the full store law, the compiled machine law for arbitrary input and a fixed polynomial cost including zero-length keys.", "tags": ["foundations", "signatures", "sampling"]}

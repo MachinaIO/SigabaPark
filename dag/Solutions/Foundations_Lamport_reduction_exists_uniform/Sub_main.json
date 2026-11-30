@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Lamport.reduction_exists_uniform", "proof_type": "prove", "explanation": "Use the explicit uniform reduction, its exact oracle-run law and absolute polynomial overhead. The evaluator is re-entered in a loop and the adversary is simulated on the fetched answer tape."}

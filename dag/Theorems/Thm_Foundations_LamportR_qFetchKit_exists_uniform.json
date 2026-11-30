@@ -1,0 +1,1 @@
+{"name": "Foundations.LamportR.qFetchKit_exists_uniform", "title": "Uniform variable-input fetch", "statement": "The variable-input fetch kit has quadratic overhead in the combined request and response lengths, independently of the number of oracle operations."}
