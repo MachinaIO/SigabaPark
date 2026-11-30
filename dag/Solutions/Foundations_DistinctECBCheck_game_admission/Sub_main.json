@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECBCheck.game_admission",
+  "proof_type": "prove",
+  "explanation": "The clocked raw-word verifier computes the exact dependent domain test of the distinct-block ECB challenge game."
+}

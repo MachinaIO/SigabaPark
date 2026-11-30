@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyReplyFormat",
+  "title": "Request framing, reply permutation and active response selection",
+  "description": "Request framing, reply permutation and active response selection.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

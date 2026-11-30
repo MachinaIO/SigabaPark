@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyFixedIndex.adaptive_law",
+  "title": "Native adaptive forwarding law at a fixed index",
+  "statement": "The machine runs the submitted adversary with a two-bit schedule, forwards one designated raw request, and runs local fresh-key encryptors at the other positions. Host replies are truncated at the public cap."
+}

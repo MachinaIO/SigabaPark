@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyFixedGame.native_reduction",
+  "proof_type": "prove",
+  "explanation": "Boneh\u2013Shoup Theorem 5.1. The factor in advantage is the certified query bound Q. The fixed public challenge position gives a native machine with an explicit uniform bound on description and worst-case time."
+}

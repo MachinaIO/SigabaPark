@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomNonceNativeSecurity.adaptive_reductions",
+  "proof_type": "prove",
+  "explanation": "Theorem 5.2 with explicit machine costs, two birthday losses, twice the PRF advantage and the number of clocked steps times single-challenge advantage."
+}

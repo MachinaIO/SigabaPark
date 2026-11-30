@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyUniform",
+  "title": "Uniform full-adversary concrete security of multi-key encryption",
+  "description": "Uniform full-adversary concrete security of multi-key encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

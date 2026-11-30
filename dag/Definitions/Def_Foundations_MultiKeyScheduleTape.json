@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyScheduleTape",
+  "title": "Two-bit fixed-index tape schedule for adaptive left-or-right requests",
+  "description": "Two-bit fixed-index tape schedule for adaptive left-or-right requests.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}
