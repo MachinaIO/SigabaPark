@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctDigest.sample_machine",
+  "proof_type": "prove",
+  "explanation": "Identify the row-major regrouping of k*n uniform bits with the independent uniform tuple. Apply the distinct-message birthday bound. The machine has one control state and zero work tapes."
+}

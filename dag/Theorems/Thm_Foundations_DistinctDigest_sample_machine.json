@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctDigest.sample_machine",
+  "title": "Machine cost and collision probability of the birthday sample",
+  "statement": "The explicit fair-coin machine for the sample has cost exactly k*n+31. Its k decoded n-bit messages contain two distinct messages with identical digest with probability at least one half."
+}

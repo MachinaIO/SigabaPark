@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCISecurity",
+  "title": "Equation (9.3) and concrete bit bounds for fixed-index CI machines",
+  "description": "Equation (9.3) and concrete bit bounds for fixed-index CI machines for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

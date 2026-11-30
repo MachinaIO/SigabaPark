@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctDigest.birthday_probability",
+  "title": "Distinct-message birthday probability",
+  "statement": "Boneh\u2013Shoup Lemma 8.2. With the prescribed sample count and a message space at least one hundred times the digest space, the probability of two distinct sampled messages hashing identically is at least one half."
+}

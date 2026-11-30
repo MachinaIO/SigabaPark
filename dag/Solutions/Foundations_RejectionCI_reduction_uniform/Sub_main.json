@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionCI.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Compose the selected-plaintext adapter, rejection-history machine, countdown and extraction routines, and clocked driver. Compare their joint output and host history with the stopped CI program."
+}

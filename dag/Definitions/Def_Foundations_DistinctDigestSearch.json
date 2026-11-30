@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctDigestSearch",
+  "title": "Extract a genuine collision from the birthday sample",
+  "description": "A deterministic search over precomputed message/digest pairs computes the number of pair checks performed. Its output is sound and complete for the distinct-message collision event in Lemma 8.2.",
+  "tags": [
+    "foundations",
+    "collision-resistance",
+    "probability"
+  ]
+}

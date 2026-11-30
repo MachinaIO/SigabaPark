@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionCI.cca_reduction",
+  "title": "Authenticated encryption implies CCA security",
+  "statement": "Boneh\u2013Shoup Theorem 9.1, equation (9.3), for one-time and unrestricted experiments: explicit CPA and CI machines preserve the source encryption-call budget on every path and achieve the book\u2019s advantage inequality, with uniform resource bounds."
+}
