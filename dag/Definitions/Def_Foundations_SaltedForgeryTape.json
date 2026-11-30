@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedForgeryTape", "title": "Tape transformations for reductions from salted-signature forgeries", "description": "Fresh-salt requests and nested forgery extraction for the ordinary and enhanced signature reductions have concrete tape machines and uniform cost bounds.", "tags": ["foundations", "cryptography", "signatures"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptThenSignPublicStop.public_signature_forgery", "title": "Public signature forgery", "statement": "The public stopping event gives a freshly verified strong signature, with success exactly equal to its probability."}

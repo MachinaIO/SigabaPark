@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignFair.fair_game_simulation", "proof_type": "prove", "explanation": "The fair-bit stopping simulator realizes the centered output distribution in both decryption games."}

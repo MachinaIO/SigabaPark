@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedReducerGame", "title": "The salted forgery reducer against the base signature challenger", "description": "Running the single-channel reducer against the base signer realizes salted signing and final extraction.", "tags": ["foundations", "cryptography", "signatures"]}

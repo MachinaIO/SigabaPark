@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleForwardedLog.complete_host_log", "title": "Complete host log", "statement": "The joint signing-host log for the adaptive Merkle driver records exactly the indexed messages selected by the planted slot."}

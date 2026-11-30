@@ -1,0 +1,1 @@
+{"name": "Foundations_MerklePrefixGame", "title": "From a random prefix table to the actual indexed-signature forger", "description": "The bounded fresh-path forgery event under uniformly sampled prefix keys reduces to the cached indexed-signature game.", "tags": ["foundations", "cryptography", "signatures"]}

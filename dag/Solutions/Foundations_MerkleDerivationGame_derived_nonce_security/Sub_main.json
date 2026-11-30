@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleDerivationGame.derived_nonce_security", "proof_type": "prove", "explanation": "A prefix oracle distinguisher transfers the bounded nonce-signature forgery event to indexed-signature security."}

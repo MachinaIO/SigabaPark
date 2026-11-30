@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedSigningRelay.signing_host_law", "proof_type": "prove", "explanation": "The salted signing relay realizes the simulated oracle against the actual signature host."}
