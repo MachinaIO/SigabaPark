@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionProtectedAE.security",
+  "proof_type": "prove",
+  "explanation": "In the protected-channel subgame after ROM key replacement, AE integrity and either multi-challenge or single-challenge AE confidentiality transfer with zero bit loss and identical adversary cost."
+}

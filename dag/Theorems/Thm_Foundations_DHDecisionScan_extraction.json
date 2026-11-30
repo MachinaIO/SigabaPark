@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHDecisionScan.extraction",
+  "title": "Adaptive interactive-DH extraction on static and ephemeral ROM coordinates",
+  "statement": "In the ROM static or forward-secret signcryption hybrid, a query log containing the planted coordinate yields the DH secret with probability one, using at most one receiver decision query per entry. Each framed decision call is realized by a six-tape routine with explicit time and state bounds."
+}

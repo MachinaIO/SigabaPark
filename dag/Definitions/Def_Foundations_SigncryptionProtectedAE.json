@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigncryptionProtectedAE",
+  "title": "SigncryptionProtectedAE",
+  "description": "Exact AE transcript laws and reply-length bounds for the protected signcryption channels after key replacement.",
+  "tags": [
+    "foundations",
+    "random-oracle"
+  ]
+}

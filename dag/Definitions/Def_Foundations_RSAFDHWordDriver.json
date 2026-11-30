@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHWordDriver",
+  "title": "Adaptive word-valued RSA-FDH signing experiment",
+  "description": "A public word-to-residue driver with exact signing and forgery laws for restricted RSA root tables.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "rsa"
+  ]
+}

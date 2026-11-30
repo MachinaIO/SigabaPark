@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHPublicClock.slotLoss",
+  "proof_type": "prove",
+  "explanation": "In the ROM signature experiment the best fixed programming slot captures at least a fraction 1/(A.time+1) of all forgeries, including forgeries first hashed during verification."
+}

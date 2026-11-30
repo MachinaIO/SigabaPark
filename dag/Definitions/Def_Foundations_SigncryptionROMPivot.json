@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionROMPivot",
+  "title": "Single-position hybrid for the full shared-ROM signcryption game",
+  "description": "One distinguished left-or-right call in the actual six-channel chosen-identity and sender-corruption experiments.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signcryption"
+  ]
+}

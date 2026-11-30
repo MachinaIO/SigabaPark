@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionROMPivot.onePosition",
+  "proof_type": "prove",
+  "explanation": "For the ordinary and sender-corruption ROM signcryption games, the full CCA distinguishing advantage is bounded by the sum of the one-position gaps. The physical adversary clock bounds the number of positions without assumptions on signing, decryption, selection, or hash-query histories."
+}
