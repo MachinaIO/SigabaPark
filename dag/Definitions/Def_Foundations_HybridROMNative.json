@@ -1,0 +1,1 @@
+{"name":"Foundations_HybridROMNative","title":"Output-preserving oracle-free ROM simulation","description":"A clocked output-preserving simulator for native bounded random-oracle clients with a work-tape cache.","tags":["foundations","rom","machines"]}

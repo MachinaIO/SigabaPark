@@ -1,0 +1,1 @@
+{"name":"Foundations_FORealChallenge","title":"FO false-positive bound from a fresh shared bit-string oracle","description":"Samples the challenge coins privately on the same bounded random oracle used for candidate re-encryption and the public queries, then charges only adaptive image queries.","tags":["foundations","rom","encryption"]}

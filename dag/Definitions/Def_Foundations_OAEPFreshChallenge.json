@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPFreshChallenge","title":"Distribution of the guarded OAEP challenge ciphertext","description":"Derives the marginal ciphertext law from the actual shared-ROM masking computation at empty state and independent uniform masked blocks.","tags":["foundations","rom","encryption"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPDigestBound.validation_bound", "proof_type": "prove", "explanation": "The actual shared-oracle call passes canonical validation with probability at most the inverse digest space."}

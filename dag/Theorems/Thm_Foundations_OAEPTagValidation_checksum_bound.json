@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPTagValidation.checksum_bound", "title": "Adaptive validation loss for independent padding checksums", "statement": "Validation-only reads cost one inverse-tag-space factor apiece even when the same hidden coordinate is checked many times."}

@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPFreshChallenge.challenge_law", "title": "RSA-SAEP+ canonical challenge ciphertext law", "statement": "The initial challenge is RSA applied to the uniform short representative, with the seed in the low-order block."}

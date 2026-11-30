@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPFreshChallenge.challenge_law", "proof_type": "prove", "explanation": "The initial challenge is RSA applied to the uniform short representative, with the seed in the low-order block."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.FOBoundedWords.false_positive_bound", "proof_type": "prove", "explanation": "Compares the native hidden-query event with a trapdoor-free public-image list, at loss Q times unpredictability."}
