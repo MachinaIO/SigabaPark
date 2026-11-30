@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommitCoinFlip.selective_abort",
+  "proof_type": "prove",
+  "explanation": "Completing only a preferred honest-receiver challenge yields an exactly biased conditional output with constant decision cost (Section 3.12)."
+}

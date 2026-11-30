@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.roulette_security",
+  "proof_type": "prove",
+  "explanation": "Four-wager Internet roulette under concrete semantic security (Theorem 2.9)."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.parity_security",
+  "proof_type": "prove",
+  "explanation": "Parity prediction bias against bounded machines with the factor one half (Theorem 2.8)."
+}

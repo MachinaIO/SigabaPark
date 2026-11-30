@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ModuloChallenge.secure_sampler",
+  "title": "Example 3.3 — Security of binary-to-residue pseudorandom sampling",
+  "statement": "Security of binary-to-residue pseudorandom sampling."
+}

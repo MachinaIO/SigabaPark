@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.recovery_security",
+  "proof_type": "prove",
+  "explanation": "Message recovery against bounded machines under single-challenge semantic security (Theorem 2.7)."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SlopeLattice.all_moduli",
+  "proof_type": "prove",
+  "explanation": "At most sixteen times the squared radius many slopes violate uniqueness for arbitrary positive modulus (Lemma 3.7)."
+}

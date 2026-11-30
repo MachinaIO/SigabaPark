@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherPredictions.nested_length_secrecy",
+  "title": "Theorem 2.12 — Exact secrecy under equal-length key-averaged secrecy and legal equal-length inputs to the missing layer",
+  "statement": "Exact secrecy under equal-length key-averaged secrecy and legal equal-length inputs to the missing layer."
+}
