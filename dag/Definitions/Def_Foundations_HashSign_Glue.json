@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_Glue", "title": "Hash-and-sign: glue programs of S'", "description": "Tape-program glue stages for the hash-and-sign signing machine (Boneh–Shoup Section 13.2): split the key (Λ, sk) and prepare the input of H; output the one-variable word of the signature.", "tags": ["construction", "foundations", "signature", "hash", "machines"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_VerGlue", "title": "Hash-and-sign: glue programs of V'", "description": "Tape-program glue stages for the hash-and-sign verification machine: split the key, flag signatures no longer than the signing clock, prepare the input of V, and output V's verdict under the flag.", "tags": ["construction", "foundations", "signature", "hash", "machines"]}
