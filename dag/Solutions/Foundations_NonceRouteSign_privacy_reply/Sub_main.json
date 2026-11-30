@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceRouteSign.privacy_reply",
+  "proof_type": "prove",
+  "explanation": "Use the decoded signing machine inside the carry-along compiler and project the admission-sensitive reply on its supported tags."
+}

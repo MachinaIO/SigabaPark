@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteMachine",
+  "title": "Clocked nonce admission machine",
+  "description": "Combine query grammar, history capacity and nonce freshness in one six-tape bit machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

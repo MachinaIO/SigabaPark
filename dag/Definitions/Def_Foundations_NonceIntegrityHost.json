@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityHost",
+  "title": "Nonce integrity host simulation",
+  "description": "Remove the private nonce-history cap using the original query budget and prove the run law for the uncapped integrity simulator.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

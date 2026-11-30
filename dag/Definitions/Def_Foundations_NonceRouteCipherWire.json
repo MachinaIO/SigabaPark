@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteCipherWire",
+  "title": "Integrity cipher-call serialization",
+  "description": "Prepare the local nonce-cipher input and the external signing request together with its continuation.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

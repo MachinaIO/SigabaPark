@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceRouteSign.privacy_reply",
+  "title": "Costed signing stage for nonce-EtM privacy",
+  "statement": "The privacy simulator signs the ciphertext and associated data using its independent MAC key and returns the flag-dependent reply and nonce log."
+}

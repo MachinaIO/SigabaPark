@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisMaskForgery.ideal_forgery",
+  "title": "GCM ideal-mask forgery bound with adaptive nonce choice",
+  "statement": "After Q adaptive ideal masked tags, a full-tag attempt on a fresh or previously answered nonce succeeds with probability at most (B+1)/2^128, with B bounding either input length in the reused-nonce branch."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceRoutePlan.privacy_request",
+  "title": "Complete nonce privacy request machine",
+  "statement": "For each bounded input query the compiled machine produces the exact nonce-cipher request and its private continuation within the stated cost budget."
+}

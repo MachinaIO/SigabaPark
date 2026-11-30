@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteAdaptive",
+  "title": "One-channel privacy adversary",
+  "description": "Inline the complete nonce privacy routine into any adversary and bound time plus transition-description bits.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

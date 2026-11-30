@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteReduction",
+  "title": "Random-key privacy reduction for nonce encrypt-then-MAC",
+  "description": "Hardwire the public parameters, prove both challenge-bit experiments under independent uniform keys, and bound the complete machine cost.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

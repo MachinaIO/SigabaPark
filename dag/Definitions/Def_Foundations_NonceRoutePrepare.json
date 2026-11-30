@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRoutePrepare",
+  "title": "Privacy request serialization",
+  "description": "Parse admitted privacy packets into a nonce-cipher request and a continuation with the updated nonce log, and construct a dummy request for rejected inputs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

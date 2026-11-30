@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceRouteBits.cpa_security",
+  "proof_type": "prove",
+  "explanation": "For each signing key use nonce-cipher security on the explicit fixed-input adversary, then average its distinguishing gap before squaring."
+}

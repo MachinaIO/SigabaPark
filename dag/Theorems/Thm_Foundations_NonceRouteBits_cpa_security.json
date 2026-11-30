@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceRouteBits.cpa_security",
+  "title": "Theorem 9.4 privacy bound for nonce encrypt-then-MAC",
+  "statement": "The squared distinguishing gap multiplied by two to the nonce-cipher security bits is bounded by the complete forwarding adversary cost, with the uniform constant preceding all public parameters."
+}

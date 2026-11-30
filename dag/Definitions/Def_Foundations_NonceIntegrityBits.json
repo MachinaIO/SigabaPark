@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityBits",
+  "title": "Nonce-EtM integrity bound in bits",
+  "description": "Bound the real ciphertext-integrity experiment directly by nonce-MAC security and the computed cost of the one-channel adversary.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

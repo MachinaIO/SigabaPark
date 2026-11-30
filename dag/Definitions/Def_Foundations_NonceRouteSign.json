@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteSign",
+  "title": "Local signing after the privacy-host reply",
+  "description": "Use the fixed independent signing key on the ciphertext and associated data and restore the saved nonce history.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

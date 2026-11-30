@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteIntegrityWire",
+  "title": "Integrity query and nonce-log serializer",
+  "description": "Compile accepted and rejected integrity requests into input packets for local encryption.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

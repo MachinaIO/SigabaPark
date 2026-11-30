@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteCost",
+  "title": "Nonce admission cost bounds",
+  "description": "Bound the compiled clock and description length using the public length sets and query budget.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

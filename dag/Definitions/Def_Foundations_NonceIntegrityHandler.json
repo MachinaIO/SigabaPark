@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityHandler",
+  "title": "Nonce integrity signing exchange",
+  "description": "Compile the local request, single signing-oracle call and extraction of the ciphertext and tag on common work tapes.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

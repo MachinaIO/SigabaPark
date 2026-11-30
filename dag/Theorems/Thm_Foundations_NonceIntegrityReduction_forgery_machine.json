@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceIntegrityReduction.forgery_machine",
+  "title": "Complete one-channel forgery reduction for nonce encrypt-then-MAC",
+  "statement": "The real AEAD forgery probability is bounded by the uniform average of real nonce-MAC forgery experiments. Each explicit adversary meets a key-independent cost bound covering the final output transformation."
+}

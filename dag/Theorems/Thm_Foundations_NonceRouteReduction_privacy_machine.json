@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceRouteReduction.privacy_machine",
+  "title": "Complete adaptive one-channel privacy reduction for nonce encrypt-then-MAC",
+  "statement": "In both challenge experiments the entire AEAD transcript output and nonce history have the averaged law of the same compiled one-channel cipher adversary. Each fixed key has the stated uniform cost bound."
+}

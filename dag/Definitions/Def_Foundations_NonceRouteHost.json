@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteHost",
+  "title": "Nonce-cipher host diagonal and query capacity",
+  "description": "Project the duplicate private nonce history to the real nonce-cipher host state and remove the cap using the machine query bound.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}
