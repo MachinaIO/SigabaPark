@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ComputationalViews.eavesdrop_bound",
+  "proof_type": "prove",
+  "explanation": "The real eavesdropping success equals the direct impersonator\u2019s success plus Q times the signed advantage of one randomized single-conversation test."
+}

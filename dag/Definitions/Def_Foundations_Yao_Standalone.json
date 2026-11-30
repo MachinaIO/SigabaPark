@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_Yao_Standalone",
+  "title": "Standalone Yao security from the authenticity reduction",
+  "description": "Uniform construction and obliviousness costs, correctness, output simulation and the quantitative authenticity implication for the explicit machines.",
+  "tags": [
+    "foundations",
+    "garbling"
+  ]
+}

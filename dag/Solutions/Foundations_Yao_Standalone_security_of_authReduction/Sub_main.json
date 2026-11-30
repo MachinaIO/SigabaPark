@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.Yao.Standalone.security_of_authReduction",
+  "proof_type": "prove",
+  "explanation": "The explicit four-machine garbling implementation has uniform cost and satisfies the standalone security properties given the remaining authenticity reduction."
+}

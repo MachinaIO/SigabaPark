@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommittedCircuit",
+  "title": "Single-DDH security for committed arithmetic circuits",
+  "description": "Hybrid tests reduce the transcript gap for adaptively chosen valid witnesses and statements to ordinary DDH with a gate-count loss.",
+  "tags": [
+    "foundations",
+    "zero-knowledge"
+  ]
+}

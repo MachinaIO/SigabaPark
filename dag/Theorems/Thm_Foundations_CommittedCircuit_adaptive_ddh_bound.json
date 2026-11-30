@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CommittedCircuit.adaptive_ddh_bound",
+  "title": "Adaptive ddh bound",
+  "statement": "In Attack Game 20.4 the adversary selects the statement and witness and receives a full conversation with an independent honest challenge. Its signed advantage equals the gate count times the signed advantage of one explicit ordinary-DDH test."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ElGamalRangeSigma",
+  "title": "ElGamal integer range proof",
+  "description": "The encrypted value has an opening below the stated integer bound exactly when the range-proof relation has a witness, with committed-circuit extraction and computational simulation.",
+  "tags": [
+    "foundations",
+    "zero-knowledge"
+  ]
+}
