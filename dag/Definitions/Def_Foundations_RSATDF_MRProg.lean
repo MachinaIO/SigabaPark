@@ -2,7 +2,41 @@ import Definitions.Def_Foundations_ModArith
 import Definitions.Def_Foundations_RSATDF_MRBasesNZ
 
 /-!
-# Miller–Rabin with hard-wired bases as a tape program (WIP part 1: register framework)
+# Miller–Rabin with hard-wired bases as a tape program: `MRBasesNZExist → PrimalityProg`
+
+An explicit coin-free program `primeProg ℓ bl : Prog 47` deciding primality of `ℓ`-bit inputs
+with the hard-wired bases `bl` (`run_primeProg`), and its polynomial bounds (`bounds_primeProg`),
+which give `primalityProg_of_basesNZ : MRBasesNZExist → PrimalityProg`.
+
+## Registers
+
+The store is a register file `r : Fin 24 → List Bool` on tapes `0 … 23` (`G r`), plus `23` blank
+scratch tapes `24 … 46` shared by the placed arithmetic programs of `Def_Foundations_ModArith`
+(`powModP`, `mulModP`) and `SigabaNeoStd.Machines.Prog.Words` (`ltP`, `subP`). Every block is
+proved in the form `run block (G r) = G (step r)` (`run_cpR`, `run_powR`, `run_eqInto`, …), loops by
+`run_loopR` (a register counter, a step commuting with writes to the counter).
+
+## The program
+
+* `pre ℓ bl` (loop-free, `O(ℓ²)` primitives): `M := m 0 0` (`W = ℓ + 2` bits, so `2m ≤ 2^W`),
+  `ONE`, `TWO`, `[true]`, `[false]`, `RES := [true]`, the bases (`2ℓ` bits each, concatenated),
+  a counter with one bit per base, a `2ℓ`-bit template.
+* `main` (fixed, in the `NoGrow` fragment): even `m` → `RES := [m = 2]`; `m = 1` → `[false]`;
+  odd `m ≥ 3` → `mr`: `MM1 := m − 1` (`subP`), drop the `s` trailing zeros of `m − 1` (`D := d`,
+  `dropStep_iter`), `S` of length `s`, then for each base (`baseBody`): shift its bits into `A`
+  (`extStep_iter`), `AR := a mod m` (`mulModP` with `1`), skip if `AR = 0`, otherwise
+  `X := AR^d mod m` (`powModP`), `L := [X = 1]`, `s` rounds of `L := L ∨ [X = m − 1]`,
+  `X := X² mod m` (`sqStep_iter`), and `RES := [false]` unless `L` (`run_wit`).
+
+The answer is `mainB m bl` (`run_main`), which is `decide (Nat.Prime m)` whenever every odd
+composite below `2^ℓ` has a witness in `bl` that is not a multiple of it (`mainB_prime`, using
+`RSATDF.mrLiar_of_prime` and `okB_iff`: the computed test is exactly `a ≡ 0 ∨ MRLiar m a`).
+
+## Cost
+
+`timeBound + lenBound + size ≤ (3841 + 32^5 · tbC main + size main) (ℓ + 1)^{10}` for at most
+`3ℓ` bases (`bounds_primeProg`): the prefix by its primitive count (`≤ 30 (ℓ + 1)²`), the core by
+the `NoGrow` bound `tbC main (L + 1)^5` (`tbD main = 5`) at the prefix's length bound.
 -/
 
 namespace Foundations.RSATDF.MRProg
@@ -1316,10 +1350,80 @@ theorem coinFree_main : main.CoinFree := rfl
 theorem wf_main : main.WF := wf_of_wfB (by decide)
 theorem tbD_main : Prog.tbD main = 5 := rfl
 
+theorem coinFree_seq {k : ℕ} {p q : Prog k} (hp : p.CoinFree) (hq : q.CoinFree) :
+    (p ⨾ q).CoinFree := by
+  simp only [Prog.CoinFree, Prog.coinFreeB, Bool.and_eq_true] at *; exact ⟨hp, hq⟩
+
 theorem coinFree_primeProg (ℓ : ℕ) (bl : List ℕ) : (primeProg ℓ bl).CoinFree := by
-  simp only [primeProg, pre, Prog.CoinFree, Prog.coinFreeB, Bool.and_eq_true]
-  refine ⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨⟨rfl, rfl⟩, rfl⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, ?_⟩, coinFree_main⟩ <;>
-    first | exact coinFree_emitW _ _ | skip
-  all_goals sorry
+  refine coinFree_seq ?_ coinFree_main
+  simp only [pre]
+  refine coinFree_seq rfl (coinFree_seq rfl (coinFree_seq rfl ?_))
+  repeat' (first | exact coinFree_emitW _ _ | refine coinFree_seq (coinFree_emitW _ _) ?_)
+
+theorem wf_primeProg (ℓ : ℕ) (bl : List ℕ) : (primeProg ℓ bl).WF := by
+  refine ⟨?_, wf_main⟩
+  simp only [pre]
+  refine ⟨trivial, trivial, trivial, ?_⟩
+  repeat' (first | exact wf_emitW _ _ | refine ⟨wf_emitW _ _, ?_⟩)
+
+/-- **The bounds of the primality program**: with `X = (ℓ + 1)²` and at most `3ℓ` bases,
+`timeBound + lenBound + size ≤ C X^5`. -/
+theorem bounds_primeProg (ℓ : ℕ) (bl : List ℕ) (hbl : bl.length ≤ 3 * ℓ) :
+    Prog.timeBound (primeProg ℓ bl) ℓ + Prog.lenBound (primeProg ℓ bl) ℓ + (primeProg ℓ bl).size ≤
+      (3841 + Prog.tbC main * 32 ^ 5 + main.size) * (ℓ + 1) ^ 10 := by
+  set X := (ℓ + 1) ^ 2 with hX
+  have hX1 : 1 ≤ X := Nat.one_le_pow _ _ (by omega)
+  have hlX : ℓ ≤ X := by rw [hX]; nlinarith
+  have hX5 : (ℓ + 1) ^ 10 = X ^ 5 := by rw [hX, ← pow_mul]
+  have hXX : X ≤ X ^ 5 := Nat.le_self_pow (by norm_num) _
+  have hX2 : X * X ≤ X ^ 5 := by
+    calc X * X = X ^ 2 := (pow_two X).symm
+      _ ≤ X ^ 5 := Nat.pow_le_pow_right hX1 (by norm_num)
+  set pc := (pre ℓ bl).pcount with hpc
+  have hpc30 : pc ≤ 30 * X := by
+    rw [hpc, pcount_pre, hX]
+    have : 2 * ℓ * bl.length ≤ 6 * ℓ * ℓ := by nlinarith
+    nlinarith
+  have t1 := Prog.timeBound_le_pcount _ (loopFree_pre ℓ bl) ℓ
+  have l1 := Prog.lenBound_le_pcount _ (loopFree_pre ℓ bl) ℓ
+  have s1 := size_le_pcount _ (loopFree_pre ℓ bl)
+  set L1 := Prog.lenBound (pre ℓ bl) ℓ with hL1
+  have t2 := Prog.timeBound_le main noGrow_main L1
+  have l2 := Prog.lenBound_eq main noGrow_main L1
+  have eT : Prog.timeBound (primeProg ℓ bl) ℓ =
+      Prog.timeBound (pre ℓ bl) ℓ + Prog.timeBound main L1 := rfl
+  have eL : Prog.lenBound (primeProg ℓ bl) ℓ = Prog.lenBound main L1 := rfl
+  have eS : (primeProg ℓ bl).size = (pre ℓ bl).size + main.size := rfl
+  rw [eT, eL, eS, l2, hX5]
+  rw [tbD_main] at t2
+  -- the prefix
+  have a1 : pc * (2 * (ℓ + pc) + 5) ≤ 2010 * X ^ 5 := by
+    have : pc * (2 * (ℓ + pc) + 5) ≤ 30 * X * (67 * X) :=
+      Nat.mul_le_mul hpc30 (by omega)
+    nlinarith
+  -- the test
+  have a2 : (L1 + 1) ^ 5 ≤ 32 ^ 5 * X ^ 5 := by
+    rw [← mul_pow]; exact Nat.pow_le_pow_left (by omega) 5
+  have a3 : Prog.tbC main * (L1 + 1) ^ 5 ≤ Prog.tbC main * 32 ^ 5 * X ^ 5 := by
+    rw [mul_assoc]; exact Nat.mul_le_mul_left _ a2
+  have a4 : L1 ≤ 31 * X ^ 5 := by omega
+  have a5 : (pre ℓ bl).size ≤ 1800 * X ^ 5 := by omega
+  have a6 : main.size ≤ main.size * X ^ 5 := Nat.le_mul_of_pos_right _ (by positivity)
+  have : (3841 + Prog.tbC main * 32 ^ 5 + main.size) * X ^ 5 =
+      2010 * X ^ 5 + Prog.tbC main * 32 ^ 5 * X ^ 5 + 31 * X ^ 5 + 1800 * X ^ 5 +
+        main.size * X ^ 5 := by ring
+  rw [this]
+  linarith
+
+/-! ### `PrimalityProg` -/
+
+/-- **An exact primality program from hard-wired bases**: `MRBasesNZExist → PrimalityProg`, with
+`47` tapes and `timeBound + lenBound + size ≤ (3841 + 32^5 tbC + size main) (ℓ + 1)^10`. -/
+theorem primalityProg_of_basesNZ (h : MRBasesNZExist) : PrimalityProg := by
+  refine ⟨3841 + Prog.tbC main * 32 ^ 5 + main.size, 10, fun ℓ => ?_⟩
+  obtain ⟨B, hcard, hlt, hB⟩ := h ℓ
+  refine ⟨NT, primeProg ℓ B.toList, reg rIN, reg rRES, by show 47 ≤ _; omega, wf_primeProg _ _,
+    coinFree_primeProg _ _, fun m hm => run_primeProg ℓ m B hB hlt hm,
+    bounds_primeProg ℓ B.toList (by rw [Finset.length_toList]; exact hcard)⟩
 
 end Foundations.RSATDF.MRProg
