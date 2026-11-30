@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBBits",
+  "title": "Fixed-message concrete bit security of the compiled ECB cipher",
+  "description": "Fixed-message concrete bit security of the compiled ECB cipher.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

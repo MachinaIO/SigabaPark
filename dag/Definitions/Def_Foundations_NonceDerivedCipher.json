@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceDerivedCipher",
+  "title": "Nonce cipher compiled from a PRF and a deterministic cipher",
+  "description": "Nonce cipher compiled from a PRF and a deterministic cipher.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelThreeTape.compiled_cipher",
+  "title": "Compiled three-round Feistel block cipher",
+  "statement": "Boneh\u2013Shoup 4.9. Actual encryption and decryption machines implement the three-round permutation and its inverse for every key and block, including the boundary of zero-width words, with an explicit uniform cost bound."
+}

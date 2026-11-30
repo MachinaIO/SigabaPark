@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyDrawTape.compiled_sampler",
+  "proof_type": "prove",
+  "explanation": "Read the framed message, sample key bits, frame the call, run the encryptor, and decode the one output."
+}

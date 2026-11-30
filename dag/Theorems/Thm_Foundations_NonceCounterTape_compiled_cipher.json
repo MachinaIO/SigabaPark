@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCounterTape.compiled_cipher",
+  "title": "Compiled nonce counter cipher for a power-of-two stride",
+  "statement": "Boneh\u2013Shoup 5.6, whole-block case with capacity 2^d. The deterministic tape implementation prepends d low zero bits to the nonce, evaluates the counter pad, and uses the same operation for decryption. The public polynomial constants precede every scheme parameter."
+}

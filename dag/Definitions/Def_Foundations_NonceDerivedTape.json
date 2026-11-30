@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceDerivedTape",
+  "title": "Tape routing for PRF-derived encryption keys",
+  "description": "Tape routing for PRF-derived encryption keys.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

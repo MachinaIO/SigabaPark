@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCounterTape.compiled_cipher",
+  "proof_type": "prove",
+  "explanation": "Route the runtime input to the compiled CTR pad machine. Its pad is deterministic for fixed key and nonce, so two XOR applications cancel. Apply the uniform CTR machine bound and the explicit adapter bound."
+}
