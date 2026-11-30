@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_FactorsP", "title": "Uniform encrypt-then-MAC coefficients", "description": "Bounds the original KCPA and KCI reduction factors and the new explicit implementation coefficient in the unary parameter size.", "tags": ["foundations", "authenticated-encryption", "cost"]}

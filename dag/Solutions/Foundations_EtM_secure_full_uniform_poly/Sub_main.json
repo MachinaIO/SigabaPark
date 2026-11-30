@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EtM.secure_full_uniform_poly", "proof_type": "prove", "explanation": "The explicit key split replaces the first stage of encryption. The signing and CPA reductions have bounded fetch clocks and description lengths."}

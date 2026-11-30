@@ -1,0 +1,1 @@
+{"name":"Foundations_Mode_WordSizeP","title":"CBC and CTR numerical parameter bounds","description":"The finite set of legal message lengths has polynomial unary encoding length in the block count and width.","tags":["foundations","cost"]}

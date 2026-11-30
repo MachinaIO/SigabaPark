@@ -1,0 +1,1 @@
+{"name":"Foundations_StreamCipher_ImplUniform","title":"Uniform implementation cost of a PRG stream cipher","description":"Bounds the preparation, post-processing and full carry coefficient by a fixed polynomial in the four public parameters.","tags":["foundations","stream-cipher","cost"]}

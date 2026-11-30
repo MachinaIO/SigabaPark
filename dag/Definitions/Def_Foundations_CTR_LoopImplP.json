@@ -1,0 +1,1 @@
+{"name":"Foundations_CTR_LoopImplP","title":"CTR with re-entrant PRF evaluation","description":"The same explicit encryption and decryption programs handle every block count, including zero output length.","tags":["foundations","counter-mode","cost"]}

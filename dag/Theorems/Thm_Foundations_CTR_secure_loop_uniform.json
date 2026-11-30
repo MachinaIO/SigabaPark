@@ -1,0 +1,1 @@
+{"name": "Foundations.CTR.secure_loop_uniform", "title": "CTR security with a fixed PRF cost exponent", "statement": "Uniform coefficients bound the complete CTR implementation with exponent six in PRF cost. The challenge loss depends only on public cipher parameters."}
