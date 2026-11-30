@@ -1,0 +1,1 @@
+{"name": "Foundations_CBC_RedLaw", "title": "CBC mode: law of the reduction handler routine", "description": "Against the block-cipher challenger of a deterministic function g, the handler routine of the CBC reduction (Theorem 5.4) answers as the CBC challenger built on g (chained rounds = chainW).", "tags": ["implementation", "foundations", "symmetric-encryption"]}
