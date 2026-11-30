@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleIndexCache.consistent_replay", "title": "Consistent replay", "statement": "A stateful deterministic-signature cache with a distinct-index query bound and exact replay on compatible traces."}

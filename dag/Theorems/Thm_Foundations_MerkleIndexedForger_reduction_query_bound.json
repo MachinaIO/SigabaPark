@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleIndexedForger.reduction_query_bound", "title": "Reduction query bound", "statement": "An indexed-signature attacker with its own slot sampler, transcript recorder, first-unissued-edge extraction and distinct-index cache."}

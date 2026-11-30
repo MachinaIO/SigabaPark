@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleIndexCache.index_query_bound", "title": "Index query bound", "statement": "A stateful deterministic-signature cache with a distinct-index query bound and exact replay on compatible traces."}

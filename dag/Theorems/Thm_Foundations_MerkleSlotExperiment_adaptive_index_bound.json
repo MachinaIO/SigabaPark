@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleSlotExperiment.adaptive_index_bound", "title": "Adaptive index bound", "statement": "Over the complete joint distribution of the public slot table and the adaptive signing transcript, the planted index reduction loses a factor of Qd."}

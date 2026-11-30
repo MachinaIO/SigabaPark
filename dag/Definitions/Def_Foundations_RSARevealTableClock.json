@@ -1,0 +1,1 @@
+{"name": "Foundations_RSARevealTableClock", "title": "Timeout of the complete bounded RSA blinding table", "description": "For the whole bounded RSA blinding table the probability of any timeout is at most the number of slots times the single-slot geometric tail.", "tags": ["foundations", "cryptography", "signatures"]}

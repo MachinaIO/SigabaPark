@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedVerificationTape.verification_law", "proof_type": "prove", "explanation": "A tape verifier for ordinary and enhanced target-collision compression with exact primitive output decoding and uniform cost."}

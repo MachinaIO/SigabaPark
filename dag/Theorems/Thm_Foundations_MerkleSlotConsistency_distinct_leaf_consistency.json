@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleSlotConsistency.distinct_leaf_consistency", "title": "Distinct leaf consistency", "statement": "The exact forwarded requests of a distinct-leaf transcript are consistent by index and exclude the extracted fresh forgery."}

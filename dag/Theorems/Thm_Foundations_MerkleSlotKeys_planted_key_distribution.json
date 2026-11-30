@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleSlotKeys.planted_key_distribution", "title": "Planted key distribution", "statement": "A uniform slot-key table and independent challenger give the same complete adaptive signing transcript for every planted slot."}

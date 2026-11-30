@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSlotKeys.planted_key_distribution", "proof_type": "prove", "explanation": "A uniform slot-key table and independent challenger give the same complete adaptive signing transcript for every planted slot."}

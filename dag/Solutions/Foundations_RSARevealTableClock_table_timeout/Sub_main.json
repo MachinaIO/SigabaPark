@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealTableClock.table_timeout", "proof_type": "prove", "explanation": "For the whole bounded RSA blinding table the probability of any timeout is at most the number of slots times the single-slot geometric tail."}

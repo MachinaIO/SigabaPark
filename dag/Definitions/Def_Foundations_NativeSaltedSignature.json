@@ -1,0 +1,1 @@
+{"name": "Foundations_NativeSaltedSignature", "title": "Salted signers and verifiers using the native keyed TCR hash", "description": "A deterministic native TCR-hash tape adapter and its integration into the randomized TCR signer and verifier.", "tags": ["foundations", "cryptography", "signatures"]}

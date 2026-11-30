@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSlotConsistency.distinct_leaf_consistency", "proof_type": "prove", "explanation": "The exact forwarded requests of a distinct-leaf transcript are consistent by index and exclude the extracted fresh forgery."}

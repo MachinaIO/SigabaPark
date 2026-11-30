@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignStop.two_bit_bound", "proof_type": "prove", "explanation": "The stopping strong-signature attacker simulates all four signcryption channels and returns a fresh signature at the first decryption discrepancy."}

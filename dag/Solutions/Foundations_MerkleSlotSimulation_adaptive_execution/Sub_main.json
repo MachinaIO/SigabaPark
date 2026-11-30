@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSlotSimulation.adaptive_execution", "proof_type": "prove", "explanation": "An adaptive indexed-signature oracle simulator keyed by chronological first visits, with exact returned signatures and final visit log."}
