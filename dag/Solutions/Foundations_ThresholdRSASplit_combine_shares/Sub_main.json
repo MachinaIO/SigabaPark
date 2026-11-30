@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdRSASplit.combine_shares",
+  "proof_type": "prove",
+  "explanation": "Boneh–Shoup Exercise 22.9(a). Combining the powers for the integer shares r and r minus d recovers the RSA inverse power on every unit."
+}

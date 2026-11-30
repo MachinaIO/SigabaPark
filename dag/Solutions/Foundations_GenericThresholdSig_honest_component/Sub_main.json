@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdSig.honest_component", "proof_type": "prove", "explanation": "The t indices cannot all be corrupt. Index into the equally long share list at an honest index and use emptiness of the blame set."}

@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericThresholdSig.impl_exists_uniform", "title": "Uniform cost of GenericThresholdSig", "statement": "A fixed polynomial bounds the complete cost of an implementation of the construction laws."}

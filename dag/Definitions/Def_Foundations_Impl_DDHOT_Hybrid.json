@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_DDHOT_Hybrid",
+  "title": "ElGamal OT hybrid reply",
+  "description": "Replace the Diffie-Hellman pad in the third message and identify the real reply.",
+  "tags": [
+    "construction",
+    "foundations",
+    "OT",
+    "DDH"
+  ]
+}

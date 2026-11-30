@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSASplit.share_bias", "proof_type": "prove", "explanation": "Consecutive translated intervals differ by two endpoints. Telescope and normalize by the interval length."}

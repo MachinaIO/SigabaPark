@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_DDHOT",
+  "title": "Multiplicative ElGamal bit OT",
+  "description": "The four encoded algorithm laws of Figure 23.17 in the existing OT primitive over the finite-field DDH group.",
+  "tags": [
+    "construction",
+    "foundations",
+    "OT",
+    "DDH"
+  ]
+}
