@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_FreshWrite", "title": "Writing a lazy sample and its lookup entry to the simulation tapes", "description": "A tape program appends a fresh answer to the cache and ordered query table, decrements capacity, and serializes the result.", "tags": ["foundations", "prf", "nmac", "machine"]}

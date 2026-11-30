@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_PairSample", "title": "Sampling two NMAC table positions with fair coins", "description": "Two independent coin draws produce unary indices with the expSampler distribution. A tape machine passes both indices to the bounded table selector.", "tags": ["foundations", "prf", "nmac", "machine"]}

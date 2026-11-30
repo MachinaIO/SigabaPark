@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_PairSelect", "title": "Selecting two distinct ordered entries of an encoded NMAC query table", "description": "A bounded deterministic tape scan retrieves two entries by unary index and rejects selections outside the ordered table. Includes the run law and cost bound.", "tags": ["foundations", "prf", "nmac", "machine"]}

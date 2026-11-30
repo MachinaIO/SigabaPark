@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_QueryCheck", "title": "Checking the raw encoding of variable-length PRF queries on tape", "description": "A bounded tape parser recognizes precisely the valid encoded lists of fixed-width blocks, including the empty message.", "tags": ["foundations", "prf", "nmac", "machine"]}
