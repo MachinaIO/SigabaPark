@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedSecurity",
+  "title": "Completeness and special HVZK for the native OR construction",
+  "description": "Exact special HVZK for the native OR construction. With a left witness, translation by the public challenge interchanges the two uniform XOR shares.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

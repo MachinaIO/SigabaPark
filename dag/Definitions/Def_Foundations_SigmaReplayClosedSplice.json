@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayClosedSplice",
+  "title": "Native fixed-tape replay at a selected challenge slot",
+  "description": "A replay job stores frozen prover coins, the old challenge, and the prefix and suffix of the full challenge tape. A trial redraws exactly one challenge and delivers both full tapes to the replay processor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

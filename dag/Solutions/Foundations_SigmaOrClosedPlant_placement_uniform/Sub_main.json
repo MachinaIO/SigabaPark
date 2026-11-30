@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrClosedPlant.placement_uniform",
+  "proof_type": "prove",
+  "explanation": "On either embedding the reduction generates the other key and executes the probe on the tagged witness and ordered keys with uniform polynomial cost."
+}

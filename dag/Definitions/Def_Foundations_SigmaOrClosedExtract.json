@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedExtract",
+  "title": "Native tagged OR witness extraction",
+  "description": "Adapt the native branch extractor ABI to the OR fork. The output carries the selected branch bit inside the extracted witness.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

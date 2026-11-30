@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndClosedBranch",
+  "title": "Native product-relation AND execution laws",
+  "description": "Canonical branch-local output encodings and support widths suffice to derive the five decoded run laws for the native product implementation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
