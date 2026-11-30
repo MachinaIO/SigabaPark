@@ -197,6 +197,10 @@ end Chain
 
 /-! ### Words -/
 
+theorem length_ctrW' (n : ℕ) (x : List Bool) (j : ℕ) : (ctrW n x j).length = n :=
+  PRF.funWord_length _
+
+
 theorem xorWord_append_of_le : ∀ (a b c : List Bool), a.length ≤ b.length →
     OTP.xorWord a (b ++ c) = OTP.xorWord a b
   | [], _, _, _ => rfl
@@ -308,5 +312,246 @@ noncomputable def ctrImpl (f : Impl PRF.sig) : Impl Cipher.sig where
           (deterministic_reps _ _ _ _ _ _ hdF (deterministic_fixM _ _ _) _)
 
 end Gen
+
+/-! ### The laws -/
+
+section Laws
+
+variable (p : Cipher.Params) (pF : PRF.Params) (ℓ : ℕ) (f : Impl PRF.sig)
+
+/-- `F(k, x)` is the decoded output of `F`'s machine on the call word. -/
+theorem eval_eq_outF (k y : List Bool) :
+    PRF.eval pF f k y =
+      PMF.pure (outF (f.machine PRF.Alg.eval) (encodeTuple [PRF.paramsWord pF, k, y])) := by
+  obtain ⟨w, hw, ho⟩ := run_outF (f.machine PRF.Alg.eval) (f.deterministic PRF.Alg.eval rfl)
+    (encodeTuple [PRF.paramsWord pF, k, y])
+  rw [PRF.eval, PRF.evalWith, out1_eq_map f PRF.Alg.eval rfl, show
+    (PRF.paramsWord pF :: [k, y]) = [PRF.paramsWord pF, k, y] from rfl, hw, PMF.pure_map, ho]
+
+/-- On the call words, `F`'s machine outputs the frame of `F(k, x + j)`, of `m ≥ 1` bits. -/
+theorem hM_calls (hWF : PRF.WellFormed pF f) (hm : 0 < pF.outLen) (k : List Bool)
+    (hk : k.length = pF.keyLen) (x : List Bool) :
+    ∀ c ∈ calls pF ℓ k x, (f.machine PRF.Alg.eval).run c =
+      PMF.pure (MultiTapeTM.frame (outF (f.machine PRF.Alg.eval) c)) ∧
+        (outF (f.machine PRF.Alg.eval) c).length = pF.outLen := by
+  intro c hc
+  simp only [calls, List.mem_map, List.mem_range] at hc
+  obtain ⟨j, -, rfl⟩ := hc
+  obtain ⟨w, hw, ho⟩ := run_outF (f.machine PRF.Alg.eval) (f.deterministic PRF.Alg.eval rfl)
+    (encodeTuple [PRF.paramsWord pF, k, ctrW pF.inLen x j])
+  have hl : (outF (f.machine PRF.Alg.eval)
+      (encodeTuple [PRF.paramsWord pF, k, ctrW pF.inLen x j])).length = pF.outLen := by
+    refine hWF k (ctrW pF.inLen x j) hk (length_ctrW' _ _ _) _ ?_
+    rw [eval_eq_outF]; exact (PMF.mem_support_pure_iff _ _).mpr rfl
+  refine ⟨?_, hl⟩
+  rw [hw, ho]
+  congr 1
+  refine StreamCipher.frame_dec1 w ?_
+  rw [← ho]; intro h; rw [h] at hl; simp at hl; omega
+
+/-- **The pad**: `padW` of `F(k, ·)` is the point mass at the decoded outputs. -/
+theorem padW_eq (k x : List Bool) : ∀ (r i : ℕ),
+    padW pF.inLen (PRF.eval pF f k) x i r = PMF.pure (((List.range' i r).map fun j =>
+      outF (f.machine PRF.Alg.eval) (encodeTuple [PRF.paramsWord pF, k, ctrW pF.inLen x j])).flatten)
+  | 0, i => by simp [padW]
+  | r + 1, i => by
+    rw [padW, eval_eq_outF, PMF.pure_bind, padW_eq k x r (i + 1), PMF.pure_map]
+    simp [List.range'_succ]
+
+/-- The `xor` reads only the first `v` blocks of the pad. -/
+theorem xor_calls (k x msg : List Bool) (v : ℕ) (hv : v ≤ ℓ)
+    (hl : msg.length = v * pF.outLen)
+    (hlen : ∀ c ∈ calls pF ℓ k x, (outF (f.machine PRF.Alg.eval) c).length = pF.outLen) :
+    OTP.xorWord msg (((calls pF ℓ k x).map (outF (f.machine PRF.Alg.eval))).flatten) =
+      OTP.xorWord msg (((List.range' 0 v).map fun j =>
+        outF (f.machine PRF.Alg.eval) (encodeTuple [PRF.paramsWord pF, k, ctrW pF.inLen x j])).flatten) := by
+  have hsplit : List.range ℓ = List.range' 0 v ++ List.range' v (ℓ - v) := by
+    have h := @List.range'_append_1 0 v (ℓ - v)
+    rw [Nat.zero_add, show v + (ℓ - v) = ℓ by omega] at h
+    rw [List.range_eq_range', h]
+  rw [calls, List.map_map, hsplit, List.map_append, List.flatten_append]
+  apply xorWord_append_of_le
+  have : ∀ y ∈ (List.range' 0 v).map (fun j => outF (f.machine PRF.Alg.eval)
+      (encodeTuple [PRF.paramsWord pF, k, ctrW pF.inLen x j])), y.length = pF.outLen := by
+    intro y hy
+    simp only [List.mem_map] at hy
+    obtain ⟨j, hj, rfl⟩ := hy
+    refine hlen _ ?_
+    simp only [calls, List.mem_map, List.mem_range]
+    exact ⟨j, by simp at hj; omega, rfl⟩
+  rw [List.length_flatten, hl]
+  have h2 : ((List.range' 0 v).map (fun j => outF (f.machine PRF.Alg.eval)
+      (encodeTuple [PRF.paramsWord pF, k, ctrW pF.inLen x j]))).map List.length =
+      List.replicate v pF.outLen := by
+    rw [List.map_map]
+    apply List.eq_replicate_iff.mpr
+    refine ⟨by simp, fun b hb => ?_⟩
+    simp only [List.mem_map, Function.comp_apply] at hb
+    obtain ⟨j, hj, rfl⟩ := hb
+    exact this _ (List.mem_map.mpr ⟨j, hj, rfl⟩)
+  simp only [Function.comp_def] at h2 ⊢
+  rw [h2, List.sum_replicate, smul_eq_mul]
+
+
+theorem machine_enc :
+    (ctrImpl p pF ℓ f).machine Cipher.Alg.enc =
+      if pF.outLen = 0 then E0 p pF else encM p pF ℓ (f.machine PRF.Alg.eval) := by
+  simp [ctrImpl]
+
+theorem machine_dec :
+    (ctrImpl p pF ℓ f).machine Cipher.Alg.dec =
+      if pF.outLen = 0 then D0 p pF else decM p pF ℓ (f.machine PRF.Alg.eval) := by
+  simp [ctrImpl, Cipher.Alg.enc, Cipher.Alg.dec]
+
+theorem good_calls (k x aux : List Bool) (hk : k.length = pF.keyLen) (haux : aux.length ≤ auxBd p pF) :
+    Good ℓ (XBd pF) (auxBd p pF) aux (calls pF ℓ k x) := by
+  refine ⟨by simp [calls], fun c hc => ?_, haux⟩
+  simp only [calls, List.mem_map, List.mem_range] at hc
+  obtain ⟨j, -, rfl⟩ := hc
+  rw [PRFMAC.length_three, hk, length_ctrW', XBd]
+
+/-- **The chain on the call words of `k` and `x`**, then a fixed output machine. -/
+theorem run_chain (hWF : PRF.WellFormed pF f) (hm : 0 < pF.outLen) (k x aux : List Bool)
+    (hk : k.length = pF.keyLen) (haux : aux.length ≤ auxBd p pF) (Fin : Machine)
+    (h : List Bool → List Bool) (hFin : Fin = fixM (stBound ℓ (XBd pF) pF.outLen (auxBd p pF)) h []) :
+    (reps ℓ (XBd pF) pF.outLen (auxBd p pF) (f.machine PRF.Alg.eval) Fin ℓ).run
+        (stW aux (calls pF ℓ k x) []) =
+      PMF.pure (h (stW aux (calls pF ℓ k x) ((calls pF ℓ k x).map (outF (f.machine PRF.Alg.eval))))) := by
+  have hG := good_calls p pF ℓ k x aux hk haux
+  have hM := hM_calls pF ℓ f hWF hm k hk x
+  have h0 : stW aux (calls pF ℓ k x) [] =
+      stW aux (calls pF ℓ k x) (((calls pF ℓ k x).take 0).map (outF (f.machine PRF.Alg.eval))) := by
+    simp
+  rw [h0, run_reps ℓ (XBd pF) pF.outLen (auxBd p pF) _ _ Fin aux _ hG hM ℓ 0 (by simp [calls]),
+    hFin, run_fixM_of_le _ _ (length_stW_le _ _ _ _ _ _ _ hG (by simp)
+      (fun y hy => by
+        simp only [List.mem_map] at hy
+        obtain ⟨c, hc, rfl⟩ := hy
+        exact (hM c hc).2))]
+
+/-- **The laws of counter mode**: `ctrImpl` has the laws `IsCTRImpl` for every well-formed PRF
+implementation, for parameters whose messages are at most `ℓ` whole blocks. -/
+theorem isCTRImpl_ctrImpl (hWF : PRF.WellFormed pF f) (hkey : p.keyLen = pF.keyLen)
+    (hv : ∀ msg, Cipher.IsMsg p msg → blocks pF.outLen msg ≤ ℓ)
+    (hmsg : ∀ msg, Cipher.IsMsg p msg → blocks pF.outLen msg * pF.outLen = msg.length) :
+    IsCTRImpl p pF f (ctrImpl p pF ℓ f) := by
+  intro k hk
+  have hk' : k.length = pF.keyLen := hk.trans hkey
+  refine ⟨fun msg hM => ?_, fun x c hx hc => ?_⟩
+  · have hmL := le_msgMax p hM
+    have hin : (encodeTuple (Cipher.paramsWord p :: [k, msg])).length ≤ inBd p pF := by
+      rw [show Cipher.paramsWord p :: [k, msg] = [Cipher.paramsWord p, k, msg] from rfl,
+        PRFMAC.length_three, hk', inBd, auxBd]; omega
+    unfold Cipher.enc
+    rw [out1_eq_map _ Cipher.Alg.enc rfl, machine_enc, encLaw]
+    by_cases hm0 : pF.outLen = 0
+    · have hml : msg = [] := by
+        have := hmsg msg hM; rw [hm0, Nat.mul_zero] at this
+        exact List.eq_nil_of_length_eq_zero this.symm
+      rw [if_pos hm0, E0, run_randM _ _ hin, PMF.map_comp]
+      simp only [decL_encodeTuple, List.getD_cons_succ, List.getD_cons_zero, Function.comp_def,
+        PRFMAC.dec1_encodeTuple_single]
+      rw [← PMF.bind_pure_comp]
+      congr 1
+      funext x
+      rw [hm0, show blocks 0 msg = 0 by simp [blocks], padW, PMF.pure_map]
+      rfl
+    · have hm : 0 < pF.outLen := Nat.pos_of_ne_zero hm0
+      rw [if_neg hm0, encM, Machine.run_andThenLin, sampM, run_randM _ _ hin, PMF.bind_map,
+        PMF.map_bind]
+      apply Probability.PMF.bind_congr_on_support
+      intro x hx
+      have hxl : x.length = pF.inLen := BitString.length_of_mem_support_uniformList hx
+      simp only [Function.comp_apply, sampF, decL_encodeTuple, List.getD_cons_succ,
+        List.getD_cons_zero]
+      rw [run_chain p pF ℓ f hWF hm k x (encodeTuple [x, msg]) hk'
+        (by rw [PRFMAC.length_two, hxl, auxBd]; omega) (finEM p pF ℓ) finEF rfl, PMF.pure_map, padW_eq, PMF.pure_map]
+      simp only [finEF, stW, decL_encodeTuple, List.getD_cons_succ, List.getD_cons_zero,
+        PRFMAC.dec1_encodeTuple_single]
+      rw [xor_calls pF ℓ f k x msg _ (hv msg hM) (hmsg msg hM).symm
+        (fun c hc => (hM_calls pF ℓ f hWF hm k hk' x c hc).2)]
+  · have hcL := le_msgMax p hc
+    have hin : (encodeTuple (Cipher.paramsWord p :: [k, encodeTuple [x, c]])).length ≤
+        inBd p pF := by
+      rw [show Cipher.paramsWord p :: [k, encodeTuple [x, c]] =
+        [Cipher.paramsWord p, k, encodeTuple [x, c]] from rfl, PRFMAC.length_three,
+        PRFMAC.length_two, hk', hx, inBd, auxBd]; omega
+    unfold Cipher.dec
+    rw [out1_eq_map _ Cipher.Alg.dec rfl, machine_dec, decLaw]
+    by_cases hm0 : pF.outLen = 0
+    · have hcl : c = [] := by
+        have := hmsg c hc; rw [hm0, Nat.mul_zero] at this
+        exact List.eq_nil_of_length_eq_zero this.symm
+      rw [if_pos hm0, D0, run_fixM_of_le _ _ hin, PMF.pure_map]
+      simp only [decL_encodeTuple, List.getD_cons_succ, List.getD_cons_zero,
+        PRFMAC.dec1_encodeTuple_single]
+      rw [hm0, show blocks 0 c = 0 by simp [blocks], padW, PMF.pure_map]
+    · have hm : 0 < pF.outLen := Nat.pos_of_ne_zero hm0
+      rw [if_neg hm0, decM, Machine.run_andThenLin, prepDM, run_fixM_of_le _ _ hin, PMF.pure_bind]
+      simp only [prepDF, decL_encodeTuple, List.getD_cons_succ, List.getD_cons_zero]
+      rw [run_chain p pF ℓ f hWF hm k x (encodeTuple [x, c]) hk'
+        (by rw [PRFMAC.length_two, hx, auxBd]; omega) (finDM p pF ℓ) finDF rfl, PMF.pure_map, padW_eq, PMF.pure_map]
+      simp only [finDF, stW, decL_encodeTuple, List.getD_cons_succ, List.getD_cons_zero,
+        PRFMAC.dec1_encodeTuple_single]
+      rw [xor_calls pF ℓ f k x c _ (hv c hc) (hmsg c hc).symm
+        (fun c' hc' => (hM_calls pF ℓ f hWF hm k hk' x c' hc').2)]
+
+end Laws
+
+/-! ### The cost -/
+
+section Cost
+
+variable (p : Cipher.Params) (pF : PRF.Params) (ℓ : ℕ)
+
+/-- The cost factor of counter mode: depends only on the parameters and `ℓ`. -/
+noncomputable def ctrK : ℕ :=
+  500000 * (sampM p pF ℓ).cost *
+      ((500000 * blockK ℓ (XBd pF) pF.outLen (auxBd p pF)) ^ ℓ * (finEM p pF ℓ).cost) +
+    500000 * (prepDM p pF ℓ).cost *
+      ((500000 * blockK ℓ (XBd pF) pF.outLen (auxBd p pF)) ^ ℓ * (finDM p pF ℓ).cost) +
+    (E0 p pF).cost + (D0 p pF).cost
+
+/-- **The cost of counter mode**: `≤ ctrK · PRF.cost(f)^ℓ`. -/
+theorem cost_ctrImpl_le (f : Impl PRF.sig) :
+    Cipher.cost (ctrImpl p pF ℓ f) ≤ ctrK p pF ℓ * PRF.cost f ^ ℓ := by
+  set M := f.machine PRF.Alg.eval with hMd
+  have ec : PRF.cost f = M.cost := rfl
+  have hc : Cipher.cost (ctrImpl p pF ℓ f) = ((ctrImpl p pF ℓ f).machine Cipher.Alg.enc).cost +
+      ((ctrImpl p pF ℓ f).machine Cipher.Alg.dec).cost := by
+    unfold Cipher.cost Machine.cost; ring
+  rw [hc, machine_enc, machine_dec, ec]
+  set B := (500000 * blockK ℓ (XBd pF) pF.outLen (auxBd p pF)) with hB
+  have hX : 1 ≤ M.cost ^ ℓ := Nat.one_le_pow _ _ M.one_le_cost
+  have hE : (if pF.outLen = 0 then E0 p pF else encM p pF ℓ M).cost ≤
+      (500000 * (sampM p pF ℓ).cost * (B ^ ℓ * (finEM p pF ℓ).cost) + (E0 p pF).cost) *
+        M.cost ^ ℓ := by
+    split_ifs
+    · exact (Nat.le_mul_of_pos_right _ hX).trans (Nat.mul_le_mul_right _ (Nat.le_add_left _ _))
+    · have h1 := Machine.cost_andThenLin_le_mul (sampM p pF ℓ)
+        (reps ℓ (XBd pF) pF.outLen (auxBd p pF) M (finEM p pF ℓ) ℓ)
+      have h2 := cost_reps_le ℓ (XBd pF) pF.outLen (auxBd p pF) M (finEM p pF ℓ) ℓ
+      calc (encM p pF ℓ M).cost ≤ 500000 * (sampM p pF ℓ).cost *
+            (reps ℓ (XBd pF) pF.outLen (auxBd p pF) M (finEM p pF ℓ) ℓ).cost := h1
+        _ ≤ 500000 * (sampM p pF ℓ).cost * (B ^ ℓ * M.cost ^ ℓ * (finEM p pF ℓ).cost) := by
+            gcongr
+        _ ≤ _ := by nlinarith
+  have hD : (if pF.outLen = 0 then D0 p pF else decM p pF ℓ M).cost ≤
+      (500000 * (prepDM p pF ℓ).cost * (B ^ ℓ * (finDM p pF ℓ).cost) + (D0 p pF).cost) *
+        M.cost ^ ℓ := by
+    split_ifs
+    · exact (Nat.le_mul_of_pos_right _ hX).trans (Nat.mul_le_mul_right _ (Nat.le_add_left _ _))
+    · have h1 := Machine.cost_andThenLin_le_mul (prepDM p pF ℓ)
+        (reps ℓ (XBd pF) pF.outLen (auxBd p pF) M (finDM p pF ℓ) ℓ)
+      have h2 := cost_reps_le ℓ (XBd pF) pF.outLen (auxBd p pF) M (finDM p pF ℓ) ℓ
+      calc (decM p pF ℓ M).cost ≤ 500000 * (prepDM p pF ℓ).cost *
+            (reps ℓ (XBd pF) pF.outLen (auxBd p pF) M (finDM p pF ℓ) ℓ).cost := h1
+        _ ≤ 500000 * (prepDM p pF ℓ).cost * (B ^ ℓ * M.cost ^ ℓ * (finDM p pF ℓ).cost) := by
+            gcongr
+        _ ≤ _ := by nlinarith
+  calc _ ≤ _ := Nat.add_le_add hE hD
+    _ = ctrK p pF ℓ * M.cost ^ ℓ := by unfold ctrK; rw [← hB]; ring
+
+end Cost
 
 end Foundations.CTRI

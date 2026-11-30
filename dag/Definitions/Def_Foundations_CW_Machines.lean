@@ -198,4 +198,426 @@ theorem shapeZ (b : Bool) (m N nn : ℕ) : Shape 0 (setupZ N) coreT (postZ b m N
     (3 * 0 + 1 + pcount (setupZ N)) (pcount (postZ b m N nn)) :=
   shapeT (lf_setupZ N) (cf_setupZ N) (lf_postZ b m N nn) (cf_postZ b m N nn)
 
+/-! ### Words and bounds -/
+
+section Params
+
+variable (pM : MAC.Params) (pF : PRF.Params) (hashKeyLen : ℕ) (eps : ℚ) (hImpl : Impl UHF.sig)
+  (fImpl : Impl PRF.sig)
+
+/-- The parameters word of the MAC. -/
+def pwM : List Bool := MAC.paramsWord pM
+/-- The parameters word of the hash (the `ε`-DUF of `I_CW`). -/
+def pwH : List Bool := UHF.dufParamsWord (CarterWegman.dufParams pM pF hashKeyLen eps)
+/-- The parameters word of the PRF. -/
+def pwF : List Bool := PRF.paramsWord pF
+
+/-- The hash machine. -/
+abbrev Hm : Machine := hImpl.machine UHF.Alg.hash
+/-- The PRF machine. -/
+abbrev Fm : Machine := fImpl.machine PRF.Alg.eval
+
+/-- The bound on the variable-length words the glue handles. -/
+def Nb : ℕ :=
+  2 * ((pwM pM).length + (pwH pM pF hashKeyLen eps).length + (pwF pF).length + pM.keyLen +
+    hashKeyLen + (encFinset pM.msgLens).length + pF.inLen + pF.outLen + (Hm hImpl).time +
+    (Fm fImpl).time) + 10
+
+/-- The bound on the inputs of the stages. -/
+def nn : ℕ := 8 * Nb pM pF hashKeyLen eps hImpl fImpl
+
+/-- The bound on the input of `A`. -/
+def L1 : ℕ := 2 * (pwM pM).length + 2 * pM.keyLen + 2 * (encFinset pM.msgLens).length + 3
+
+/-- The bound on the input of `A_V`. -/
+def LV : ℕ := L1 pM + 2 * (pF.inLen + pF.outLen) + 1
+
+/-- The function of `A` (input word, coins). -/
+noncomputable def hS (x r : List Bool) : List Bool :=
+  match decodeArgs 3 x with
+  | some [_, k, m] => encodeTuple [encodeTuple [pwH pM pF hashKeyLen eps, k.take hashKeyLen, m],
+      encodeTuple [pwF pF, k.drop hashKeyLen, r], r]
+  | _ => []
+
+/-- The forged value `v'` of `A_V`: `t.drop n` for a tag of `n + m` bits, else `m + 1` zeros. -/
+def vW (t : List Bool) : List Bool :=
+  if t.length = pF.inLen + pF.outLen then t.drop pF.inLen else List.replicate (pF.outLen + 1) false
+
+/-- The default output of `A_V`. -/
+def dV : List Bool := encodeTuple [[], [], List.replicate (pF.outLen + 1) false]
+
+/-- The function of `A_V`. -/
+noncomputable def hV (x : List Bool) : List Bool :=
+  match decodeArgs 4 x with
+  | some [_, k, m, t] => encodeTuple [encodeTuple [pwH pM pF hashKeyLen eps, k.take hashKeyLen, m],
+      encodeTuple [pwF pF, k.drop hashKeyLen, t.take pF.inLen], vW pF t]
+  | _ => dV pF
+
+/-- `A`. -/
+noncomputable def machA : Machine := Glue.randM (L1 pM) pF.inLen (hS pM pF hashKeyLen eps) []
+
+/-- `A_V`. -/
+noncomputable def machAV : Machine := Glue.fixM (LV pM pF) (hV pM pF hashKeyLen eps) (dV pF)
+
+/-- `K`. -/
+noncomputable def machK : Machine :=
+  machB 0 (setupZ (Nb pM pF hashKeyLen eps hImpl fImpl)) coreT
+    (postKC (Nb pM pF hashKeyLen eps hImpl fImpl) (nn pM pF hashKeyLen eps hImpl fImpl))
+    (nn pM pF hashKeyLen eps hImpl fImpl)
+
+/-- `Z_S` (`b = false`) and `Z_V` (`b = true`). -/
+noncomputable def machZ (b : Bool) : Machine :=
+  machB 0 (setupZ (Nb pM pF hashKeyLen eps hImpl fImpl)) coreT
+    (postZ b pF.outLen (Nb pM pF hashKeyLen eps hImpl fImpl) (nn pM pF hashKeyLen eps hImpl fImpl))
+    (nn pM pF hashKeyLen eps hImpl fImpl)
+
+/-- The common tail `⟨H⟩ ⨟ K ⨟ ⟨F⟩ ⨟ Z`. -/
+noncomputable def tailM (b : Bool) : Machine :=
+  (Carry.onFirst (Hm hImpl) (nn pM pF hashKeyLen eps hImpl fImpl)).andThenLin
+    ((machK pM pF hashKeyLen eps hImpl fImpl).andThenLin
+      ((Carry.onFirst (Fm fImpl) (nn pM pF hashKeyLen eps hImpl fImpl)).andThenLin
+        (machZ pM pF hashKeyLen eps hImpl fImpl b)))
+
+/-- **`S`**. -/
+noncomputable def signM : Machine :=
+  (machA pM pF hashKeyLen eps).andThenLin (tailM pM pF hashKeyLen eps hImpl fImpl false)
+
+/-- **`V`**. -/
+noncomputable def verM : Machine :=
+  (machAV pM pF hashKeyLen eps).andThenLin (tailM pM pF hashKeyLen eps hImpl fImpl true)
+
+theorem deterministic_verM : (verM pM pF hashKeyLen eps hImpl fImpl).Deterministic := by
+  have hK := deterministic_machB (shapeKC (Nb pM pF hashKeyLen eps hImpl fImpl)
+    (nn pM pF hashKeyLen eps hImpl fImpl)) (nn pM pF hashKeyLen eps hImpl fImpl)
+  have hZ := deterministic_machB (shapeZ true pF.outLen (Nb pM pF hashKeyLen eps hImpl fImpl)
+    (nn pM pF hashKeyLen eps hImpl fImpl)) (nn pM pF hashKeyLen eps hImpl fImpl)
+  exact Carry.deterministic_andThenLin _ _ (Glue.deterministic_fixM _ _ _)
+    (Carry.deterministic_andThenLin _ _
+      (Carry.deterministic_onFirst _ (hImpl.deterministic UHF.Alg.hash rfl) _)
+      (Carry.deterministic_andThenLin _ _ hK (Carry.deterministic_andThenLin _ _
+        (Carry.deterministic_onFirst _ (fImpl.deterministic PRF.Alg.eval rfl) _) hZ)))
+
+/-- **The Carter–Wegman implementation** built from `H` and `F`. -/
+noncomputable def impl : Impl MAC.sig where
+  machine a := if a = MAC.Alg.sign then signM pM pF hashKeyLen eps hImpl fImpl
+    else verM pM pF hashKeyLen eps hImpl fImpl
+  deterministic a ha := by
+    by_cases h0 : a = MAC.Alg.sign
+    · subst h0; exact absurd ha (by decide)
+    · simp only [h0, if_false]
+      exact deterministic_verM pM pF hashKeyLen eps hImpl fImpl
+
+theorem machine_sign : (impl pM pF hashKeyLen eps hImpl fImpl).machine MAC.Alg.sign =
+    signM pM pF hashKeyLen eps hImpl fImpl := by simp [impl]
+
+theorem machine_verify : (impl pM pF hashKeyLen eps hImpl fImpl).machine MAC.Alg.verify =
+    verM pM pF hashKeyLen eps hImpl fImpl := by simp [impl, MAC.Alg.sign, MAC.Alg.verify]
+
+/-! ### The law of the tail -/
+
+theorem frame3 (a c x : List Bool) : encodeTuple [a, c, x] =
+    MultiTapeTM.frame a ++ (MultiTapeTM.frame c ++ MultiTapeTM.frame x) := by
+  rw [Prog.encodeTuple_cons, Prog.encodeTuple_cons, Prog.encodeTuple_single]
+
+theorem length_zOut_le (b : Bool) (m : ℕ) (x h y : List Bool) :
+    (zOut b m x h y).length ≤ x.length + m + 1 := by
+  cases b <;> simp [zOut, CarterWegman.length_addTag] <;> omega
+
+/-- **The law of `⟨H⟩ ⨟ K ⨟ ⟨F⟩ ⨟ Z`** on `encodeTuple [a, c, x]`. -/
+theorem run_tail (b : Bool) (a c x : List Bool) (ha : a.length ≤ Nb pM pF hashKeyLen eps hImpl fImpl)
+    (hc : c.length ≤ Nb pM pF hashKeyLen eps hImpl fImpl)
+    (hx : x.length ≤ pF.inLen + pF.outLen + 1) :
+    (tailM pM pF hashKeyLen eps hImpl fImpl b).run (encodeTuple [a, c, x]) =
+      ((Hm hImpl).run a).bind fun wH => ((Fm fImpl).run c).map fun wF =>
+        encodeTuple [zOut b pF.outLen x (StreamCipher.dec1 wH) (StreamCipher.dec1 wF)] := by
+  set N := Nb pM pF hashKeyLen eps hImpl fImpl with hN
+  set n := nn pM pF hashKeyLen eps hImpl fImpl with hn
+  have hn8 : n = 8 * N := rfl
+  have hNdef : N = 2 * ((pwM pM).length + (pwH pM pF hashKeyLen eps).length + (pwF pF).length +
+      pM.keyLen + hashKeyLen + (encFinset pM.msgLens).length + pF.inLen + pF.outLen +
+      (Hm hImpl).time + (Fm fImpl).time) + 10 := rfl
+  rw [tailM, Machine.run_andThenLin, frame3, Carry.run_onFirst _ n a _ (by
+    simp only [List.length_append, Prog.length_frame]; omega), PMF.bind_map]
+  apply Probability.PMF.bind_congr_on_support
+  intro wH hwH
+  have hwl := length_le_time_of_mem _ _ _ hwH
+  have hdl := length_dec1_le wH
+  simp only [Function.comp_apply]
+  rw [Machine.run_andThenLin, machK, run_machB_zero (shapeKC _ _) n _ (by
+      simp only [List.length_append, Prog.length_frame]; omega),
+    out_KC wH _ _ N n (by omega) (by simp only [List.length_append, Prog.length_frame]; omega),
+    PMF.pure_bind, Machine.run_andThenLin, List.append_assoc,
+    Carry.run_onFirst _ n c _ (by simp only [List.length_append, Prog.length_frame]; omega),
+    PMF.bind_map, ← PMF.bind_pure_comp]
+  apply Probability.PMF.bind_congr_on_support
+  intro wF hwF
+  have hfl := length_le_time_of_mem _ _ _ hwF
+  have hz := length_zOut_le b pF.outLen x (StreamCipher.dec1 wH) (StreamCipher.dec1 wF)
+  simp only [Function.comp_apply]
+  rw [machZ, ← List.append_assoc, run_machB_zero (shapeZ _ _ _ _) n _ (by
+      simp only [List.length_append, Prog.length_frame]; omega),
+    out_Z b pF.outLen wF x (StreamCipher.dec1 wH) [] N n (by omega) (by omega) (by omega)
+      (by omega)]
+
+/-- With a forged value of `m + 1` bits the verdict is `reject`, whatever the sub-machines do. -/
+theorem run_tail_rep (a c : List Bool) (ha : a.length ≤ Nb pM pF hashKeyLen eps hImpl fImpl)
+    (hc : c.length ≤ Nb pM pF hashKeyLen eps hImpl fImpl) :
+    (tailM pM pF hashKeyLen eps hImpl fImpl true).run
+        (encodeTuple [a, c, List.replicate (pF.outLen + 1) false]) =
+      PMF.pure (encodeTuple [[false]]) := by
+  rw [run_tail pM pF hashKeyLen eps hImpl fImpl true a c _ ha hc (by simp)]
+  have hz : ∀ h y : List Bool,
+      zOut true pF.outLen (List.replicate (pF.outLen + 1) false) h y = [false] := by
+    intro h y
+    simp only [zOut, if_true, List.cons.injEq, and_true, decide_eq_false_iff_not]
+    intro he
+    have := congrArg List.length he
+    rw [CarterWegman.length_addTag, List.length_replicate] at this
+    omega
+  simp only [hz, EtMM.map_fun_const, PMF.bind_const]
+
+end Params
+
+/-! ### The laws -/
+
+section Laws
+
+variable {pM : MAC.Params} {pF : PRF.Params} {hashKeyLen : ℕ} {eps : ℚ} {hImpl : Impl UHF.sig}
+  {fImpl : Impl PRF.sig}
+
+theorem len_tuple4 (a b c d : List Bool) :
+    (encodeTuple [a, b, c, d]).length =
+      2 * a.length + 2 * b.length + 2 * c.length + 2 * d.length + 4 := by
+  rw [Glue.length_encodeTuple]; simp; ring
+
+theorem len_pwM : (pwM pM).length = 2 * pM.secBits + 2 * pM.keyLen +
+    2 * (encFinset pM.msgLens).length + 3 := by
+  rw [pwM, MAC.paramsWord, len_tuple3]; simp [unary]
+
+/-- **`S` has the law of `I_CW`.** -/
+theorem law_sign (k x : List Bool) (hk : k.length = pM.keyLen) (hx : MAC.IsMsg pM x) :
+    MAC.sign pM (impl pM pF hashKeyLen eps hImpl fImpl) k x =
+      CarterWegman.signWith pF.inLen pF.outLen
+        (CarterWegman.hashK (CarterWegman.dufParams pM pF hashKeyLen eps) hImpl
+          (k.take hashKeyLen)) (PRF.eval pF fImpl (k.drop hashKeyLen)) x := by
+  have hxL : x.length ≤ (encFinset pM.msgLens).length := le_length_encFinset hx
+  have hNdef : Nb pM pF hashKeyLen eps hImpl fImpl = 2 * ((pwM pM).length +
+      (pwH pM pF hashKeyLen eps).length + (pwF pF).length + pM.keyLen + hashKeyLen +
+      (encFinset pM.msgLens).length + pF.inLen + pF.outLen + (Hm hImpl).time + (Fm fImpl).time)
+      + 10 := rfl
+  have hz : (encodeTuple [MAC.paramsWord pM, k, x]).length ≤ L1 pM := by
+    rw [len_tuple3, L1, pwM]; omega
+  have hkt : (k.take hashKeyLen).length ≤ pM.keyLen := by rw [List.length_take]; omega
+  have hkd : (k.drop hashKeyLen).length ≤ pM.keyLen := by rw [List.length_drop]; omega
+  rw [MAC.sign, Glue.out1_eq_map _ _ rfl, machine_sign, signM, Machine.run_andThenLin, machA,
+    Glue.run_randM _ _ hz, PMF.bind_map]
+  unfold CarterWegman.signWith CarterWegman.hashK UHF.hash PRF.eval PRF.evalWith
+  rw [PMF.map_bind]
+  apply Probability.PMF.bind_congr_on_support
+  intro r hr
+  have hrl : r.length = pF.inLen := BitString.length_of_mem_support_uniformList hr
+  simp only [Function.comp_apply]
+  rw [hS, show decodeArgs 3 (encodeTuple [MAC.paramsWord pM, k, x]) =
+    some [MAC.paramsWord pM, k, x] from CPACipher.decodeArgs_encodeTuple [MAC.paramsWord pM, k, x]]
+  dsimp only
+  rw [run_tail pM pF hashKeyLen eps hImpl fImpl false _ _ r
+    (by rw [len_tuple3, hNdef]; omega) (by rw [len_tuple3, hNdef]; omega) (by omega)]
+  rw [Glue.out1_eq_map _ _ rfl, Glue.out1_eq_map _ _ rfl, PMF.map_bind, PMF.bind_map]
+  refine congrArg _ (funext fun wH => ?_)
+  simp only [Function.comp_apply, PMF.map_comp]
+  congr 1
+  funext wF
+  simp [zOut, PRFMAC.dec1_encodeTuple_single, pwH, pwF]
+
+/-- **`V` has the law of `I_CW`.** -/
+theorem law_accepts (k x t : List Bool) (hk : k.length = pM.keyLen) (hx : MAC.IsMsg pM x) :
+    MAC.accepts pM (impl pM pF hashKeyLen eps hImpl fImpl) k x t =
+      CarterWegman.accWith pF.inLen pF.outLen
+        (CarterWegman.hashK (CarterWegman.dufParams pM pF hashKeyLen eps) hImpl
+          (k.take hashKeyLen)) (PRF.eval pF fImpl (k.drop hashKeyLen)) x t := by
+  have hxL : x.length ≤ (encFinset pM.msgLens).length := le_length_encFinset hx
+  have hNdef : Nb pM pF hashKeyLen eps hImpl fImpl = 2 * ((pwM pM).length +
+      (pwH pM pF hashKeyLen eps).length + (pwF pF).length + pM.keyLen + hashKeyLen +
+      (encFinset pM.msgLens).length + pF.inLen + pF.outLen + (Hm hImpl).time + (Fm fImpl).time)
+      + 10 := rfl
+  have hkt : (k.take hashKeyLen).length ≤ pM.keyLen := by rw [List.length_take]; omega
+  have hkd : (k.drop hashKeyLen).length ≤ pM.keyLen := by rw [List.length_drop]; omega
+  have htt : (t.take pF.inLen).length ≤ pF.inLen := List.length_take_le _ _
+  have hdec : decodeArgs 4 (encodeTuple [MAC.paramsWord pM, k, x, t]) =
+      some [MAC.paramsWord pM, k, x, t] :=
+    CPACipher.decodeArgs_encodeTuple [MAC.paramsWord pM, k, x, t]
+  rw [MAC.accepts, MAC.verify, Glue.out1_eq_map _ _ rfl, machine_verify, verM,
+    Machine.run_andThenLin, machAV, Glue.run_fixM, PMF.pure_bind]
+  unfold CarterWegman.accWith
+  by_cases ht : t.length = pF.inLen + pF.outLen
+  · rw [if_pos ht, Glue.cut, if_pos (by rw [len_tuple4, LV, L1, pwM]; omega), hV, hdec]
+    dsimp only
+    rw [vW, if_pos ht]
+    rw [run_tail pM pF hashKeyLen eps hImpl fImpl true _ _ _
+      (by rw [len_tuple3, hNdef]; omega) (by rw [len_tuple3, hNdef]; omega)
+      (by rw [List.length_drop]; omega)]
+    unfold CarterWegman.hashK UHF.hash PRF.eval PRF.evalWith
+    rw [Glue.out1_eq_map _ _ rfl, Glue.out1_eq_map _ _ rfl, PMF.map_bind, PMF.map_bind,
+      PMF.bind_map]
+    refine congrArg _ (funext fun wH => ?_)
+    simp only [Function.comp_apply, PMF.map_comp]
+    congr 1
+    funext wF
+    simp [zOut, PRFMAC.dec1_encodeTuple_single, MAC.Accepts, pwH, pwF]
+  · rw [if_neg ht]
+    have hcut : ∃ a c, a.length ≤ Nb pM pF hashKeyLen eps hImpl fImpl ∧
+        c.length ≤ Nb pM pF hashKeyLen eps hImpl fImpl ∧
+        Glue.cut (LV pM pF) (hV pM pF hashKeyLen eps) (dV pF)
+          (encodeTuple [MAC.paramsWord pM, k, x, t]) =
+          encodeTuple [a, c, List.replicate (pF.outLen + 1) false] := by
+      unfold Glue.cut
+      split_ifs
+      · rw [hV, hdec]
+        dsimp only
+        rw [vW, if_neg ht]
+        exact ⟨_, _, by rw [len_tuple3, hNdef]; omega, by rw [len_tuple3, hNdef]; omega, rfl⟩
+      · exact ⟨[], [], by simp, by simp, rfl⟩
+    obtain ⟨a, c, ha, hc, he⟩ := hcut
+    rw [he, run_tail_rep pM pF hashKeyLen eps hImpl fImpl a c ha hc]
+    simp [PRFMAC.dec1_encodeTuple_single, MAC.Accepts]
+
+/-- **The implementation has the laws of `I_CW`.** -/
+theorem isCWImpl : CarterWegman.IsCWImpl pM (CarterWegman.dufParams pM pF hashKeyLen eps) pF
+    hImpl fImpl (impl pM pF hashKeyLen eps hImpl fImpl) :=
+  fun k hk x hx => ⟨law_sign k x hk hx, fun t => law_accepts k x t hk hx⟩
+
+end Laws
+
+/-! ### The cost -/
+
+section CostSec
+
+variable (pM : MAC.Params) (pF : PRF.Params) (hashKeyLen : ℕ) (eps : ℚ) (hImpl : Impl UHF.sig)
+  (fImpl : Impl PRF.sig)
+
+/-- The size parameter: the glue bound and the costs of the hash and the PRF. -/
+def X : ℕ := Nb pM pF hashKeyLen eps hImpl fImpl + UHF.cost hImpl + PRF.cost fImpl
+
+/-- The part of the glue bound fixed by the parameters. -/
+def Pp : ℕ := 2 * ((pwM pM).length + (pwH pM pF hashKeyLen eps).length + (pwF pF).length +
+    pM.keyLen + hashKeyLen + (encFinset pM.msgLens).length + pF.inLen + pF.outLen) + 10
+
+/-- The constant of the tail. -/
+def KT : ℕ := 500000 ^ 3 * KM ^ 2 * 15923000 ^ 2
+
+variable {pM pF hashKeyLen eps hImpl fImpl}
+
+theorem cost_pos : 1 ≤ UHF.cost hImpl + PRF.cost fImpl := by
+  have := (hImpl.machine UHF.Alg.hash).one_le_cost
+  unfold UHF.cost; unfold Machine.cost at this; omega
+
+theorem Nb_le_X : Nb pM pF hashKeyLen eps hImpl fImpl ≤ X pM pF hashKeyLen eps hImpl fImpl := by
+  unfold X; omega
+
+theorem one_le_X : 1 ≤ X pM pF hashKeyLen eps hImpl fImpl := by
+  have := cost_pos (hImpl := hImpl) (fImpl := fImpl); unfold X; omega
+
+theorem X_le : X pM pF hashKeyLen eps hImpl fImpl ≤
+    (Pp pM pF hashKeyLen eps + 3) * (UHF.cost hImpl + PRF.cost fImpl) := by
+  have hc := cost_pos (hImpl := hImpl) (fImpl := fImpl)
+  have hH : (Hm hImpl).time ≤ UHF.cost hImpl := by unfold UHF.cost Hm; omega
+  have hF : (Fm fImpl).time ≤ PRF.cost fImpl := by unfold PRF.cost Fm; omega
+  have h1 : X pM pF hashKeyLen eps hImpl fImpl ≤
+      Pp pM pF hashKeyLen eps + 3 * (UHF.cost hImpl + PRF.cost fImpl) := by
+    simp only [X, Nb, Pp]; omega
+  nlinarith
+
+theorem cost_machK :
+    (machK pM pF hashKeyLen eps hImpl fImpl).cost ≤ KM * X pM pF hashKeyLen eps hImpl fImpl ^ 4 := by
+  have hX1 := one_le_X (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  have hNb := Nb_le_X (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  refine machCost (shapeKC _ _) size_coreT _ _ hX1 ?_ ?_ (by simp only [nn]; omega)
+  · simp only [setupZ, pcount, pcount_rdN, pcount_dec1P]; omega
+  · simp only [postKC, pcount, pcount_frmN, pcount_moveN, nn]; omega
+
+theorem cost_machZ (b : Bool) :
+    (machZ pM pF hashKeyLen eps hImpl fImpl b).cost ≤
+      KM * X pM pF hashKeyLen eps hImpl fImpl ^ 4 := by
+  have hX1 := one_le_X (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  have hNb := Nb_le_X (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  have hm : pF.outLen ≤ Nb pM pF hashKeyLen eps hImpl fImpl := by simp only [Nb]; omega
+  have hp := pcount_postZ_le b pF.outLen (Nb pM pF hashKeyLen eps hImpl fImpl)
+    (nn pM pF hashKeyLen eps hImpl fImpl)
+  refine machCost (shapeZ _ _ _ _) size_coreT _ _ hX1 ?_ ?_ (by simp only [nn]; omega)
+  · simp only [setupZ, pcount, pcount_rdN, pcount_dec1P]; omega
+  · simp only [nn] at hp ⊢; omega
+
+theorem cost_sub {M : Machine} (h : M.cost ≤ UHF.cost hImpl + PRF.cost fImpl) :
+    (Carry.onFirst M (nn pM pF hashKeyLen eps hImpl fImpl)).cost ≤
+      15923000 * X pM pF hashKeyLen eps hImpl fImpl ^ 2 := by
+  have hX1 := one_le_X (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  have hNb := Nb_le_X (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  exact onFirstCost _ _ _ hX1 (h.trans (by unfold X; omega)) (by simp only [nn]; omega)
+
+theorem cost_tailM (b : Bool) :
+    (tailM pM pF hashKeyLen eps hImpl fImpl b).cost ≤
+      KT * X pM pF hashKeyLen eps hImpl fImpl ^ 12 := by
+  have hH : (Hm hImpl).cost ≤ UHF.cost hImpl + PRF.cost fImpl := by
+    unfold UHF.cost Machine.cost Hm; omega
+  have hF : (Fm fImpl).cost ≤ UHF.cost hImpl + PRF.cost fImpl := by
+    unfold PRF.cost Machine.cost Fm; omega
+  exact EtMM.chainCost4 _ _ _ _ _ (cost_sub (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen)
+    (eps := eps) hH) cost_machK (cost_sub (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen)
+    (eps := eps) hF) (cost_machZ b)
+
+/-- The constant of the cost bound. -/
+noncomputable def costK (pM : MAC.Params) (pF : PRF.Params) (hashKeyLen : ℕ) (eps : ℚ) : ℕ :=
+  (500000 * (machA pM pF hashKeyLen eps).cost * KT + 500000 * (machAV pM pF hashKeyLen eps).cost * KT) *
+    (Pp pM pF hashKeyLen eps + 3) ^ 12
+
+/-- **The cost of the implementation** is at most `costK · (UHF.cost H + PRF.cost F)^12`. -/
+theorem cost_le :
+    MAC.cost (impl pM pF hashKeyLen eps hImpl fImpl) ≤
+      costK pM pF hashKeyLen eps * (UHF.cost hImpl + PRF.cost fImpl) ^ 12 := by
+  have cS : (signM pM pF hashKeyLen eps hImpl fImpl).cost ≤
+      500000 * (machA pM pF hashKeyLen eps).cost * (KT * X pM pF hashKeyLen eps hImpl fImpl ^ 12) :=
+    (Machine.cost_andThenLin_le_mul _ _).trans (Nat.mul_le_mul_left _ (cost_tailM false))
+  have cV : (verM pM pF hashKeyLen eps hImpl fImpl).cost ≤
+      500000 * (machAV pM pF hashKeyLen eps).cost * (KT * X pM pF hashKeyLen eps hImpl fImpl ^ 12) :=
+    (Machine.cost_andThenLin_le_mul _ _).trans (Nat.mul_le_mul_left _ (cost_tailM true))
+  have hXl := X_le (pM := pM) (pF := pF) (hashKeyLen := hashKeyLen) (eps := eps)
+    (hImpl := hImpl) (fImpl := fImpl)
+  have hX12 : X pM pF hashKeyLen eps hImpl fImpl ^ 12 ≤
+      (Pp pM pF hashKeyLen eps + 3) ^ 12 * (UHF.cost hImpl + PRF.cost fImpl) ^ 12 := by
+    rw [← mul_pow]; exact Nat.pow_le_pow_left hXl 12
+  have hsum : MAC.cost (impl pM pF hashKeyLen eps hImpl fImpl) =
+      (signM pM pF hashKeyLen eps hImpl fImpl).cost + (verM pM pF hashKeyLen eps hImpl fImpl).cost := by
+    unfold MAC.cost Machine.cost
+    rw [machine_sign, machine_verify]
+    ring
+  rw [hsum, costK]
+  set A := 500000 * (machA pM pF hashKeyLen eps).cost
+  set B := 500000 * (machAV pM pF hashKeyLen eps).cost
+  calc (signM pM pF hashKeyLen eps hImpl fImpl).cost + (verM pM pF hashKeyLen eps hImpl fImpl).cost
+      ≤ A * (KT * X pM pF hashKeyLen eps hImpl fImpl ^ 12) +
+          B * (KT * X pM pF hashKeyLen eps hImpl fImpl ^ 12) := Nat.add_le_add cS cV
+    _ = (A * KT + B * KT) * X pM pF hashKeyLen eps hImpl fImpl ^ 12 := by ring
+    _ ≤ (A * KT + B * KT) * ((Pp pM pF hashKeyLen eps + 3) ^ 12 *
+          (UHF.cost hImpl + PRF.cost fImpl) ^ 12) := Nat.mul_le_mul_left _ hX12
+    _ = (A * KT + B * KT) * (Pp pM pF hashKeyLen eps + 3) ^ 12 *
+          (UHF.cost hImpl + PRF.cost fImpl) ^ 12 := by ring
+
+end CostSec
+
+/-- **Carter–Wegman machines exist** (`Foundations.CarterWegman.impl_exists_poly`, degree `12`):
+for all `H` and `F`, a MAC implementation with the laws of `I_CW` and cost at most
+`C · (UHF.cost H + PRF.cost F)^12`, `C` depending only on `pM, pF, κ_H, ε`. -/
+theorem impl_exists_poly (pM : MAC.Params) (pF : PRF.Params) (hashKeyLen : ℕ) (eps : ℚ) :
+    ∃ C d : ℕ, ∀ (hImpl : Impl UHF.sig) (fImpl : Impl PRF.sig), ∃ impl : Impl MAC.sig,
+      CarterWegman.IsCWImpl pM (CarterWegman.dufParams pM pF hashKeyLen eps) pF hImpl fImpl impl ∧
+        MAC.cost impl ≤ C * (UHF.cost hImpl + PRF.cost fImpl) ^ d :=
+  ⟨costK pM pF hashKeyLen eps, 12, fun hImpl fImpl =>
+    ⟨impl pM pF hashKeyLen eps hImpl fImpl, isCWImpl, cost_le⟩⟩
+
 end Foundations.CWM
