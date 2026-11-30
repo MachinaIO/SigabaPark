@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GroupTables","title":"Regroup the Yao PRF row-loop outputs into gate tables","description":"A fixed-tape program extracts the retained context and groups the flat row frames by gate; the output supplies the original circuit, its nested tables, and the wire-pair bank to the garbler serializer.","tags":["foundations","garbling","machines"]}

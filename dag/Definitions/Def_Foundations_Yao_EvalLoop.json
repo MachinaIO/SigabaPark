@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_EvalLoop","title":"Re-entrant evaluator over Yao gates","description":"The outer MachineLoop iterates over the parsed gates with a shared two-PRF row body and an explicit driver. Its invariant establishes evalRec, correct wire lengths, and output projection.","tags":["foundations","garbling","machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_OneShotSeed","title":"Fair-coin tape sampler for a compact Yao hybrid","description":"Assigns each distinct point the first matching position in the public gate schedule and samples the honest coins and the wire-specific ideal words with a single explicit polynomial-cost fair-coin program.","tags":["foundations","garbling","reduction","machines"]}

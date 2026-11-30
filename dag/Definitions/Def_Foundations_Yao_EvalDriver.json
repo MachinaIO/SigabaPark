@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_EvalDriver","title":"Compiled state transition around the Yao evaluator gate loop","description":"Appends a returned token to the active bank, parses and routes the next gate, and prepares its request and loop context. At the final gate the driver emits the output-projection input.","tags":["foundations","garbling","machines"]}

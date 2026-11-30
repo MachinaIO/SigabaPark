@@ -1,0 +1,1 @@
+{"theorem":"Foundations.Yao.impl_existsC_uniform","proof_type":"prove","explanation":"Construct the five explicit machines, run the gate and row loops with shared PRF evaluations and apply their honest-input laws and uniform polynomial cost bounds."}

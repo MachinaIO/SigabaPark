@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HostPoint","title":"Clipped host query phase for a Yao hybrid row","description":"Compiles one forwarding routine for either side of a point-and-permute row and proves its joint oracle law on arbitrary host responses while preserving the query and one-shot state.","tags":["foundations","garbling","reduction","machines"]}

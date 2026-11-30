@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HostBatch","title":"Six-tape host-query batch for all Yao hybrid rows","description":"Sequences a bounded host query for each gate, row, and side, with a joint oracle law, bounded reply prefixes and preserved query and one-shot state.","tags":["foundations","garbling","reduction","machines"]}
