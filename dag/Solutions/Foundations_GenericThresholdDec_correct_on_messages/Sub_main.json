@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdDec.correct_on_messages", "proof_type": "prove", "explanation": "Reconstruct an allowed message using correctness of the base encryption and the sharing law restricted to that message."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_Packer", "title": "Bounded packer for public and secret key lists", "description": "Bounded packer for public and secret key lists. Includes rows_shape, rows_count, rows_run, pack_shape, tuple_len, secrets_len, run_packM, pack_cost.", "tags": ["foundations", "threshold", "machine"]}

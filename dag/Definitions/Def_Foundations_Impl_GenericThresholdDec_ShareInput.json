@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_ShareInput", "title": "Invoke the sharing machine while retaining public keys and associated data", "description": "Invoke the sharing machine while retaining public keys and associated data. Includes shape, prep_run, machine_run, prep_cost.", "tags": ["foundations", "threshold", "machine"]}

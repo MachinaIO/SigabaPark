@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_ShareTape", "title": "Canonicalize the list of candidate signature shares", "description": "Canonicalize the list of candidate signature shares. Includes parts_len, parts_width, parts_valid, step_run, code_run, shape, count_code.", "tags": ["foundations", "threshold", "machine"]}

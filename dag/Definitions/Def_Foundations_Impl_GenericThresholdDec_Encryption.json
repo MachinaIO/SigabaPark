@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_Encryption", "title": "Share a message and encrypt every component under its server's public key", "description": "Share a message and encrypt every component under its server's public key. Includes args_bound, machine_run.", "tags": ["foundations", "threshold", "machine"]}

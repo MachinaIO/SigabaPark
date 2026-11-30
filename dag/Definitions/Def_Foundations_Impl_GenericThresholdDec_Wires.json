@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_Wires", "title": "Bounded adapters for the generic threshold decryption machines", "description": "Bounded adapters for the generic threshold decryption machines. Includes decode_run, decoded_run, emit_shape, emit_run, decode_cost, emit_cost.", "tags": ["foundations", "threshold", "machine"]}

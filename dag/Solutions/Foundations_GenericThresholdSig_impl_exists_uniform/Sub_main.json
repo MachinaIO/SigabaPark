@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdSig.impl_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the four signature machines and apply their key generation, signing, verification, blame, and uniform polynomial cost theorems."}

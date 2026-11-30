@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_EncryptRows", "title": "Pair each public key with its plaintext share and associated data", "description": "Pair each public key with its plaintext share and associated data. Includes row_run, rows_run, shape, count_rows.", "tags": ["foundations", "threshold", "machine"]}

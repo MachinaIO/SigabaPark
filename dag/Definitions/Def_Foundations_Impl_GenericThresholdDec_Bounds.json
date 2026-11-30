@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_Bounds", "title": "Public size bounds for generic threshold decryption", "description": "Public size bounds for generic threshold decryption. Includes msg_le, ad_le, keys_le, shares_le, component_bounds, keyvec_len, sp_len.", "tags": ["foundations", "threshold", "machine"]}
