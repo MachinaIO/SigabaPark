@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_TwoQueries", "title": "A two-query counterexample to the unrestricted NMAC comparison law", "description": "An explicit eight-step machine records two distinct blocks. Two answer laws indistinguishable within the reduction clock give different probabilities in the required comparison experiment.", "tags": ["foundations", "nmac", "reduction"]}

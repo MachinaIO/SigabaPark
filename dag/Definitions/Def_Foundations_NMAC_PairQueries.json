@@ -1,0 +1,1 @@
+{"name":"Foundations_NMAC_PairQueries","title":"Prefix-free separating queries for NMAC","description":"Proves that the separating block has the required length, removes both proper-prefix relations, and allows the two fresh replies to be compared in the prefix-free oracle game.","tags":["foundations","nmac","reduction"]}
