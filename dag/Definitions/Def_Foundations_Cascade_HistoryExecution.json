@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_HistoryExecution","title":"Execution laws for cascade history lookup and recording","description":"Proves the packet machine's rejected, capped, cached and fresh branches, including both history writes and node-cache preservation.","tags":["foundations","cascade","machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_ChildPacket","title":"Closed random-child cache update","description":"Tape-level resumption of a random cascade cell, including normalized cached answers and a fresh uniform child on a miss.","tags":["foundations","cascade","machines"]}

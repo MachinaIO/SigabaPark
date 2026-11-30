@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PacketRequest","title":"Cascade host-request packet machine","description":"Locates the indicated block on the raw query tape and returns a framed host request and saved context, with a polynomial clock.","tags":["foundations","cascade","machines"]}

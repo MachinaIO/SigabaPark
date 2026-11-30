@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PacketStart","title":"Closed sampler for starting and restoring cascade packet contexts","description":"Samples and serializes both hybrid indices on the initial packet and retains the stored indices and tables on later queries.","tags":["foundations","cascade","machines"]}
