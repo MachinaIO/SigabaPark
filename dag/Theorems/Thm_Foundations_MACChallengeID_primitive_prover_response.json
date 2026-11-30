@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.primitive_prover_response",
+  "title": "Primitive-backed prover response",
+  "statement": "Valid live prover challenges use the signing oracle and update its signing history."
+}

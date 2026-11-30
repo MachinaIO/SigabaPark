@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.primitive_verifier_finish",
+  "title": "Primitive-backed verifier completion",
+  "statement": "Applies the session verification cutoff, records the first successful impersonation and accounts for the MAC verification-oracle win bit."
+}

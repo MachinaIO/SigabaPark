@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.primitive_journal_execution",
+  "title": "MAC identification primitive experiment",
+  "statement": "Runs the five weak-active channels against the real MAC challenger and charges replay separately from the terminal verification query."
+}
