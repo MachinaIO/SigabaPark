@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommonSuffixSecurity.machine_collision_bound",
+  "proof_type": "prove",
+  "explanation": "A single native oracle machine tests collisions on all Q fresh extensions and pays one distinguishing term plus the exact birthday union bound."
+}

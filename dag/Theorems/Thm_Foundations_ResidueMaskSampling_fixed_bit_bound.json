@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ResidueMaskSampling.fixed_bit_bound",
+  "title": "Prediction universality with fixed-bit non-dyadic offsets",
+  "statement": "For every positive modulus N the independent t-bit offset reduced modulo N gives prediction probability at most (1+N/2^t) epsilon."
+}

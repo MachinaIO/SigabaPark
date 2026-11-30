@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposePolynomialMachine",
+  "title": "Machine security for polynomial hashing followed by a PRF",
+  "description": "The Mersenne hash has its explicit collision loss choose(A.time,2)(\u2113+1)/2^K; the outer machine reduction charges the keyed encoder certificate.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

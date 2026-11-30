@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommonSuffixBound.single_test",
+  "proof_type": "prove",
+  "explanation": "Each of Q distinct admissible inputs receives the same fresh suffix. The prefix-free oracle program makes Q queries and the inner distinguishing gap appears once, with birthday term choose(Q,2)/2^outLen."
+}

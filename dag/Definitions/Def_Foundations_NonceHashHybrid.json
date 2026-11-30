@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceHashHybrid",
+  "title": "Nonce-based Carter\u2013Wegman with a machine-defined DUF",
+  "description": "Under independent pad functions, the strong forgery probability is at most the pad-function distinguishing gap plus max(epsilon,1/N), with the native hash evaluated under the actual uniform word key.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

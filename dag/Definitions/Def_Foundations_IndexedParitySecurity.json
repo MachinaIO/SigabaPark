@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IndexedParitySecurity",
+  "title": "Indexed parity PRF reduction",
+  "description": "A clocked machine distinguishes oracle replies whose XOR vanishes with concrete costs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

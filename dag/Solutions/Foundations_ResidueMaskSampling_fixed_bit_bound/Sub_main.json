@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ResidueMaskSampling.fixed_bit_bound",
+  "proof_type": "prove",
+  "explanation": "For every positive modulus N the independent t-bit offset reduced modulo N gives prediction probability at most (1+N/2^t) epsilon."
+}

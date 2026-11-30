@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashComposeMachineBound.machine_security",
+  "title": "Hash-then-PRF on words with an encoded hash program",
+  "statement": "Builds a clocked outer reduction from the supplied hash tape programs and derives a square-root cost term plus choose(A.time,2) epsilon."
+}

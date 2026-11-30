@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncryptedPrefixBound.machine_security",
+  "proof_type": "prove",
+  "explanation": "A clocked reduction for the outer function and a costed two-query inner test prove a variant of Theorem 6.5 charging the inner term once per unordered pair."
+}

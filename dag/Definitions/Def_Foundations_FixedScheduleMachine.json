@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FixedScheduleMachine",
+  "title": "Clocked fixed-schedule oracle queries",
+  "description": "A compiled machine runs a fixed query schedule, recording the clipped replies.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.EncryptedPrefixSharp.machine_security",
+  "title": "Two-reduction encrypted prefix-free PRF bound",
+  "statement": "A compiled outer reduction and one inner common-suffix test give an explicit machine bound for an encrypted extendable prefix-free function with a certified encoder."
+}

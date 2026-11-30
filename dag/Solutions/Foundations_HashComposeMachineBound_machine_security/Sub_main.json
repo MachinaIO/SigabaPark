@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashComposeMachineBound.machine_security",
+  "proof_type": "prove",
+  "explanation": "Builds a clocked outer reduction from the supplied hash tape programs and derives a square-root cost term plus choose(A.time,2) epsilon."
+}
