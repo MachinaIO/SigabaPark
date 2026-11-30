@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_GenMach", "title": "RSA key generator machine: output law", "description": "Part of the explicit RSA key generator machine (GSpec): on every input the machine has the law of the pair sampler mapped to the public and secret key words; the computed trapdoor is a W-bit inverse of e. See the module docstring.", "tags": ["foundations", "rsa", "machines"]}

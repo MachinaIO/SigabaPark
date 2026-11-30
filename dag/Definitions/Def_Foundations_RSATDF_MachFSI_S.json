@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_MachFSI_S", "title": "RSA machine Samp: rejection sampling below n", "description": "An explicit tape machine drawing 2l*T coins and scanning T blocks for the first value below n, whose output law is exactly the x-loop xLoop rp n T, with a polynomial cost bound.", "tags": ["foundations", "rsa", "machines"]}
