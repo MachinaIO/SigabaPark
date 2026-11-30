@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_PadMachine","title":"HMAC XOR-pad preparation machine","description":"A bounded tape program forms the two keyed blocks using bitwise XOR and forwards the encoded message. Includes the deterministic run law and uniform polynomial cost.","tags":["foundations","prf","hmac","machines"]}

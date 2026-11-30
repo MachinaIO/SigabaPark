@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_Tape","title":"Fixed tape program for a PRF cascade round","description":"A parameter-independent round program parses the residual tuple of blocks, recovers the chaining value, and builds the next framed PRF call. Active and idle output laws and a quadratic clock are proved.","tags":["foundations","prf","cascade","machines"]}

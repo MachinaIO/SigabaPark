@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HMAC.nest_impl_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the two-cascade evaluator with the IV as both initial states and the corresponding key block prepended to each message."}
