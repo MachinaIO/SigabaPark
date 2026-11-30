@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PrefixTest","title":"Cascade prefix conflicts on tape","description":"An explicit bounded comparison detects strict prefixes in either direction directly on framed queries; the code length is linear in the common-prefix bound.","tags":["foundations","cascade","machines"]}

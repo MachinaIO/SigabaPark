@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PrivateState","title":"Cascade reduction law from empty private state","description":"The simulator lazily selects and retains the two hybrid indices on its first oracle call, with the full reduction output law for every adversary.","tags":["foundations","cascade","prf"]}
