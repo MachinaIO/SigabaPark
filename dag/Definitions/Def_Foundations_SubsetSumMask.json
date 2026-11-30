@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumMask",
+  "title": "SubsetSumMask",
+  "description": "Exact planted and uniform laws for a coordinate mask over a finite residue ring.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

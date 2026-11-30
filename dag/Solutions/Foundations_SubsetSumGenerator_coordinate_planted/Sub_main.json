@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.coordinate_planted",
+  "proof_type": "prove",
+  "explanation": "Coordinate masking gives the planted distribution for a correct seed bit (Section 3.7.2)."
+}

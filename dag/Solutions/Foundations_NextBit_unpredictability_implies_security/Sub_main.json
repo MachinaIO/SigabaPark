@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.unpredictability_implies_security",
+  "proof_type": "prove",
+  "explanation": "The hybrid bound for every bounded distinguisher (Theorem 3.6)."
+}

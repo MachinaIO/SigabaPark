@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NextBitHybrid",
+  "title": "NextBitHybrid",
+  "description": "Fixed-index reduction from distinguishing hybrids to predicting the next bit.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

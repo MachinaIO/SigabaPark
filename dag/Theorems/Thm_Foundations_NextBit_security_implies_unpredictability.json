@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NextBit.security_implies_unpredictability",
+  "title": "Theorem 3.4 — Adaptive next-bit prediction under generator security with bounded simulation cost",
+  "statement": "Adaptive next-bit prediction under generator security with bounded simulation cost."
+}

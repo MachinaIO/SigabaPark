@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.prime_search_reduction",
+  "proof_type": "prove",
+  "explanation": "A finite-clock distinguisher yields Goldreich–Levin preimage recovery with explicit loss at prime modulus (Section 3.7.2)."
+}

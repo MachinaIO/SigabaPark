@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AdaptiveNextBit",
+  "title": "AdaptiveNextBit",
+  "description": "Exact ideal success of every adaptive prefix predictor.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

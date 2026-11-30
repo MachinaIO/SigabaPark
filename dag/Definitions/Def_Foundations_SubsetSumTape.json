@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumTape",
+  "title": "SubsetSumTape",
+  "description": "Compiled accumulator with one modular addition per selected seed coordinate and explicit cost.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

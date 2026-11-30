@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NestedCipher.variable_length_disclosure",
+  "title": "Theorem 2.12 — Unrestricted nested encryption admits perfect distinguishing at every security level",
+  "statement": "Unrestricted nested encryption admits perfect distinguishing at every security level."
+}

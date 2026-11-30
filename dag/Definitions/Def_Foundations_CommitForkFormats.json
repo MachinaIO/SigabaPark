@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommitForkFormats",
+  "title": "CommitForkFormats",
+  "description": "Tape programs for encoding forked commitment openings.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

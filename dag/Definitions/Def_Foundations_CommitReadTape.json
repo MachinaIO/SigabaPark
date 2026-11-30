@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommitReadTape",
+  "title": "CommitReadTape",
+  "description": "Hiding reduction for a receiver in commitment-based coin flipping.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.implementation",
+  "proof_type": "prove",
+  "explanation": "The public-weight generator computes the modular subset sum in the Foundations interface with a uniform cost budget (Section 3.7.2)."
+}

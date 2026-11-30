@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NestedCipher.variable_length_disclosure",
+  "proof_type": "prove",
+  "explanation": "Unrestricted nested encryption admits perfect distinguishing at every security level (Theorem 2.12)."
+}

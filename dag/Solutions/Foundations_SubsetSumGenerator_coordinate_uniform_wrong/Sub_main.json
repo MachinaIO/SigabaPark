@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.coordinate_uniform_wrong",
+  "proof_type": "prove",
+  "explanation": "Coordinate masking gives the uniform distribution for the wrong seed bit (Section 3.7.2)."
+}
