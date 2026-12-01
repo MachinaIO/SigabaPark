@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarMachine",
+  "title": "HomScalarMachine",
+  "description": "Signed challenge ordering and modular inversion of the nonzero difference by a tape program.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

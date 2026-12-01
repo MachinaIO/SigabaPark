@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDKeyFork.key_extraction",
+  "proof_type": "prove",
+  "explanation": "The complete four-channel identification experiment over generated keys satisfies the tight repeated-verifier extraction bound."
+}

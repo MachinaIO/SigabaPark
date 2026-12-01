@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HomScalarProtocol.computed_sigma",
+  "proof_type": "prove",
+  "explanation": "Statistical homomorphism protocol security with computed extraction coefficients."
+}

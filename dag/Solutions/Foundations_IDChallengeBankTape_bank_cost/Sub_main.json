@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDChallengeBankTape.bank_cost",
+  "proof_type": "prove",
+  "explanation": "Physical challenge bank with ordered commitment logging and a quadratic cost bound."
+}

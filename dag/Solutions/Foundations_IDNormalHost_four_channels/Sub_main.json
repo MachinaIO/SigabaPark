@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNormalHost.four_channels",
+  "proof_type": "prove",
+  "explanation": "Exact four-channel repeated identification normalization for every native attacker."
+}

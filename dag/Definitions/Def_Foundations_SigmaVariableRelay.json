@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaVariableRelay",
+  "title": "SigmaVariableRelay",
+  "description": "Simulated passive identification with adversarially malformed or variable-width simulator outputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

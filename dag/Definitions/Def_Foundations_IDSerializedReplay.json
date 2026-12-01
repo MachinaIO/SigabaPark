@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSerializedReplay",
+  "title": "IDSerializedReplay",
+  "description": "Single transition table for direct replay from a pair of serialized words.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

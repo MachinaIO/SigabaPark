@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDFullFork.full_extraction",
+  "proof_type": "prove",
+  "explanation": "The full native four-channel experiment satisfies the tight repeated-verifier extraction bound for fixed keys."
+}

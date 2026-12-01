@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDFreshBudget",
+  "title": "IDFreshBudget",
+  "description": "The normalized four-channel client asks at most one challenge per slot on every possible path.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

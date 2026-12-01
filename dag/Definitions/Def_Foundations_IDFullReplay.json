@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDFullReplay",
+  "title": "IDFullReplay",
+  "description": "Presampling transcripts and saved private bits preserves the complete four-channel native experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

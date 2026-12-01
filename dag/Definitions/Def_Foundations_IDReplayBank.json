@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDReplayBank",
+  "title": "IDReplayBank",
+  "description": "Native machine replay with the entire chronological commitment log.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

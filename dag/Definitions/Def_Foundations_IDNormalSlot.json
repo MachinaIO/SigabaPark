@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNormalSlot",
+  "title": "IDNormalSlot",
+  "description": "Simulation of one native verifier slot with a single challenge and deterministic finish.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

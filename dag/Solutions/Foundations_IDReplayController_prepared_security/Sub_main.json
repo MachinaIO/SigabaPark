@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDReplayController.prepared_security",
+  "proof_type": "prove",
+  "explanation": "Deterministic replay with a prepared private coin tape and the named-verifier fork bound."
+}

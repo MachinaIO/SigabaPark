@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDReplayNative.serialized_run",
+  "proof_type": "prove",
+  "explanation": "Uniform fixed-clock machine for saved-coin replay on all native oracle channels."
+}

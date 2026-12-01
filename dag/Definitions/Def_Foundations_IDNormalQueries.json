@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNormalQueries",
+  "title": "IDNormalQueries",
+  "description": "Every native four-channel run is simulated with independent transcript draws and one challenge per newly opened slot.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
