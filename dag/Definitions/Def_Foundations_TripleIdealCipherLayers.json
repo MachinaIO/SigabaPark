@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherLayers",
+  "title": "Independent layer labels for conditioned triple encryption",
+  "description": "Independent layer labels for conditioned triple encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.twisted_chain_bound",
+  "proof_type": "prove",
+  "explanation": "Insert an inverse probe at each transformed output and a forward probe at each transformed input. The resulting transcript contains an ordinary chain and uses at most 3q calls."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherFrozen",
+  "title": "Freezing the standard permutation in the adaptive 3E experiment",
+  "description": "Freezing the standard permutation in the adaptive 3E experiment.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

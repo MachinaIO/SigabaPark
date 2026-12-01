@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.heavy_query_tail",
+  "proof_type": "prove",
+  "explanation": "Sum incidences between recorded public commands and each of the three secret labels, then bound the cardinality of the heavy tail."
+}
