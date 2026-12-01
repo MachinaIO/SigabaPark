@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSLinear", "title": "Weighted BLS signatures", "description": "Reconstructs signatures by scalar multiplication and addition on the encoded certified curve.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSCalls.accountable_query_budget", "proof_type": "prove", "explanation": "The accountable reduction reaches the ordinary BLS forgery event with at most one additional external query."}

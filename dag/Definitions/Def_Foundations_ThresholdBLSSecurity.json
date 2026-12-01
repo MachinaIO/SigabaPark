@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSecurity", "title": "Exact ROM reductions for Games 22.", "description": "Exact ROM reductions for Games 22.1 and 22.8. Hash and signing ports share the ordinary BLS table and all signing queries preserve its original quota.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSFixedMask.fixed_mask_success", "proof_type": "prove", "explanation": "A mask fixed independently of the ordinary challenger attains the full span-program BLS success probability."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRobust.blame_and_verification", "proof_type": "prove", "explanation": "The combiner identifies exactly the parties with invalid shares and every returned signature verifies."}
