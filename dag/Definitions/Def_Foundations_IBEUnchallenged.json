@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEUnchallenged",
+  "title": "Unchallenged clocked IBE executions",
+  "description": "The two adaptive challenger bits have the same probability on every transcript ending without a challenge.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeRawLaw",
+  "title": "Execution law of the co-CDH escrow machine",
+  "description": "For every public co-CDH challenge and every pair of masks, the raw machine emits exactly the encoded honest public view.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

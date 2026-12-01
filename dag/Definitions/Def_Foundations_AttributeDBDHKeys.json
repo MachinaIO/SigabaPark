@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributeDBDHKeys",
+  "title": "Adaptive key simulation for selective attribute DBDH",
+  "description": "Every unsatisfied monotone policy receives an identically distributed key through public second-group operations on the DBDH instance.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

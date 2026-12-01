@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBEUnchallenged.unchallenged",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBEUnchallenged.equal law to the parameters of the statement."
+}

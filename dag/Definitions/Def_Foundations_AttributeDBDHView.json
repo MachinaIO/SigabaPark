@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributeDBDHView",
+  "title": "Selective-attribute DBDH public view and random mask",
+  "description": "The real public parameters and ciphertext are obtained from an asymmetric DBDH challenge; a uniform target group mask hides the plaintext.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

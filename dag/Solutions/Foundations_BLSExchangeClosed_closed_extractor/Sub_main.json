@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSExchangeClosed.closed_extractor",
+  "proof_type": "prove",
+  "explanation": "Apply the verified BLSExchangeClosed.secure law to the parameters of the statement."
+}

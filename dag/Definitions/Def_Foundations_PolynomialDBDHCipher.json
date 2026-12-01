@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PolynomialDBDHCipher",
+  "title": "Polynomial-feature FE in the certified pairing target",
+  "description": "Target-group ElGamal coordinates support scalar functional keys and monomial lifting. Public encryption and key simulation use the supplied pairing challenge elements.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

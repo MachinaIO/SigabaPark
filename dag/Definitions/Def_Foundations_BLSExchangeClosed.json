@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeClosed",
+  "title": "Clocked co-CDH reduction for the full escrow view",
+  "description": "A concrete raw-word closed machine attains the honest extractor success on the actual certified co-CDH challenger using two bounded advice scalars; uniform polynomial constants precede all parameters.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

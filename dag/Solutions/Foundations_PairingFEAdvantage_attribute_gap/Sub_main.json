@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PairingFEAdvantage.attribute_gap",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PairingFEAdvantage.attribute_gap_bound law to the parameters of the statement."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeRawStages",
+  "title": "Raw-word optimistic exchange reduction",
+  "description": "An explicit sequence of five bounded arithmetic and routing stages builds the entire escrow view from the concatenated co-CDH challenge.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
