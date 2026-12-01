@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionCrossOpen.cross_sender_opening", "proof_type": "prove", "explanation": "Native signcryption opening with a caller-supplied sender key"}

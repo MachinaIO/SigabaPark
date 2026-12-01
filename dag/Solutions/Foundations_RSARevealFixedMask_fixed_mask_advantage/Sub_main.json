@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealFixedMask.fixed_mask_advantage", "proof_type": "prove", "explanation": "Fixing a single RSA reveal mask before key and challenge sampling"}

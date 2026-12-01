@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionCCAIdentityDriver.adaptive_sender_bound_cca", "proof_type": "prove", "explanation": "Raw two-channel signcryption identity reducer for adaptive CCA"}
