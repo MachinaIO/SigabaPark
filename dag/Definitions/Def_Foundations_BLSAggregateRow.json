@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRow",
+  "title": "Native correction of an aggregate BLS row",
+  "description": "Transfers a submitted key, conditionally subtracts the possession mask, and evaluates both curve contributions on normalized words; all branches use explicit tape programs.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

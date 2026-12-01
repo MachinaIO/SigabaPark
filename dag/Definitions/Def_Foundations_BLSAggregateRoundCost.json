@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRoundCost",
+  "title": "Uniform cost of a complete aggregate extraction round",
+  "description": "Includes two strict frame reads, row checks, three adaptive samples and the counted curve update.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

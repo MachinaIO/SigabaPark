@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSAggregateFoldMachine.adaptive_rows_law",
+  "proof_type": "prove",
+  "explanation": "Apply the native machine execution law with the shared dictionary and the stated capacity bounds."
+}

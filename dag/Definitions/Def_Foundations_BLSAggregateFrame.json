@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateFrame",
+  "title": "Strict native frame reader for aggregate vectors",
+  "description": "Returns the head word and the remaining raw vector after verifying exact round-trip reconstruction, including rejection of missing terminators.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

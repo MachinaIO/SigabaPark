@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateLoadCost",
+  "title": "Cost of the aggregate row dictionary reads",
+  "description": "Counts native key comparison, three shared private table accesses, and canonical coefficient encoding.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

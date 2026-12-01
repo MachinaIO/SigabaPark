@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateGuardedBound",
+  "title": "Joint success bound for fuel-guarded aggregate oracle execution",
+  "description": "Joint success bound for fuel-guarded aggregate oracle execution.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateChargeFacts",
+  "title": "Primitive charges of the aggregate stage instantiation",
+  "description": "Identifies the exact setup, terminal and public machines compiled by the driver and their public budgets.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

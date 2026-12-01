@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateFoldSpace",
+  "title": "Aggregate row fold resource invariant",
+  "description": "Every supported row update adds at most three dictionary entries and one selected row, and outputs a curve word bounded by the scalar evaluator clock.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateHost",
+  "title": "State and capacity laws for an aggregate forger host",
+  "description": "Installs fuel, serves the setup view and all public queries, and bounds the persistent state as the forger adapts.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

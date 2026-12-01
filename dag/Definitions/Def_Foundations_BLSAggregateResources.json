@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateResources",
+  "title": "Primitive input bounds for the aggregate host stages",
+  "description": "Controls setup, ordinary and possession services, and terminal extraction in terms of the public reduction parameters.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

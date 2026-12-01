@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePhysicalLaw",
+  "title": "Single physical driver law for a sampled aggregate starting state",
+  "description": "Single physical driver law for a sampled aggregate starting state.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

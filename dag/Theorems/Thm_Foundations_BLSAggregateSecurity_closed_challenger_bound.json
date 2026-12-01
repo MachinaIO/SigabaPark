@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateSecurity.closed_challenger_bound",
+  "title": "Boneh\u2013Shoup 15.2 for a closed aggregate co-CDH machine",
+  "statement": "With fewer submitted rows than the prime order, bounded message encodings and the stated subgroup, transfer and message machines, the native reduction attains the bounded-sampling aggregate forgery bound for either aggregate variant."
+}

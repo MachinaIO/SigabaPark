@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRound",
+  "title": "Streaming native aggregate row iteration",
+  "description": "Consumes a pair of raw vector frames, admits its submitted subgroup key and message, loads adaptive private entries, and threads the updated correction, count and table.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSAggregatePublic.oracle_bank_law",
+  "proof_type": "prove",
+  "explanation": "Apply the native machine execution law with the shared dictionary and the stated capacity bounds."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateTotal",
+  "title": "End-to-end primitive cost of the aggregate BLS reduction",
+  "description": "Uniform polynomial bound in arithmetic, transfer and recognition charges, adversary cost and derived wire and table capacities.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

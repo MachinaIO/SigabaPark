@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateCostComposition",
+  "title": "Composition of the aggregate driver and primitive bounds",
+  "description": "Identifies the actual closed program and composes the two numerical uniform bounds.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

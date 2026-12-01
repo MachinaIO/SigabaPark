@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateEnvelopeCost",
+  "title": "Fuel and closed driver overhead for aggregate BLS",
+  "description": "Controls state framing, fetch, query port wrappers and the terminal wrapper using their input lengths and inner machine costs.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

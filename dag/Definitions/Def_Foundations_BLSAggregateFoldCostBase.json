@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateFoldCostBase",
+  "title": "Aggregate fold cost parameters",
+  "description": "Resources shared by the uniformly bounded native aggregate row and terminal stages.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}
