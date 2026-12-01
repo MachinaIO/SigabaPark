@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSelectedCosts", "title": "Bound the capped masked sampler and width conversion uniformly.", "description": "Uniform bounds for the sampler, G2 commitments, compact encoding and G1/G2 scalar inputs used by the runtime-selected installer.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSelectedView", "title": "Assemble the public view and private signing record for the original coalition.", "description": "Build the exact grouped public view while retaining only the scalar tapes and owner schedule required by the adaptive signing relay.", "tags": ["threshold", "signatures", "pairings"]}

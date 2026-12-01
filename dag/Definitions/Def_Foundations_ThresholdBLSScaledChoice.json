@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSScaledChoice", "title": "Integrate a pointwise multiplicative event bound over an arbitrary selector.", "description": "Integrate a pointwise success bound over an arbitrary selector distribution without introducing a loss for choosing a roster or for choosing a coalition.", "tags": ["threshold", "signatures", "pairings"]}

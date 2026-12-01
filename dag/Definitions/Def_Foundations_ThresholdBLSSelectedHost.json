@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSelectedHost", "title": "Run the original adaptive adversary on the selected public view and simulate its entire transcript.", "description": "The same compiled adaptive host executes the transcript of every source-selected grouped roster, including malformed requests and quota exhaustion.", "tags": ["threshold", "signatures", "pairings"]}

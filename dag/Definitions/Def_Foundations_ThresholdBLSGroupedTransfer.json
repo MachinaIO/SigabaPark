@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSGroupedTransfer", "title": "Average every selected grouped trial to obtain the ordinary BLS forgery bound.", "description": "End-to-end game loss for the compiled grouped reduction, integrating over every raw first-stage output, the ordinary BLS key and the shared random oracle.", "tags": ["threshold", "signatures", "pairings"]}
