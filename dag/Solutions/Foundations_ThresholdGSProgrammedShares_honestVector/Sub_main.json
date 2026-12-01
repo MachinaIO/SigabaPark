@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammedShares.honestVector", "proof_type": "prove", "explanation": "Every honest share request reaches the common proof algorithm with its witness and corrected statement while retaining shared state."}

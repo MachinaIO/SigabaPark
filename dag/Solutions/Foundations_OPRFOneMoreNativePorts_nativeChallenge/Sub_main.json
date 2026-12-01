@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreNativePorts.nativeChallenge", "proof_type": "prove", "explanation": "The forwarding tape returns a fresh encoded challenge, appends it exactly once, and preserves the private register."}
