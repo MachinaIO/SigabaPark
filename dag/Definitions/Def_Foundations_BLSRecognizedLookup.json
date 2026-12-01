@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSRecognizedLookup","title":"Full BLS private dictionary with costed admission","description":"A single closed machine realizes bounded first-use sampling and persistent lookup on raw, arbitrary injectively encoded messages. A rejected word returns the supplied fallback state exactly.","tags":["foundations","signature","random-oracle","machine"]}

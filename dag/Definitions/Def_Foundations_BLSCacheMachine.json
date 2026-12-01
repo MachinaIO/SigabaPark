@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSCacheMachine","title":"Clocked shared lookup and insertion of BLS marks and masks","description":"A single tape program looks up a message, keeps the existing secret entry on a hit and prepends the supplied entry on a miss; its cost is polynomial in entry width and maximum number of calls.","tags":["foundations","signature","machine","random-oracle"]}

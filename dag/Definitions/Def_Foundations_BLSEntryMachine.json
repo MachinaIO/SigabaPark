@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSEntryMachine","title":"Joined clocked BLS private entry sampler","description":"A single tape machine independently samples a bounded mark index and a scalar, tests the index for zero, and frames the marked scalar for the shared table.","tags":["foundations","signature","machine"]}

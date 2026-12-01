@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSBoundedReduction","title":"Bounded BLS private table sampling","description":"Bounds the output mass lost by a clocked mark sampler and scalar sampler across every query of an adaptive BLS forgery machine, including its final extraction.","tags":["foundations","signature","random-oracle","reduction"]}

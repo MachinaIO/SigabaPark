@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateClient","title":"Adaptive private-table aggregate BLS client","description":"The aggregate signing port, message and possession hash ports, key setup and raw aggregate extractor all obtain their marks and masks through a single indexed table.","tags":["foundations","signature","random-oracle","reduction"]}

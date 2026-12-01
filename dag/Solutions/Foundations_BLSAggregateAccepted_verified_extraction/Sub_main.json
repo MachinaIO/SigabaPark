@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSAggregateAccepted.verified_extraction",
+  "proof_type": "prove",
+  "explanation": "For either aggregate scheme, accepted proof words, a verified aggregate signature, a selected honest entry and a list shorter than q suffice for the public correction and extraction computation to return the co-CDH answer."
+}

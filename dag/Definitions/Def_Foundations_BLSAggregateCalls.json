@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateCalls","title":"Adaptive aggregate private table query bound","description":"The shared private oracle client charges two lookups per adversarial step and three per submitted aggregate row.","tags":["foundations","signature","random-oracle","reduction"]}

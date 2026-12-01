@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAdmission","title":"Compiled costed BLS image-admission stage","description":"Runs a supplied raw-word recognition machine and preserves the previous state on rejected input, with a uniform polynomial bound in recognizer cost, admitted action cost bound and packet size.","tags":["foundations","signature","machine"]}

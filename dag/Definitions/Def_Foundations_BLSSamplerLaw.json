@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSSamplerLaw","title":"Pointwise multiplicative accuracy of the BLS bounded sampler","description":"Every in-range residue has its exact uniform probability multiplied by the non-timeout mass, with an additional fallback contribution at zero; proves the finite-scalar lower bound for rare events.","tags":["foundations","signature","probability"]}

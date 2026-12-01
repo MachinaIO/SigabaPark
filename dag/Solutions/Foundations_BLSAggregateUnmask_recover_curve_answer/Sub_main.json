@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSAggregateUnmask.recover_curve_answer",
+  "proof_type": "prove",
+  "explanation": "Given the public encoded aggregate and correction point and a nonzero selection count below the group order, the two scalar-machine calls recover the encoded challenge product."
+}

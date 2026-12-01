@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSSharedHost","title":"Joint signing and dictionary state for the native BLS forger","description":"Both bounded online solvers execute the original forger on a single state containing signing history and the shared table carried into final extraction.","tags":["foundations","signature","random-oracle","machine"]}

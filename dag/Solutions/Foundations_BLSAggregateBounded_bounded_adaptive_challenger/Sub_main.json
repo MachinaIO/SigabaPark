@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSAggregateBounded.bounded_adaptive_challenger",
+  "proof_type": "prove",
+  "explanation": "For either aggregate scheme with N below the subgroup order, the shared-table reduction samples entries with a logarithmic retry budget and bounds eligible forgery probability by 2.721(Q+1) times its success on the certified co-CDH challenge."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateBounded","title":"Bounded adaptive aggregate BLS reduction","description":"A bounded retry sampler at each lazy table miss gives explicit multiplicative survival for both adaptive aggregate games against the certified co-CDH challenger.","tags":["foundations","signature","random-oracle","reduction"]}

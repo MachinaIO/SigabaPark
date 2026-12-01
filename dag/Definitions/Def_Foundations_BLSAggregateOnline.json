@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateOnline","title":"Shared lazy random oracle for aggregate BLS","description":"The online solver samples one private dictionary across every port and the final output and exactly realizes the independent eager reference simulation.","tags":["foundations","signature","random-oracle","reduction"]}

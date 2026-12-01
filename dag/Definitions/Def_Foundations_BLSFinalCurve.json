@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSFinalCurve","title":"Terminal BLS curve extraction on encoded signatures","description":"Compiled mask subtraction, wire routing and a curve scalar evaluation recover the co-CDH word from every accepted marked signature in the BLS reduction.","tags":["foundations","signature","pairing","machine"]}

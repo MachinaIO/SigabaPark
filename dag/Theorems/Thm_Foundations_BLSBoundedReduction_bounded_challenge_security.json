@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSBoundedReduction.bounded_challenge_security",
+  "title": "Security loss of bounded online BLS sampling",
+  "statement": "For bounded mark and mask samples, the BLS forgery probability scaled by the survival factor is at most 2.72(Q+1) times online co-CDH acceptance."
+}
