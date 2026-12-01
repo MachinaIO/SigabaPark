@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPSearchReadHit.three_port_public_hit", "title": "Adaptive SAEP+ three-port challenge-to-public-hit comparison", "statement": "For a clocked adversary running the public SAEP+ decryption simulator, deleting challenge bindings costs the public-hit probability in the unprogrammed experiment plus one inverse seed-space per adversary step."}

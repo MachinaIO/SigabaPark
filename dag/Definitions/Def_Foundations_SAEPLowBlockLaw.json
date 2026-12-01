@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPLowBlockLaw","title":"Transfer of uniform padded low-block prediction to RSA units","description":"Relates prediction of the low block of a uniformly sampled big-endian SAEP+ word to the score on a uniform RSA unit, with explicit modulus-dependent nonunit loss.","tags":["foundations","rsa","random-oracle-model"]}

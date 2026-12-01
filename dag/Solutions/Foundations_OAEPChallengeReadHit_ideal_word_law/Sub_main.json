@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPChallengeReadHit.ideal_word_law", "proof_type": "prove", "explanation": "For every valid message the unprogrammed word in the challenge comparison is uniform over the padded width."}

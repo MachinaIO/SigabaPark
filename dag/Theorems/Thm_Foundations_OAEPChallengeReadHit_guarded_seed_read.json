@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPChallengeReadHit.guarded_seed_read", "title": "Guarded OAEP challenge seed-read comparison", "statement": "Retaining the right-mask binding, removing the challenge seed binding changes any adaptive continuation only up to its chance of reading that address."}

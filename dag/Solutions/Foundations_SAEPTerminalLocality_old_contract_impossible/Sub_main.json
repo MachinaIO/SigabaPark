@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPTerminalLocality.old_contract_impossible", "proof_type": "prove", "explanation": "For modulus 35 and high-block parameter one, arbitrary predictor-answer lengths prevent any fixed-clock decoder from satisfying the unrestricted contract."}

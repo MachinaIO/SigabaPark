@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPCacheLowBlock.uniform_cache_reduction", "title": "Uniform native SAEP+ address-suffix reduction", "statement": "If any stored ROM address has the challenge low block as suffix after stripping a fixed prefix width, a single polynomial-cost predictor attains the stated average RSA unit score."}

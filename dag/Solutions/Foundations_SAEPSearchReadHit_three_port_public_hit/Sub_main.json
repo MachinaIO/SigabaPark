@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPSearchReadHit.three_port_public_hit", "proof_type": "prove", "explanation": "For a clocked adversary running the public SAEP+ decryption simulator, deleting challenge bindings costs the public-hit probability in the unprogrammed experiment plus one inverse seed-space per adversary step."}

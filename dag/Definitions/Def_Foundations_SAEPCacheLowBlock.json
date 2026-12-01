@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPCacheLowBlock","title":"Extracting an RSA low block from a shared ROM transcript","description":"Selects a single cache slot after averaging over RSA keys and uniform padded words and bounds its hit probability by the actual native word predictor on uniformly random RSA units.","tags":["foundations","rsa","random-oracle-model"]}

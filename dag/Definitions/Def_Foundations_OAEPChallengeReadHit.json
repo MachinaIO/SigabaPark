@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChallengeReadHit","title":"Removing planted challenge bindings in adaptive ROM continuations","description":"Bounds the change of an output event after a SAEP+ challenge by subsequent public or private reads at its two hidden addresses in the unprogrammed continuation, for arbitrary earlier oracle state.","tags":["foundations","random-oracle-model"]}

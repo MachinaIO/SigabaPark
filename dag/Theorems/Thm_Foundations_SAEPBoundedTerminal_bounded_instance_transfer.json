@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPBoundedTerminal.bounded_instance_transfer", "title": "RSA instance transfer for a bounded terminal decoder", "statement": "The blinded two-prediction driver transfers to RSA inversion using a decoder certified on answers up to the predictor clock."}
