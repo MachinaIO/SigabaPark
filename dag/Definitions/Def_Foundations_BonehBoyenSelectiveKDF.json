@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSelectiveKDF",
+  "title": "Selective KDF product-header rejection",
+  "description": "An element-only matcher with the graph test law converts a native product-domain KDF ticket to the correlated selective-header hybrid with acceptance mass one over q.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

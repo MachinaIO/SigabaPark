@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinIndexPrivacy",
+  "title": "Native three-port privacy with the pre-reserved pairing point",
+  "description": "The native privacy output law is preserved when all private and public hash requests use the same index-programmed cache with a pre-sampled DBDH exponent.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

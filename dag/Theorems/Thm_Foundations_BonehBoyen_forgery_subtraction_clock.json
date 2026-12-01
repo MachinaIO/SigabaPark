@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.forgery_subtraction_clock",
+  "title": "Forgery subtraction clock",
+  "statement": "Two clocked multiply-add calls subtract the public quotient point and rescale the difference."
+}

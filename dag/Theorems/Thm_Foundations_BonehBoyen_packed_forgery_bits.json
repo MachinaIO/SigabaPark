@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.packed_forgery_bits",
+  "title": "Packed forgery bits",
+  "statement": "The fixed-generator q-SDH assumption bounds packed valid fresh-tag forgery tapes after charging input framing and clocked output extraction."
+}

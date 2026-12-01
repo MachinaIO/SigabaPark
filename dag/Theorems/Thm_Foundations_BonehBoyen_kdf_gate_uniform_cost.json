@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.kdf_gate_uniform_cost",
+  "title": "Kdf gate uniform cost",
+  "statement": "The two-call pairing comparison has uniform polynomial cost including the supplied evaluator."
+}

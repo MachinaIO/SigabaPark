@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.forgery_subtraction_clock",
+  "proof_type": "prove",
+  "explanation": "Two clocked multiply-add calls subtract the public quotient point and rescale the difference."
+}

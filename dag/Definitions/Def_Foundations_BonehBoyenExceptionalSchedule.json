@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenExceptionalSchedule",
+  "title": "Exceptional BB scheduling roots",
+  "description": "The public coefficient list evaluates to the product of all scheduled linear factors. For any fixed root schedule, an independently uniform exponent zeros the commitment with probability at most the schedule length divided by the field order.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

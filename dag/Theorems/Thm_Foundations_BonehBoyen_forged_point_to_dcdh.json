@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.forged_point_to_dcdh",
+  "title": "Forged point to dcdh",
+  "statement": "A fresh accepted nonce and its quotient point, the public powers and two pairings give the d-CDH target element."
+}

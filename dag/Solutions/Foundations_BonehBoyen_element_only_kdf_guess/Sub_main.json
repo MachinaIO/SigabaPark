@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.element_only_kdf_guess",
+  "proof_type": "prove",
+  "explanation": "Two costed pairing calls test the correlation using only the header words and a known shift, yielding the exact accepted output mass for the adaptive selective client."
+}

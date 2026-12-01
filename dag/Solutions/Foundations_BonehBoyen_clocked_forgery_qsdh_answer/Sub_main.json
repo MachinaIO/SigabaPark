@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.clocked_forgery_qsdh_answer",
+  "proof_type": "prove",
+  "explanation": "The clocked output circuit produces a word accepted by the original q-SDH challenger from a verified fresh-tag forgery and its public quotient data."
+}

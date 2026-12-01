@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.certified_forgery_target",
+  "title": "Certified forgery target",
+  "statement": "Pairing the corrected source points with the two unchanged twist inputs and multiplying the results yields the encoded d-CDH target."
+}

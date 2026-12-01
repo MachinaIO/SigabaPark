@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.element_only_kdf_guess",
+  "title": "Element only kdf guess",
+  "statement": "Two costed pairing calls test the correlation using only the header words and a known shift, yielding the exact accepted output mass for the adaptive selective client."
+}

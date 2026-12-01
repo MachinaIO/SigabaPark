@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.accepted_kdf_subdistribution",
+  "title": "Accepted kdf subdistribution",
+  "statement": "An element-only matcher with the graph test law converts a native product-domain KDF ticket to the correlated selective-header hybrid with acceptance mass one over q."
+}

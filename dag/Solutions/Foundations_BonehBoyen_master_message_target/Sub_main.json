@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.master_message_target",
+  "proof_type": "prove",
+  "explanation": "A disclosed master exponent as the forged message yields the same d-CDH target directly."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenForgeryCost",
+  "title": "Uniform cost of the q-SDH forgery output reduction",
+  "description": "The fixed-generator q-SDH assumption bounds packed valid fresh-tag forgery tapes after charging input framing and clocked output extraction.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

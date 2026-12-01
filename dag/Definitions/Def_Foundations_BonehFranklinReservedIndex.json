@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinReservedIndex",
+  "title": "A pre-reserved DBDH exponent in the adaptive lazy ROM",
+  "description": "Reserving a scalar at one first-lookup index has exactly the randomized state refinement of ordinary memoization under an arbitrary adaptive oracle client.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

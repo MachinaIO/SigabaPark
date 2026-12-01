@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.rom_guess_event_probability",
+  "title": "Rom guess event probability",
+  "statement": "The protected native privacy event probability scales by exactly the reciprocal of the first-lookup index budget for all events requiring a legal selected target."
+}

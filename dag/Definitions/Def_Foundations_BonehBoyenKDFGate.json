@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenKDFGate",
+  "title": "Clocked pairing membership check for selective KDF headers",
+  "description": "Two costed pairing calls test the correlation using only the header words and a known shift, yielding the exact accepted output mass for the adaptive selective client. The two-call pairing comparison has uniform polynomial cost including the supplied evaluator.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}
