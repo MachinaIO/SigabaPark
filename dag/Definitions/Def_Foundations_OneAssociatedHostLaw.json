@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedHostLaw",
+  "title": "Real one-time MAC host and replay-state agreement",
+  "description": "On an admitted challenge, the native cipher and host signature create exactly the same ciphertext, AD and tag in the MAC history and the inlined replay row.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

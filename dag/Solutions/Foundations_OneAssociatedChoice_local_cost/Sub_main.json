@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedChoice.local_cost",
+  "proof_type": "prove",
+  "explanation": "Concrete bit-cost bound for the locally executed challenge selection, ciphertext generation and host request serialization."
+}

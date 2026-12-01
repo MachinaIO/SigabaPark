@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisLaneRisk.bounded_bounded",
+  "title": "Adaptive hashed-IV birthday bound including the reserved lane",
+  "statement": "For an adaptive nonce-respecting schedule of nonempty hashed IVs, the probability of collision at any point, including the hash-key lane, is at most choose(Q+1,2)(B+1)/2^96."
+}

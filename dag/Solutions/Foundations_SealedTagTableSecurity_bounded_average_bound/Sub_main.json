@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTableSecurity.bounded_average_bound",
+  "proof_type": "prove",
+  "explanation": "The actual terminal MAC acceptance probability is bounded by the IV birthday term, one MAC signing experiment per clock and a concrete fresh-pad forgery budget."
+}

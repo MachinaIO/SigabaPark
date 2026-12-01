@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedHostLaw.bounded_coupled",
+  "proof_type": "prove",
+  "explanation": "On an admitted challenge, the native cipher and host signature create exactly the same ciphertext, AD and tag in the MAC history and the inlined replay row."
+}

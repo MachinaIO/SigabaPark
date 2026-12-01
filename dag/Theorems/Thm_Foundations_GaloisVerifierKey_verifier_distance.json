@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisVerifierKey.verifier_distance",
+  "title": "Distance bound preserving the secret GHASH verifier key",
+  "statement": "For an adaptive mixed-IV policy, transfer a terminal predicate depending jointly on the private GHASH key and public shortened-tag transcript from the single random primitive table to the independent ideal game."
+}

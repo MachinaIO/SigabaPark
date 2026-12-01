@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedAdmission.bounded_resources",
+  "proof_type": "prove",
+  "explanation": "Bound the cost of checking the full finite grammar in terms of the allowed frame patterns, uniformly in request and history."
+}

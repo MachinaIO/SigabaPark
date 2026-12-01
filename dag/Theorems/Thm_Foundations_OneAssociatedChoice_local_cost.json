@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedChoice.local_cost",
+  "title": "Cost of selected-message encryption and request preparation",
+  "statement": "Concrete bit-cost bound for the locally executed challenge selection, ciphertext generation and host request serialization."
+}

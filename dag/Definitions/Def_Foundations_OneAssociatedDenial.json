@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedDenial",
+  "title": "Compiled semantic decryption channel",
+  "description": "The bounded forwarding routine handles malformed requests, forbidden associated-data lengths and ciphertext replay. All other decryption queries return the canonical rejection bit.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

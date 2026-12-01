@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisShortLane",
+  "title": "Mixed 96-bit and hashed-variable-IV GCM privacy",
+  "description": "Adaptive nonce-respecting encryption with shortened tags has a PRP gap, block birthday charge and a mixed-IV high-lane charge. Fixed 96-bit IVs are permitted outside the reserved high field, and nonempty hashed IVs may have any admitted variable length.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

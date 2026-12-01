@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedAdmission.bounded_run",
+  "proof_type": "prove",
+  "explanation": "A six-tape grammar decides admission on all bitstrings, including malformed triples, disallowed lengths and previously used challenge slots."
+}

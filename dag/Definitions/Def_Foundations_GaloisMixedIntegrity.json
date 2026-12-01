@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisMixedIntegrity",
+  "title": "Real GCM integrity for fresh and reused variable IVs and truncated tags",
+  "description": "Verify a single adaptive arbitrary-IV forgery after Q encryption answers. With nonce discipline on the extended ideal schedule, the bound is one PRP gap, choose(N,2)/2^128, choose(Q+2,2)(B+1)/2^96 and (M+1)/2^t, where N=1+(Q+1)(L+2).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

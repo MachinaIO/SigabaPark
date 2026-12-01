@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisLaneCoupling",
+  "title": "Adaptive variable-IV GCM transcript coupling",
+  "description": "For a single shared uniform block table, the entire adaptive ciphertext and shortened-tag transcript including abort is identical to independently sampled ciphertexts and tags up to the first overlap with a used or reserved high counter lane.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

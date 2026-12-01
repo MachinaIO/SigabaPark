@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisTerminalProbe",
+  "title": "Append a nonce probe after forgery commitment",
+  "description": "A bounded adaptive policy that issues one terminal encryption probe is exactly ordinary encryption followed by that single query. Its choice is a function of the original completed transcript.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

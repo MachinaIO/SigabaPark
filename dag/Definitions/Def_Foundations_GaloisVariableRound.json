@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisVariableRound",
+  "title": "Variable-IV GCM primitive-call accounting",
+  "description": "Derive the initial counter from the actual hash key, then evaluate the mask and occupied inc32 payload positions. Each record uses at most ceil(length/16)+2 primitive calls.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

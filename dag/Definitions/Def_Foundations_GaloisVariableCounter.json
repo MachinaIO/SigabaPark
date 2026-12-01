@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisVariableCounter",
+  "title": "Intersection of adaptively selected GCM counter ranges",
+  "description": "For each pair of distinct IVs with at least one nonempty hashed IV, bound overlap anywhere in the requested inc32 ranges. One union bound covers all pairs and includes mixed fixed-length and hashed IVs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

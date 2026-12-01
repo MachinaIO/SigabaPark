@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSealTape.compiled_signing",
+  "title": "Costed signing and replay recording for a challenge",
+  "statement": "The concrete bit machine runs the local algorithms on canonical tape inputs and returns both the public ciphertext and its replay record. Its bound includes all compilation and local algorithm costs."
+}

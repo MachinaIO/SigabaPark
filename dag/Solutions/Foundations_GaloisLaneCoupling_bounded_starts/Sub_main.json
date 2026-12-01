@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisLaneCoupling.bounded_starts",
+  "proof_type": "prove",
+  "explanation": "For a single shared uniform block table, the entire adaptive ciphertext and shortened-tag transcript including abort is identical to independently sampled ciphertexts and tags up to the first overlap with a used or reserved high counter lane."
+}

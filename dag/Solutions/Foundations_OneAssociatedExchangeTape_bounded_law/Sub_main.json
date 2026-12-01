@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedExchangeTape.bounded_law",
+  "proof_type": "prove",
+  "explanation": "Decode the retained ciphertext/AD pair, frame the host signature with the ciphertext, and preserve both the response and exact replay record on their inliner tapes."
+}

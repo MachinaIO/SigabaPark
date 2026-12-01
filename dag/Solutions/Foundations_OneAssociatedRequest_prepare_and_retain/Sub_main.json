@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedRequest.prepare_and_retain",
+  "proof_type": "prove",
+  "explanation": "Encrypt the selected runtime message, then deliver the exact canonical MAC request and an independent retained copy with an explicit machine bound."
+}

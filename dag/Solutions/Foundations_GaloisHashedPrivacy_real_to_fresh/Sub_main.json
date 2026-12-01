@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisHashedPrivacy.real_to_fresh",
+  "proof_type": "prove",
+  "explanation": "For tag width t and fresh nonempty hashed IVs of up to B hashed blocks, a real transcript differs from independent ciphertexts and prefixes by a single PRP gap, choose(N,2)/2^128 and choose(Q+1,2)(B+1)/2^96, with N=Q(L+2)."
+}

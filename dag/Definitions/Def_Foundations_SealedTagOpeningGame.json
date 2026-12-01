@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagOpeningGame",
+  "title": "Exact terminal ciphertext-integrity trial",
+  "description": "Parse a candidate ciphertext, enforce the replay and width checks, and evaluate the MAC candidate under its actual terminal pad.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}
