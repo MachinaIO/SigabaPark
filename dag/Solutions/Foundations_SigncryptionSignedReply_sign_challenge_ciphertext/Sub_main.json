@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionSignedReply.sign_challenge_ciphertext", "proof_type": "prove", "explanation": "Signing the live challenge ciphertext for the protected recipient"}

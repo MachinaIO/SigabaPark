@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleVisitLoopRun.whole_path_tape_assignment", "proof_type": "prove", "explanation": "Native assignment of every prefix in the requested Merkle path"}
