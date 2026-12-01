@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSCCABatchResume.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The suspended record retains the actual list, shared ROM state, pre-batch frames and live continuation. The terminal case retains the original output. After the first legal batch, the remaining machine can run using public encryption and hashing alone."
+}

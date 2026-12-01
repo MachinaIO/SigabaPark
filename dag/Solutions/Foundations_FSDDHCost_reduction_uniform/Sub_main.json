@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSDDHCost.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The polynomial accounts for routing the three raw group words, obtaining the adaptive messages, multiplying by the DDH mask and resuming the test. Both stage machines contribute their own description lengths and clocks."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSRandomDispatch",
+  "title": "One native tape for the uniform Fiat–Shamir pivot",
+  "description": "A single transition table reads k private coins before entering one of the fixed-pivot dispatchers. It runs the guest on its unchanged input, with fresh independent coins and the original oracle state. Clocks include the sampling phase even when k is zero.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

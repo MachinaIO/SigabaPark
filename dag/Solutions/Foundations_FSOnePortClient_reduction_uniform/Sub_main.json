@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOnePortClient.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The two tagged guest channels are inlined into a single real transcript channel. The local stage interface concerns individual serialized prepare and resume packets. Given implementations of these stages, the same tape works in both challenger worlds."
+}

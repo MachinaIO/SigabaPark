@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSStableBranches.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The two signature runs share their signing bank and guest coins. The identification game uses one serialized run. The cache, fork scheduler and verifier are stateful experiment handlers. The bounds charge the signing-programming and transcript errors."
+}

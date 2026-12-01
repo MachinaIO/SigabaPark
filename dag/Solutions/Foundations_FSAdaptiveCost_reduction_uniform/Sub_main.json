@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSAdaptiveCost.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The bound counts the source machine, number of pivot slots, actual guest input, local packet capacity and three stage machines. Constants precede all these inputs and are shared by the two transcript worlds."
+}

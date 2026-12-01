@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSGuestInput.reduction_uniform",
+  "title": "Hardwiring the guest input of a ROM reduction",
+  "statement": "The guest's read-only input head is stored in finite control. This permits a one-port challenger to provide its prescribed parameter word while the guest sees the original NIZK parameter word and receives all actual answers. The clock is preserved and the extra description cost is quadratic in the word length."
+}

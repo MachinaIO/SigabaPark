@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSHVZKPackets",
+  "title": "Single external call protocol for adaptive computational HVZK in the ROM",
+  "description": "The prepare stage computes ordinary local answers or forms the one valid transcript request. Every other exchange sends the empty malformed request, which preserves the external challenger's history. The resume stage needs only the saved label or answer, saved ROM, and incoming transcript.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

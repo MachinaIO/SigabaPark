@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSOnePortClient.reduction_uniform",
+  "title": "One-port tape assembly for the adaptive ROM hybrid",
+  "statement": "The two tagged guest channels are inlined into a single real transcript channel. The local stage interface concerns individual serialized prepare and resume packets. Given implementations of these stages, the same tape works in both challenger worlds."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSDDHBits.reduction_uniform",
+  "title": "Uniform DDH bit bound for the native ElGamal challenge stages",
+  "statement": "The two real-vs-random tests have a common ideal output law. Combining their squared gains incurs a factor four with both costs bounded by the same polynomial, or two bits in the stable cost-over-squared-advantage measure."
+}

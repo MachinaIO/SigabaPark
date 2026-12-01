@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSDDHMachine.reduction_uniform",
+  "title": "Native DDH input, message selection and multiplicative ElGamal challenge",
+  "statement": "The public-key stage obtains the two adaptive group messages and its saved state. A wire program stores the entire DDH input, selects the specified message, and invokes modular arithmetic on the supplied third group word. The continuation receives the saved state, public key, ephemeral component, and masked message. No exponent of the DDH challenge is an input."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSHVZKDispatch.reduction_uniform",
+  "title": "Adaptive computational-HVZK proof routing in the random-oracle model",
+  "statement": "A clocked native guest tags proof submissions before the pivot, at the pivot, and after it. The service needs only the shared ROM state and the actual one-use challenger's consumed bit. The host has no query counter or hidden slot parameter. Malformed proof calls still advance the tape's control."
+}

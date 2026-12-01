@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSReplayPassCost.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The loader reads two frames, including every saved private bit and the public input. Its cost is linear in the source machine cost plus the serialized input length. The transition table covers both original ports."
+}
