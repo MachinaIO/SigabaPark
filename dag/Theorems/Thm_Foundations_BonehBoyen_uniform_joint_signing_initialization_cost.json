@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.uniform_joint_signing_initialization_cost",
+  "title": "Uniform joint signing initialization cost",
+  "statement": "A single uniform polynomial bounds the entire joint verification key and programmed queue initializer including every intermediate packet carry."
+}

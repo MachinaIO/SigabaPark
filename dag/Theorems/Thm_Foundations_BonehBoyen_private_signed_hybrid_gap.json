@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.private_signed_hybrid_gap",
+  "title": "Private signed hybrid gap",
+  "statement": "The signed native privacy gap decomposes into stopped DBDH, KDF and cipher gaps with explicit clock weights."
+}

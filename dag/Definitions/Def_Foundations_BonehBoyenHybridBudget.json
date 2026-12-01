@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenHybridBudget",
+  "title": "Boneh Boyen Hybrid Budget",
+  "description": "The general product-domain KDF hybrid charges the graph loss only on KDF terms and includes the pairing comparator cost. The signed native privacy gap decomposes into stopped DBDH, KDF and cipher gaps with explicit clock weights.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

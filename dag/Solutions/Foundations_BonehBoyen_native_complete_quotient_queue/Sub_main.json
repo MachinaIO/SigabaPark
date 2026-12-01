@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_complete_quotient_queue",
+  "proof_type": "prove",
+  "explanation": "A bounded map loop constructs the entire chronological quotient queue from the same raw hardness instance, including repeated tags."
+}

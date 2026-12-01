@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.uniform_power_accumulator_cost",
+  "proof_type": "prove",
+  "explanation": "A uniform polynomial bounds the accumulator in source arithmetic costs and public widths."
+}

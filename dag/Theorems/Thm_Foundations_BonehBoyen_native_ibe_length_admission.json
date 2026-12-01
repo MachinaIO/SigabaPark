@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_ibe_length_admission",
+  "title": "Native ibe length admission",
+  "statement": "A bounded tape enforces the complete native identity or message length set on an oracle request."
+}

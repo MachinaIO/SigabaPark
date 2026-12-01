@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenStrongTicketSigning",
+  "title": "Boneh Boyen Strong Ticket Signing",
+  "description": "Public twist comparison and clocked quotient evaluation on the native d-CDH ticket preserve the adaptive polynomial signing transcript through the final verifier.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSlotBatch",
+  "title": "Boneh Boyen Slot Batch",
+  "description": "A bounded map loop constructs the entire chronological quotient queue from the same raw hardness instance, including repeated tags.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

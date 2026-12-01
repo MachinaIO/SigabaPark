@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_ibe_length_cost",
+  "title": "Native ibe length cost",
+  "statement": "The domain membership program has quadratic cost in the unary encoding of the supported lengths."
+}

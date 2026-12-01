@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.uniform_joint_signing_initialization_cost",
+  "proof_type": "prove",
+  "explanation": "A single uniform polynomial bounds the entire joint verification key and programmed queue initializer including every intermediate packet carry."
+}

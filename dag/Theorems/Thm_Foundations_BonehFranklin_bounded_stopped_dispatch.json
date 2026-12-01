@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.bounded_stopped_dispatch",
+  "title": "Bounded stopped dispatch",
+  "statement": "All adaptive stopped dispatch branches preserve the reference trace up to the stated bounded sampling loss."
+}

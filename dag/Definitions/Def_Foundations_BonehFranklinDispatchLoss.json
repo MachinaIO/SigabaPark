@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinDispatchLoss",
+  "title": "Boneh Franklin Dispatch Loss",
+  "description": "The native signed hybrid identity incurs explicit two-sided additive error from bounded stopped dispatch.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

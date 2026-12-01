@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.bounded_stopped_ticket_acceptance",
+  "proof_type": "prove",
+  "explanation": "The native target event transfers to the stopped dispatcher with explicit clock loss."
+}

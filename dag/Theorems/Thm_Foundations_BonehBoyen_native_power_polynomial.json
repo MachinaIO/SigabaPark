@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_power_polynomial",
+  "title": "Native power polynomial",
+  "statement": "Public powers read from either native signature hardness ticket evaluate a polynomial commitment of the specified degree."
+}

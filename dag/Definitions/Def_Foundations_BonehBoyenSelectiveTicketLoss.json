@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSelectiveTicketLoss",
+  "title": "Boneh Boyen Selective Ticket Loss",
+  "description": "The graph-checked native KDF challenge transfers the full selective transcript law with the inverse-field-order and bounded draw factors.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

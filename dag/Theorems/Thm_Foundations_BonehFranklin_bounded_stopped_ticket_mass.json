@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.bounded_stopped_ticket_mass",
+  "title": "Bounded stopped ticket mass",
+  "statement": "Sampling the reserved index and running the bounded dispatch preserves a pointwise fraction on both DBDH tickets."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_signing_initialization_exception",
+  "proof_type": "prove",
+  "explanation": "Uniformly sampling the unknown exponent makes incorrect initialization have mass at most schedule length over field order."
+}

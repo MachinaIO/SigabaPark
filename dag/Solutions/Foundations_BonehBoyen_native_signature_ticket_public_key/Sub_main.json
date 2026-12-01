@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_signature_ticket_public_key",
+  "proof_type": "prove",
+  "explanation": "One bounded program computes the public verification key from the source ticket and one charged pairing call."
+}

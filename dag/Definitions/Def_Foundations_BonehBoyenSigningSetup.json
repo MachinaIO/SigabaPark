@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSigningSetup",
+  "title": "Boneh Boyen Signing Setup",
+  "description": "One bounded program computes the public verification key from the source ticket and one charged pairing call. Each scheduled quotient point is produced from the raw q-SDH source powers on a nonvanishing schedule.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

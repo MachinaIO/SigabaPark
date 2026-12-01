@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.blind_root_ticket_commitment",
+  "title": "Blind root ticket commitment",
+  "statement": "A native q-SDH ticket yields the blinded root-schedule commitment."
+}

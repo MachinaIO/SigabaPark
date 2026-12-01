@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinDispatchTicket",
+  "title": "Boneh Franklin Dispatch Ticket",
+  "description": "Sampling the reserved index and running the bounded dispatch preserves a pointwise fraction on both DBDH tickets. The native target event transfers to the stopped dispatcher with explicit clock loss.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}
