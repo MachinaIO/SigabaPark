@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirDomain.empty_selection", "proof_type": "prove", "explanation": "The source parser accepts an empty roster for which there is no Shamir parameter instance."}

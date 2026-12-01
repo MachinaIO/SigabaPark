@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSKernelLayout.solver_composition", "proof_type": "prove", "explanation": "Composition with a packed solver returns a masking direction for every unqualified grouped coalition."}

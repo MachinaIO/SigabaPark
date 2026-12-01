@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSCurveBudget", "title": "Scalar multiplication loop cost", "description": "Uniform compilation bounds for both concrete scalar multiplication tapes from addition stage costs.", "tags": ["threshold", "signatures", "pairings"]}

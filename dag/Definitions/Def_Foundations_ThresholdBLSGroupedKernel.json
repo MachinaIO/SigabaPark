@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSGroupedKernel", "title": "Grouped span-program masking equations", "description": "Compile a coalition mask into augmented equations, bound the preparation machine cost, and prove correctness of the direction returned by elimination.", "tags": ["threshold", "signatures", "pairings"]}
