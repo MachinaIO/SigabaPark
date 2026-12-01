@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateBoot",
+  "title": "Initializing the four-channel private bank before key generation",
+  "description": "The marked client reads its public key from the challenger's input. Every local verifier starts with an unused slot and impersonation initially disabled.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

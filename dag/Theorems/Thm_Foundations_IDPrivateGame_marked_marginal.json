@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateGame.marked_marginal",
+  "title": "Repeated identification with arbitrary private verifier registers",
+  "statement": "The marked native machine is chosen before honest key generation. Its terminal law is the marked marginal of the original repeated identification game."
+}

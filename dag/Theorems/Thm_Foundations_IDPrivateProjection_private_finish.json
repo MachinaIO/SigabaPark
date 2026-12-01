@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateProjection.private_finish",
+  "title": "Private register representation of a reachable local verifier",
+  "statement": "A slot carries its opaque state after opening, including the empty word. The projection preserves the raw verifier decision and records retirement."
+}

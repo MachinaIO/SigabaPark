@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateGame",
+  "title": "Repeated identification with arbitrary private verifier registers",
+  "description": "The marked native machine is chosen before honest key generation. Its terminal law is the marked marginal of the original repeated identification game.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateHostSpace",
+  "title": "Reachable state of the marked identification challenger",
+  "description": "The marked local row stays vacant. Other local verifiers follow the public phase and retain at most one private register each.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

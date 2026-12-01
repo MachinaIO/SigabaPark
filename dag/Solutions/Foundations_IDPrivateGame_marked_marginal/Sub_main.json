@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateGame.marked_marginal",
+  "proof_type": "prove",
+  "explanation": "The marked native machine is chosen before honest key generation. Its terminal law is the marked marginal of the original repeated identification game."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivatePortLaw.continuation",
+  "proof_type": "prove",
+  "explanation": "Each forwarded answer resumes the original caller. A canonical unmarked slot runs its own verifier transition; invalid requests preserve the entire bank."
+}

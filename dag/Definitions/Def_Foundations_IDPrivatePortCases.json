@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivatePortCases",
+  "title": "All cases of a marked request",
+  "description": "The physical continuation preserves the external reply for a marked slot and uses the ordinary verifier with its original private state on each other slot.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

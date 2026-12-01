@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateClose",
+  "title": "Local finish behavior on every reachable private slot",
+  "description": "The ordinary verifier checks the canonical zero handle. A malformed finish preserves a live private register, while every successful lookup retires it.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

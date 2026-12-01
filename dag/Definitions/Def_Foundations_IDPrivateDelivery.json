@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateDelivery",
+  "title": "Honest public challenger as request delivery followed by a local continuation",
+  "description": "One external reply is sampled for each forwarded request. Local executions share no coins with the external verifier.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

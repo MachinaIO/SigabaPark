@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateHostInv",
+  "title": "Reachability of both banks during honest delivery",
+  "description": "Each external call preserves the one-attempt challenger invariant, and each local call preserves the bounds on all saved private verifier words.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

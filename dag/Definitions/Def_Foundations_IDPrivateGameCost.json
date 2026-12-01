@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateGameCost",
+  "title": "Uniform cost of the unrestricted repeated-impersonation reduction",
+  "description": "The polynomial charges the number of slots, adversary, parameter encoding, key generator, honest prover and both native verifier machines.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
