@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.installed_target_key_law",
+  "title": "Installed target key law",
+  "statement": "The clocked adapter derives its key from the target independently of the public header."
+}

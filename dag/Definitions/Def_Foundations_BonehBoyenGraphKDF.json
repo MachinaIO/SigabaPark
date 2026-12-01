@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenGraphKDF",
+  "title": "Boneh Boyen Graph KDF",
+  "description": "The element-only selective simulator uses a graph-distributed KDF ticket directly without rejection. Native KDF security on a fixed-slope header graph bounds the graph ticket distinguishing gap.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

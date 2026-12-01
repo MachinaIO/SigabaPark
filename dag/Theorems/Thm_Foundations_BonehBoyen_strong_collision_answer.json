@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.strong_collision_answer",
+  "title": "Strong collision answer",
+  "statement": "A distinct accepted signature with a colliding tag yields an accepted search answer for a nonzero signing base."
+}

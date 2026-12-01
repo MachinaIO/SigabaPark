@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.terminal_abort_audit",
+  "title": "Terminal abort audit",
+  "statement": "The persistent abort bit exactly records the extraction and challenge compatibility conditions."
+}

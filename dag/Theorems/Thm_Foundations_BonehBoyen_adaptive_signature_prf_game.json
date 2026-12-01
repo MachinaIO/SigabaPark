@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_signature_prf_game",
+  "title": "Adaptive signature prf game",
+  "statement": "The native strong forgery experiment uses the installed PRF signing client."
+}

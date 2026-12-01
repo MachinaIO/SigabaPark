@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinLocatedAbort",
+  "title": "Boneh Franklin Located Abort",
+  "description": "A legal challenge survives exactly when the chosen index locates its identity in the cache.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

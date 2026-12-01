@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.private_hybrid_cost",
+  "title": "Private hybrid cost",
+  "statement": "The five-gap privacy hybrid sum charges the guessing loss quadratically in DBDH bit-security costs."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.bf_ticket_encryption_machine",
+  "proof_type": "prove",
+  "explanation": "The clocked challenge encryptor implements the marked Boneh–Franklin DBDH ticket body."
+}

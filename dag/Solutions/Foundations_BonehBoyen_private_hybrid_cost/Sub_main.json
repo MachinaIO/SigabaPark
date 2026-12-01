@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.private_hybrid_cost",
+  "proof_type": "prove",
+  "explanation": "The five-gap privacy hybrid sum charges the guessing loss quadratically in DBDH bit-security costs."
+}

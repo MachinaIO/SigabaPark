@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.target_key_selective_bits",
+  "proof_type": "prove",
+  "explanation": "Product-domain security for header-independent derivation bounds graph distinguishing without an order-of-group loss."
+}

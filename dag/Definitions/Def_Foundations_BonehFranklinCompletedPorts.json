@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinCompletedPorts",
+  "title": "Boneh Franklin Completed Ports",
+  "description": "The three completed adaptive ports preserve live simulation atoms.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

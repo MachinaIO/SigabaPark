@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.selective_hybrid_cost",
+  "proof_type": "prove",
+  "explanation": "The signed five-gap selective hybrid sum is bounded using actual DBDH, KDF and cipher machine costs."
+}

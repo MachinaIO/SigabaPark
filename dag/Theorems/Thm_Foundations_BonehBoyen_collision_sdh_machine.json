@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.collision_sdh_machine",
+  "title": "Collision sdh machine",
+  "statement": "A clocked field calculation turns either collision orientation into an accepted q-SDH answer."
+}

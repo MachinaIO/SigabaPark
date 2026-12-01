@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.bb_ticket_encryption_machine",
+  "proof_type": "prove",
+  "explanation": "The selective ticket encryptor implements the installed two-element derivation and cipher with native ciphertext framing."
+}

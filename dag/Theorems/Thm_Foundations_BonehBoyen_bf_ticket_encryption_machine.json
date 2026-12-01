@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.bf_ticket_encryption_machine",
+  "title": "Bf ticket encryption machine",
+  "statement": "The clocked challenge encryptor implements the marked Boneh–Franklin DBDH ticket body."
+}

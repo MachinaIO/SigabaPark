@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenUnusedSlots",
+  "title": "Boneh Boyen Unused Slots",
+  "description": "Unused independent scheduling slots avoid an output-dependent tag with exact conditional probability. A distinct accepted signature with a colliding tag yields an accepted search answer for a nonzero signing base.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

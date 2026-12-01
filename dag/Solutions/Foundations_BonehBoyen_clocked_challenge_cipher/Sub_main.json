@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.clocked_challenge_cipher",
+  "proof_type": "prove",
+  "explanation": "The ticket challenge tape runs the native KDF and cipher, then frames the ciphertext and public header."
+}
