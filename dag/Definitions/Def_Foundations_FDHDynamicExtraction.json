@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHDynamicExtraction",
+  "title": "FDHDynamicExtraction",
+  "description": "Every successful ROM verification in the dynamic-slot simulation puts an actual preimage of the supplied challenge in the machine output.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

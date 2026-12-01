@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMMixedLogBound",
+  "title": "DHROMMixedLogBound",
+  "description": "The mixed decision and hash client logs at most its native clock many public queries, and their framed encoding has the displayed quadratic length bound.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

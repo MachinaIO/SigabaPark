@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHDynamicSlot.adaptiveReplay",
+  "proof_type": "prove",
+  "explanation": "A single stateful two-port simulation using the runtime public image has precisely the adaptive planted FDH score, including aborted guesses."
+}

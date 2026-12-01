@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHRuntimeLookup.sampledLookup",
+  "title": "The FDH port physically samples a candidate root and reads the real associative cache, retaining the canonical key, image and control state in the same trace",
+  "statement": "The FDH port physically samples a candidate root and reads the real associative cache, retaining the canonical key, image and control state in the same trace."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimeDriver.initializedExecution",
+  "proof_type": "prove",
+  "explanation": "The closed TDF driver obtains its public input from the initial challenge store and executes both native adaptive ports, returning the result and final store."
+}

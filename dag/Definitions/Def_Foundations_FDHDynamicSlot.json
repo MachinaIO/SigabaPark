@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHDynamicSlot",
+  "title": "FDHDynamicSlot",
+  "description": "A single stateful two-port simulation using the runtime public image has precisely the adaptive planted FDH score, including aborted guesses.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

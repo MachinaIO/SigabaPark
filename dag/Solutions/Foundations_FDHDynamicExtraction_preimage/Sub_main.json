@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHDynamicExtraction.preimage",
+  "proof_type": "prove",
+  "explanation": "Every successful ROM verification in the dynamic-slot simulation puts an actual preimage of the supplied challenge in the machine output."
+}

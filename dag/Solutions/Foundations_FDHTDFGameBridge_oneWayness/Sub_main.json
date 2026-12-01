@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHTDFGameBridge.oneWayness",
+  "proof_type": "prove",
+  "explanation": "The actual TDF one-wayness experiment charges any inverter realizing the dynamic challenge execution law, with one index chosen before key generation and scheme laws restricted to well-sized hash tables."
+}

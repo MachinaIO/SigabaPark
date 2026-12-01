@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHRuntimeCache.cacheCost",
+  "title": "A single polynomial bounds runtime memoization in the input, cache, and sampler description and time bounds",
+  "statement": "A single polynomial bounds runtime memoization in the input, cache, and sampler description and time bounds."
+}

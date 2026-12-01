@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMLiveExtractionCost",
+  "title": "DHROMLiveExtractionCost",
+  "description": "At each fixed decision arity one polynomial bounds the compiled ROM extraction cost across all clients, hash parameters and terminal decoders.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

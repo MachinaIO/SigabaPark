@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHRuntimePhase.compiledPivot",
+  "title": "The native FDH pivot controller decrements its dynamic slot, installs the chosen message, and routes the runtime challenge and cache updates",
+  "statement": "The native FDH pivot controller decrements its dynamic slot, installs the chosen message, and routes the runtime challenge and cache updates."
+}

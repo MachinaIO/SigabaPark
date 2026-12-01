@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHRuntimeInverter",
+  "title": "FDHRuntimeInverter",
+  "description": "The closed dynamic-inversion wrapper reads its challenge input, executes its initialized native ports and returns the validated signature component of the original client output.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

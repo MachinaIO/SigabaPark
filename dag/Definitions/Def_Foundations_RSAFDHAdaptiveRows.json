@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHAdaptiveRows",
+  "title": "RSAFDHAdaptiveRows",
+  "description": "For every adaptive probabilistic client, drawing native RSA rows on first access exactly reproduces the independent eager bank, including its timeout behavior.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

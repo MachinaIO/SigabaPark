@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGatePort",
+  "title": "SigncryptionGatePort",
+  "description": "The native protected-AE port suppresses ineligible calls without altering the external state, and updates the private flag on eligible calls.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

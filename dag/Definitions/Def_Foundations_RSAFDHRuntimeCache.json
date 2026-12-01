@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHRuntimeCache",
+  "title": "RSAFDHRuntimeCache",
+  "description": "A single polynomial bounds runtime memoization in the input, cache, and sampler description and time bounds.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

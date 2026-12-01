@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimeCost.uniformCost",
+  "proof_type": "prove",
+  "explanation": "A single polynomial charges the dynamic TDF driver, all compiled port descriptions, input initialization and the candidate decoder across all parameter choices."
+}

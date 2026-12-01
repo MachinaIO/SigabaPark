@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ChapterThirteenPrivateStore.reachableStore",
+  "proof_type": "prove",
+  "explanation": "A mixed-oracle client forwards live calls and simulates private calls on an encoded reachable store, preserving its joint output and external state."
+}

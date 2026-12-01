@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionGatePort.forwardingLaw",
+  "proof_type": "prove",
+  "explanation": "The native protected-AE port suppresses ineligible calls without altering the external state, and updates the private flag on eligible calls."
+}

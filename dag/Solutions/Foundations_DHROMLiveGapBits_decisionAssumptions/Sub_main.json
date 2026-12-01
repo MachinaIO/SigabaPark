@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMLiveGapBits.decisionAssumptions",
+  "proof_type": "prove",
+  "explanation": "One- and two-sided interactive DH respectively bound the ROM programming hybrid, with all uniform constants chosen before the group, client, hash parameters and query targets."
+}

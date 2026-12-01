@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimeLookup.sampledLookup",
+  "proof_type": "prove",
+  "explanation": "The FDH port physically samples a candidate root and reads the real associative cache, retaining the canonical key, image and control state in the same trace."
+}

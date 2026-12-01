@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHLiveRow",
+  "title": "RSAFDHLiveRow",
+  "description": "On a runtime RSA challenge the native fresh-row generator returns a correctly correlated programmed public image and hidden blinder, with bounded rejection timeout.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

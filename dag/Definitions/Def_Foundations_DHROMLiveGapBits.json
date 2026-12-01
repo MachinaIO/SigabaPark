@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMLiveGapBits",
+  "title": "DHROMLiveGapBits",
+  "description": "One- and two-sided interactive DH respectively bound the ROM programming hybrid, with all uniform constants chosen before the group, client, hash parameters and query targets.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

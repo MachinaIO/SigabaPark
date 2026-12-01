@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimePhaseLaw.adaptiveSimulation",
+  "proof_type": "prove",
+  "explanation": "Each run of the compiled countdown controller returns the exact projected adaptive FDH handler law on reachable stores, including repeated queries at the planted message."
+}

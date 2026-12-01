@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHAdaptiveRows.memoizedSampling",
+  "proof_type": "prove",
+  "explanation": "For every adaptive probabilistic client, drawing native RSA rows on first access exactly reproduces the independent eager bank, including its timeout behavior."
+}

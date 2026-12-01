@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGateIdentity",
+  "title": "SigncryptionGateIdentity",
+  "description": "On reachable states the live admission flag tracks actual identity selection in the genuine ROM game with either setting of forward disclosure.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}
