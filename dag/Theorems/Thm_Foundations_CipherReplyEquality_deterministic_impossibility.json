@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherReplyEquality.deterministic_impossibility",
+  "title": "Deterministic encryption fails chosen-plaintext security",
+  "statement": "Example 5.1. Under perfect correctness, two distinct admissible messages of equal length give a two-query native distinguisher with probabilities one and zero. Its explicit budget bounds the possible concrete security level."
+}

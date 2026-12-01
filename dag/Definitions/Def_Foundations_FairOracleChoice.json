@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FairOracleChoice",
+  "title": "Costed private-coin selection and bit guessing for two adaptive oracle machines",
+  "description": "Costed private-coin selection and bit guessing for two adaptive oracle machines.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "security-games"
+  ]
+}

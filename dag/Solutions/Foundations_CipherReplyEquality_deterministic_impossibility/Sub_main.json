@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherReplyEquality.deterministic_impossibility",
+  "proof_type": "prove",
+  "explanation": "Example 5.1. Under perfect correctness, two distinct admissible messages of equal length give a two-query native distinguisher with probabilities one and zero. Its explicit budget bounds the possible concrete security level."
+}
