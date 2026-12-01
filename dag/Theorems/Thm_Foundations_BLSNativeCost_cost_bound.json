@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSNativeCost.cost_bound",
+  "title": "Uniform total cost of the ordinary BLS co-CDH reduction",
+  "statement": "The closed machine has polynomial total clock and description cost in the forger, message recognition, public dimensions, and specified native arithmetic circuits."
+}

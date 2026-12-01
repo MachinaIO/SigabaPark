@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSFuelMachine","title":"Native bounded-query guard for BLS handlers","description":"A single tape program preserves the application state on exhaustion and embeds the decrement and encoded port result on every admitted call.","tags":["foundations","signature","machine"]}

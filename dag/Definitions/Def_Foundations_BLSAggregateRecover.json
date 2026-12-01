@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRecover",
+  "title": "Native aggregate BLS co-CDH unmasking",
+  "description": "On arbitrary signature and correction words and a canonical count, a single tape machine inverts the multiplicity and performs both curve scalar multiplications.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRecoverCost",
+  "title": "Total cost of aggregate BLS multiplicity removal",
+  "description": "The native two-scalar-multiplication terminal extractor, including normalization and count inversion, has uniform polynomial cost.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSNativeCost.cost_bound",
+  "proof_type": "prove",
+  "explanation": "Compose the bounds for stateful ports, sampling and lookup, terminal curve extraction, and closed oracle inlining."
+}

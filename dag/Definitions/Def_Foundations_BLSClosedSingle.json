@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSClosedSingle","title":"Single closed machine for the BLS co-CDH solver","description":"The native co-CDH driver installs the actual challenge, fetches the public key, inlines the signing and hash machines and extracts from the final forgery using their shared private state.","tags":["foundations","signature","pairing","machine"]}

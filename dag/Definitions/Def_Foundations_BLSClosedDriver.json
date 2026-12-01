@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSClosedDriver","title":"Native challenge-to-extraction driver with total cost","description":"A closed machine composes raw challenge setup, the fetched-input native forger with all ports inlined and terminal extraction. Its total cost is uniformly polynomial in explicit component costs and wire capacities.","tags":["foundations","signature","machine"]}
