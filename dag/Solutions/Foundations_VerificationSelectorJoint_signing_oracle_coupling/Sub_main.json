@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorJoint.signing_oracle_coupling",
+  "proof_type": "prove",
+  "explanation": "The physical signing log and the selector history agree under the joint experiment."
+}

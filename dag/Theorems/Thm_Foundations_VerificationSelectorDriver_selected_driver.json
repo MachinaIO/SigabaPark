@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorDriver.selected_driver",
+  "title": "Verification Selector Driver selected driver",
+  "statement": "The verification-game driver selects a clock slot and returns its captured forgery candidate."
+}

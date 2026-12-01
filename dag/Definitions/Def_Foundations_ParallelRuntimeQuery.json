@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeQuery",
+  "title": "Parallel Runtime Query runtime query",
+  "description": "One native request consumes the next runtime address and appends the bounded reply exactly for occupied positions.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

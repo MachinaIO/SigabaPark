@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeVector.native_cost",
+  "title": "Parallel Runtime Vector native cost",
+  "statement": "The time and description cost of the compiled machine is bounded by the stated explicit compiler factors."
+}

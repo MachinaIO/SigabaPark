@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSigningPort.signing_port",
+  "proof_type": "prove",
+  "explanation": "The signing handler invokes the challenger and updates the private selector journal."
+}

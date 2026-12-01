@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSigningPacket.journal_update",
+  "proof_type": "prove",
+  "explanation": "The native packet program preserves a frozen journal and records the response to an eligible live request."
+}

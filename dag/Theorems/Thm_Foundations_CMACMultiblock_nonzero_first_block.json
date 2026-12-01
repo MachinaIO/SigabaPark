@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACMultiblock.nonzero_first_block",
+  "title": "CMACMultiblock nonzero first block",
+  "statement": "Single-key CMAC on equally long full-block messages with nonzero first blocks satisfies the adaptive smoothing bound."
+}

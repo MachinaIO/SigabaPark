@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSigningPort",
+  "title": "Verification Signing Port signing port",
+  "description": "The signing handler invokes the challenger and updates the private selector journal.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

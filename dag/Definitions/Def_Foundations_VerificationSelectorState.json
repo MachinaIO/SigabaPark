@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectorState",
+  "title": "Verification Selector State journal capacity",
+  "description": "Remaining selection slots bound the maximum serialized history growth.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

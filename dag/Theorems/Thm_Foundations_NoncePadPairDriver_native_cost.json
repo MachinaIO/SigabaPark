@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadPairDriver.native_cost",
+  "title": "Nonce Pad Pair Driver native cost",
+  "statement": "The time and description cost of the compiled machine is bounded by the stated explicit compiler factors."
+}

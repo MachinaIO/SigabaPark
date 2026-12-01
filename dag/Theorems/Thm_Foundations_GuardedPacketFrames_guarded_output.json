@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedPacketFrames.guarded_output",
+  "title": "Guarded Packet Frames guarded output",
+  "statement": "The binary packet program extracts the encoded request and retained history from the output frame."
+}

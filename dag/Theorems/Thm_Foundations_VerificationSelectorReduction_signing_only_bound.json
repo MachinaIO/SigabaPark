@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorReduction.signing_only_bound",
+  "title": "Verification Selector Reduction signing only bound",
+  "statement": "Verification-query success is bounded by the sum of actual signing-only forgery probabilities over all clock slots."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACSeededCBC.seeded_smoothing",
+  "proof_type": "prove",
+  "explanation": "An adaptive seed query followed by disjoint injectively encoded prefix-free CBC requests costs at most (Q+1)^2 L^2 / (2\u00b72^n) in advantage."
+}

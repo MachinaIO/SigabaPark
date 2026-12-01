@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedPrefixHost.encoded_request",
+  "title": "Guarded Prefix Host encoded request",
+  "statement": "The native host invokes the encoded request or the supplied dummy word and retains the updated guard journal."
+}

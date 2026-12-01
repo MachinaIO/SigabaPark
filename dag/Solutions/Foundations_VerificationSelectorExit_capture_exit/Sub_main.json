@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorExit.capture_exit",
+  "proof_type": "prove",
+  "explanation": "The terminal program reads the selected candidate while retaining the serialized journal."
+}

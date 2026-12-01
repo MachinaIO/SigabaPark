@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectorLocal",
+  "title": "Verification Selector Local local port",
+  "description": "The compiled initialization and finalization ports preserve the journal and produce the specified candidate.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

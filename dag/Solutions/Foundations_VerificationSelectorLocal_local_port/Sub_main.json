@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorLocal.local_port",
+  "proof_type": "prove",
+  "explanation": "The compiled initialization and finalization ports preserve the journal and produce the specified candidate."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorReduction.native_cost",
+  "proof_type": "prove",
+  "explanation": "The time and description cost of the compiled machine is bounded by the stated explicit compiler factors."
+}

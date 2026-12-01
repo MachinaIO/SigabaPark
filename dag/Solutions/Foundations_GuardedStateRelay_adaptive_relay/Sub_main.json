@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedStateRelay.adaptive_relay",
+  "proof_type": "prove",
+  "explanation": "A native stateful packet encoder forwards adaptive requests while retaining the serialized state."
+}

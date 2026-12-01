@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectorJoint",
+  "title": "Verification Selector Joint signing oracle coupling",
+  "description": "The physical signing log and the selector history agree under the joint experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
