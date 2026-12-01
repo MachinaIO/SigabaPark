@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPOriginalPublic.public_decryption", "title": "OAEP+ public decryption from the original game", "statement": "The original game admits public decryption by recorded checksum search with one inverse-tag-space loss per clock step."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPTrackedChecks", "title": "Exact eager simulation of sparse checksum validation", "description": "Lazy and eager checksum executions have the same joint law after completion, retaining the actual exposed cache and replay journal.", "tags": ["foundations", "rom", "encryption"]}

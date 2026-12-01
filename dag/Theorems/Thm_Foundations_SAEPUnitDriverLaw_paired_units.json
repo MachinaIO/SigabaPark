@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPUnitDriverLaw.paired_units", "title": "Ideal unit blinding to the native RSA instance driver", "statement": "For every generated prime pair and every output word, the ideal transcript mass is bounded by 256 times the real native driver mass."}

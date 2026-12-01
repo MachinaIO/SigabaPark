@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPJournalInterpreter","title":"Stateful adaptive completion of the bounded padding oracle","description":"Thread the challenge replay journal through a single shared lazy table and transfer the complete client output and journal to an eager table.","tags":["foundations","rom","encryption"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPLazyPublic.original_to_lazy", "title": "Original OAEP+ game to one trapdoor-free lazy ROM", "statement": "The entire adaptive CCA game is within A.time divided by the checksum-space size of an experiment with public re-encryption search and one lazy oracle."}

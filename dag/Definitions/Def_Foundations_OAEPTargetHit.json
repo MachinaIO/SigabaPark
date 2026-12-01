@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPTargetHit","title":"Guarded OAEP right-mask hit to TDF partial inversion","description":"A uniformly costed native extractor converts the probability of a challenge-address hit into the partial one-way success on the actual generated TDF instance distribution.","tags":["foundations","rom","encryption"]}

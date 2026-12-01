@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlindedImages.blinded_images_cost", "proof_type": "prove", "explanation": "A single clocked machine computes the two masked predictor inputs and retains the source registers."}

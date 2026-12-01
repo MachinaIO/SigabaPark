@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPOriginalPublic.rsa_public_decryption", "proof_type": "prove", "explanation": "The statistical comparison eliminates the secret RSA exponent from the entire simulated decryption port."}

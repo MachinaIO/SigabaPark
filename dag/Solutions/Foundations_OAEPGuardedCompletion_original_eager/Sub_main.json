@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPGuardedCompletion.original_eager", "proof_type": "prove", "explanation": "Joint adversary output and replay history agree after replacing the original guarded CCA service with a single eager table."}

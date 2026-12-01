@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPLazyPublic.lazy_public_game", "title": "One lazy ROM for padding, public decryption and adversary queries", "statement": "The original-public comparison can be interpreted directly against one lazy ROM with the exposed query log and ciphertext replay list."}

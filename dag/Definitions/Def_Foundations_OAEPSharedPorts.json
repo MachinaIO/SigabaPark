@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPSharedPorts","title":"Three-port lazy and eager checksum-padding services","description":"Exact handling of all replay, malformed-query, ciphertext and full-width public-hash branches.","tags":["foundations","rom","encryption"]}

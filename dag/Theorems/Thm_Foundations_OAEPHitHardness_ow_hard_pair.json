@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPHitHardness.ow_hard_pair", "title": "OAEP+ matching mask pairs are negligible", "statement": "Ordinary one-wayness for the actual trapdoor draw rules out nonnegligible matching pairs in a polynomial native client transcript."}

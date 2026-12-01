@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPOriginalPublic.public_decryption", "proof_type": "prove", "explanation": "The original game admits public decryption by recorded checksum search with one inverse-tag-space loss per clock step."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_SAEPBlindedImages", "title": "Native paired RSA blinding arithmetic", "description": "Two clocked modular exponentiations produce both predictor inputs on a single saved RSA instance with a uniform polynomial cost.", "tags": ["foundations", "rsa", "machines"]}

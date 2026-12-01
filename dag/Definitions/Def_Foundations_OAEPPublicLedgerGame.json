@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPPublicLedgerGame", "title": "Public checksum-ledger game", "description": "All three CCA ports preserve the ledger, including tag exposure, replay rejection and decryption by transcript search.", "tags": ["foundations", "rom", "encryption"]}

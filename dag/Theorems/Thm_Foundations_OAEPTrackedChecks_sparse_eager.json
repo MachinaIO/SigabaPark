@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPTrackedChecks.sparse_eager", "title": "Exact completion preserving sparse validations", "statement": "All responses and the replay journal have the same law under eager completion with exposure tracking."}

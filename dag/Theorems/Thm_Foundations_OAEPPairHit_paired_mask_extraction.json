@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPPairHit.paired_mask_extraction", "title": "Two OAEP+ mask hits to native TDF inversion", "statement": "The complete inverter runs the ROM client once, copies the resulting transcript, selects two entries and reconstructs the challenge preimage."}

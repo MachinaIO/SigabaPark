@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPOriginalPublic.security_margin", "proof_type": "prove", "explanation": "The width condition of the original CCA theorem suffices to replace the original RSA decryption port by transcript search."}

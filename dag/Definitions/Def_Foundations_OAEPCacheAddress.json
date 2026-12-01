@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPCacheAddress","title":"Native suffix extraction on arbitrary challenge inputs","description":"Runs the adaptive client, snapshots its actual shared table and extracts a fixed row address suffix with uniform polynomial cost.","tags":["foundations","rom","encryption"]}

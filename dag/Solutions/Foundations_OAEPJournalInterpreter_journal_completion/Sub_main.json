@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPJournalInterpreter.journal_completion", "proof_type": "prove", "explanation": "Eager completion preserves the joint law of the output and the final replay journal."}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPOriginalCompletion.original_sparse", "title": "Sparse checksum validation for the original OAEP+ game", "statement": "The original game and sparse validation differ by at most the clock divided by the checksum space."}

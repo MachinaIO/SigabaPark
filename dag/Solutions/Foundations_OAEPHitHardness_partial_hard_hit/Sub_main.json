@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPHitHardness.partial_hard_hit", "proof_type": "prove", "explanation": "Partial one-wayness for the actual trapdoor draw rules out nonnegligible right-mask hits by any polynomial native ROM client."}
