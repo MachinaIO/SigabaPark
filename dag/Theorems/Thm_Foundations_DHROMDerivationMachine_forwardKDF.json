@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMDerivationMachine.forwardKDF",
+  "title": "Single-machine forward-secure DH key derivation in the ROM",
+  "statement": "Single-machine forward-secure DH key derivation in the ROM. The tapes compute both DH powers and send the ordered seven-field coordinate to the shared private oracle with zero statistical loss."
+}

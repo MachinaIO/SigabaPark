@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMDerivationCost.both",
+  "title": "Uniform cost of static and forward-secure ROM derivation machines",
+  "statement": "Uniform cost of static and forward-secure ROM derivation machines. The fixed polynomial covers arithmetic, every framing and register operation, the final oracle submission and both machine descriptions."
+}

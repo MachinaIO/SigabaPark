@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHClosedSimulator.outputLaw",
+  "title": "Oracle-free fixed-key FDH output simulation",
+  "statement": "Oracle-free fixed-key FDH output simulation. A clocked adversary with unrestricted messages through the public length cutoff sees exactly the same output distribution as in the genuine inverse-signing ROM experiment."
+}

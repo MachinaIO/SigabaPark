@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHMachineStrategy.nativeExecution",
+  "proof_type": "prove",
+  "explanation": "Exact finite-coin replay in the eager ROM. The native forger and the adaptive reveal strategy have identical joint candidate and signature transcripts at the native clock."
+}

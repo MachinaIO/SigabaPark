@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionXYMachine",
+  "title": "SigncryptionXYMachine",
+  "description": "Clocked chosen-identity service wrapper and exact joint law for encryption and decryption.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionXYTape",
+  "title": "SigncryptionXYTape",
+  "description": "Compiled identity, protected-pair and message checks with runtime honest keys.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

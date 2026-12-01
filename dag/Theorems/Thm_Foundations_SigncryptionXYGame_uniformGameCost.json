@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionXYGame.uniformGameCost",
+  "title": "Uniform cost for the chosen-identity wrapper width used in the signcryption ROM experiments",
+  "statement": "Uniform cost for the chosen-identity wrapper width used in the signcryption ROM experiments. One polynomial before all parameters bounds both roles in the public encoding, component descriptions and adversary clock."
+}

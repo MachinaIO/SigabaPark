@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHImageProcessor",
+  "title": "FDHImageProcessor",
+  "description": "Native forward-evaluation reply processor for the preimage simulation.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

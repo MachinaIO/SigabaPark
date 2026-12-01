@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHMachineGame.nativeForgery",
+  "title": "Word-machine forgery in the eager RSA-FDH ROM",
+  "statement": "Word-machine forgery in the eager RSA-FDH ROM. The complete adaptive fresh-message event equals the finite-coin average of the exact forge event in the RSA inversion reduction."
+}

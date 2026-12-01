@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHRootMachine",
+  "title": "RSAFDHRootMachine",
+  "description": "Concrete interval decoder and modular power for both RSA-FDH signers.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

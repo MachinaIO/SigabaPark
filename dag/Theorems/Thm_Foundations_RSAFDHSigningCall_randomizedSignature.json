@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHSigningCall.randomizedSignature",
+  "title": "Randomized RSA-FDH signing on one native ROM channel",
+  "statement": "Randomized RSA-FDH signing on one native ROM channel. A well-formed one-bit PRF selects the framed branch, and the machine returns the identical bit paired with the correct modular root with zero statistical loss."
+}

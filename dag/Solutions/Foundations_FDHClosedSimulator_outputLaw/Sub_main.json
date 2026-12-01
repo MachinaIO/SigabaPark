@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHClosedSimulator.outputLaw",
+  "proof_type": "prove",
+  "explanation": "Oracle-free fixed-key FDH output simulation. A clocked adversary with unrestricted messages through the public length cutoff sees exactly the same output distribution as in the genuine inverse-signing ROM experiment."
+}

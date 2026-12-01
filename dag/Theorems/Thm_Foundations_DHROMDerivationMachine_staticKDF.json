@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMDerivationMachine.staticKDF",
+  "title": "Single-machine static DH key derivation in the ROM",
+  "statement": "Single-machine static DH key derivation in the ROM. The tapes compute the shared power from the submitted peer word, frame the ordered public fields and issue one private hash query with zero statistical loss."
+}

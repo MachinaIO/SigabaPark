@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHSingleCall",
+  "title": "FDHSingleCall",
+  "description": "Single native random-oracle call with a saved auxiliary word and compiled continuation.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}
