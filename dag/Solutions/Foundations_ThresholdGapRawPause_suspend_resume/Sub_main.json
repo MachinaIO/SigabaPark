@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawPause.suspend_resume", "proof_type": "prove", "explanation": "Suspending an adaptive program at a raw query and resuming its continuation preserves output and both associated-data ledgers."}

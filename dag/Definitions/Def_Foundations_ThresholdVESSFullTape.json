@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSFullTape",
+  "title": "Fixed-challenge proof simulation from the original dealer board",
+  "description": "The native board transcript simulator. The packet is the common challenge, generator, packed recipient keys and the unmodified dealer-board ciphertext and commitment encoding. Preprocessing, sampling and all group operations are performed by one clocked tape.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

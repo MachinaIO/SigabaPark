@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawSecurity.uniform_advantage_loss", "proof_type": "prove", "explanation": "A common ordinary-PKE advantage bound gives an explicit raw multi-challenge bound with time, server count and roster loss."}

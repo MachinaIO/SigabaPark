@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSFullCost",
+  "title": "Uniform cost of the complete dealer-board proof simulator",
+  "description": "Uniform end-to-end cost of simulating a complete native dealer board. The bound includes parsing the actual commitment and ciphertext frames, forming all proof statements and all finite-precision response arithmetic.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSRawWires",
+  "title": "Parse the original dealer board for simulator arithmetic",
+  "description": "Public packet wiring between the native dealer board, the statement matrix and the common-challenge proof tape. The frame offsets are fixed by the word width and the dealer's actual commitment/ciphertext ordering.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

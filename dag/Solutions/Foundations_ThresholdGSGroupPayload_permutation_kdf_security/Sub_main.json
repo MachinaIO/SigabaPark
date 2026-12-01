@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdGSGroupPayload.permutation_kdf_security",
+  "proof_type": "prove",
+  "explanation": "A permutation KDF on the shared group element and a multiplicative payload mask give threshold advantage at most twice the ordinary tagged-DH bound for the two reduction tests."
+}
