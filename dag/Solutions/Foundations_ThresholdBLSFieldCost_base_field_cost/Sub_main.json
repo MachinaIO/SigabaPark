@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSFieldCost.base_field_cost", "proof_type": "prove", "explanation": "Every fixed base-field instruction sequence has a polynomial clock in the public field width."}

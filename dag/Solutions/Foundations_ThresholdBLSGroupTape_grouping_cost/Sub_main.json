@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupTape.grouping_cost", "proof_type": "prove", "explanation": "The grouping adapter has polynomial cost in row width, number of owners and total rows."}

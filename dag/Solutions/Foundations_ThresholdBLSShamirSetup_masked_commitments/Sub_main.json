@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirSetup.masked_commitments", "proof_type": "prove", "explanation": "One machine produces every public Shamir share commitment from the ordinary challenge and the runtime coalition bitmap."}

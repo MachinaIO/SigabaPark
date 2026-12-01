@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountWin.winning_transaction", "proof_type": "prove", "explanation": "Every successful raw accountable candidate yields its victim signature through the physical final hash transaction."}

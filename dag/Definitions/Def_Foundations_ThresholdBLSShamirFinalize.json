@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSShamirFinalize", "title": "Finish a runtime Shamir installation by exposing the selected shares and keeping the compact coefficients private.", "description": "Finish a runtime Shamir installation by exposing the selected shares and keeping the compact coefficients private.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectTape.selection_cost", "proof_type": "prove", "explanation": "Executing the selector costs a polynomial in selector cost and public input lengths."}

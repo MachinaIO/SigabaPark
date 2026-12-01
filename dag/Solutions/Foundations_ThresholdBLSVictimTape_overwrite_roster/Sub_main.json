@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSVictimTape.overwrite_roster", "proof_type": "prove", "explanation": "A single runtime mask selects the roster positions to receive the challenge word."}

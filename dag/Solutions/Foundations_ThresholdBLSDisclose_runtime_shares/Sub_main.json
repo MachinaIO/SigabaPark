@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSDisclose.runtime_shares", "proof_type": "prove", "explanation": "Emit the actual shares of selected rows and an empty frame for every unselected row."}

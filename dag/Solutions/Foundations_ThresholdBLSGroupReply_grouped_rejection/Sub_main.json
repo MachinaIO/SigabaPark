@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupReply.grouped_rejection", "proof_type": "prove", "explanation": "Rejection returns an empty response even when the public roster has no rows."}

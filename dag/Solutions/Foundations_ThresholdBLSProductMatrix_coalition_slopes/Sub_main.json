@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSProductMatrix.coalition_slopes", "proof_type": "prove", "explanation": "One machine computes the entire vector of Shamir slopes on the runtime bitmap."}

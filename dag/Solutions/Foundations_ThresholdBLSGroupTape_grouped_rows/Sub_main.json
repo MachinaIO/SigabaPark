@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupTape.grouped_rows", "proof_type": "prove", "explanation": "The machine emits nested tuples for arbitrary public row counts, including empty groups."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSVictimPrefix", "title": "Replace selected public keys or leaked scalars and truncate the roster in one pass.", "description": "Replace selected public keys or leaked scalars and truncate the roster in one pass. The number of parties and the victim bitmap are private runtime inputs.", "tags": ["threshold", "signatures", "pairings"]}

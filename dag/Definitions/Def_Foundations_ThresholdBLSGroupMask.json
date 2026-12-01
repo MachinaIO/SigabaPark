@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSGroupMask", "title": "Expand each owner bit to all its span rows in the same order used by the signing processor.", "description": "Expand each owner bit to all its span rows in the same order used by the signing processor.", "tags": ["threshold", "signatures", "pairings"]}
