@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotProofCompression.compact_verification",
+  "proof_type": "prove",
+  "explanation": "Apply the verified expanded lemma to the specified inputs."
+}

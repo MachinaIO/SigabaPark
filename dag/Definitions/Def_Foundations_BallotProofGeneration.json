@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotProofGeneration",
+  "title": "Compact encrypted-bit ballot completeness and fresh-challenge simulation",
+  "description": "Compact encrypted-bit ballot completeness and fresh-challenge simulation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

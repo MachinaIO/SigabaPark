@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotOraclePrivacy",
+  "title": "Statistical ballot privacy with an occupied random-oracle table",
+  "description": "Statistical ballot privacy with an occupied random-oracle table.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

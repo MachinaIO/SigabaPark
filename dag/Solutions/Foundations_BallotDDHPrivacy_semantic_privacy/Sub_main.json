@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotDDHPrivacy.semantic_privacy",
+  "proof_type": "prove",
+  "explanation": "Apply the verified close lemma to the specified inputs."
+}

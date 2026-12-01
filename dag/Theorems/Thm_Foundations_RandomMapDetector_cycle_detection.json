@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomMapDetector.cycle_detection",
+  "title": "Two-register cycle detection with three map calls per round",
+  "statement": "Two-register cycle detection with three map calls per round."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ConvergentDepth",
+  "title": "Bit-length stabilization bound for rational continued fractions",
+  "description": "Bit-length stabilization bound for rational continued fractions.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

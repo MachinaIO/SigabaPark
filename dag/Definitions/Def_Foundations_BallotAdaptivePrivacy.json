@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotAdaptivePrivacy",
+  "title": "Adaptive cached-oracle statistical privacy for compact encrypted-bit proofs",
+  "description": "Adaptive cached-oracle statistical privacy for compact encrypted-bit proofs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

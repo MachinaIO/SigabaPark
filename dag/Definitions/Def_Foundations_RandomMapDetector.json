@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomMapDetector",
+  "title": "Two-register cycle detection with three map calls per round",
+  "description": "Two-register cycle detection with three map calls per round.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
