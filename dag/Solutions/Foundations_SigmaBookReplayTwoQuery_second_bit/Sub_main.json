@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookReplayTwoQuery.second_bit",
+  "proof_type": "prove",
+  "explanation": "A two-query continuation distinguishes a frozen verifier suffix from a refreshed suffix."
+}

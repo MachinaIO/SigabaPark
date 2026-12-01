@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookHistoryCredit.all_sessions",
+  "proof_type": "prove",
+  "explanation": "Expected aggregate replay credit is at most twice the session bound."
+}

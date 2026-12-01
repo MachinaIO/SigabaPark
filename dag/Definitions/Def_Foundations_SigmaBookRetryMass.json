@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookRetryMass",
+  "title": "Acceptance mass and replay price with independent post-query randomness",
+  "description": "Acceptance mass and replay price with independent post-query randomness.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

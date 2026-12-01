@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookReplay.stage_uniform",
+  "proof_type": "prove",
+  "explanation": "The fresh suffix sampler has uniform polynomial cost."
+}

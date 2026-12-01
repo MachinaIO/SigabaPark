@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSingleSampled",
+  "title": "Sampled Okamoto inversion with an adaptive probe and one resumed attacker",
+  "description": "Sampled Okamoto inversion with an adaptive probe and one resumed attacker.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

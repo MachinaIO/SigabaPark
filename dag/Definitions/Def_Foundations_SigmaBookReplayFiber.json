@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookReplayFiber",
+  "title": "Replay success conditional on a shared prefix",
+  "description": "Replay success conditional on a shared prefix.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

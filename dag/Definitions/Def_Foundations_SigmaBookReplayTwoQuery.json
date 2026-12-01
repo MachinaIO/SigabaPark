@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookReplayTwoQuery",
+  "title": "A two-query continuation distinguishes a frozen verifier suffix from a refreshed suffix",
+  "description": "A two-query continuation distinguishes a frozen verifier suffix from a refreshed suffix.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

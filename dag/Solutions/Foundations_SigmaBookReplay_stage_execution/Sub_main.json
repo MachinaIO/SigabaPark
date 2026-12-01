@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookReplay.stage_execution",
+  "proof_type": "prove",
+  "explanation": "The sampler preserves both prefixes and draws independent private and verifier suffixes."
+}

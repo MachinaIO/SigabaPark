@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaBookRecordedRetryCost.retry_uniform",
+  "title": "Sampling and recording a fresh continuation have a combined uniform polynomial bound",
+  "statement": "Sampling and recording a fresh continuation have a combined uniform polynomial bound."
+}

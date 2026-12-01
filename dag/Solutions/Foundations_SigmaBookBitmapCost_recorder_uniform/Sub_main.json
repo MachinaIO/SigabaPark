@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookBitmapCost.recorder_uniform",
+  "proof_type": "prove",
+  "explanation": "The native online bitmap recorder has uniform polynomial cost."
+}

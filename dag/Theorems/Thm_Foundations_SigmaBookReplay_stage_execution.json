@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaBookReplay.stage_execution",
+  "title": "The sampler preserves both prefixes and draws independent private and verifier suffixes",
+  "statement": "The sampler preserves both prefixes and draws independent private and verifier suffixes."
+}

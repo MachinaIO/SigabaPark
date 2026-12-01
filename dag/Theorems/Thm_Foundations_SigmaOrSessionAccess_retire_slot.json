@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrSessionAccess.retire_slot",
+  "title": "Read and retire a dynamically selected private OR state",
+  "statement": "Read and retire a dynamically selected private OR state."
+}
