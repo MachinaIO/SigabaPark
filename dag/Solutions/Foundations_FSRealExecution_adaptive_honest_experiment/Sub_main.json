@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSRealExecution.adaptive_honest_experiment",
+  "proof_type": "prove",
+  "explanation": "Apply the verified complete lemma to the specified inputs."
+}

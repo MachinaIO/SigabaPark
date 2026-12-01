@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSharedProofPort.shared_cache_proof_port",
+  "proof_type": "prove",
+  "explanation": "Apply the verified law lemma to the specified inputs."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSSharedHonestRoutes",
+  "title": "Packet routing for honest proof generation with an inlined ROM",
+  "description": "Packet routing for honest proof generation with an inlined ROM.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

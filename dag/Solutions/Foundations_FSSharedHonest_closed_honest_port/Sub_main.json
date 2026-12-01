@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSharedHonest.closed_honest_port",
+  "proof_type": "prove",
+  "explanation": "Apply the verified law lemma to the specified inputs."
+}

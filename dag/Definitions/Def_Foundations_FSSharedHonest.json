@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSSharedHonest",
+  "title": "Honest proof generation on the logged shared hash tape",
+  "description": "Honest proof generation on the logged shared hash tape.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

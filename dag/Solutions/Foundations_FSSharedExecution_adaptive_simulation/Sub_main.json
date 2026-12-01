@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSharedExecution.adaptive_simulation",
+  "proof_type": "prove",
+  "explanation": "Apply the verified complete lemma to the specified inputs."
+}

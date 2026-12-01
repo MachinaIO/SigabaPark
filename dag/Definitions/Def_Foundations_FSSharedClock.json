@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSSharedClock",
+  "title": "Whole-machine cost of a two-port stateful driver",
+  "description": "Whole-machine cost of a two-port stateful driver.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

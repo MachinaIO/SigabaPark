@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSUniformPorts",
+  "title": "Compositional polynomial clock for two stateful native ports",
+  "description": "Compositional polynomial clock for two stateful native ports.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

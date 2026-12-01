@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSBookQueryBound.separate_query_bound",
+  "proof_type": "prove",
+  "explanation": "Apply the verified equation lemma to the specified inputs."
+}

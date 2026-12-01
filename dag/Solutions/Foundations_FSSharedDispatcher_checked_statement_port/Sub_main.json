@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSharedDispatcher.checked_statement_port",
+  "proof_type": "prove",
+  "explanation": "Apply the verified proof_law lemma to the specified inputs."
+}
