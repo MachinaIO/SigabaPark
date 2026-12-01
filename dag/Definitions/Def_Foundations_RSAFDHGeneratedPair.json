@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHGeneratedPair",
+  "title": "RSAFDHGeneratedPair",
+  "description": "The generated-key randomized RSA-FDH ROM game equals the bounded paired honest game averaged over the genuine full table, supported keys and native coins, with signing bits dependent on the key and message.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

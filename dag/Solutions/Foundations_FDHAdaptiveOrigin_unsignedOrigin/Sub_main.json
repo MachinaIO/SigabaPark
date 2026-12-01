@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveOrigin.unsignedOrigin",
+  "proof_type": "prove",
+  "explanation": "Every newly present FDH preimage in a supported adaptive ROM transcript comes from a recorded fresh public request or a signature query on that message."
+}

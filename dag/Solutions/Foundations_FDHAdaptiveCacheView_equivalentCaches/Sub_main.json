@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveCacheView.equivalentCaches",
+  "proof_type": "prove",
+  "explanation": "In the ROM, adaptive FDH signing and hash replies preserve every observation depending on cache lookups and both query histories, regardless of the order of the cached entries."
+}

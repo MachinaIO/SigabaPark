@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHAdaptiveSalt.saltedROMCoordinates",
+  "title": "Both RSA-FDH salt branches arise from their canonical coordinates of the genuine bounded ROM, with exact public answers even on malformed frames",
+  "statement": "Both RSA-FDH salt branches arise from their canonical coordinates of the genuine bounded ROM, with exact public answers even on malformed frames."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHAdaptiveOrigin.unsignedOrigin",
+  "title": "Every newly present FDH preimage in a supported adaptive ROM transcript comes from a recorded fresh public request or a signature query on that message",
+  "statement": "Every newly present FDH preimage in a supported adaptive ROM transcript comes from a recorded fresh public request or a signature query on that message."
+}

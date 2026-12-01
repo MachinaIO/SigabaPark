@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMInteractiveScan.fullLogExtraction",
+  "proof_type": "prove",
+  "explanation": "An adaptive live DH decision scan recovers the secret whenever a public ROM request contains it at the specified coordinate of the prescribed arity, with zero query-guessing loss."
+}

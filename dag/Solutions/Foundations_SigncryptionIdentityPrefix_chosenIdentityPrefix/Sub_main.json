@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionIdentityPrefix.chosenIdentityPrefix",
+  "proof_type": "prove",
+  "explanation": "The native chosen-identity ROM confidentiality game factors at its first legal identity pair, with the entire public hash prefix delivered to the post-selection continuation."
+}

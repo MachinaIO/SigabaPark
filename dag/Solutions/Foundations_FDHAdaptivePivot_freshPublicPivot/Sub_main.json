@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptivePivot.freshPublicPivot",
+  "proof_type": "prove",
+  "explanation": "At a fresh adaptive ROM hash request, the preimage-sampled FDH experiment and the image-only pivot simulator have identical unsigned-message success indicators."
+}

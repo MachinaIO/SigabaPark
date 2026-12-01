@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHNativeSigningJournal.nativeSigningLaw",
+  "title": "Erasing the native signature journal gives exactly the two-port FDH ROM oracle for every adaptive machine at supported signing keys",
+  "statement": "Erasing the native signature journal gives exactly the two-port FDH ROM oracle for every adaptive machine at supported signing keys."
+}

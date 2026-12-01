@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionStoppedHybrid.stoppedIntegrity",
+  "title": "The chosen-identity ROM integrity endpoint averages over the reachable stopped selection histories before drawing the DH keys, then runs the actual final decryptor",
+  "statement": "The chosen-identity ROM integrity endpoint averages over the reachable stopped selection histories before drawing the DH keys, then runs the actual final decryptor."
+}

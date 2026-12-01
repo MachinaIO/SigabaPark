@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionStoppedHybrid.stoppedIntegrity",
+  "proof_type": "prove",
+  "explanation": "The chosen-identity ROM integrity endpoint averages over the reachable stopped selection histories before drawing the DH keys, then runs the actual final decryptor."
+}

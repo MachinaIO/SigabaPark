@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveSlot.fullExperiment",
+  "proof_type": "prove",
+  "explanation": "Sampling the fresh hash answer at an adaptive query slot in the full ROM signing experiment preserves the forgery outcome law."
+}

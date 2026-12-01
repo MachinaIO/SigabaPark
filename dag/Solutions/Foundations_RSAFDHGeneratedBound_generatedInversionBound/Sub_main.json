@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHGeneratedBound.generatedInversionBound",
+  "proof_type": "prove",
+  "explanation": "The genuine generated-key RSA-FDH ROM forging probability is at most 2.72 times the clock plus one times the sum of the bounded RSA inversion advantage and the explicit finite sampling error."
+}

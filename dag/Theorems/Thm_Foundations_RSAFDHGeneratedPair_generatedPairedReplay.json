@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHGeneratedPair.generatedPairedReplay",
+  "title": "The generated-key randomized RSA-FDH ROM game equals the bounded paired honest game averaged over the genuine full table, supported keys and native coins, with signing bits dependent on the key and message",
+  "statement": "The generated-key randomized RSA-FDH ROM game equals the bounded paired honest game averaged over the genuine full table, supported keys and native coins, with signing bits dependent on the key and message."
+}

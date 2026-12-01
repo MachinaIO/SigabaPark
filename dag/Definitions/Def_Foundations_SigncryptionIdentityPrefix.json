@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionIdentityPrefix",
+  "title": "SigncryptionIdentityPrefix",
+  "description": "The native chosen-identity ROM confidentiality game factors at its first legal identity pair, with the entire public hash prefix delivered to the post-selection continuation.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

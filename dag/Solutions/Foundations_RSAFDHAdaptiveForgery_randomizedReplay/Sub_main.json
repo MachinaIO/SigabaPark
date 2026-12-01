@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHAdaptiveForgery.randomizedReplay",
+  "proof_type": "prove",
+  "explanation": "At a fixed generated key, paired ROM table and signing bits the actual randomized RSA-FDH signing and verification game gives the paired honest event for the native adaptive machine."
+}

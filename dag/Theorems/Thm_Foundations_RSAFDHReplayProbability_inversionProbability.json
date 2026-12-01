@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHReplayProbability.inversionProbability",
+  "title": "The conditional RSA-FDH replay in the generated-key ROM decomposition has success at most 2.72 times the query budget plus one times the RSA inversion term plus its finite sampling error",
+  "statement": "The conditional RSA-FDH replay in the generated-key ROM decomposition has success at most 2.72 times the query budget plus one times the RSA inversion term plus its finite sampling error."
+}

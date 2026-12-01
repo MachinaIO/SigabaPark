@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveVerification.verificationQueryLoss",
+  "proof_type": "prove",
+  "explanation": "The adaptive two-port FDH machine with its final ROM verifier loses at most its clock plus one under fresh-slot challenge programming."
+}

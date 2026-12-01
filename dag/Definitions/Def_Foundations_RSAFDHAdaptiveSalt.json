@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHAdaptiveSalt",
+  "title": "RSAFDHAdaptiveSalt",
+  "description": "Both RSA-FDH salt branches arise from their canonical coordinates of the genuine bounded ROM, with exact public answers even on malformed frames.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionAdaptiveSelection.adaptivePreloading",
+  "proof_type": "prove",
+  "explanation": "Independent key generation commutes with adaptive identity selection in the ROM while preserving prior adversarial hash queries and the complete joint state."
+}

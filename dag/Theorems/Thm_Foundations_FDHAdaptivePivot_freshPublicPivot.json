@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHAdaptivePivot.freshPublicPivot",
+  "title": "At a fresh adaptive ROM hash request, the preimage-sampled FDH experiment and the image-only pivot simulator have identical unsigned-message success indicators",
+  "statement": "At a fresh adaptive ROM hash request, the preimage-sampled FDH experiment and the image-only pivot simulator have identical unsigned-message success indicators."
+}
