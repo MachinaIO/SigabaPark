@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMDecisionHash.interactiveROMGame",
+  "proof_type": "prove",
+  "explanation": "The complete interactive DH challenge with an independent genuine public ROM is implemented by a native adversary with live decision channels and an internal lazy hash cache, with zero probability loss."
+}

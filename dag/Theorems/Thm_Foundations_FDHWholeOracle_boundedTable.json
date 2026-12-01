@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHWholeOracle.boundedTable",
+  "title": "The complete finite table has the same output distribution as mixed public and private lazy ROM calls over arbitrary bounded bit strings",
+  "statement": "The complete finite table has the same output distribution as mixed public and private lazy ROM calls over arbitrary bounded bit strings."
+}

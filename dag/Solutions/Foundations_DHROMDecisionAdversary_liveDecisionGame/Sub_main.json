@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMDecisionAdversary.liveDecisionGame",
+  "proof_type": "prove",
+  "explanation": "The compiled interactive DH adversary passes the runtime public challenge to its native client and sends adaptive requests to the challenger decision ports while preserving local state."
+}

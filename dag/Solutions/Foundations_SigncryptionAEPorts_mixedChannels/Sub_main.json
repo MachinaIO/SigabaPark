@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionAEPorts.mixedChannels",
+  "proof_type": "prove",
+  "explanation": "The compiled ROM-hybrid adversary interleaves local stateful and external protected channels with the exact transcript of the mixed client."
+}

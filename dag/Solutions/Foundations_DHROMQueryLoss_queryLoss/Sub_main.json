@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMQueryLoss.queryLoss",
+  "proof_type": "prove",
+  "explanation": "A fixed public ROM query index captures the DH-coordinate hit event up to the hash client clock factor in the actual receiver-interactive challenge."
+}

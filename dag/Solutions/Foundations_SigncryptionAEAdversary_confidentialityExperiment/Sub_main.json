@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionAEAdversary.confidentialityExperiment",
+  "proof_type": "prove",
+  "explanation": "The selected-pair six-port ROM hybrid reproduces the AE confidentiality experiment with a single or reusable challenge, preserving the issued-ciphertext log."
+}

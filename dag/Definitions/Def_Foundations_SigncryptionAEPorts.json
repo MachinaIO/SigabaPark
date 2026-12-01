@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionAEPorts",
+  "title": "SigncryptionAEPorts",
+  "description": "The compiled ROM-hybrid adversary interleaves local stateful and external protected channels with the exact transcript of the mixed client.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

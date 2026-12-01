@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHPlantedInverter.nativeInversion",
+  "proof_type": "prove",
+  "explanation": "A closed selective-target FDH inverter processes the actual TDF challenge image and extracts the candidate signature with the law of the planted ROM experiment."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHUnblindCost",
+  "title": "RSAFDHUnblindCost",
+  "description": "The time plus description length of native RSA-FDH unit unblinding is polynomial in modulus width, with constants fixed before the width.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

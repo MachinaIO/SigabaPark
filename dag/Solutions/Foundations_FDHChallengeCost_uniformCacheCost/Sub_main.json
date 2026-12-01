@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHChallengeCost.uniformCacheCost",
+  "proof_type": "prove",
+  "explanation": "A uniform polynomial charges the complete ROM cache seeded from the actual TDF challenge, the packet decoder and the entire two-port client."
+}
