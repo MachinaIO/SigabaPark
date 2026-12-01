@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreCacheCapacity.uniformCost", "proof_type": "prove", "explanation": "One polynomial in the query and word bound covers all four native cache and output tapes."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreOutputTape.decodedAnswers", "proof_type": "prove", "explanation": "Parsing the output journal gives precisely the candidate set scored by the one-more game."}

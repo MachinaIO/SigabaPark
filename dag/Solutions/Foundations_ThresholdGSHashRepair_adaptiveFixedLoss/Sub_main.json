@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSHashRepair.adaptiveFixedLoss", "proof_type": "prove", "explanation": "An adaptive strong GS client incurs at most Q times D times the per-hash programming discrepancy against the ordinary fixed oracle."}

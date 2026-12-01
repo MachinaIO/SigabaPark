@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSSeparatedAdvantage.ordinaryStrongTransfer", "proof_type": "prove", "explanation": "The corrected threshold GS gap is bounded by an ordinary strong gap, twice one complete proof-game gap, and twice the adaptive programming loss."}

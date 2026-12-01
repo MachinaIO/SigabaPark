@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFFirstReceiverRun.threeChannelSession", "proof_type": "prove", "explanation": "The OPRF1 receiver tape has the one-blinder transcript law even for stateful replies."}

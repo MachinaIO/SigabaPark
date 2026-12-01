@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreOutputTape.stableOutput", "proof_type": "prove", "explanation": "Issuing another challenge keeps all previously recorded answers at their original ordinals."}
