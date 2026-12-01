@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSessionReplyTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The tape takes the committed address, the verifier challenge and the candidate from the resumed run. It emits a tagged response exactly when both comparisons succeed. An empty successful response remains distinguishable from failure."
+}

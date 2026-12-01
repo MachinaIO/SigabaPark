@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSBatchLookup.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Evaluating a fixed batch at one shared table preserves every previously unseen coordinate's uniform marginal. The joint law allows repetitions. This discharges the marginal premise of the signed ElGamal fresh-ciphertext bound."
+}

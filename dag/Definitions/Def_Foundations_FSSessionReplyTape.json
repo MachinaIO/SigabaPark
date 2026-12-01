@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSessionReplyTape",
+  "title": "Uniform-cost interactive response gate",
+  "description": "The tape takes the committed address, the verifier challenge and the candidate from the resumed run. It emits a tagged response exactly when both comparisons succeed. An empty successful response remains distinguishable from failure.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

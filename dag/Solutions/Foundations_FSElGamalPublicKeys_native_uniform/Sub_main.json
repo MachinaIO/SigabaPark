@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSElGamalPublicKeys.native_uniform",
+  "proof_type": "prove",
+  "explanation": "The secret-key decryption oracle disappears from both passes of the coupling. Sampling only the public key and initial ROM state gives exactly the vector of joint retry failures of the actual experiment. The result keeps correlations between the public key and any hash queries made in key generation."
+}

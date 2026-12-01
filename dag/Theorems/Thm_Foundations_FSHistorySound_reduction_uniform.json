@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSHistorySound.reduction_uniform",
+  "title": "First fresh coordinate of a winning ROM proof",
+  "statement": "Every cache entry in a supported history was present in the initial cache or introduced at an in-domain, previously unqueried point of that history. The last verifier lookup pins the accepted response to the same point and challenge."
+}

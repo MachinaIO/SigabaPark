@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSReductionBudget.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The sum charges the slot sampler, native checkpoint tape, final verifier port, a full allowance of local cache calls, one programmed challenge, and the final response gate. Constants are independent of the adversary and ROM parameters. The accounting is for these machines and their invocations."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSCCAFirstBatch",
+  "title": "Exact capture law at the first legal parallel-CCA batch",
+  "description": "A single public run samples the entire sequence of prefixes before the request. It stops before the decryption oracle is invoked. Its joint law captures the same batch and the same ordered frames as the real native experiment, including the branch that issues no legal batch.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

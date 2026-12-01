@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSHistorySound",
+  "title": "First fresh coordinate of a winning ROM proof",
+  "description": "Every cache entry in a supported history was present in the initial cache or introduced at an in-domain, previously unqueried point of that history. The last verifier lookup pins the accepted response to the same point and challenge.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSessionBounds.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Every candidate supported after a saved fresh query also occurs in the original experiment. Parsing bounds its response and commitment by the native clock. The saved challenge, the verifier lookup and the validity flag have public bounds even for malformed output and overlength verifier queries."
+}

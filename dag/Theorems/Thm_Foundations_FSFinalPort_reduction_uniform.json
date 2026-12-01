@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSFinalPort.reduction_uniform",
+  "title": "Costed native proof-attack client including its final verifier service",
+  "statement": "The adversary runs on its ordinary public hash port. On termination or timeout the tape submits its complete output to a second port for parsing and the final verifier lookup. The wrapper emits the returned candidate and preserves the entire shared cache and both logs."
+}

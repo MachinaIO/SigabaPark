@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSMarkedTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The tape marks the transition immediately before the chosen external call. It retains the transition's private coin, all tapes, and the channel buffers. Each source instruction takes two transitions. Ordinary calls and the selected call receive their actual replies without changing the source distribution."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSIndexTape.reduction_uniform",
+  "title": "Dyadic native slot sampling for fixed-budget ROM soundness",
+  "statement": "The tape samples exactly k private bits and interprets them as an unsigned binary slot index. At k equal to the rounded-up logarithm of the native clock plus the verifier query, every possible slot is covered."
+}

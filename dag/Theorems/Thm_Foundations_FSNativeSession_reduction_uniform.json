@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSNativeSession.reduction_uniform",
+  "title": "Stable soundness loss for the native snapshot and response tapes",
+  "statement": "The first phase runs the adversary to a uniformly chosen position and retains its physical configuration. The second phase installs the verifier's challenge with the deterministic cache tape, uses the reply and table produced by that tape for resumption, and runs the explicit response tape on the completed candidate. Its success is measured in the stable ROM soundness experiment."
+}
