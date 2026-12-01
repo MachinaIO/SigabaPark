@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMDriver",
+  "title": "Adaptive AKE3 and AKE4 protocol driver with HSM access and compromise",
+  "description": "Each live instance keeps its own state between deliveries. The HSM channel returns the actual user's signature on the supplied word and records its timestamp, user and input. The communication log omits private HSM accesses.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

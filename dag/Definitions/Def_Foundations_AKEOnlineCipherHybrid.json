@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineCipherHybrid",
+  "title": "Seven-channel OnlineTTP ciphertext hybrids with journal lookup",
+  "description": "A delivery of a missing ticket aborts before any cipher or MAC operation. Issuance uses two independently selectable left-or-right ports. Switching both ports to genuine encryption gives the full guarded experiment for each adversarial clock, partner classifier, and choice of effective keys.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

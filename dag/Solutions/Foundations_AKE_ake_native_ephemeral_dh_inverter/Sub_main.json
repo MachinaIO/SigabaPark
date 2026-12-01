@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_native_ephemeral_dh_inverter",
+  "proof_type": "prove",
+  "explanation": "Ake native ephemeral dh inverter using the underlying AKENativeEphemeralDH theorem."
+}

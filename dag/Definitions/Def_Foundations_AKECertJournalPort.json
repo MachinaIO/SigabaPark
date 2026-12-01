@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECertJournalPort",
+  "title": "Native certificate assembly and registration journal update for AKE1",
+  "description": "The input is a completed authority signing call, with its payload and returned stamp framed as two fields. The port emits the four-field wire certificate and appends the exact submitted pair to the private chronological journal.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_genuine_issuer_journal",
+  "proof_type": "prove",
+  "explanation": "Ttp genuine issuer journal using the underlying AKEOnlineHybridIssuer theorem."
+}

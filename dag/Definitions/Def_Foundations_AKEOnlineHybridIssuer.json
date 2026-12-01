@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineHybridIssuer",
+  "title": "Selective OnlineTTP ciphertext replacement with a private session-key journal",
+  "description": "Both tickets may carry a dummy plaintext only when both registered identities are honest. Every genuine or replaced issue records the real sampled key under both authenticated wire tuples. Corrupt registrations retain their original plaintexts, including repeated registrations and sessions with one honest peer.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

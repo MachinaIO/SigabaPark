@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECertRelayBounds",
+  "title": "Physical costs and journal space for the native CA registration relay",
+  "description": "The signing response cap is the signing machine clock. Each accepted call adds two frames to the private tape, so a call-count bound supplies the space parameter for the next relay invocation.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

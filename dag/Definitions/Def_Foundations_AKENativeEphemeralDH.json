@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKENativeEphemeralDH",
+  "title": "Native ICDH and two-port DH bounds on AKE public transcript queries",
+  "description": "The challenge elements occupy the two ephemeral public fields of the hash input. At termination a clocked two-stage reader selects a public query and its ephemeral shared element. The static keys, mixed coordinate, and AKE5 identities may vary adaptively across all queries.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.certificate_journal_native_packet",
+  "proof_type": "prove",
+  "explanation": "Certificate journal native packet using the underlying AKECertJournalPort theorem."
+}

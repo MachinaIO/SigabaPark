@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_native_registration_signing",
+  "proof_type": "prove",
+  "explanation": "Ca native registration signing using the underlying AKECertSigningRelay theorem."
+}

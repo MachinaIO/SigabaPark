@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_three_four_adaptive_execution",
+  "proof_type": "prove",
+  "explanation": "Ake three four adaptive execution using the underlying AKEHSMGameMonitor theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMExchange",
+  "title": "Three-flight AKE3 and AKE4 user exchanges",
+  "description": "The responder retains its sampled key until the final flight. AKE3 sends certificates in the clear and signs the peer identity. AKE4 samples two additional keys, encrypts both authenticators and checks both decryption verdicts. All signatures use the direction-tagged HSM request encoding.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

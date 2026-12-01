@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_registration_history_space",
+  "proof_type": "prove",
+  "explanation": "Ca registration history space using the underlying AKECertRelayBounds theorem."
+}

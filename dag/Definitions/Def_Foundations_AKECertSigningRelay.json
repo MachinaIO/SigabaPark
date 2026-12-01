@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECertSigningRelay",
+  "title": "The native AKE1 certificate-signing call",
+  "description": "A six-tape routine sends the runtime payload once to the selected external signing channel. Its return tape holds the actual certificate, and its private tape retains every submitted payload and matching signature.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
