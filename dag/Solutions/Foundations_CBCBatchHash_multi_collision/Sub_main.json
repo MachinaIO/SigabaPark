@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCBatchHash.multi_collision",
+  "proof_type": "prove",
+  "explanation": "Equation (7.10) with any independent batch distribution supported on at most Q distinct inputs, a query-bounded base advantage and the sharp binomial output collision term."
+}

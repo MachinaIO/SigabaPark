@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACMixedForgery",
+  "title": "The native checker and mixed-length single-key CMAC implementation reduce to a query-bounded block advantage and explicit tag-guess and collision terms",
+  "description": "The native checker and mixed-length single-key CMAC implementation reduce to a query-bounded block advantage and explicit tag-guess and collision terms.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

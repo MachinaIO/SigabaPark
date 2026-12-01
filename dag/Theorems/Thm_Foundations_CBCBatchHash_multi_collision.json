@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCBatchHash.multi_collision",
+  "title": "CBC multi-query collision bound without a capacity restriction",
+  "statement": "Equation (7.10) with any independent batch distribution supported on at most Q distinct inputs, a query-bounded base advantage and the sharp binomial output collision term."
+}

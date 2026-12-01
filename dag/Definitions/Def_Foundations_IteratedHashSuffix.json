@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IteratedHashSuffix",
+  "title": "Common-suffix testing of the cascade",
+  "description": "Cascade evaluation on all valid keys and messages entails the deterministic extension condition, including empty inputs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACMixedForgery.packaged_bound",
+  "proof_type": "prove",
+  "explanation": "All bit lengths zero through T and every truncation width up to the block width are covered. The costed native checker incurs one seed call, message-block calls, the multiblock collision terms and guessing of a w-bit tag."
+}

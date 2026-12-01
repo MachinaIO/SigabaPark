@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACTruncatedGame",
+  "title": "Truncated-tag single-key CMAC game",
+  "description": "Couples the full-tag game to the uniform truncated random function and counts the block calls on the actual CMAC evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

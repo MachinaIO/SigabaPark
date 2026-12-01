@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ComposeBatchPrinter.native_bound",
+  "title": "Native multi-query hash-then-PRF security",
+  "statement": "Equation (7.20) with a single costed batch printer in the native multi-query UHF game, including the zero-query and empty-domain cases."
+}
