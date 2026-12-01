@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_masked_fixed_registration",
+  "proof_type": "prove",
+  "explanation": "At the designated enrollment, independently distributing only the complementary key simulates the public view even conditional on the fixed hidden challenger key."
+}

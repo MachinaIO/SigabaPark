@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlinePresampledClient",
+  "title": "Hidden enrollment using the CPA challenger key",
+  "description": "At the designated enrollment, independently distributing only the complementary key simulates the public view even conditional on the fixed hidden challenger key.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

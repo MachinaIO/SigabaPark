@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_masked_issuer",
+  "proof_type": "prove",
+  "explanation": "An issuance query to the genuine ciphertext hybrid agrees, after redaction, with a client that keeps only a zero placeholder for the selected encryption key."
+}

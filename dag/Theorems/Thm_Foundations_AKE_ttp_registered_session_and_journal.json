@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_registered_session_and_journal",
+  "title": "Reachable OnlineTTP session and journal credentials",
+  "statement": "Every suspended session and recorded ticket uses a credential from the actual roster in the complete recipient-indexed run."
+}

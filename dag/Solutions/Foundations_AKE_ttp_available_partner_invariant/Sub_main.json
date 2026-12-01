@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_available_partner_invariant",
+  "proof_type": "prove",
+  "explanation": "Each outstanding public address identifies a previous fresh and unlinked compatible record. Updating on a new session preserves the invariant, including repeated issuer indices."
+}

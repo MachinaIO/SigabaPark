@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_masked_enrollment",
+  "title": "Enrollment without the selected OnlineTTP encryption key",
+  "statement": "The chosen registration allocates only its MAC credential and stores zeros in place of its encryption key. Subsequent enrollment preserves earlier erasures."
+}

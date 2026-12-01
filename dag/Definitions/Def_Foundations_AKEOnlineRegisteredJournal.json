@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineRegisteredJournal",
+  "title": "Reachable OnlineTTP session and journal credentials",
+  "description": "Every suspended session and recorded ticket uses a credential from the actual roster in the complete recipient-indexed run.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
