@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSOrderedWitness.validProofBatch", "proof_type": "prove", "explanation": "The physical proof client receives actual valid proof-game responses for the ordered base-key-share statements, preserving the report journal and oracle state."}

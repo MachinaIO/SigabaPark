@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSCiphertextClockLimit.unboundedSuiteReply", "proof_type": "prove", "explanation": "At fixed group parameters no clock chosen independently of the GS suite reproduces every full ciphertext reply even for the empty message and an arbitrary stateful oracle."}

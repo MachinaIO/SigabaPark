@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSHashDispatch.splitTranscript", "proof_type": "prove", "explanation": "Canonical splitting of the public hash preserves the complete word-level strong-challenger transcript and final state for every adaptive clocked client."}
