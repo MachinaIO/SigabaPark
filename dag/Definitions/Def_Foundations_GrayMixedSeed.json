@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayMixedSeed",
+  "title": "Padded-final seed overlap in the real one-key random-function experiment",
+  "description": "Sampling the mask from the same primitive at zero adds the Gray-address switching term to the virtual stopping probability.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

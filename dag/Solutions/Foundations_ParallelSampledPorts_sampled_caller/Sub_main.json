@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelSampledPorts.sampled_caller",
+  "proof_type": "prove",
+  "explanation": "The native machine samples one t-bit mask, runs arbitrary adaptive caller A, and uses external ports one and zero for inner and outer calls. Its bound charges its native clock and description."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayMixedWire",
+  "title": "Raw messages in the mixed one-key checksum game",
+  "description": "The short final fragment, including the empty fragment, contains a nonzero padding marker. The bounded raw message is embedded in the checksum experiment and its real adaptive seed-hit probability is bounded.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

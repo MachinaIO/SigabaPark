@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelPortTape",
+  "title": "Tape layout of the native PMAC cache caller",
+  "description": "The tape programs preserve the sampled mask while consuming packets, accumulating the XOR and framing the final cache call.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

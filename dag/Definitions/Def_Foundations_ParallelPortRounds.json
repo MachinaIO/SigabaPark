@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelPortRounds",
+  "title": "Clocked two-stage PMAC oracle processing",
+  "description": "Bounded native rounds call the live inner port once per occupied packet and invoke the outer port on the resulting XOR, with a joint execution law.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
