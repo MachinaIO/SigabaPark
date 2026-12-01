@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACNormalizedGame.mixed_length_bound",
+  "title": "CMACNormalized Game mixed length bound",
+  "statement": "Arbitrary CMAC bit strings reduce to a CBC tree with a single initial seed query. The CBC loss includes the probability of a prefix conflict in the ideal address table."
+}

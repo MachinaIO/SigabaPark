@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACNormalizedGame",
+  "title": "CMACNormalized Game",
+  "description": "Reuse the initial zero-block evaluation inside arbitrary CMAC data paths.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

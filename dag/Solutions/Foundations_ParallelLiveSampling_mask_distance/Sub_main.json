@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelLiveSampling.mask_distance",
+  "proof_type": "prove",
+  "explanation": "The actual mask-sampling machine incurs one residue-sampling penalty for an entire adaptive session of canonical PMAC messages."
+}

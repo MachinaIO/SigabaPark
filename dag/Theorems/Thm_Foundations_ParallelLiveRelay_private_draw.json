@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelLiveRelay.private_draw",
+  "title": "Parallel Live Relay private draw",
+  "statement": "One native machine samples a private binary multiplier at initialization and preserves it across all masked inner-oracle calls."
+}

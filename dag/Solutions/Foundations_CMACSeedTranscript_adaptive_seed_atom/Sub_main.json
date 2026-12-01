@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACSeedTranscript.adaptive_seed_atom",
+  "proof_type": "prove",
+  "explanation": "The joint seed and message transcript has exactly the ideal probability on every observation for which the normalized addresses are injective."
+}

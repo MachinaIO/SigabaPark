@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedFallbackReduction",
+  "title": "Guarded Fallback Reduction",
+  "description": "The two guarded experiments get explicit one-oracle distinguishers with the caller's original input.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

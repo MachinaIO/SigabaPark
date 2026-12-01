@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadDuplexMachine.native_cost",
+  "title": "Nonce Pad Duplex Machine native cost",
+  "statement": "The total time and description length of the wrapped machine satisfy the explicit composition of the component compiler bounds."
+}

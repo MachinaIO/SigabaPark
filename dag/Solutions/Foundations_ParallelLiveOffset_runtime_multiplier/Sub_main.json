@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelLiveOffset.runtime_multiplier",
+  "proof_type": "prove",
+  "explanation": "Evaluate the masked inner address with the binary multiplier supplied on the input tape."
+}

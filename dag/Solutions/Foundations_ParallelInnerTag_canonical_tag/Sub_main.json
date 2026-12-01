@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelInnerTag.canonical_tag",
+  "proof_type": "prove",
+  "explanation": "On every canonical bounded message the inner-oracle adapter returns the entire PMAC tag."
+}

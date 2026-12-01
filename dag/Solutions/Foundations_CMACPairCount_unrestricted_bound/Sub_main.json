@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACPairCount.unrestricted_bound",
+  "proof_type": "prove",
+  "explanation": "For arbitrary adaptive messages of up to T bits, the implemented ideal-block-function CMAC differs from a uniform raw-message function by at most (Q+1)^2 floor(1+T/n)^2/(2\u00b72^n) plus 3 choose(Q+1,2) times the maximum finite count of conflicting seeds per distinct query pair divided by 2^n."
+}

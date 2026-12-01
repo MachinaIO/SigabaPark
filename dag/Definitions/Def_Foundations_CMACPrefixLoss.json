@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACPrefixLoss",
+  "title": "CMACPrefix Loss",
+  "description": "CBC smoothing with the cost of conflicting prefixes charged only in the ideal experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

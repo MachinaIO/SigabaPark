@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelInnerTag.native_cost",
+  "title": "Parallel Inner Tag native cost",
+  "statement": "The total time and description length of the wrapped machine satisfy the explicit composition of the component compiler bounds."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelReplyRelay",
+  "title": "Parallel Reply Relay",
+  "description": "A one-host adapter runs a private closed machine on each query and its actual reply.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

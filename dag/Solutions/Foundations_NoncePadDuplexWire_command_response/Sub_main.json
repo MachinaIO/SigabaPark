@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadDuplexWire.command_response",
+  "proof_type": "prove",
+  "explanation": "A single wire format selects tag generation or verification while forwarding the same nonce and message to the pad backend."
+}

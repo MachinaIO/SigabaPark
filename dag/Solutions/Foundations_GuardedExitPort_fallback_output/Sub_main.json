@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedExitPort.fallback_output",
+  "proof_type": "prove",
+  "explanation": "Terminal handling for the two prefix-free experiments on the shared journal tapes."
+}

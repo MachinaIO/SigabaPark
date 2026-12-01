@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACSeedTranscript.adaptive_seed_atom",
+  "title": "CMACSeed Transcript adaptive seed atom",
+  "statement": "The joint seed and message transcript has exactly the ideal probability on every observation for which the normalized addresses are injective."
+}

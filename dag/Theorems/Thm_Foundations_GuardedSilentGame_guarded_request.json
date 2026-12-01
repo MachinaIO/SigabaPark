@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedSilentGame.guarded_request",
+  "title": "Guarded Silent Game guarded request",
+  "statement": "A stopped prefix guard preserves an arbitrary host state and emits no further host requests."
+}

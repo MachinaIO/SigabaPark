@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadTestPacket.runtime_request",
+  "proof_type": "prove",
+  "explanation": "Native request and reply programs for checking a runtime nonce, message and candidate tag against a tag backend."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelLiveTag.sampled_tag",
+  "title": "Parallel Live Tag sampled tag",
+  "statement": "Adaptive full-message PMAC evaluation by one mask-sampling inner-oracle machine."
+}

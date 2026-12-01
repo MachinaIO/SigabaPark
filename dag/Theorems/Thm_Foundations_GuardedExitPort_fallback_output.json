@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedExitPort.fallback_output",
+  "title": "Guarded Exit Port fallback output",
+  "statement": "Terminal handling for the two prefix-free experiments on the shared journal tapes."
+}

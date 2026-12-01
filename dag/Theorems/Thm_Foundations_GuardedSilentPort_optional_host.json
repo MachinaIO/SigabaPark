@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedSilentPort.optional_host",
+  "title": "Guarded Silent Port optional host",
+  "statement": "The guarded port skips the host query whenever the encoded next journal is empty."
+}

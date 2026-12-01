@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadTestRelay",
+  "title": "Nonce Pad Test Relay",
+  "description": "A pad-only native machine answers adaptive runtime tag tests under one sampled hash key.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

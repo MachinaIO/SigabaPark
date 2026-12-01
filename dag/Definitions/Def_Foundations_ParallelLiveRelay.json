@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelLiveRelay",
+  "title": "Parallel Live Relay",
+  "description": "One native machine samples a private binary multiplier at initialization and preserves it across all masked inner-oracle calls.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

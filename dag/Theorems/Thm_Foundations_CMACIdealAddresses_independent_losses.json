@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACIdealAddresses.independent_losses",
+  "title": "CMACIdeal Addresses independent losses",
+  "statement": "Both residual CMAC probabilities are evaluated solely on an independent raw-message transcript, including a fresh private seed."
+}

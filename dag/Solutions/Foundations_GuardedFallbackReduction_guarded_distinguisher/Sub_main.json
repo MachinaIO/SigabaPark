@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedFallbackReduction.guarded_distinguisher",
+  "proof_type": "prove",
+  "explanation": "An explicit one-oracle machine runs the original adaptive caller at its supplied input and outputs the selected fallback bit exactly on a stopped journal."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadTestPacket.runtime_verdict",
+  "title": "Nonce Pad Test Packet runtime verdict",
+  "statement": "Native request and reply programs for checking a runtime nonce, message and candidate tag against a tag backend."
+}

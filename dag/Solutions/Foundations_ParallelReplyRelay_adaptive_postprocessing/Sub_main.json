@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelReplyRelay.adaptive_postprocessing",
+  "proof_type": "prove",
+  "explanation": "A one-host adapter runs a private closed machine on each query and its actual reply."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACSeedTranscript",
+  "title": "CMACSeed Transcript",
+  "description": "A seed-dependent CBC encoding agrees with an independent raw-message table on each transcript whose recorded seed and distinct raw messages have distinct encoded addresses.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

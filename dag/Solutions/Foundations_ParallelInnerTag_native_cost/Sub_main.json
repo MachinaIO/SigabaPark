@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelInnerTag.native_cost",
+  "proof_type": "prove",
+  "explanation": "The total time and description length of the wrapped machine satisfy the explicit composition of the component compiler bounds."
+}

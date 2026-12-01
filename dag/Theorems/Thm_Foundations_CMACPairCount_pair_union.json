@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACPairCount.pair_union",
+  "title": "CMACPair Count pair union",
+  "statement": "After drawing an independent raw-message table, the probability of an encoded prefix conflict is at most choose(Q+1,2) times the maximum number of conflicting seeds per input pair divided by 2^n."
+}
