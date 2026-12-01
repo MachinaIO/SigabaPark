@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.completed_delivery_verifies_ca",
+  "proof_type": "prove",
+  "explanation": "Completed delivery verifies ca using the underlying AKEFinishedCertificate theorem."
+}

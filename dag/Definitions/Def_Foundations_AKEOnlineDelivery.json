@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineDelivery",
+  "title": "Synchronizing the OnlineTTP request and the recipients' session transitions",
+  "description": "A supported wire reply to a registered request contains two tickets from one issuance. Feeding its components to the waiting instances completes both with the same key and reciprocal identities, even if the recipients are the same user. The proof uses clock-indexed MAC domain coverage and actual encryption and MAC correctness.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

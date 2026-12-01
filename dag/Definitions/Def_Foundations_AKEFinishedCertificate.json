@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEFinishedCertificate",
+  "title": "Certificate validation on every AKE1 session completion",
+  "description": "A finishing delivery in either role identifies a concrete certificate in its incoming bytes. The actual deterministic CA verifier accepts it. In particular a fresh payload at a completing query raises the extraction monitor.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

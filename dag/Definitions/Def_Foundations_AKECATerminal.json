@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECATerminal",
+  "title": "The AKE1 fresh-CA event at the signature challenger's terminal check",
+  "description": "When the stopped host outputs its saved certificate, the signer's journal at termination is exactly the one from the first detection. Running the actual public verifier and the ordinary message-freshness predicate of Game 13.1 wins with exactly the probability of that event in the observing experiment.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

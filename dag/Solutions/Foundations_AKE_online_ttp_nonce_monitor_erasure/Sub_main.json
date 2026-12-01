@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_nonce_monitor_erasure",
+  "proof_type": "prove",
+  "explanation": "Online ttp nonce monitor erasure using the underlying AKEOnlineNonce theorem."
+}

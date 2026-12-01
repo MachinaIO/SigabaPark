@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineDriver",
+  "title": "OnlineTTP on the adaptive Chapter 21 interface",
+  "description": "The online TTP generates and stores the encryption and MAC keys at both honest and corrupt registration. Only corrupt registration returns these keys on the network interface. Each accepted TTP request samples a session key and returns the two transmitted tickets. The communication log records TTP traffic and user-instance status without exposing either session key.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

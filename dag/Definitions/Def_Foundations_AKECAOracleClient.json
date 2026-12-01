@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAOracleClient",
+  "title": "A single signing-oracle client for the stopped AKE1 game",
+  "description": "The client runs the original seven-channel adversary, handles each session operation locally, and saves the first fresh verified certificate. Private coins also serve the partner and ideal key computation. The extracted client receives only the authority public key and access to the signing channel.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

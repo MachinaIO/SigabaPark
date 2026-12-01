@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEConfirmation",
+  "title": "Adaptive guesses of an unrevealed AKE5 confirmation value",
+  "description": "Normal channels may update a randomized independent host. Confirmation queries compare a candidate against a hidden word. Exposure stops further checks. Up to the first successful comparison, returning false on every check gives the same probability of encountering that hidden word.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

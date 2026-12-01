@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_joint_nonce_collision",
+  "proof_type": "prove",
+  "explanation": "Online ttp joint nonce collision using the underlying AKEOnlineNonce theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECertificateStop",
+  "title": "Stopping AKE1 at its first fresh valid CA certificate",
+  "description": "The observing game keeps delivering and signing after the first such query. The stopped game instead preserves the candidate and the current signing journal before answering that delivery. Both games have the same probability of encountering the event for every adaptive adversary in either key experiment.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

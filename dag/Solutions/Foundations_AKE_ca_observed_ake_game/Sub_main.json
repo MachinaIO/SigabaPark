@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_observed_ake_game",
+  "proof_type": "prove",
+  "explanation": "Ca observed ake game using the underlying AKECAExtraction theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMConfirmation",
+  "title": "Splitting the AKE5 random-oracle key and both confirmation words",
+  "description": "At a fresh hash point the shared ROM samples the session key and both confirmation words independently. The adaptive bound holds for either hidden confirmation word even when the session key and the opposite word are given to the client before it starts. Reusing a programmed coordinate returns the same triple.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
