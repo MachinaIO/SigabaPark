@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.sized_native_lookup_ports",
+  "proof_type": "prove",
+  "explanation": "The stopped hash and extraction responses on a DBDH ticket have explicit uniform storage capacities depending on the query and table limits."
+}

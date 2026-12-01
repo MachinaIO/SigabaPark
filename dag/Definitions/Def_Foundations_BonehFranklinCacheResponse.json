@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinCacheResponse",
+  "title": "Boneh Franklin Cache Response",
+  "description": "The result of an indexed cache lookup is rendered using a runtime source point and the reserved answer, retaining the marker and updated table.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

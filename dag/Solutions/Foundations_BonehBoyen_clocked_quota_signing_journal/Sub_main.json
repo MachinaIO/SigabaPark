@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.clocked_quota_signing_journal",
+  "proof_type": "prove",
+  "explanation": "The stateful tape implements the fixed-width native signing oracle, preserving rejected requests, signed messages and its remaining quota."
+}

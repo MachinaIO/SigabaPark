@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_signed_collision_loss",
+  "title": "Adaptive signed collision loss",
+  "statement": "One fixed journal position recovers any colliding signature among Q entries with at most linear loss in Q and explicit clock cost."
+}

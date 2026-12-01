@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.compiled_masked_lookup",
+  "proof_type": "prove",
+  "explanation": "A single bounded tape samples and memoizes the mask, locates the reserved index, and evaluates the source point with pointwise control of the native lookup law."
+}

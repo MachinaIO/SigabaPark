@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.admitted_stopped_challenge_tape",
+  "title": "Admitted stopped challenge tape",
+  "statement": "The bounded challenge tape uses the indexed cache to select encryption or the stopped result."
+}

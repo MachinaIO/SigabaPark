@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinChallengePort",
+  "title": "Boneh Franklin Challenge Port",
+  "description": "The bounded challenge tape uses the indexed cache to select encryption or the stopped result.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

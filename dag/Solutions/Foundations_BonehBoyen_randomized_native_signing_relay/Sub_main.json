@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.randomized_native_signing_relay",
+  "proof_type": "prove",
+  "explanation": "With the installed randomized BB signer the closed relay exactly preserves the correlated forgery and signed journal."
+}

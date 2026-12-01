@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_signed_collision_bits",
+  "proof_type": "prove",
+  "explanation": "Reading two native signature records yields a costed q-SDH solver for a fresh collision in either orientation."
+}

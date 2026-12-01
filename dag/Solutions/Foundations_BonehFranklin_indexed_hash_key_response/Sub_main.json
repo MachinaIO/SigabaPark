@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.indexed_hash_key_response",
+  "proof_type": "prove",
+  "explanation": "The result of an indexed cache lookup is rendered using a runtime source point and the reserved answer, retaining the marker and updated table."
+}

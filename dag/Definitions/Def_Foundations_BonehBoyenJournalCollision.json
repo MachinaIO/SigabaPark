@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenJournalCollision",
+  "title": "Boneh Boyen Journal Collision",
+  "description": "Reading two native signature records yields a costed q-SDH solver for a fresh collision in either orientation.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

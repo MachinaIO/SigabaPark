@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinNativeLookup",
+  "title": "Boneh Franklin Native Lookup",
+  "description": "The stopped hash and extraction responses on a DBDH ticket have explicit uniform storage capacities depending on the query and table limits.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}
