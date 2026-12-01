@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionCCAIdentity.cross_sender_replay", "proof_type": "prove", "explanation": "Cross-sender decryption against an ordinary PKE CCA challenger"}
