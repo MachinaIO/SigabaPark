@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSlotWrite",
+  "title": "IDSlotWrite",
+  "description": "Replace one variable-width verifier record and preserve the prefix and suffix on tapes.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}
