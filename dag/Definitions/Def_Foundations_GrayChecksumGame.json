@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayChecksumGame",
+  "title": "Independent indexed prefix entries and final checksum table",
+  "description": "Independent indexed prefix entries and final checksum table.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

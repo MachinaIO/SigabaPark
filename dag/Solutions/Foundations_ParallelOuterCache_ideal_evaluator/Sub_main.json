@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelOuterCache.ideal_evaluator",
+  "proof_type": "prove",
+  "explanation": "Joint persistent ideal outer evaluation and live inner calls with an explicit compiled machine budget."
+}

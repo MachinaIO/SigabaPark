@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GrayParallelMAC.full_block_security",
+  "proof_type": "prove",
+  "explanation": "A full one-block adaptive test makes at most Q+1 primitive calls and incurs a statistical term Q/2^n."
+}

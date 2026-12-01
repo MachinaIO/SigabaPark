@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelCachedSession.message_session",
+  "title": "Whole PMAC message evaluation using the two active cache ports",
+  "statement": "Whole-message port execution computes the adaptive PMAC transcript with inner block calls and one outer call per message."
+}

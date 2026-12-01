@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GrayAddressCollision.mask_collision_bound",
+  "title": "Collision bound for Gray-masked PMAC prefix addresses",
+  "statement": "The Gray coefficients at positions below 2^n are injective. For any finite set of indexed block inputs, the probability of a masked-address collision is bounded by choose(card,2)/2^n."
+}

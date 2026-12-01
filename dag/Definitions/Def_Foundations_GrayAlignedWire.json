@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayAlignedWire",
+  "title": "Raw-bit representation of arbitrary aligned PMAC messages",
+  "description": "Raw-bit representation of arbitrary aligned PMAC messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

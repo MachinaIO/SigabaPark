@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GrayAlignedBudget.high_index_security",
+  "title": "All-length aligned PMAC range for high inverse-field Gray index",
+  "statement": "The aligned security bound holds for every message length when the inverse-field Gray index lies in the upper half of the field."
+}

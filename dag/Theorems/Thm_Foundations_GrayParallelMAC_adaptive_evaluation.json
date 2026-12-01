@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GrayParallelMAC.adaptive_evaluation",
+  "title": "Single-key Gray-code PMAC with full and padded final blocks",
+  "statement": "The single-key evaluator on raw variable-length inputs costs at most one initialization query plus (floor(T/n)+1) primitive calls per request."
+}

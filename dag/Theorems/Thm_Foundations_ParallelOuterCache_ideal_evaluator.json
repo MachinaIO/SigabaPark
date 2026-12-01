@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelOuterCache.ideal_evaluator",
+  "title": "Persistent lazy outer function and live inner oracle",
+  "statement": "Joint persistent ideal outer evaluation and live inner calls with an explicit compiled machine budget."
+}

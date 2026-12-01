@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelLazyGame",
+  "title": "PMAC session with persistent lazy cache transitions",
+  "description": "PMAC session with persistent lazy cache transitions.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
