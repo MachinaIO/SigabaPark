@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_registered_credential_ambiguity",
+  "proof_type": "prove",
+  "explanation": "After the complete adaptive real- or effective-key experiment the probability that complementary credentials fail to determine registered key pairs is at most choose(T,2) divided by the complementary key space size."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_interleaved_effective_keys",
+  "title": "Effective OnlineTTP keys from a public issuance index",
+  "statement": "For clean honest pairs the first completion selects an independent uniform key and the other completion copies it across unrelated intervening records. Corrupt peers preserve the actual session key."
+}

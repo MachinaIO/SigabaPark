@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineAdaptiveForgery",
+  "title": "Adaptive OnlineTTP accepted-miss extraction",
+  "description": "For a clocked adversary the probability of an accepted fresh ticket is bounded by that of a verification win in the recipient-indexed MAC monitor.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

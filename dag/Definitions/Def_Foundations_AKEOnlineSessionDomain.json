@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineSessionDomain",
+  "title": "Domain safety of OnlineTTP waiting sessions",
+  "description": "All waiting roles have bounded nonces and peer identifiers. Every detected miss on a bounded query belongs to the MAC message domain.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

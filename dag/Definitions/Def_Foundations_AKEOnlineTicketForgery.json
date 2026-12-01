@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineTicketForgery",
+  "title": "Fresh OnlineTTP tickets on the MAC verification port",
+  "description": "A missing ticket supplies a fresh signed message-tag pair in its credential-specific history. Successful reads force a MAC verification win.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_native_ticket_journal",
+  "proof_type": "prove",
+  "explanation": "The two explicit tape machines insert both issued tickets and recover the private journal answer from complementary credentials, with one uniform polynomial bounding their combined cost."
+}

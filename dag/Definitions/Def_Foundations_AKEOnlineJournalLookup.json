@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineJournalLookup",
+  "title": "Clocked tape lookup of a redacted OnlineTTP ticket",
+  "description": "The native scan returns the actual private journal result on covered registered rows when the public credential determines the key pair. Its uniform cost is bounded by 22500 times the scanner constant times the fourth power of one plus the input budget.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

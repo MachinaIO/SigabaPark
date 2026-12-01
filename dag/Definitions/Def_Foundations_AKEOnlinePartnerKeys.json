@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlinePartnerKeys",
+  "title": "Effective OnlineTTP keys from a public issuance index",
+  "description": "For clean honest pairs the first completion selects an independent uniform key and the other completion copies it across unrelated intervening records. Corrupt peers preserve the actual session key.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

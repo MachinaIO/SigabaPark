@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlinePublicJournal",
+  "title": "Credential projection for hidden-key OnlineTTP journals",
+  "description": "A journal indexed only by the complementary credential gives the same issued-ticket lookup when that credential determines the pair throughout the roster.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
