@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSGuestTransition",
+  "title": "Single-pass state transition for the deterministic ROM signature guest",
+  "description": "The two external instructions update the signing cursor, chronological fresh query log, programmed table, and challenge suffix. An oversized hash consumes neither cursor. A repeated hash consumes a signing slot but no challenge. The instruction law lifts to the original fixed-coin native forger for every initial cache and input, including exhausted challenge and signing banks.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

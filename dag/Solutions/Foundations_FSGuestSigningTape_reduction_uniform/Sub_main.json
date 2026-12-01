@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSGuestSigningTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The instruction checks the message length against the public finite set and returns the signature while prepending its programmed table entry and signed message. The tape receives the current signing sample and the serialized table and log. Rejection preserves both serialized lists."
+}

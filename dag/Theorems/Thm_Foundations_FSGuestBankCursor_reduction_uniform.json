@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSGuestBankCursor.reduction_uniform",
+  "title": "Native cursor for the signature guest's two tapes of saved randomness",
+  "statement": "The signing bank uses framed variable-width packets. The challenge bank uses the fork controller's flat bit-vector encoding. A consumed public hash appends the queried address to the chronological transcript and increments the unary index. Repeated or rejected queries use the supplied consumption flags."
+}

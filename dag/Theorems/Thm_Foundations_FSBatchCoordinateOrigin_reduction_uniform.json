@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSBatchCoordinateOrigin.reduction_uniform",
+  "title": "Origin of every stored coordinate at the first legal parallel-CCA batch",
+  "statement": "For each supported halted prefix, a coordinate and value already present at the batch either came from the initial ROM, were written by a supported challenge encryption at an actual saved frame, or were returned at an eligible public hash frame. Invalid decryptions, hits and oversized requests preserve origins."
+}

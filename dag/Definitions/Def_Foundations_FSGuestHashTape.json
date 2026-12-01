@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSGuestHashTape",
+  "title": "Native indexed cache for the fixed-coin ROM signature guest",
+  "description": "The same serialized cache serves signing, ordinary hashing and terminal index lookup. A fresh in-domain call installs the head challenge at the next index. A repeated call returns the previously stored challenge and original index, including a signing-programmed entry whose challenge has no public index.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

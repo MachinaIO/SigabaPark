@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSOnlineVerifierRun.reduction_uniform",
+  "title": "Soundness bound for the full dispatched ROM verifier service",
+  "statement": "Both ports of the randomized guest machine use the physical cache probes, installations and terminal packet tapes. A single capacity, fixed to the guest clock before execution, bounds both services. The equality preserves the entire joint output and the winning probability with its dyadic position loss."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSBatchStoppedDecrypt.reduction_uniform",
+  "title": "Signed ElGamal decryption substitution in the complete stopped ROM game",
+  "statement": "The public branch uses the supported retries sampled with each stopped prefix. Under the key, decryption and saved-coordinate laws of a signed implementation, the full output distribution incurs the retry loss plus one fresh-challenge guess per submitted ciphertext. The continuation runs on the shared final ROM."
+}

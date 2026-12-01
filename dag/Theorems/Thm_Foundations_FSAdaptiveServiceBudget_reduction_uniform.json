@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSAdaptiveServiceBudget.reduction_uniform",
+  "title": "Uniform cost of the checked adaptive ROM proof service",
+  "statement": "The fixed polynomial charges the relation checker and local proof machine, the two carried calls, and every serialization and selection stage. Its constants precede the public buffer bound and both component machines."
+}

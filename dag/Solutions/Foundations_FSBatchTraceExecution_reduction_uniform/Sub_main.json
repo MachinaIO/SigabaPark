@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSBatchTraceExecution.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Both decryptors process the same submitted words and share every verifier lookup, including repeated points. After the trace is sampled, decryption can be performed on its vector of challenges without further oracle calls. For covered in-domain accepted ciphertexts the actual retained records suffice; the only remaining disagreement is a fresh acceptance with loss m/2^ell."
+}

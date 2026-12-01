@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSOnlineTerminalTape",
+  "title": "Physical final verifier packets for online ROM soundness",
+  "description": "The first tape validates the guest's full nested output. A valid candidate triggers the final lookup on the statement and commitment; a malformed candidate leaves the oracle and mark unchanged. The last tape attaches the returned challenge to the three saved candidate fields. The resulting complete terminal law includes both the public table and the single-session verifier mark.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}
