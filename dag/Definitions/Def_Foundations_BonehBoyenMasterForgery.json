@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenMasterForgery",
+  "title": "Boneh Boyen Master Forgery",
+  "description": "A parsed forgery disclosing the master scalar gives a bounded d-CDH reduction.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

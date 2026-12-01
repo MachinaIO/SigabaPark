@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.counted_cache_index_cost",
+  "title": "Counted cache index cost",
+  "statement": "The cache index test has a uniform quadratic machine cost."
+}

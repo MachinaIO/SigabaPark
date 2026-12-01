@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.bounded_selective_key_event",
+  "title": "Bounded selective key event",
+  "statement": "Bounded private sampling in the selective extraction machine preserves a quantified fraction of every key event."
+}
