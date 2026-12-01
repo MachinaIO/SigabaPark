@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisVerifyExchange",
+  "title": "Compile the GCM verification port",
+  "description": "One native primitive transaction computes and compares the submitted authentication tag.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

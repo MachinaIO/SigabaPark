@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialDriver.trial_cost",
+  "proof_type": "prove",
+  "explanation": "Bound both handlers, shared tapes, clocked capture, real signing port and terminal extraction with a public cost independent of the MAC key."
+}

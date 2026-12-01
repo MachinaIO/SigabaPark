@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialReply",
+  "title": "Process the actual MAC challenger reply",
+  "description": "The physical postprocessor substitutes the dummy signature at other positions, samples and commits accepted rows, and restores the original state on denial.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

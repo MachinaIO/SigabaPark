@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadHistory.record_real_signature",
+  "title": "Record the actual masked ciphertext",
+  "statement": "After the external counter lookup, sign the runtime message and append the exact ciphertext to both private and public transcripts."
+}

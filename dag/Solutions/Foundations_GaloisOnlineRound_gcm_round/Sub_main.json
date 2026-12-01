@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOnlineRound.gcm_round",
+  "proof_type": "prove",
+  "explanation": "For valid length bounds, every canonical request returns exactly the variable-IV GCM ciphertext and its truncated tag."
+}

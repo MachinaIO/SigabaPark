@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialDriver.online_trial",
+  "title": "Compile a stopped MAC trial and its final forgery",
+  "statement": "One machine runs the original adaptive adversary against the selected signing host and returns its candidate with the exact external signing state."
+}

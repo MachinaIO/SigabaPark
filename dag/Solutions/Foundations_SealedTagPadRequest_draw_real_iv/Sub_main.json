@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadRequest.draw_real_iv",
+  "proof_type": "prove",
+  "explanation": "The online request sends a fresh IV to the pad oracle and saves its original message, private log and admission decision across the call."
+}

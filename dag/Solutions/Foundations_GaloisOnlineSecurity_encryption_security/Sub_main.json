@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOnlineSecurity.encryption_security",
+  "proof_type": "prove",
+  "explanation": "Compare real-key and random-permutation word experiments with one costed observer, including malformed queries."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagFinalExchange.terminal_transaction",
+  "title": "Query the shared terminal pad port",
+  "statement": "The true external state threads through the submitted IV lookup and the actual Boolean freshness and MAC verdict."
+}

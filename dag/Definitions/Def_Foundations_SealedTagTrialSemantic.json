@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialSemantic",
+  "title": "Realize the one-signature trial",
+  "description": "The machine preserves both the terminal forgery and the real signing log.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

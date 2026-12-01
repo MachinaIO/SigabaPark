@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisJournalFields",
+  "title": "Extract nonce and ciphertext replay fields",
+  "description": "The tape machine extracts replay keys from an arbitrary raw request and the actual encryption response.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

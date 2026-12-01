@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagIntegrityDriver.integrity_trial",
+  "proof_type": "prove",
+  "explanation": "Arbitrary encryption traffic and the terminal opening share one external primitive and the same recorded history."
+}

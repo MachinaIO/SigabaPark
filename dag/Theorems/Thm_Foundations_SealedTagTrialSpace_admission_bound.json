@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialSpace.admission_bound",
+  "title": "Bound the physical transcript on every supported return",
+  "statement": "The private row, public ciphertext and full retained pad remain bounded even for malformed requests, denial and an exhausted simulation quota."
+}

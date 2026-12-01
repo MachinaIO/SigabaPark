@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOnlineCipher.adaptive_cipher",
+  "title": "Online adaptive GCM encryption machine",
+  "statement": "One physical primitive supplies both the private hash key and all counter masks and payload blocks on adaptive raw requests."
+}

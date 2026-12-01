@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisReservedFetch.shared_primitive",
+  "title": "Fetch the hash key and expand adaptive GCM queries",
+  "statement": "The reserved zero-block lookup and every runtime IV-based counter lookup use one and the same physical primitive."
+}

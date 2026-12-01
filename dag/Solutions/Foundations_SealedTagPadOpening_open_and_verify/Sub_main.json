@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadOpening.open_and_verify",
+  "proof_type": "prove",
+  "explanation": "A physical terminal machine unmasks the payload, splits the tag, checks message admission and runs the component MAC verifier."
+}

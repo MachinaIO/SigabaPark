@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialUpdate.history_cost",
+  "proof_type": "prove",
+  "explanation": "The bound includes independent sampling, runtime selection of the retained data and the update to both serialized histories."
+}

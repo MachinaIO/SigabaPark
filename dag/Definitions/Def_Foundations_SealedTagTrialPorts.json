@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialPorts",
+  "title": "Compile encryption and terminal extraction on one tape bank",
+  "description": "The two native handlers share their private journal and preserve the joint law of the result and external oracle state.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagFinalExchange.terminal_transaction",
+  "proof_type": "prove",
+  "explanation": "The true external state threads through the submitted IV lookup and the actual Boolean freshness and MAC verdict."
+}

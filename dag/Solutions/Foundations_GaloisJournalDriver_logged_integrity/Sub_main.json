@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisJournalDriver.logged_integrity",
+  "proof_type": "prove",
+  "explanation": "Bound the real versus random-permutation gap for the online encryption and terminal verification machine with repeated nonces and exact ciphertext replays suppressed."
+}

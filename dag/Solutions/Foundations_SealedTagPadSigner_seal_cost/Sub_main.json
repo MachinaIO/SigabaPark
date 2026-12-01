@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadSigner.seal_cost",
+  "proof_type": "prove",
+  "explanation": "Local signing, routing, masking and serialization have an explicit bit cost."
+}

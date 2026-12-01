@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisJournalCanonical.canonical_replay",
+  "proof_type": "prove",
+  "explanation": "A canonical forgery query returns the underlying verification result only if the complete nonce, AD, ciphertext and transmitted tag record is absent."
+}

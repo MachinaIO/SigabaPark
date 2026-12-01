@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOnlineCipher.cipher_cost",
+  "title": "Full bit cost of the GCM encryption observer",
+  "statement": "Charge the key initialization and all native preprocessing, primitive calls, payload encryption and tag computation."
+}

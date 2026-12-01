@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisVerifyReply.compare_tag",
+  "proof_type": "prove",
+  "explanation": "Recompute the truncated GHASH tag and return the equality bit with the private hash key."
+}

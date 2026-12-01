@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisJournalCanonical.canonical_nonce",
+  "proof_type": "prove",
+  "explanation": "A new IV commits both its nonce and the authenticated ciphertext record, and a used IV produces the empty reply."
+}

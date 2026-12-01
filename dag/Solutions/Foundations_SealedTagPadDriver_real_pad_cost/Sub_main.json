@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadDriver.real_pad_cost",
+  "proof_type": "prove",
+  "explanation": "The cost includes the description and the full time bound of each sampled transaction and inlining of the original adversary."
+}

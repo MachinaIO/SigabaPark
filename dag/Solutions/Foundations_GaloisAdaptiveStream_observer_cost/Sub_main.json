@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisAdaptiveStream.observer_cost",
+  "proof_type": "prove",
+  "explanation": "Charge both compiled handlers including the description lengths, copying, clocks and expanded replies."
+}

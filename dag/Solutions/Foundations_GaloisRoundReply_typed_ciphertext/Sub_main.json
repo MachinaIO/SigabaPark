@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisRoundReply.typed_ciphertext",
+  "proof_type": "prove",
+  "explanation": "The second half of the physical transaction emits the ciphertext and truncated tag of the variable-IV GCM game."
+}

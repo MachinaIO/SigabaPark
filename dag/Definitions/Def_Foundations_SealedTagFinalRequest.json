@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagFinalRequest",
+  "title": "Extract the final IV and the encryption log",
+  "description": "A bounded program prepares the final native pad query and the exact replay-search arguments.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOnlinePorts.shared_observer",
+  "proof_type": "prove",
+  "explanation": "Both ports of an arbitrary adaptive caller use the same privately initialized hash key and the same physical block primitive."
+}

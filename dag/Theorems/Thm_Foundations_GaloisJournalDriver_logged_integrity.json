@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisJournalDriver.logged_integrity",
+  "title": "A shared GCM observer with a private freshness journal",
+  "statement": "Bound the real versus random-permutation gap for the online encryption and terminal verification machine with repeated nonces and exact ciphertext replays suppressed."
+}

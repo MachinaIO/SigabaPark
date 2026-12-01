@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagFinalGrammar.admit_candidate",
+  "proof_type": "prove",
+  "explanation": "A bounded program tests exact IV width and payload bounds and protects the replay query and the data to open."
+}

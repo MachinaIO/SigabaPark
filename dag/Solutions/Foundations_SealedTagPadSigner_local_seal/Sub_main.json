@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadSigner.local_seal",
+  "proof_type": "prove",
+  "explanation": "Charge and evaluate the MAC on the actual message, mask the message and signature, and return the exact ciphertext and replay record."
+}

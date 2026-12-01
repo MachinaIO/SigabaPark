@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagWideCanonical",
+  "title": "Exact counter pad on the real PRF interface",
+  "description": "Canonical runtime IVs yield the typed wide pad for every width, including zero-length counters and empty IVs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

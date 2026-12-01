@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisAdaptiveStream.counter_reply",
+  "title": "Canonical reply of the GCM stream observer",
+  "statement": "For every admitted IV the compiled observer obtains precisely the mask and payload words in counter order."
+}

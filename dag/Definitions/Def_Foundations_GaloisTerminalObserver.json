@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisTerminalObserver",
+  "title": "Run an adaptive GCM encryption caller and verify its terminal output",
+  "description": "A single primitive-channel machine processes encryption queries and checks only the candidate emitted at halting or timeout.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}
