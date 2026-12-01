@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSlotDecode",
+  "title": "IDSlotDecode",
+  "description": "Bounded validation of arbitrary serialized verifier queries with exact malformed-input semantics.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

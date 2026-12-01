@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDispatchResources",
+  "title": "Uniform physical forwarding resources",
+  "description": "Both forwarding modes share a polynomial bound on the clock, finite control and ternary tape alphabet factor of the composed external-call phase.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

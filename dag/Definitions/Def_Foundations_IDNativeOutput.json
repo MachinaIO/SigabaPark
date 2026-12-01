@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNativeOutput",
+  "title": "IDNativeOutput",
+  "description": "Validated native output projection for variable-width one- and two-output verifier and extractor machines.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

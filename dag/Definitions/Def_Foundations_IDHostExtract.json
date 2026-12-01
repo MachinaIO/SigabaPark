@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostExtract",
+  "title": "IDHostExtract",
+  "description": "A single closed tape machine for both replays and the extraction postprocessor, with an ordinary public input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

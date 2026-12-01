@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDBankCommit.commit_slot",
+  "title": "Install the reply and new state at the requested slot in the physical verifier bank.",
+  "statement": "Install the reply and new state at the requested slot in the physical verifier bank."
+}

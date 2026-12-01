@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSampledSecurity",
+  "title": "IDSampledSecurity",
+  "description": "The closed, internally sampled named-verifier inverter attains the tight repeated-identification security bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

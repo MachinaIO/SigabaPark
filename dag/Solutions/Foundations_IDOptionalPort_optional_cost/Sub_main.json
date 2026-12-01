@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDOptionalPort.optional_cost",
+  "proof_type": "prove",
+  "explanation": "Polynomial time and state count for the conditional verifier port."
+}

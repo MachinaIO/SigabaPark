@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostWitness",
+  "title": "IDHostWitness",
+  "description": "Uniform compilation and exact witness extraction on every successful named fork.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

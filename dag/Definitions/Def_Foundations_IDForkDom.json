@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDForkDom",
+  "title": "IDForkDom",
+  "description": "Comparison of an unconditional postprocessor with a rejecting fork experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDChallengePort.native_open",
+  "title": "Normalized challenge forwarding",
+  "statement": "A single external challenge port serves only a fresh open, with transcript queries answered locally and no calls in the zero-session case."
+}

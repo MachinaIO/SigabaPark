@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostRandom",
+  "title": "IDHostRandom",
+  "description": "A randomized closed scheduler invoking the extractor on the common public input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

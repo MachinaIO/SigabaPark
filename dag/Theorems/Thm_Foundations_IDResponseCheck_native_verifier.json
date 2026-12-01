@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDResponseCheck.native_verifier",
+  "title": "The stored commitment and the acceptance decision are computed by the native ID algorithms on an external challenge.",
+  "statement": "The stored commitment and the acceptance decision are computed by the native ID algorithms on an external challenge."
+}

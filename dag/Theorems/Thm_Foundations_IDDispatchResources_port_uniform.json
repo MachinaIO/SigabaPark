@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDDispatchResources.port_uniform",
+  "title": "Uniform compiled routing and external-call cost",
+  "statement": "Both forwarding modes share a polynomial bound on the clock, finite control and ternary tape alphabet factor of the composed external-call phase."
+}

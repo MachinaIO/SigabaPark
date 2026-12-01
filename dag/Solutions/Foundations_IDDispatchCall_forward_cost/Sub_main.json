@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDispatchCall.forward_cost",
+  "proof_type": "prove",
+  "explanation": "The joint resource bound includes the dispatch machine, the snapshot bound and the host answer limit."
+}
