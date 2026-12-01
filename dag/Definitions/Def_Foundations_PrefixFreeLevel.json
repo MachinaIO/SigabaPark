@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PrefixFreeLevel",
+  "title": "Independent short-node seeds in an adaptive prefix-free GGM transcript",
+  "description": "Independent short-node seeds in an adaptive prefix-free GGM transcript.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

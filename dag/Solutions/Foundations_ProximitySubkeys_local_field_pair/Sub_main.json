@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximitySubkeys.local_field_pair",
+  "proof_type": "prove",
+  "explanation": "Unpacking the collected replies at indices 2i and 2i+1 gives exactly the modular values of the two halves of the reply at the i-th counter."
+}

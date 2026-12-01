@@ -1,0 +1,1 @@
+{"name": "Foundations.IdealCipherSearch.exhaustive", "title": "Ideal-cipher exhaustive search (Theorem 4.12)", "statement": "For q distinct inputs, q standard calls and k*q ideal calls suffice. The uniform failure count times the falling factorial of n of order q is at most k times the sample-space size; for q<n the failure probability is at most k/(n-q)^q."}

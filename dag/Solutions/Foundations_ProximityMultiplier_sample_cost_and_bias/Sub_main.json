@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityMultiplier.sample_cost_and_bias",
+  "proof_type": "prove",
+  "explanation": "The clocked modular sampler uses T independent bits to produce the w-bit encoding of an element of the entire comparison field. For t independent calls, every Boolean transcript observation incurs at most t times the binary remainder divided by two to the T."
+}

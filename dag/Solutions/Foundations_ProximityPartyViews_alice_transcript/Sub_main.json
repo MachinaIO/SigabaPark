@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityPartyViews.alice_transcript",
+  "proof_type": "prove",
+  "explanation": "Figure 4.17. With fresh independent uniform multipliers, the complete Alice transcript including her master key, all counters, outgoing and incoming messages, and decisions has exactly the same law for any two Bob input vectors with matching equality outcomes."
+}

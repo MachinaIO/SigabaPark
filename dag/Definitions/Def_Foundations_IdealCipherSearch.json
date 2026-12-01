@@ -1,0 +1,1 @@
+{"name": "Foundations_IdealCipherSearch", "title": "Batched ideal-cipher key recovery", "description": "Uniform independent finite permutation family, forward and inverse ideal evaluations, secret-key oracle and a fixed exhaustive query batch with a first-matching-key decoder.", "tags": ["foundations", "ideal-cipher", "block-cipher"]}

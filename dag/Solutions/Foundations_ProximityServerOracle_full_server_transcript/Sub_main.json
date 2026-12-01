@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityServerOracle.full_server_transcript",
+  "proof_type": "prove",
+  "explanation": "For t distinct labels the wrapper uses at most t PRF queries. Its keyed experiment exactly matches the full server transcript including public counters and responses, and its uniform-function experiment is a simulator independent of both location vectors."
+}

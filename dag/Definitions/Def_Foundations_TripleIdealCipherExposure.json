@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherExposure",
+  "title": "Real versus ideal triple encryption by coupling on an unexposed key",
+  "description": "Real versus ideal triple encryption by coupling on an unexposed key.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

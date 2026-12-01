@@ -1,0 +1,1 @@
+{"name": "Foundations.VariableTree.prefix_security", "title": "Variable-depth prefix-free GGM (Theorem 4.11)", "statement": "From a length-doubling PRG, the bounded variable-depth GGM tree computes G-star, is well formed, and is prefix-free secure under explicit concrete security and implementation bounds, with all constants before the parameters."}

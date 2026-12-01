@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.chain_cutoff",
+  "proof_type": "prove",
+  "explanation": "Bound the binomial occupancy tail by an exponential series and apply the explicit cutoff to the adaptive chain-counting estimate."
+}

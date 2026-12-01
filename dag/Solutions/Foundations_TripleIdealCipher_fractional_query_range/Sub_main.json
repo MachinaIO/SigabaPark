@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.fractional_query_range",
+  "proof_type": "prove",
+  "explanation": "The adaptive exposure bound applies in the real versus ideal game; cubing the two nonnegative terms gives the stated sufficient range."
+}

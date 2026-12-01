@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PrefixFreeLevel.adaptive_seed_split",
+  "proof_type": "prove",
+  "explanation": "For every prefix-free schedule with at most q requests and arbitrary variable input lengths, using an independent seed table for queries that stop at or above the selected level preserves the transcript law exactly."
+}

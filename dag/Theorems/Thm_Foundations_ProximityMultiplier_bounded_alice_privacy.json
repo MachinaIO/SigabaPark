@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityMultiplier.bounded_alice_privacy",
+  "title": "Master-key-visible Alice privacy with the bounded sampler",
+  "statement": "For each retained master key and any complete transcript test, two equality-equivalent input vectors have output distributions at distance at most twice the t-round multiplier approximation error."
+}

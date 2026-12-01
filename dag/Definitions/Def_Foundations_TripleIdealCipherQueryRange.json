@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherQueryRange",
+  "title": "Fractional-power triple encryption bound for limited queries",
+  "description": "Fractional-power triple encryption bound for limited queries.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherCutoff",
+  "title": "Explicit occupancy cutoff for ideal-cipher three-chain formation",
+  "description": "Explicit occupancy cutoff for ideal-cipher three-chain formation.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}
