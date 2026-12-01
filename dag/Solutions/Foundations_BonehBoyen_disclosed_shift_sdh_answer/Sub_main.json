@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.disclosed_shift_sdh_answer",
+  "proof_type": "prove",
+  "explanation": "A message disclosing the shifted master exponent yields an accepted answer using only its field encoding."
+}

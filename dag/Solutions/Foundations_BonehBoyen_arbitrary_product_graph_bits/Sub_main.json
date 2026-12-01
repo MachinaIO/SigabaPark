@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.arbitrary_product_graph_bits",
+  "proof_type": "prove",
+  "explanation": "The explicit reject-on-mismatch clocked test transfers ordinary security of an arbitrary two-coordinate KDF to its fixed-slope header graph with a quadratic field-order charge."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.uniform_key_native_event",
+  "proof_type": "prove",
+  "explanation": "Uniform-key stopped KDF simulation has the reciprocal-clock-budget event mass of unstopped native cipher-only privacy."
+}

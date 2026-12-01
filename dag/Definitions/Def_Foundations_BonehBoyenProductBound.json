@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenProductBound",
+  "title": "Boneh Boyen Product Bound",
+  "description": "The explicit reject-on-mismatch clocked test transfers ordinary security of an arbitrary two-coordinate KDF to its fixed-slope header graph with a quadratic field-order charge.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

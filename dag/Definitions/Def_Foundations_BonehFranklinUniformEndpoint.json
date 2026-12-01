@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinUniformEndpoint",
+  "title": "Boneh Franklin Uniform Endpoint",
+  "description": "Uniform-key stopped KDF simulation has the reciprocal-clock-budget event mass of unstopped native cipher-only privacy.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

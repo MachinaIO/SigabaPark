@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.strong_forgery_exception_partition",
+  "proof_type": "prove",
+  "explanation": "A certified fresh signature gives a master-message solution, a polynomial correction solution, or an unqueried message whose nonce agrees with the polynomial."
+}
