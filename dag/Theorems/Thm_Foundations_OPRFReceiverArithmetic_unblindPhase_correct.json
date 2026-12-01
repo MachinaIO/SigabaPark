@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFReceiverArithmetic.unblindPhase_correct", "title": "The last variable-input receiver tape correctly unmasks every submitted group response for every nonzero blinder.", "statement": "The last variable-input receiver tape correctly unmasks every submitted group response for every nonzero blinder."}

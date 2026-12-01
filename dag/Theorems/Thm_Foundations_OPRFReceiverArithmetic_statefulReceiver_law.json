@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFReceiverArithmetic.statefulReceiver_law", "title": "The receiver session executes the nonce and modular-arithmetic tapes and preserves the three-port protocol law including final shared state.", "statement": "The receiver session executes the nonce and modular-arithmetic tapes and preserves the three-port protocol law including final shared state."}

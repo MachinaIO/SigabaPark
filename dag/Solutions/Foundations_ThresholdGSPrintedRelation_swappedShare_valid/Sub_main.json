@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSPrintedRelation.swappedShare_valid", "proof_type": "prove", "explanation": "Interchanging the first two share coordinates admits the honest share witness to the common ciphertext relation."}

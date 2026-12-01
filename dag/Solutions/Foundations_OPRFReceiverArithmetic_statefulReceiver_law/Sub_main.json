@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverArithmetic.statefulReceiver_law", "proof_type": "prove", "explanation": "The receiver session executes the nonce and modular-arithmetic tapes and preserves the three-port protocol law including final shared state."}

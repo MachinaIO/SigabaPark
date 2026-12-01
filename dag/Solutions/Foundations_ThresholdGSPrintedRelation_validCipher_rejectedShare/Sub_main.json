@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSPrintedRelation.validCipher_rejectedShare", "proof_type": "prove", "explanation": "At ciphertext exponent one and share exponent zero the exact same proof port accepts the honest encryption witness and rejects the printed honest share witness."}
