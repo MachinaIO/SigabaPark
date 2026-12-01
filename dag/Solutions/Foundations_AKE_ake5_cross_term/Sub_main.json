@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake5_cross_term",
+  "proof_type": "prove",
+  "explanation": "Ake5 cross term using the underlying AKEROMInputs theorem."
+}

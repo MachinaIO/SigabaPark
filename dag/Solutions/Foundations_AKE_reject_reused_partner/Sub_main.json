@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.reject_reused_partner",
+  "proof_type": "prove",
+  "explanation": "Reject reused partner using the underlying AKEPartner theorem."
+}

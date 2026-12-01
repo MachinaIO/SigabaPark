@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake3_ake4_partner_matching",
+  "proof_type": "prove",
+  "explanation": "Ake3 ake4 partner matching using the underlying AKETranscriptMatch theorem."
+}

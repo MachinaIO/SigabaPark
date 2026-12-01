@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.bounded_certificate_domain",
+  "proof_type": "prove",
+  "explanation": "Bounded certificate domain using the underlying AKEMessageDomains theorem."
+}

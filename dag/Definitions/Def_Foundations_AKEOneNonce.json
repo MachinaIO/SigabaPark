@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOneNonce",
+  "title": "Adaptive nonce collisions in the real and effective AKE1 experiments",
+  "description": "The monitor observes precisely the first outgoing flights of honest left roles. Malformed requests, retries, and other roles contribute no nonce draws.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

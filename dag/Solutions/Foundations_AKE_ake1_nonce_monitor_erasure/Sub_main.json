@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake1_nonce_monitor_erasure",
+  "proof_type": "prove",
+  "explanation": "Ake1 nonce monitor erasure using the underlying AKEOneNonce theorem."
+}

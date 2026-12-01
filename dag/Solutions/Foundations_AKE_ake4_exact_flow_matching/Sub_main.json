@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake4_exact_flow_matching",
+  "proof_type": "prove",
+  "explanation": "Ake4 exact flow matching using the underlying AKETranscriptMatch theorem."
+}

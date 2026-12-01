@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.memoized_key_agreement",
+  "proof_type": "prove",
+  "explanation": "Memoized key agreement using the underlying AKEMemoizedKeys theorem."
+}

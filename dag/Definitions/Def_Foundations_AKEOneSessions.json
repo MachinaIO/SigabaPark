@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOneSessions",
+  "title": "Static AKE1 challenger with adversarial scheduling and registration",
+  "description": "Sessions are numbered by creation order. Registration of a corrupt identity accepts adversary-chosen public keys without a proof of possession. The public transcript carries a status tag and network words but omits session keys.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
