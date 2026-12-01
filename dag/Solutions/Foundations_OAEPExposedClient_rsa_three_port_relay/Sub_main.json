@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPExposedClient.rsa_three_port_relay", "proof_type": "prove", "explanation": "Under the prime-pair size margin, the honest RSA-SAEP+ CCA output distribution is within the adversary clock divided by the tag space of the public relay client averaged over RSA moduli."}

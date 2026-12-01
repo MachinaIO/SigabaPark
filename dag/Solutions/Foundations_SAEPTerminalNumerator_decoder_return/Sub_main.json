@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPTerminalNumerator.decoder_return", "proof_type": "prove", "explanation": "Given the normalized optional Euclidean return and the bounded predictor reply, the native suffix reproduces the terminal RSA decoder output, including failure and carries beyond the low-block width."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPRightExposure.retained_joint_bound", "proof_type": "prove", "explanation": "After averaging over both independent challenge blocks, the retained seed-read probability is at most the joint right-mask and seed-candidate read probability plus Q divided by the seed space."}

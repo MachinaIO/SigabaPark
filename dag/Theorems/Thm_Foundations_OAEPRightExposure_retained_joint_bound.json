@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPRightExposure.retained_joint_bound", "title": "Retained challenge risk from joint right-mask reads and bounded guesses", "statement": "After averaging over both independent challenge blocks, the retained seed-read probability is at most the joint right-mask and seed-candidate read probability plus Q divided by the seed space."}

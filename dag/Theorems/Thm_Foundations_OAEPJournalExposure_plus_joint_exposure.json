@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPJournalExposure.plus_joint_exposure", "title": "Honest OAEP+ challenge versus joint journal exposure", "statement": "For an honest OAEP+ pad, parse the mask or checksum seed from each new journal address and bound the challenge gap by old cache collisions, joint mask exposure and bounded guessing."}

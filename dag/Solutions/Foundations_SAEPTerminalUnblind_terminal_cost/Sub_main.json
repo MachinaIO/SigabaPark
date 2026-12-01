@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPTerminalUnblind.terminal_cost", "proof_type": "prove", "explanation": "Fixed constants bound the clock plus description length of the conditional remainder and unblinding stage polynomially in the modulus and numerator widths."}

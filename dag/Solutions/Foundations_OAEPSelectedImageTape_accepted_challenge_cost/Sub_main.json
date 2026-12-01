@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPSelectedImageTape.accepted_challenge_cost", "proof_type": "prove", "explanation": "One polynomial in the packet bound, security parameter and TDF implementation cost bounds the clock and description length of the native accepted-challenge handler."}

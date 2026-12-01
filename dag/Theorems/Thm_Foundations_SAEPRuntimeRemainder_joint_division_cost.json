@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPRuntimeRemainder.joint_division_cost", "title": "Uniform cost of quotient and remainder extraction", "statement": "The sum of the clock and description costs of the explicit quotient and remainder projections is bounded by one polynomial in their common input width, uniformly in that width."}

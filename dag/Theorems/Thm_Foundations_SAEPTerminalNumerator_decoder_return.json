@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTerminalNumerator.decoder_return", "title": "Terminal reconstruction on the actual bounded predictor answer", "statement": "Given the normalized optional Euclidean return and the bounded predictor reply, the native suffix reproduces the terminal RSA decoder output, including failure and carries beyond the low-block width."}

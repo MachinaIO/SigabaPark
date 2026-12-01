@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTerminalUnblind.terminal_output", "title": "Wide candidate reduction and RSA unblinding with failure output", "statement": "On a positive runtime RSA modulus and unit blinder, the tape stage reduces an arbitrary in-range wide numerator modulo the modulus and returns its unblinded fixed-width representative on success or the empty word on failure."}

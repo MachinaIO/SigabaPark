@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPGuardedCacheReply", "title": "Guarded OAEP decryption from the pre-query cache", "description": "Guarded decryption can return the public forward-search answer computed from the pre-query cache, while its private hash updates are retained for later calls.", "tags": ["foundations", "random-oracle-model"]}

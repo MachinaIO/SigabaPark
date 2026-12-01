@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPRelayExposure.public_joint_bound", "title": "Retained risk from the public relay log", "statement": "After mapping every internal and external raw query to the public relay, the retained seed-read risk is bounded by a joint exposure in that relay log plus the bounded seed-guess probability."}

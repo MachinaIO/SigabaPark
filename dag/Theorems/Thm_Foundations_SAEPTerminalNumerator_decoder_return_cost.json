@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTerminalNumerator.decoder_return_cost", "title": "Uniform cost of numerator reconstruction and terminal unblinding", "statement": "One uniform polynomial in the modulus width, shift count and predictor clock bounds the complete native reconstruction and unblinding suffix."}
