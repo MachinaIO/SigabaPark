@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.external_honest_registration",
+  "proof_type": "prove",
+  "explanation": "External honest registration using the underlying AKECAOracle theorem."
+}

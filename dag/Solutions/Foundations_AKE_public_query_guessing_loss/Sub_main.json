@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.public_query_guessing_loss",
+  "proof_type": "prove",
+  "explanation": "Public query guessing loss using the underlying AKEPublicROQuery theorem."
+}

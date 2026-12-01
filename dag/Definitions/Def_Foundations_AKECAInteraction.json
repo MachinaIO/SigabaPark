@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAInteraction",
+  "title": "The AKE1 game with an external certificate signing oracle",
+  "description": "A public-key-only driver serves both registration ports from the same signing oracle and preserves its journal across all seven adaptive ports. For any adversary A, the CA must cover all lengths through certBound g A.time. Under that condition both complete experiments have the original output distribution.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAPublicSteps",
+  "title": "Removing the CA signing key from AKE1 session processing",
+  "description": "Opening and delivering to sessions use only the CA verification key. Erasing the signing key commutes with every nonregistration query, including invalid session indices, aborted handshakes and both successful completion paths.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

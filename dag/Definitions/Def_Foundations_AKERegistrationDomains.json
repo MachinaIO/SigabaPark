@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKERegistrationDomains",
+  "title": "Admissible AKE1 CA queries under unrestricted registration",
+  "description": "At attacker clock T, the CA signature instance is required to cover every message length up to certBound g T. Honest registration uses generated public keys; corrupt registration uses arbitrary wire keys. Both issue exactly the original certificate, including on adversarially chosen key pairs.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

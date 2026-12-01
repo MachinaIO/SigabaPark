@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEPublicClassifier",
+  "title": "AKE1 partnering from the serialized public communication log",
+  "description": "The classifier reads the same framed log that the session driver writes. It tracks corrupt identities, responder session indices, first flights from left sessions, and completed right sessions. A left completion uses the most recent loosely matching right completion, with the same rule for every log length.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

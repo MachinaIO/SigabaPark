@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETwoExchange",
+  "title": "AKE2 with a signed ephemeral public key",
+  "description": "Both roles check the remote party's CA certificate. The responder checks the initiator's signature on its ephemeral key and signs the ciphertext, ephemeral key and initiator identity. The initiator decrypts with its session secret and checks the responder identity inside the ciphertext. The hypotheses cover every CA, signature and PKE length up to the respective adversary-clock bounds; registration accepts unrestricted identities.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

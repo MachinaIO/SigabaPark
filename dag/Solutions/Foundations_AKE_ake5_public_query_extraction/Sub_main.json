@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake5_public_query_extraction",
+  "proof_type": "prove",
+  "explanation": "Ake5 public query extraction using the underlying AKEPublicROQuery theorem."
+}

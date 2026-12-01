@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEGameProjection",
+  "title": "State projections for adaptive real and effective-key AKE experiments",
+  "description": "A private challenger state may carry auxiliary certificates, randomness or a signing journal. If each reachable query projects to the same protocol event, and the public log, exposure and clock agree, projection preserves the adversary's output and effective-key records through the entire clocked execution.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

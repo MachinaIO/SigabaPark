@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.registration_domain_experiment",
+  "proof_type": "prove",
+  "explanation": "Registration domain experiment using the underlying AKERegistrationGame theorem."
+}

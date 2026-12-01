@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.clocked_authenticated_delivery",
+  "proof_type": "prove",
+  "explanation": "Clocked authenticated delivery using the underlying AKEClockDomains theorem."
+}

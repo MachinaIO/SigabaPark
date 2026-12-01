@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake2_signed_ephemeral_exchange",
+  "proof_type": "prove",
+  "explanation": "Ake2 signed ephemeral exchange using the underlying AKETwoExchange theorem."
+}
