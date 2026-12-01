@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACSeedIndependent.worst_pair_cap",
+  "proof_type": "prove",
+  "explanation": "The maximum number of seeds making two distinct normalized raw addresses prefix-related is at most four, including the seed address."
+}

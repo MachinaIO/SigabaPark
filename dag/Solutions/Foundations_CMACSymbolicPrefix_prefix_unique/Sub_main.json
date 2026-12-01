@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACSymbolicPrefix.prefix_unique",
+  "proof_type": "prove",
+  "explanation": "A prefix between symbolic normalized data addresses implies equality of the two original block-class messages."
+}

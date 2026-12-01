@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadFiltered.native_cost",
+  "title": "Concrete cost of the fused nonce-pad machine",
+  "statement": "The explicit time plus description bound composes the journal, caller, verifier, keyed pad relay and original forger costs."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadJournalRouter.arbitrary_raw_queries",
+  "proof_type": "prove",
+  "explanation": "Every raw word up to the caller clock produces exactly the specified signing or terminal job, including malformed input."
+}

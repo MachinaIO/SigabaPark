@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadJournalJob.disjoint_replay_keys",
+  "proof_type": "prove",
+  "explanation": "Separate nonce and message/nonce keys on a single binary journal exactly implement the two different freshness predicates."
+}

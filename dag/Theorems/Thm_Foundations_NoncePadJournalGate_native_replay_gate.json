@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadJournalGate.native_replay_gate",
+  "title": "Bounded native nonce journal gate",
+  "statement": "A single fixed-clock machine scans a serialized history and suppresses matching requests while prepending only admitted updates."
+}

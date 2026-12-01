@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadJournalRouter",
+  "title": "Native nonce job parser",
+  "description": "Every raw word up to the caller clock produces exactly the specified signing or terminal job, including malformed input.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

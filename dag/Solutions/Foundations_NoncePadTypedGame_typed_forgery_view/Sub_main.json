@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadTypedGame.typed_forgery_view",
+  "proof_type": "prove",
+  "explanation": "For a deterministic tag function the joint machine game equals the typed query and final forgery experiment, including arbitrary raw submissions."
+}

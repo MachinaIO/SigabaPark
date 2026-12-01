@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadFilteredGame",
+  "title": "Exact packaged real-pad forgery experiment",
+  "description": "For every machine forger, the native one-oracle reduction under a uniformly keyed real pad has exactly the Boolean law of the packaged strong nonce-MAC forgery experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

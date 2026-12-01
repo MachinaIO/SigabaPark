@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadJournalDriver.compiled_journal",
+  "proof_type": "prove",
+  "explanation": "The one-oracle machine runs arbitrary three-channel callers while handling admission and terminal freshness privately, including silent invalid and replayed requests."
+}
