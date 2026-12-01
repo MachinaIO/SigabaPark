@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSource", "title": "A bounded two-stage threshold adversary.", "description": "A bounded two-stage threshold adversary. Its first output selects a roster, dimension and coalition and carries an auxiliary word into the second clocked machine.", "tags": ["threshold", "signatures", "pairings"]}

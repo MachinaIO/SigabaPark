@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSKernel", "title": "Row elimination for the span-program masking direction.", "description": "Row elimination for the span-program masking direction. Each pivot is selected by scanning the free coordinates; no coalition-indexed choice of witnesses is used.", "tags": ["threshold", "signatures", "pairings"]}

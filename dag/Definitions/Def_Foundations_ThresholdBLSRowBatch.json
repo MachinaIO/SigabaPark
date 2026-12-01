@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSRowBatch", "title": "One physical worker is reused for all BLS rows.", "description": "One physical worker is reused for all BLS rows. Both coefficient vectors are runtime inputs.", "tags": ["threshold", "signatures", "pairings"]}
