@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanReverseOperand",
+  "title": "Extended pivot equation",
+  "description": "A runtime-selected coefficient is represented at slot zero of an extended equation. The fixed-pivot restoration tape therefore serves every column.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

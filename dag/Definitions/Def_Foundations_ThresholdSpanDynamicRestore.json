@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanDynamicRestore",
+  "title": "Runtime-pivot reverse tape",
+  "description": "Reverse substitution with one fixed-pivot arithmetic machine, including propagation of a zero-coefficient equation with a nonzero right-hand side.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

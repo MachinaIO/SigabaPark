@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanFixedLoop",
+  "title": "Complete fixed-width matrix solver",
+  "description": "A single counted loop re-enters a body containing two physical microsteps. The count is the number of equations and the framed state has constant width.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}
