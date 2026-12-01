@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPDeferredMask", "title": "Deferred sampling of a retained OAEP mask", "description": "The joint law of the client result, public relay log and retained raw answer agrees with sampling that coordinate on its first real read, with its final cache value used on a hit.", "tags": ["foundations", "random-oracle-model"]}
