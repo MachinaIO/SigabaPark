@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHNativeSignature.runtimeSigning",
+  "title": "Native generic full-domain signing with a runtime trapdoor",
+  "statement": "On generated signature inputs with a well-sized ROM table the compiled signer hashes the parsed message and executes the TDP inversion machine under the parsed secret key."
+}

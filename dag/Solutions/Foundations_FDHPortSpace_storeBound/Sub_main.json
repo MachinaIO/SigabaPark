@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHPortSpace.storeBound",
+  "proof_type": "prove",
+  "explanation": "The encoded private store is bounded using the client-clock cache capacity, the digest width and the permitted query lengths."
+}

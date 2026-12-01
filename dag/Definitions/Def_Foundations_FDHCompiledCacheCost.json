@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHCompiledCacheCost",
+  "title": "Uniform cost of full-domain hash lookup, native TDP evaluation and phase control",
+  "description": "Uniform cost of full-domain hash lookup, native TDP evaluation and phase control.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature",
+    "complexity"
+  ]
+}

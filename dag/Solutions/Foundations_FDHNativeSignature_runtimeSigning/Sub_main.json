@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHNativeSignature.runtimeSigning",
+  "proof_type": "prove",
+  "explanation": "On generated signature inputs with a well-sized ROM table the compiled signer hashes the parsed message and executes the TDP inversion machine under the parsed secret key."
+}

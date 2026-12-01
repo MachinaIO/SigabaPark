@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHSingleQueryPin",
+  "title": "Deterministic realization of a single logged hash query",
+  "description": "Point-mass single-query transcript laws suffice to fix all verifier coins while preserving the joint reply and private oracle state.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}

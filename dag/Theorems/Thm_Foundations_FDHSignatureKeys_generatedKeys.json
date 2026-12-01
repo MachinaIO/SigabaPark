@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHSignatureKeys.generatedKeys",
+  "title": "Native TDP key generation for full-domain signatures",
+  "statement": "The compiled signature initializer samples exactly the native TDP key pair and preserves the ROM state."
+}

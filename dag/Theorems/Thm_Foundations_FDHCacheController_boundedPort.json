@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHCacheController.boundedPort",
+  "title": "Native FDH root-cache capacity controller",
+  "statement": "The compiled tape controller updates its unary capacity exactly when the adaptive host inserts a fresh root, and realizes the capped reply and private state."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHCacheRequest.phasePacket",
+  "proof_type": "prove",
+  "explanation": "The native request builder emits the exact phase transition packet after keyed forward evaluation, including rejection, cache hits, fresh preimages and the public pivot test."
+}

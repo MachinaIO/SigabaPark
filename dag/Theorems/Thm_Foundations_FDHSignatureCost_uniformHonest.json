@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHSignatureCost.uniformHonest",
+  "title": "Uniform total cost of all three native FDH signature methods",
+  "statement": "One polynomial bounds the summed time and description cost of the native key generator, ROM signer and deterministic verifier in the primitive machine costs and public parameter widths."
+}

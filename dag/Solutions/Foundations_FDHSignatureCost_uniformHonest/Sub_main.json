@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHSignatureCost.uniformHonest",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds the summed time and description cost of the native key generator, ROM signer and deterministic verifier in the primitive machine costs and public parameter widths."
+}

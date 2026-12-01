@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHInverseWidth.rsaInterval",
+  "title": "The native RSA interval signer cannot instantiate the fixed-width full-domain permutation game",
+  "statement": "The native RSA interval signer cannot instantiate the fixed-width full-domain permutation game."
+}

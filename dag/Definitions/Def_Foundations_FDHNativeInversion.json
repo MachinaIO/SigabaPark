@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHNativeInversion",
+  "title": "Native TDP inversion of an adaptive full-domain hash forgery",
+  "description": "The constructed inversion machine reads the TDP challenge, installs the bounded native host, runs the original forger and returns the actual candidate signature.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}
