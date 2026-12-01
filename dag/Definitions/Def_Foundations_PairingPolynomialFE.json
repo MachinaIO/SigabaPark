@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PairingPolynomialFE",
+  "title": "Certified decryption of inhomogeneous quadratic polynomials",
+  "description": "Each key fixes a constant, linear terms and quadratic terms. A public ciphertext of the augmented vector supports every such authorized polynomial in the declared output range.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

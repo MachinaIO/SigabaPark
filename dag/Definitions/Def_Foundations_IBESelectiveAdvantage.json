@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBESelectiveAdvantage",
+  "title": "Selective-to-adaptive advantage with explicit birthday term",
+  "description": "Uniform guessing among all q hash slots yields the loss q times selective advantage plus choose(q,2)/N, for finite replay clients that issue a challenge within capacity.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

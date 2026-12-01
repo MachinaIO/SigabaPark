@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.QuadraticPairingFE.quadratic_decryption",
+  "proof_type": "prove",
+  "explanation": "Apply the verified QuadraticPairingFE.correct law to the parameters of the statement."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEReplayBound",
+  "title": "Selective guess loss and adaptive collision error",
+  "description": "For finite coin spaces the signed difference between adaptive scores and the sum over selective guesses is bounded by the score mass on noninjective tapes.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

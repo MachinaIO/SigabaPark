@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEIdentityCollisions",
+  "title": "Adaptive choice of colliding IBE identities",
+  "description": "Counts uniform oracle tables permitting a distinct challenge and one extraction query with the same hash.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

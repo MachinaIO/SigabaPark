@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PairingFunctionalEvaluation",
+  "title": "Pairing target evaluation and output decoding",
+  "description": "Finite-range decoding and weighted products in the certified target subgroup for functional decryption.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

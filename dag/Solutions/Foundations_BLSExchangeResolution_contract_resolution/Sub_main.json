@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSExchangeResolution.contract_resolution",
+  "proof_type": "prove",
+  "explanation": "Apply the verified BLSExchangeResolution.resolution law to the parameters of the statement."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributePairingFE",
+  "title": "Key-policy attribute encryption on certified pairing groups",
+  "description": "Concrete reconstruction of a ciphertext mask for monotone formula keys with additive AND and replicated OR shares.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

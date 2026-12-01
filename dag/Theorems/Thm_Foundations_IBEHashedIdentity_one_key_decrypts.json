@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IBEHashedIdentity.one_key_decrypts",
+  "title": "One legal extraction decrypts the selected challenge",
+  "statement": "One legal extraction decrypts the selected challenge."
+}

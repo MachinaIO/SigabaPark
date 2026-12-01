@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEHashedIdentity",
+  "title": "Adaptive collisions in IBE with hashed identities",
+  "description": "Shared random-oracle identity transformation, decryption by an adaptively selected legal key query and a birthday bound for randomized query programs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

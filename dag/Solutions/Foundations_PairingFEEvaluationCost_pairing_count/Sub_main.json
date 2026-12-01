@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PairingFEEvaluationCost.pairing_count",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PairingFEEvaluationCost.exact_calls law to the parameters of the statement."
+}

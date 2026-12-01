@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSExchangeSimulation.unchecked_escrow_failure",
+  "title": "Protocol 15.1 unchecked escrow can decrypt to a different signature",
+  "statement": "Protocol 15.1 unchecked escrow can decrypt to a different signature."
+}

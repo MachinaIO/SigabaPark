@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangePublic",
+  "title": "Public pairing check for an arbitrary valid-subgroup escrow",
+  "description": "The verifier takes public points only. Membership and its three-pairing equation imply exact decryption on the native first-group scalar machine.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

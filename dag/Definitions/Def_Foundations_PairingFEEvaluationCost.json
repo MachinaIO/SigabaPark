@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PairingFEEvaluationCost",
+  "title": "Exact pairing calls in quadratic functional decryption",
+  "description": "The counted evaluator returns the reference result and uses one pairing for the header plus two pairings per quadratic coefficient row.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBEOneKeyGame.one_key_advantage",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBEOneKeyGame.advantage law to the parameters of the statement."
+}
