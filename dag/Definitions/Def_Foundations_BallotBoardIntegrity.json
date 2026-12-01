@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotBoardIntegrity",
+  "title": "Complete bulletin board verification and integer decryption for finite-precision votes",
+  "description": "Complete bulletin board verification and integer decryption for finite-precision votes.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotElectionBits.finite_coin_privacy",
+  "proof_type": "prove",
+  "explanation": "Apply the verified privacy lemma to the specified inputs."
+}

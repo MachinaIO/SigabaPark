@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OrbitLocalChoices.menu_bound",
+  "proof_type": "prove",
+  "explanation": "Apply the verified transition_gap lemma to the specified inputs."
+}

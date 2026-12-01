@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotElectionTape",
+  "title": "Exact uniform bit-tape law for a whole shared-key election",
+  "description": "Exact uniform bit-tape law for a whole shared-key election.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

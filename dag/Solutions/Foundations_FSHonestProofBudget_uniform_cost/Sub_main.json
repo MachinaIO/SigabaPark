@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSHonestProofBudget.uniform_cost",
+  "proof_type": "prove",
+  "explanation": "Apply the verified uniform lemma to the specified inputs."
+}

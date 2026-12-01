@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotElectionTape.random_bit_budget",
+  "proof_type": "prove",
+  "explanation": "Apply the verified execute lemma to the specified inputs."
+}

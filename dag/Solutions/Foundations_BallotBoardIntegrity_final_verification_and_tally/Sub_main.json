@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotBoardIntegrity.final_verification_and_tally",
+  "proof_type": "prove",
+  "explanation": "Apply the verified count lemma to the specified inputs."
+}

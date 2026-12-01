@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotElectionHybrid",
+  "title": "Privacy of a shared-key election with one persistent random-oracle cache",
+  "description": "Privacy of a shared-key election with one persistent random-oracle cache.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}
