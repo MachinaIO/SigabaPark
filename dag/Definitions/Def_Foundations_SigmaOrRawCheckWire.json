@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawCheckWire",
+  "title": "Polynomial canonical request validation circuit",
+  "description": "Polynomial canonical request validation circuit.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

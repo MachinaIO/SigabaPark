@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawWireClock",
+  "title": "Polynomial composition of a tuple circuit and a preceding clock",
+  "description": "Polynomial composition of a tuple circuit and a preceding clock.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

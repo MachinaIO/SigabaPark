@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveBatchInput.batch_handoff",
+  "title": "Execute the native queue handoff on all original adaptive prefix test results and records",
+  "statement": "Execute the native queue handoff on all original adaptive prefix test results and records."
+}

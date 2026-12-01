@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveOnlineCost.online_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds all source reruns, dynamic queue setup, suffix refresh and bounded retry iterations."
+}

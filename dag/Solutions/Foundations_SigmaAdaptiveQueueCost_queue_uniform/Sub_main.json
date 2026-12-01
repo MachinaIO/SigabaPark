@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveQueueCost.queue_uniform",
+  "proof_type": "prove",
+  "explanation": "One bounded replay driver has uniform cost for all stopping positions."
+}

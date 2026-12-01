@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawResponse.raw_validation",
+  "proof_type": "prove",
+  "explanation": "Validate canonical response frames and unary handles on tape."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawResult.all_responses",
+  "title": "Execute the complete raw response port on arbitrary primitive outputs",
+  "statement": "Execute the complete raw response port on arbitrary primitive outputs."
+}

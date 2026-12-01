@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawAnswerWires",
+  "title": "Construct the private response request from raw state and request frames",
+  "description": "Construct the private response request from raw state and request frames.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

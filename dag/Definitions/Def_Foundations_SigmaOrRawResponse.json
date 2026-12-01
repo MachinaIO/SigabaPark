@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawResponse",
+  "title": "Validate canonical response frames and unary handles on tape",
+  "description": "Validate canonical response frames and unary handles on tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveHandoff.selected_trial",
+  "title": "A retry for a selected original transition preserves its record and replenishes both suffixes",
+  "statement": "A retry for a selected original transition preserves its record and replenishes both suffixes."
+}

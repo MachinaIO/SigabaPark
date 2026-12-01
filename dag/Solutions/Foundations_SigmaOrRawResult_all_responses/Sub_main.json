@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawResult.all_responses",
+  "proof_type": "prove",
+  "explanation": "Execute the complete raw response port on arbitrary primitive outputs."
+}

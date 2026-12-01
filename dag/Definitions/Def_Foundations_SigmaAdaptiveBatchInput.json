@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveBatchInput",
+  "title": "Execute the native queue handoff on all original adaptive prefix test results and records",
+  "description": "Execute the native queue handoff on all original adaptive prefix test results and records.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveRowCost.row_clock",
+  "title": "Uniform polynomial clock for compiling an adaptive stopping bitmap into a queue row",
+  "statement": "Uniform polynomial clock for compiling an adaptive stopping bitmap into a queue row."
+}

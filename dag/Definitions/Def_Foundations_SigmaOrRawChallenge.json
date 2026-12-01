@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawChallenge",
+  "title": "Exact challenge-width guard for active OR responses",
+  "description": "Exact challenge-width guard for active OR responses.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

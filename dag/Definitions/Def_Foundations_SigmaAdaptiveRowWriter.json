@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveRowWriter",
+  "title": "Encode the earliest reached stopping position as a fixed-width row with the original saved record",
+  "description": "Encode the earliest reached stopping position as a fixed-width row with the original saved record.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

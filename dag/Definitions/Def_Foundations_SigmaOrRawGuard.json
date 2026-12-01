@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawGuard",
+  "title": "Native response guard with a uniform clock",
+  "description": "Native response guard with a uniform clock.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

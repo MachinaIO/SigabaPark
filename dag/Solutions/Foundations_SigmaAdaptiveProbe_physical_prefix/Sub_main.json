@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveProbe.physical_prefix",
+  "proof_type": "prove",
+  "explanation": "A native prefix probe counts the chronological verifier requests on that prefix."
+}

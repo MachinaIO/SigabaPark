@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawLive.retire_active_slot",
+  "title": "Consume exactly the indexed private state and return the response payload",
+  "statement": "Consume exactly the indexed private state and return the response payload."
+}

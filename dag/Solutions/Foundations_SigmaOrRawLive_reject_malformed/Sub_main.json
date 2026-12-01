@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawLive.reject_malformed",
+  "proof_type": "prove",
+  "explanation": "Reject every malformed response request while preserving the private state."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawOpening.dispatch_open",
+  "title": "Run a native commitment on the raw open port and preserve the phase and capacity rules",
+  "statement": "Run a native commitment on the raw open port and preserve the phase and capacity rules."
+}

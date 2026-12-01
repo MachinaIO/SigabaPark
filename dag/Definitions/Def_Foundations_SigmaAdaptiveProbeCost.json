@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveProbeCost",
+  "title": "The native stopping-position probe has uniform polynomial cost",
+  "description": "The native stopping-position probe has uniform polynomial cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

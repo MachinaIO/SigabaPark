@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveRowCost.row_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial clock for compiling an adaptive stopping bitmap into a queue row."
+}

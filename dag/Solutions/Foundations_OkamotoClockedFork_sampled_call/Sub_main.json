@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoClockedFork.sampled_call",
+  "proof_type": "prove",
+  "explanation": "The native wrapper forks on a single sampled key and preserves its secret for collision arithmetic."
+}

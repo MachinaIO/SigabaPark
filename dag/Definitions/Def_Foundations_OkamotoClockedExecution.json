@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoClockedExecution",
+  "title": "The whole machine samples one key, forks the actual attacker, and processes the extracted representation",
+  "description": "The whole machine samples one key, forks the actual attacker, and processes the extracted representation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

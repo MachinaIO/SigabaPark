@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawClockRules",
+  "title": "Uniform composition rules for the private machine clocks",
+  "description": "Uniform composition rules for the private machine clocks.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

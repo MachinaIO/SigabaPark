@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawGuardedInstall.guarded_clock",
+  "proof_type": "prove",
+  "explanation": "Whole native five-channel machine clock including the exact challenge-width check."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveSplice.dynamic_tapes",
+  "proof_type": "prove",
+  "explanation": "Parse both saved prefixes from the queue slot and replenish both tapes."
+}

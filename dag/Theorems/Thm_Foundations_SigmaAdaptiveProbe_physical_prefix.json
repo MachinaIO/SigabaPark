@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveProbe.physical_prefix",
+  "title": "A native prefix probe counts the chronological verifier requests on that prefix",
+  "statement": "A native prefix probe counts the chronological verifier requests on that prefix."
+}

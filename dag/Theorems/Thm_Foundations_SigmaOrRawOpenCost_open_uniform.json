@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawOpenCost.open_uniform",
+  "title": "The complete raw private open operation has uniform polynomial cost",
+  "statement": "The complete raw private open operation has uniform polynomial cost."
+}

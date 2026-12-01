@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveProbeRules",
+  "title": "Uniform decoding and log counting",
+  "description": "Uniform decoding and log counting.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

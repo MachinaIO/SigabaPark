@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveProbe",
+  "title": "A native prefix probe counts the chronological verifier requests on that prefix",
+  "description": "A native prefix probe counts the chronological verifier requests on that prefix.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

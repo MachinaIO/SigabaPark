@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveStop.earliest_transition",
+  "proof_type": "prove",
+  "explanation": "The selected transition count is the first prefix reaching the marked verifier query."
+}

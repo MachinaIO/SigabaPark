@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveTransposeCost",
+  "title": "Polynomial bit routing for the prefix result transpose",
+  "description": "Polynomial bit routing for the prefix result transpose.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}
