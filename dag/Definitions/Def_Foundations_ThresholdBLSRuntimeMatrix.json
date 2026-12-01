@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSRuntimeMatrix", "title": "Evaluate the runtime dense matrix and vector in a shared dot-product loop.", "description": "Multiply a dense matrix supplied on the input tape by a vector supplied on the same tape. Each bounded row call shares one dot-product program.", "tags": ["threshold", "signatures", "pairings"]}

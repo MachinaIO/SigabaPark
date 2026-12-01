@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSChoiceKernel.source_selected_kernel_cost", "proof_type": "prove", "explanation": "Bound the whole selected shape lookup, row selection and packed kernel solver in public widths."}

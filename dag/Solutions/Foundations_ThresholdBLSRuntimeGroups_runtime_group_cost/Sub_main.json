@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRuntimeGroups.runtime_group_cost", "proof_type": "prove", "explanation": "The runtime owner-group serializer has a single polynomial clock and description bound."}

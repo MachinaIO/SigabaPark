@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSScalarBudget", "title": "Bound the G1 scalar loop by a polynomial in the two field bit widths.", "description": "Hypothesis-free bit-width budgets for the two actual scalar multiplication tapes.", "tags": ["threshold", "signatures", "pairings"]}

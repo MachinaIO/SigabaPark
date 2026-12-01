@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountRelayBudget.accountable_relay_cost", "proof_type": "prove", "explanation": "Bound the complete five-port accountable relay by uniform polynomials in the component machine costs and public widths."}

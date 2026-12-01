@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSScalarBudget.g1_scalar_budget", "proof_type": "prove", "explanation": "Bound the G1 scalar loop by a polynomial in the two field bit widths."}

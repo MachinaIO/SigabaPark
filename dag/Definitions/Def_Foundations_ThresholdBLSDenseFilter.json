@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSDenseFilter", "title": "The compiled filter and solver exactly solve the system selected by the runtime row bitmap.", "description": "Mask a cap-sized, runtime-supplied dense matrix and feed its exact packed rows to the compiled rectangular solver.", "tags": ["threshold", "signatures", "pairings"]}

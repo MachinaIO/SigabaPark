@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSMaskedShape.runtime_masked_kernel", "proof_type": "prove", "explanation": "The capped physical solver on the runtime-selected rows yields a direction for the actual source coalition."}

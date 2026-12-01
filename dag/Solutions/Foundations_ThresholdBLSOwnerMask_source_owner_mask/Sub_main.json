@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSOwnerMask.source_owner_mask", "proof_type": "prove", "explanation": "Expand the runtime owner mask over arbitrary grouped row counts."}

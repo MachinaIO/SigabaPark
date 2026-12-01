@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSGroupSlopes", "title": "Compile the runtime grouped solver output into the actual tape of per-row public-key slopes.", "description": "Turn the packed solver output into the actual fixed-width slope tape used by the G1 and G2 row processors.", "tags": ["threshold", "signatures", "pairings"]}

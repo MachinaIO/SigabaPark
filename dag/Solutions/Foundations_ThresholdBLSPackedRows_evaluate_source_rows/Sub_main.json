@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSPackedRows.evaluate_source_rows", "proof_type": "prove", "explanation": "Evaluate the runtime rectangular matrix at the chosen secret and mask, yielding the original source rows and zero padding."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountClosed.two_stage_width_security", "proof_type": "prove", "explanation": "Theorem 22.6 bounds accountable framing by ordinary BLS forgery using one reduction with uniform bit-width polynomial cost."}

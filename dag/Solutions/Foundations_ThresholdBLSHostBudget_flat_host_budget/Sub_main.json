@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSHostBudget.flat_host_budget", "proof_type": "prove", "explanation": "Bound the whole adaptive flat signing machine in its installer cost, source cost and public field and roster widths."}

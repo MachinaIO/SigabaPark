@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupSlopes.kernel_slope_tape", "proof_type": "prove", "explanation": "Compile the runtime grouped solver output into the actual tape of per-row public-key slopes."}

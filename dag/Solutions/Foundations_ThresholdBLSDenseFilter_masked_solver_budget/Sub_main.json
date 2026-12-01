@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSDenseFilter.masked_solver_budget", "proof_type": "prove", "explanation": "The packed input filtering and compiled solver have one uniform width-polynomial cost."}
