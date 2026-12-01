@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSKeyDerivation.constant_kdf_disclosure", "proof_type": "prove", "explanation": "For a correct XOR payload cipher with constant key derivation, one public query recovers the challenge bit in every group."}

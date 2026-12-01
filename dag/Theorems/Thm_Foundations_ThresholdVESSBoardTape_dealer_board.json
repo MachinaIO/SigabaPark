@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdVESSBoardTape.dealer_board", "title": "A concrete tape computes the complete modular bitwise ElGamal board from runtime recipient keys, coefficients and encryption randomness.", "statement": "A concrete tape computes the complete modular bitwise ElGamal board from runtime recipient keys, coefficients and encryption randomness."}

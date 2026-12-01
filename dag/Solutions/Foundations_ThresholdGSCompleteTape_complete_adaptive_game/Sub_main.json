@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSCompleteTape.complete_adaptive_game", "proof_type": "prove", "explanation": "The fully inlined two-channel GS reduction samples its own setup and simulates the ideal game with finite-coin statistical error."}

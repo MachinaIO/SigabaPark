@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRosterLoss.full_threshold_count_exact", "proof_type": "prove", "explanation": "At full threshold with empty initial coalition, the roster sampler counts all proper subsets."}

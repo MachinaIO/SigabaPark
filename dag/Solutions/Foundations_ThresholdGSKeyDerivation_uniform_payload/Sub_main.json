@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSKeyDerivation.uniform_payload", "proof_type": "prove", "explanation": "The same XOR payload cipher has perfect privacy under an independently uniform one-time key."}

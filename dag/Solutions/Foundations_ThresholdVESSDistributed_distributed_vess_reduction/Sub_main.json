@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSDistributed.distributed_vess_reduction", "proof_type": "prove", "explanation": "The distributed interactive VESS simulation loses only the sum bound for its encryption slots."}
