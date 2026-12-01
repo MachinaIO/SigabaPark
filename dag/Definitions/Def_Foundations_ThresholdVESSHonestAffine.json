@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSHonestAffine",
+  "title": "VESSHonest Affine",
+  "description": "The honest prover retains its zero-challenge response until the public hash returns. Every resulting response coordinate is an affine update whose slope is determined by the encrypted bit and its witness.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSBoardCheck",
+  "title": "VESSBoard Check",
+  "description": "Fixed-width verification after the public hash response. The tape consumes the original modular board packet and the dealer's serialized transcript.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanPivotSearch.pivot_search_cost",
+  "title": "Pivot search cost",
+  "statement": "The field-bit scan selecting a pivot has a concrete polynomial machine cost in row width and column count."
+}

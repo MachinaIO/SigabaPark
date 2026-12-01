@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdGapAdaptivePrediction.no_polynomial_roster_prediction",
+  "proof_type": "prove",
+  "explanation": "For every polynomial exact-roster query budget there is a population for which every randomized adaptive predictor succeeds with probability less than one half on some fixed proper coalition."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanPivotCost.forward_batch_uniform",
+  "title": "Forward batch uniform",
+  "statement": "Uniform constants bound the clock and machine description of the prepared pivot batch by a polynomial in field width, packet length, and the number of cells."
+}

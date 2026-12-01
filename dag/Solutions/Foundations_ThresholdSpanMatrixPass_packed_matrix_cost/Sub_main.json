@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanMatrixPass.packed_matrix_cost",
+  "proof_type": "prove",
+  "explanation": "One polynomial in the field bit width, row count and column count bounds the complete packed reduction pass, including every operand route and field operation."
+}

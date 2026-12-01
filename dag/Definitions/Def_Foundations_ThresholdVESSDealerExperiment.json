@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSDealerExperiment",
+  "title": "VESSDealer Experiment",
+  "description": "The public DKG acceptance experiment invokes the existing public verifier on the board and proof selected by the malicious dealer, preserving the full oracle state and returning the verifier decision.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

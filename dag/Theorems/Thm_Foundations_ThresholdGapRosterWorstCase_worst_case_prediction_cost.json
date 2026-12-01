@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdGapRosterWorstCase.worst_case_prediction_cost",
+  "title": "Worst case prediction cost",
+  "statement": "A randomized precommitment attaining probability p on each fixed proper coalition needs at least p times the exact exponential roster count in list capacity."
+}

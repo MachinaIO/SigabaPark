@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanMatrixPass.packed_matrix_cost",
+  "title": "Packed matrix cost",
+  "statement": "One polynomial in the field bit width, row count and column count bounds the complete packed reduction pass, including every operand route and field operation."
+}

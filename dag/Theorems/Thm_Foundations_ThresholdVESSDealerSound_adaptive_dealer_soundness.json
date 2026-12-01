@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSDealerSound.adaptive_dealer_soundness",
+  "title": "Adaptive dealer soundness",
+  "statement": "After Q adaptive hash queries, the probability of acceptance of an inconsistent dealer board is at most (Q+1) divided by the challenge space size."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSExactBarrier",
+  "title": "VESSExact Barrier",
+  "description": "An exact fair-bit clock for the ideal salted prover is impossible over the ternary field. At a zero aggregate encryption witness its encoded link response remains a uniform ternary nonce after the adaptive hash reply.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

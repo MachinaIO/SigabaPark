@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSHonestSeed.bounded_coin_honest_proof",
+  "proof_type": "prove",
+  "explanation": "The honest dealer samples its commitment on the native zero-challenge tape and answers the ordinary hash with the witness; the joint proof and cache differ from ideal by the stated residue-sampling loss."
+}

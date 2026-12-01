@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSHashVerifier.shared_cache_verification",
+  "proof_type": "prove",
+  "explanation": "For canonical fixed-width proofs the clocked verifier implements the public salted random-oracle decision and returns the full updated encoded state, including the lookup table and query logs."
+}

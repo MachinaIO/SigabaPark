@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanPivotBatch.forward_row_batch",
+  "title": "Forward row batch",
+  "statement": "A single clocked loop updates every prepared coefficient and augmented right-hand side from the chosen pivot."
+}

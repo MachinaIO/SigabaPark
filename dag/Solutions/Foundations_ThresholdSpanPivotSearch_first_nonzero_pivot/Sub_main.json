@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPivotSearch.first_nonzero_pivot",
+  "proof_type": "prove",
+  "explanation": "The physical pivot search on a packed prime-field row returns its first nonzero coordinate or the empty word for the zero row."
+}

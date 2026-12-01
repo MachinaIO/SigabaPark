@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdGapAdaptivePrediction.adaptive_test_lower_bound",
+  "proof_type": "prove",
+  "explanation": "Any randomized adaptive strategy that tests exact equality with the secret coalition and succeeds with probability p on every full-threshold roster requires at least p times the number of proper coalitions in worst-case queries."
+}
