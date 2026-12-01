@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_native_recipient_encryption",
+  "proof_type": "prove",
+  "explanation": "Native OnlineTTP recipient encryption and authentication."
+}

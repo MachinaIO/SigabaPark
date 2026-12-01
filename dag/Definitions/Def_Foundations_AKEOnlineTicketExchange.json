@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineTicketExchange",
+  "title": "Native left-or-right ticket exchange",
+  "description": "A clocked forwarding routine issues one native encryption query, resumes through the runtime MAC signer and restores the host state. The clock and finite-state count have one uniform polynomial bound.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
