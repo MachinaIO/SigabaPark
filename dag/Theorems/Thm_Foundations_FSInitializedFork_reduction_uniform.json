@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSInitializedFork.reduction_uniform",
+  "title": "Fork law for the actual native signature bank in the ROM",
+  "statement": "The concrete coin sampler and simulated signing bank instantiate the banked two-pass controller. Its exact law uses the stable simulated transcript distribution."
+}

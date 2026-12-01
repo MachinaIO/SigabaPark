@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSChallengerRoom.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The larger of the honest and simulated transcript lengths is bounded using the three actual Sigma-machine clocks. The selected physical exchange therefore admits arbitrary public requests without an answer-length premise."
+}

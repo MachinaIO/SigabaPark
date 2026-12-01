@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSCCAPublicFinish.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The continuation receives the concrete retry records, live frames, batch and shared oracle. Replacing real decryption on successful records changes the full output by at most the summed replay error, with no conditioning loss."
+}

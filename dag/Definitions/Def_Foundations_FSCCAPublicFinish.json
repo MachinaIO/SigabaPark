@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSCCAPublicFinish",
+  "title": "Substituting a record-dependent public batch in the complete ROM CCA output",
+  "description": "The continuation receives the concrete retry records, live frames, batch and shared oracle. Replacing real decryption on successful records changes the full output by at most the summed replay error, with no conditioning loss.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

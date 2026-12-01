@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOnlineExecution.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The same capacity is used throughout the run. Each supported verifier response has the prescribed challenge length, so installing it increases the cache by at most one entry. Oversized requests preserve the ordinary public log. The equality includes the final recorded address, verifier reply and ROM state."
+}

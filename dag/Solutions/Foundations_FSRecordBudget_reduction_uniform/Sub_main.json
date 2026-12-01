@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSRecordBudget.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The concrete Schnorr extractor cost is bounded by its committed uniform clock and description certificate. Public argument routing and signed modular exponentiation have polynomial cost in the same public parameters."
+}

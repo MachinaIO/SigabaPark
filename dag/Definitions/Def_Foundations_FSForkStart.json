@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSForkStart",
+  "title": "Native two-vector challenge sampler for the ROM signature fork",
+  "description": "The tape draws both vectors by independent fair coins. Their exact distribution is uniform over functions to fixed-width challenges, including zero width. The first guest argument and the saved copy of the private state are identical.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

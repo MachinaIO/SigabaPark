@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSPacketBudgets.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The certificate includes the carried tape, input parsers, nested reply writers, and the total malformed-transcript decoder. Intermediate packet widths are the actual certified stage bounds. All polynomial constants precede the parameters."
+}

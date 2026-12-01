@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSIndexedSplice.reduction_uniform",
+  "title": "Challenge-vector splice at a run-time fork index in the ROM",
+  "statement": "The unary index comes from the first execution. Each consumed index bit copies one original challenge and discards the corresponding replacement. The remaining replacement challenges are appended in their original order."
+}

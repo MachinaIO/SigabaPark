@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSPhysicalFork.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "A single compiled machine samples the two challenge vectors, executes the same supplied guest twice with the same saved state, and checks the index and challenge. Its output has exactly the Bellare–Neven fork distribution for every guest satisfying the deterministic one-pass interface."
+}

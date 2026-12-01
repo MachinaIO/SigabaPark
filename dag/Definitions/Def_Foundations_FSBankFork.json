@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSBankFork",
+  "title": "Native ROM signature fork starting from a sampled signing bank",
+  "description": "The initial tape samples the guest's private coins and all simulated signing responses once. It reuses that serialized state in both passes and independently resamples the challenge suffix. The only guest interface is the named, fixed-coin single-pass law on supported banks.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

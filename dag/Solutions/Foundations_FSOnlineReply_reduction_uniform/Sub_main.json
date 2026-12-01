@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOnlineReply.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "A selected call first runs the bounded fresh-address probe. Only a positive reply invokes the one-session verifier, then installs its challenge with the native programming tape. Repeated and oversized requests use the local service."
+}

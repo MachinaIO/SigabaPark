@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSCCAReplayRecords.reduction_uniform",
+  "title": "Joint saved-prefix replay records for the ROM parallel-CCA game",
+  "statement": "Every selected original response is retained together with the retry result. Erasing the records recovers the original failure monitor. The bound is over the joint law of the actual key, stopped batch and replayed responses."
+}

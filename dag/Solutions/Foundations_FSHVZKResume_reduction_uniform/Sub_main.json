@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSHVZKResume.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The verifier response is normalized using the total triple decoder. The selected branch emits the proof and prepends the programmed entry to the persistent table. An ordinary call restores its saved reply and table, for every challenger output."
+}

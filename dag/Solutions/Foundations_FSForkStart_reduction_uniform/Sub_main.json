@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSForkStart.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The tape draws both vectors by independent fair coins. Their exact distribution is uniform over functions to fixed-width challenges, including zero width. The first guest argument and the saved copy of the private state are identical."
+}

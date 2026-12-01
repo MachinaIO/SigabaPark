@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSForkEnd.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Each completed pass retains its named challenge with its payload and presence bit. The tape checks both presence bits, compares the indices and requires distinct challenges. The success output contains the index and both payloads in order."
+}

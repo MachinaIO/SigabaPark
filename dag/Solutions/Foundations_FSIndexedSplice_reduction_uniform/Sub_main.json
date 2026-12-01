@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSIndexedSplice.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The unary index comes from the first execution. Each consumed index bit copies one original challenge and discards the corresponding replacement. The remaining replacement challenges are appended in their original order."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSPivotExchange",
+  "title": "Selected adaptive ROM HVZK exchange using both physical packet stages",
+  "description": "The prepare stage emits the request and saved fields. The same resume machine consumes the actual external challenger's answer in both worlds, including invalid requests. The joint output retains the consumed bit as well as the physical proof and programmed table.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSChallengerRoom",
+  "title": "Explicit transcript cap for the external computational HVZK challenger",
+  "description": "The larger of the honest and simulated transcript lengths is bounded using the three actual Sigma-machine clocks. The selected physical exchange therefore admits arbitrary public requests without an answer-length premise.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

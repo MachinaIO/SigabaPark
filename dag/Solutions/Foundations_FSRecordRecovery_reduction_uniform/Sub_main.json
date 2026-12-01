@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSRecordRecovery.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "A successful retry at the ciphertext address suffices to run the serialized Schnorr extractor and signed modular power on the public key. No ideal decryption oracle or secret key is passed to this continuation tape."
+}

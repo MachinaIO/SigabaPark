@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSigningBudget",
+  "title": "Uniform cost of sampling the full Fiat–Shamir signature bank in the ROM",
+  "description": "The bound accounts for challenge bits, the supplied simulator description and clock, every call of the repeated-session sampler and the ordered output packet. Both constants are fixed before the machine, word bounds and bank depth.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

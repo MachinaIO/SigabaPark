@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSInitializedFork",
+  "title": "Fork law for the actual native signature bank in the ROM",
+  "description": "The concrete coin sampler and simulated signing bank instantiate the banked two-pass controller. Its exact law uses the stable simulated transcript distribution.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

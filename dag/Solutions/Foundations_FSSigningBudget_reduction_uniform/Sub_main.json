@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSigningBudget.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The bound accounts for challenge bits, the supplied simulator description and clock, every call of the repeated-session sampler and the ordered output packet. Both constants are fixed before the machine, word bounds and bank depth."
+}

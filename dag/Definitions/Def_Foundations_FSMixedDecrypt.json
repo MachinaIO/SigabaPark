@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSMixedDecrypt",
+  "title": "Mixed signed ElGamal batch continuation on retained ROM replay records",
+  "description": "The public continuation parses the submitted list in order and performs verification in the shared random oracle. It rejects malformed and invalid proofs, handles the identity without extraction, and searches the retained forks by address and original challenge for every other accepted ciphertext.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}
