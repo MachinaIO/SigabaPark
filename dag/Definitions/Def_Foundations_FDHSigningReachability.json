@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHSigningReachability",
+  "title": "Realizability of the FDH signing bridge",
+  "description": "For every native ROM signature implementation, a nonempty admissible message domain is incompatible with the unrestricted signing and inverse assumptions of the generated-key FDH bridge.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature"
+  ]
+}

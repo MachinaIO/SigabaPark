@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHSigningReachability.bridgeRealizability",
+  "proof_type": "prove",
+  "explanation": "For every native ROM signature implementation, a nonempty admissible message domain is incompatible with the unrestricted signing and inverse assumptions of the generated-key FDH bridge."
+}
