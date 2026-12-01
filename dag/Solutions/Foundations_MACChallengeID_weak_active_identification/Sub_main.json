@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.weak_active_identification",
+  "proof_type": "prove",
+  "explanation": "Concrete security of MAC and signature challenge-response identification."
+}

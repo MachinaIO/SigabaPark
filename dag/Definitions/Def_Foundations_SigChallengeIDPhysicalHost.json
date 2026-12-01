@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPhysicalHost",
+  "title": "Sig Challenge IDPhysical Host",
+  "description": "Realization of all eight operations by the initialized native host family.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

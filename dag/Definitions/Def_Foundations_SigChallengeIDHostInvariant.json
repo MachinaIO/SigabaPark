@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostInvariant",
+  "title": "Sig Challenge IDHost Invariant",
+  "description": "Preservation across every adaptive session, setup, fetch and extraction query.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.initialized_host_cost",
+  "title": "Initialized host cost",
+  "statement": "Charging total initialization and the nonempty initial store in the complete host."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostExecution",
+  "title": "Sig Challenge IDHost Execution",
+  "description": "The native host game law with the bootstrap and all eight port invariants discharged.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPublicGame",
+  "title": "Sig Challenge IDPublic Game",
+  "description": "Signature setup, bounded accepting submissions, and the actual public verification kernel.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

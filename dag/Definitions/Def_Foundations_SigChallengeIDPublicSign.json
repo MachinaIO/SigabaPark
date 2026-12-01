@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPublicSign",
+  "title": "Sig Challenge IDPublic Sign",
+  "description": "Forward signature queries while retaining the installed public verifier input.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

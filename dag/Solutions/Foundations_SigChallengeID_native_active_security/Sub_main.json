@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_active_security",
+  "proof_type": "prove",
+  "explanation": "Native active identification reduction to the standard signature forgery game."
+}

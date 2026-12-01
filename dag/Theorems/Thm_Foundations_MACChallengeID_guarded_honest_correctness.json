@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.guarded_honest_correctness",
+  "title": "Guarded honest correctness",
+  "statement": "Honest correctness of the guarded implementations used by the native reductions."
+}

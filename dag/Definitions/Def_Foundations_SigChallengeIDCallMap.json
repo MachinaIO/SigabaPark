@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDCallMap",
+  "title": "Sig Challenge IDCall Map",
+  "description": "Identify mapping a primitive query with mapping its answer and preserving the resulting oracle state.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

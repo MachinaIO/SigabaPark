@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_public_verification_adapter",
+  "proof_type": "prove",
+  "explanation": "Initialize a verifier from the primitive input and mount it beside the signing oracle."
+}

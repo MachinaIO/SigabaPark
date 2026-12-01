@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDNativeSecurity",
+  "title": "MACChallenge IDNative Security",
+  "description": "Native weak-active identification reduction to MAC security with verification queries.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}
