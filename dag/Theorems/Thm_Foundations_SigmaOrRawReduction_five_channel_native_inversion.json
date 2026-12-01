@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawReduction.five_channel_native_inversion",
+  "title": "OR identification security against the original active attacker",
+  "statement": "Theorem 19.22 with the native OR implementation and original five-channel game. The key generator draws two independent keys and a hidden side. The reduction plants the one-way challenge on that side and returns the payload of the actual native extractor's output."
+}

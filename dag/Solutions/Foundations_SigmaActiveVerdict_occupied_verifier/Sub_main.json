@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveVerdict.occupied_verifier",
+  "proof_type": "prove",
+  "explanation": "The challenge is sampled on the first open. A malformed finish preserves the pending verifier. A canonical finish consumes it and returns its native verdict."
+}

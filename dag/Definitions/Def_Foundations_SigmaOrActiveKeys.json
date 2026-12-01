@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrActiveKeys",
+  "title": "The two-key generator and the original active identification experiment",
+  "description": "A uniform side selects the witness for two independent key draws. The proof retains the generated encodings and the saved configuration of the five-channel adversary in the same joint distribution.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

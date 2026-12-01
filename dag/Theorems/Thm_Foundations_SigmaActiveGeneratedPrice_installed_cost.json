@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveGeneratedPrice.installed_cost",
+  "title": "Uniform cost of generated-key extraction with an installed active prover bank",
+  "statement": "The polynomial separately charges both installed prover ports, their storage and reply budgets, the five-channel adversary and the underlying algorithms."
+}

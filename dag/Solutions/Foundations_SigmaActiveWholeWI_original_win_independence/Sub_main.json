@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveWholeWI.original_win_independence",
+  "proof_type": "prove",
+  "explanation": "The private key is used only before begin. The saved configuration then resumes with the public verifier, with its original unused source bits."
+}

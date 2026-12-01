@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveGeneratedBridge.installed_bank_extraction",
+  "proof_type": "prove",
+  "explanation": "The adversary runs against the original active identification oracle. An installed prover bank reduces its winning event to the direct game at each generated key. The one-slot extractor records the raw verifier query and checks it with the Sigma verifier. Its input consists solely of the public key."
+}

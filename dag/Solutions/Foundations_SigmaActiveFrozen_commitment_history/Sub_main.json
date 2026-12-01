@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveFrozen.commitment_history",
+  "proof_type": "prove",
+  "explanation": "The original verifier challenge is used at most once. The state records the raw commitment, challenge and first well-formed finishing response."
+}

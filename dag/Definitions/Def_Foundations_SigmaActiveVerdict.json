@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveVerdict",
+  "title": "Public verifier transitions after begin",
+  "description": "The challenge is sampled on the first open. A malformed finish preserves the pending verifier. A canonical finish consumes it and returns its native verdict.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

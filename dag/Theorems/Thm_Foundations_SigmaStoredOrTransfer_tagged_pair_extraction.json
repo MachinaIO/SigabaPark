@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaStoredOrTransfer.tagged_pair_extraction",
+  "title": "Tagged direct-verifier fork and native witness extraction",
+  "statement": "Two accepting runs on distinct challenges feed the tag-aware native extractor."
+}

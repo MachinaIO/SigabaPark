@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawSide.external_witness",
+  "title": "Returning the unknown branch's witness",
+  "statement": "The input is an independent public challenge. Only the other branch's key pair is sampled locally. The output is the payload of the native OR extractor; validity is tested by the one-way challenger after the inverter returns."
+}
