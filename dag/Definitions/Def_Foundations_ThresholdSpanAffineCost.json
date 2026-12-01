@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanAffineCost",
+  "title": "Span Affine Cost",
+  "description": "Uniform clock and description bounds for runtime vector arithmetic. The shared multiply-add worker has cost independent of the vector length.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

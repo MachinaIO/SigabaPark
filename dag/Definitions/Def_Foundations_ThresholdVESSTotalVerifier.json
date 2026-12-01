@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSTotalVerifier",
+  "title": "VESSTotal Verifier",
+  "description": "Public verification on arbitrary proof bytes within the declared packet clock. Both outcomes retain the oracle state produced by the public hash request.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

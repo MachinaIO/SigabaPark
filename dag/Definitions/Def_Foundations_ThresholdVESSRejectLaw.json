@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSRejectLaw",
+  "title": "VESSReject Law",
+  "description": "Rejected proof bytes still cause exactly the public hash lookup made by the protocol. A transcript can be accepted only in the declared layout.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

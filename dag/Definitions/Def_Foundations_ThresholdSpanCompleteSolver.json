@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanCompleteSolver",
+  "title": "Span Complete Solver",
+  "description": "A clocked solver takes a packed augmented matrix, chooses the first nonzero pivot at runtime, eliminates it and restores coordinates on return. The status bit distinguishes inconsistent systems from empty solutions.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

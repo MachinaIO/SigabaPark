@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSAdvanceTape",
+  "title": "VESSAdvance Tape",
+  "description": "The honest response tape projects the initial scalar slots, updates all coordinates with the challenge and secret slopes, and serializes the complete transcript by modular group replay.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

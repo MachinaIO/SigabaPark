@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanRowBranch",
+  "title": "Span Row Branch",
+  "description": "A clocked conditional on any entry of the first packed equation, with both branches receiving the identical augmented system.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

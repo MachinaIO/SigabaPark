@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPackedAffine",
+  "title": "Span Packed Affine",
+  "description": "A clocked multiply-add loop reads three packed runtime vectors. Its output is packed for the next field operation, including a dot-product sum.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

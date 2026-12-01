@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanRestoreCost.reverse_pivot_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform constants bound the complete back-substitution step, including runtime dot product, by a polynomial in prime bit width and number of variables."
+}

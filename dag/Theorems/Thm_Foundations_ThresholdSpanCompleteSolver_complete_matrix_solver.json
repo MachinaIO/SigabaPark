@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanCompleteSolver.complete_matrix_solver",
+  "title": "Complete matrix solver",
+  "statement": "The tape reads an arbitrary packed augmented matrix over a prime field and returns the solution selected by pivot elimination and back substitution, or the inconsistent status."
+}
