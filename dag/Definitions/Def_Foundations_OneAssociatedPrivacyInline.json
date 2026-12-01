@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedPrivacyInline",
+  "title": "Compile the two-port CCA privacy challenger",
+  "description": "The physical one-channel cipher observer simulates admission, local signing, replay checking and the original clock against any bounded neutral host.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

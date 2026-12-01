@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagAppendTape.record_both_transcripts",
+  "title": "Append an admitted encryption to both serialized transcripts",
+  "statement": "The word machine prepends the new public ciphertext and private record and advances the unary position for the stopped MAC trial."
+}

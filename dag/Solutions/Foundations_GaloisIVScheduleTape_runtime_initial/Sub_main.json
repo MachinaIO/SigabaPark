@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisIVScheduleTape.runtime_initial",
+  "proof_type": "prove",
+  "explanation": "A single program selects the 96-bit path or computes the hashed IV for any nonempty bounded input."
+}

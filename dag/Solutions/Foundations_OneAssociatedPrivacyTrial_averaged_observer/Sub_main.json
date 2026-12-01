@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacyTrial.averaged_observer",
+  "proof_type": "prove",
+  "explanation": "The averaged one-channel observer produces exactly the rejecting hybrid output word for each challenge bit."
+}

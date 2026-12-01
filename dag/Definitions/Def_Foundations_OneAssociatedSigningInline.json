@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSigningInline",
+  "title": "Compile the adaptive two-port signing host",
+  "description": "The compiled one-channel adversary realizes the full joint experiment for arbitrary bounded signing responses.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

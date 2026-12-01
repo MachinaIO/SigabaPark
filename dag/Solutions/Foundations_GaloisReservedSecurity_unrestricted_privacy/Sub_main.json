@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisReservedSecurity.unrestricted_privacy",
+  "proof_type": "prove",
+  "explanation": "Adaptive distinguishing advantage is bounded by a real PRP gap, a switching loss and mixed-IV domain loss. The 96-bit zero IV is admitted."
+}

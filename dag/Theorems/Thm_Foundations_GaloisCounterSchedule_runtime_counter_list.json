@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisCounterSchedule.runtime_counter_list",
+  "title": "Compile the tag and payload counter schedule",
+  "statement": "One machine accepts a runtime IV and key, computes its initial counter once, and emits the ordered list of mask and payload primitive addresses."
+}

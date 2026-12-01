@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagAppendTape.record_both_transcripts",
+  "proof_type": "prove",
+  "explanation": "The word machine prepends the new public ciphertext and private record and advances the unary position for the stopped MAC trial."
+}

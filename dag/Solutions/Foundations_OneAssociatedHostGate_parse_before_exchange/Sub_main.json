@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedHostGate.parse_before_exchange",
+  "proof_type": "prove",
+  "explanation": "The physical router binds its request flag to the canonical parser and preserves the replay state."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedPrivacyBudget.complete_cost",
+  "title": "Bound both ports of the cipher observer",
+  "statement": "The privacy inliner charges both routing clocks, their shared tape bank, external ciphertext width, local signing and the full host description."
+}

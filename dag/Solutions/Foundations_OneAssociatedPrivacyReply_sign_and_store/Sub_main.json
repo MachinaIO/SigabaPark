@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacyReply.sign_and_store",
+  "proof_type": "prove",
+  "explanation": "The local signer binds the external ciphertext to the associated data and retains the exact wire word for replay checking."
+}

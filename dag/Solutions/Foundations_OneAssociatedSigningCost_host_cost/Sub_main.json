@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSigningCost.host_cost",
+  "proof_type": "prove",
+  "explanation": "The cost of both routing ports and the local encryption program is bounded against the original adversary cost."
+}

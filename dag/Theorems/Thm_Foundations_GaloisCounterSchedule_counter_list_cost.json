@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisCounterSchedule.counter_list_cost",
+  "title": "Uniform cost of constructing the complete counter-address list",
+  "statement": "The complete schedule, including variable-IV dispatch, costs at most a public constant times (B+1)^4(L+1)^2."
+}

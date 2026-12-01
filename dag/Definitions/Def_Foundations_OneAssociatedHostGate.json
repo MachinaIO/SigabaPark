@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedHostGate",
+  "title": "Admit raw two-port requests before the local operation",
+  "description": "The physical router binds its request flag to the canonical parser and preserves the replay state.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

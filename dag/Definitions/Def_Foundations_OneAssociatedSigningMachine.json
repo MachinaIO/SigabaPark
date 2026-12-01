@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSigningMachine",
+  "title": "Complete machine realization of one selected MAC trial",
+  "description": "Clocked capture, replay denial, request routing, input binding and total candidate parsing produce the original stopped experiment.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

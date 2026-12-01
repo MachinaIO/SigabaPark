@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedDenialPort.raw_denial",
+  "proof_type": "prove",
+  "explanation": "The physical denial port handles malformed requests, replay, and valid independent requests on its shared tape bank."
+}

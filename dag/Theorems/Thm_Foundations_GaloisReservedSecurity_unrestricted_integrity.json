@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisReservedSecurity.unrestricted_integrity",
+  "title": "Real truncated-tag GCM integrity with all nonempty IVs",
+  "statement": "Bound a fresh or reused terminal forgery through one extra probe, the real primitive gap, switching and domain losses, and (M+1)/2^t."
+}

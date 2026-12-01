@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSigningInline.adaptive_host",
+  "proof_type": "prove",
+  "explanation": "The compiled one-channel adversary realizes the full joint experiment for arbitrary bounded signing responses."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagReplayTerminal.extraction_cost",
+  "title": "Cost of total selected-trial extraction",
+  "statement": "The cost accounts for request admission, both serialized transcripts, replay detection, the selected pad and opening the forged pair."
+}

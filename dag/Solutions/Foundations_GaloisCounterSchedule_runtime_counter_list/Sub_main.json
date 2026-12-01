@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisCounterSchedule.runtime_counter_list",
+  "proof_type": "prove",
+  "explanation": "One machine accepts a runtime IV and key, computes its initial counter once, and emits the ordered list of mask and payload primitive addresses."
+}
