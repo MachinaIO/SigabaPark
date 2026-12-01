@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProofVectorLoss.shareVectorLoss", "proof_type": "prove", "explanation": "The vector of all corrected partial-decryption proofs shares a programmable table and incurs bounded statistical error."}

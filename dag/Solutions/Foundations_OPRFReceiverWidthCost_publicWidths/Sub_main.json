@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverWidthCost.publicWidths", "proof_type": "prove", "explanation": "A single polynomial in runtime input width, modular arithmetic width, coin precision and reply length bounds the whole receiver."}

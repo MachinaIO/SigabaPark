@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSFlatProofPort.physicalShareLoss", "proof_type": "prove", "explanation": "The physical simulator on a flat threshold GS share has the concrete programming and nonce-rounding loss of the corresponding honest Chaum-Pedersen proof."}

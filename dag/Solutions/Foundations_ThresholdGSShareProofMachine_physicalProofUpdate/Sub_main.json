@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSShareProofMachine.physicalProofUpdate", "proof_type": "prove", "explanation": "The native share simulator outputs the concrete Chaum-Pedersen proof jointly with the full programmed table and logs."}

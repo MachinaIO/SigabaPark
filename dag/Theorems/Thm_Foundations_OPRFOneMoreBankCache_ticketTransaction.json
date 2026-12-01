@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFOneMoreBankCache.ticketTransaction", "title": "The native cache preserves the challenge bank on hits and consumes precisely one fixed-width ticket on misses while maintaining the next ordinal.", "statement": "The native cache preserves the challenge bank on hits and consumes precisely one fixed-width ticket on misses while maintaining the next ordinal."}

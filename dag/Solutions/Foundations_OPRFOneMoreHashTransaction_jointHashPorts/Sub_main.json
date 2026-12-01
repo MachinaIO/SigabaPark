@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreHashTransaction.jointHashPorts", "proof_type": "prove", "explanation": "One physical second-hash transaction allocates any missing first ticket, samples or reuses the digest and carries the logs, tables, ordinal and remaining tickets together."}
