@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFDHSenderView.secondSender_privacy", "proof_type": "prove", "explanation": "After a correct OPRF2 response the simulator uses the genuine final-hash coordinate; after an incorrect response it substitutes independent uniform output with error at most Q/(q−1) for a cache of at most Q final-hash coordinates."}

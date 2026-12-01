@@ -1,0 +1,1 @@
+{"name":"Foundations_SaltedTrace","title":"Adaptive lazy-transcript witnesses for salted inversion","description":"A successful planted-target trial must hit the hidden password in an unprogrammed query trace, find a prior output under the same salt, or draw the challenge digest in a fresh round.","tags":["foundations","salting","random-oracle"]}

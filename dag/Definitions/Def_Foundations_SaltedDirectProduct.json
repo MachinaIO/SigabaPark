@@ -1,0 +1,1 @@
+{"name":"Foundations_SaltedDirectProduct","title":"Shared-table direct product for salted online inversion","description":"The probability of k simultaneous successful adaptive T-probe trials is bounded by the kth power of (k(T+1)/|S|+T)(1/|D|+1/|Y|), including fresh private coins.","tags":["foundations","salting","random-oracle"]}

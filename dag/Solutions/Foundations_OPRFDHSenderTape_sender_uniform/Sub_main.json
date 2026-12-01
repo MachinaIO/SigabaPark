@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFDHSenderTape.sender_uniform", "proof_type": "prove", "explanation": "The executable OPRF sender exponentiation on the validated-input interface has cost at most the fixed DH constant times (bit width+1)^4."}

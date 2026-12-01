@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFDHNonceTape.nonces_statistical", "title": "Packed OPRF2 nonce tape with explicit statistical error", "statement": "A bounded modular-reduction tape program produces packed OPRF2 nonces with statistical error at most q(q−1)/2^t, including after arbitrary sender response and unblinding; its cost includes description and clock."}

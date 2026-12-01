@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSROMCCA.publicOracle_transfer", "proof_type": "prove", "explanation": "The typed witness-bearing threshold GS client and strong-CCA client give the factor-two zero-knowledge advantage bound for a statement-only simulator running on the shared public hash."}

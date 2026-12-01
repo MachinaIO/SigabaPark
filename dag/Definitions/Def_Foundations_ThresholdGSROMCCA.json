@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdGSROMCCA","title":"Public-oracle strong CCA client for noninteractive threshold GS","description":"Defines full left-right ciphertexts with NIZK, AD exclusions and decryption vectors with per-server proof programs in a shared hash environment.","tags":["foundations","threshold","random-oracle"]}
