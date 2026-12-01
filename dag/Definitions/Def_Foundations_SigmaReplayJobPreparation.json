@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayJobPreparation",
+  "title": "Route the initial selected-session bitmap, one frozen coin word and one challenge tape into the array of canonical replay jobs",
+  "description": "Route the initial selected-session bitmap, one frozen coin word and one challenge tape into the array of canonical replay jobs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

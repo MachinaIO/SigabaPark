@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayWitness",
+  "title": "Each accepted distinct-challenge pair returns a genuine witness of the source Sigma relation through its native special extractor",
+  "description": "Each accepted distinct-challenge pair returns a genuine witness of the source Sigma relation through its native special extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

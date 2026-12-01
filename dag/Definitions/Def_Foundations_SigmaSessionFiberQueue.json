@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSessionFiberQueue",
+  "title": "Timeout bound for the initialized queue over arbitrary correlated selections on a uniform challenge tape",
+  "description": "Timeout bound for the initialized queue over arbitrary correlated selections on a uniform challenge tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

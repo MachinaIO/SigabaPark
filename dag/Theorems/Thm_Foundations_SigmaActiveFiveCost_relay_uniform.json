@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveFiveCost.relay_uniform",
+  "title": "Relay uniform",
+  "statement": "Uniform description and clock cost of the five-channel compiler from an empty session bank."
+}

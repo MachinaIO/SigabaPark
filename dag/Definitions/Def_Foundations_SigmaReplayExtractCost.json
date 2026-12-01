@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayExtractCost",
+  "title": "Uniform cost for transcript validation and invocation of the special extractor",
+  "description": "Uniform cost for transcript validation and invocation of the special extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoAdaptiveFork",
+  "title": "Active fork with the physical prober and collision solver, with explicit finite-clock statistical loss",
+  "description": "Active fork with the physical prober and collision solver, with explicit finite-clock statistical loss.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

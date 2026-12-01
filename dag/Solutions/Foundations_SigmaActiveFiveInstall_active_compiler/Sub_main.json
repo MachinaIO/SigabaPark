@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveFiveInstall.active_compiler",
+  "proof_type": "prove",
+  "explanation": "Install a bounded reachable representation of the active prover bank and preserve the output and win bit of the native ID experiment."
+}

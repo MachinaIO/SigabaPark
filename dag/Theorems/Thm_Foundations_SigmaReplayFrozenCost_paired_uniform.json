@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayFrozenCost.paired_uniform",
+  "title": "Paired uniform",
+  "statement": "Uniform cost for paired selected-session recording and native extraction."
+}

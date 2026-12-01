@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayWitness.successful_witness",
+  "proof_type": "prove",
+  "explanation": "Each accepted distinct-challenge pair returns a genuine witness of the source Sigma relation through its native special extractor."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayExtractTape",
+  "title": "Native dispatch of the special extractor on matching, accepting, distinct-challenge transcripts",
+  "description": "Native dispatch of the special extractor on matching, accepting, distinct-challenge transcripts.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

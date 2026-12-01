@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayTapeLayout",
+  "title": "Injective fixed-width serialization of all selected tape positions using a one-hot session handle and a shared frozen coin word",
+  "description": "Injective fixed-width serialization of all selected tape positions using a one-hot session handle and a shared frozen coin word.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

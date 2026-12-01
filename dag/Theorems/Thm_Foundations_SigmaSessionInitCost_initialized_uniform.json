@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaSessionInitCost.initialized_uniform",
+  "title": "Initialized uniform",
+  "statement": "Uniform machine cost and execution of the initialized shared replay queue."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayWitness.successful_witness",
+  "title": "Successful witness",
+  "statement": "Each accepted distinct-challenge pair returns a genuine witness of the source Sigma relation through its native special extractor."
+}
