@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirTransfer.compiled_shamir_game", "proof_type": "prove", "explanation": "Average the full flat Shamir game including invalid selections and exhausted quotas."}

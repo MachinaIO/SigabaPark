@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSFlatRosterBudget", "title": "Bound the flat view conversion and adaptive signing relay in the public widths.", "description": "Cost of running the adaptive Shamir host with its public view and response conversion.", "tags": ["threshold", "signatures", "pairings"]}

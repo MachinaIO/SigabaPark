@@ -25,7 +25,7 @@ theorem beforeCost (hp : Poly z (fun i => ThresholdBLSScalarBudget.size (p i).P)
     (hd : Poly z (fun i => (p i).cols)) (hr : Poly z (fun i => (p i).rows)) (c : Cmd Inputs) (h : c∈before) : Costed (z:=z) p c := by
   simp only [before,List.mem_cons,List.not_mem_nil,or_false] at h
   rcases h with rfl|rfl|rfl
-  · exact read p .. 
+  · exact read p ..
   · exact dot p _ _ _ hp hd hr
   · exact ⟨MerkleBounds.const _,fun _ _ => ThresholdBLSSelectedCosts.narrow _ _ hp hr⟩
 theorem afterCost (hp : Poly z (fun i => ThresholdBLSScalarBudget.size (p i).P))

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSFlatView.shamir_source_view", "proof_type": "prove", "explanation": "Preserve private signing data while converting singleton-row groups into the flat Shamir view."}

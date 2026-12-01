@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSShamirShape", "title": "Every admissible Shamir coalition defines a denied singleton-row span system.", "description": "The original Shamir choice selects one row per owner. Unauthorized Shamir choices give exactly the denied systems required by the compiled grouped installer.", "tags": ["threshold", "signatures", "pairings"]}
