@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDInitialRegisters",
+  "title": "Sampling initial registers directly from a runtime identification input",
+  "description": "The zero-draw case initializes a marked verifier. In the normalized verifier the public sampler runs once for each permitted adversary tick.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

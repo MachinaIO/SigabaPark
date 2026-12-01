@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQGeneratedKeyOW",
+  "title": "One-wayness of the compiled RSA-root key generator",
+  "description": "Boneh\u2013Shoup, Example 19.5. A machine given the generated public key must return any valid encoded witness. The same machine inverts an ordinary uniform RSA challenge, up to the bounded sampling error of the honest generator.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

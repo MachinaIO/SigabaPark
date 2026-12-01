@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNamedBankGame.generated_judge",
+  "proof_type": "prove",
+  "explanation": "The named verifier checks the actual commitment, sampled challenge and response. The probability equality includes all original coins and the generated transcript bank."
+}

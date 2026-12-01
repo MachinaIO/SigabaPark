@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SchnorrGeneratedViews.generated_verifier",
+  "proof_type": "prove",
+  "explanation": "The two native protocols use the same encoded group statement. On arbitrary commitments the bounded verifier uses cutW. Only the analytic decoding of a public key uses the inverse of an injective encoding."
+}

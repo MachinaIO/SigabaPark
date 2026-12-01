@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedSessions",
+  "title": "Repeated identification with generated keys and honest transcripts",
+  "description": "The original key generator determines the key capacity. The three honest conversation clocks bound the serialized transcript bank for every sampled key. The marked marginal retains the verifier state as well as the adversary output.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SchnorrGeneratedClient",
+  "title": "The repeated Schnorr inverter on a raw group element",
+  "description": "The machine supplies the native verifier, simulator, extractor and key header.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

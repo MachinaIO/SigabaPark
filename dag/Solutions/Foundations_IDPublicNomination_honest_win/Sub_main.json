@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPublicNomination.honest_win",
+  "proof_type": "prove",
+  "explanation": "The simulator receives the public key on its ordinary input. The same compiled machine handles every generated key; its transcript draws are private coins."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SchnorrGeneratedKey.uniform_challenge",
+  "proof_type": "prove",
+  "explanation": "A bounded key generator incurs its pointwise domination factor in the one-way game."
+}

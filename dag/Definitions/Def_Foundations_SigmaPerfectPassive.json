@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaPerfectPassive",
+  "title": "Perfect native passive-to-direct identification reduction",
+  "description": "Boneh\u2013Shoup, Theorem 19.15. The public simulator consumes only the runtime verification key and independently sampled challenges. Perfect special HVZK preserves the complete experiment through arbitrarily adaptive requests.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedSingle",
+  "title": "One attempt at generated-key witness extraction",
+  "description": "Specializing the repeated-session bound to one verifier preserves the complete machine.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

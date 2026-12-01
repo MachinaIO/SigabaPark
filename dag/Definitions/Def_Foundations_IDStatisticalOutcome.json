@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDStatisticalOutcome",
+  "title": "Success probabilities of the generated-key fork",
+  "description": "Named expectations keep the averaging and squaring operations on the same generated-key distribution.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBankChronology",
+  "title": "Matching the named challenger to the original commitment chronology",
+  "description": "In a replay the forwarded commitments appear in the same order in both logs. Each log entry carries the challenge actually returned at that position.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

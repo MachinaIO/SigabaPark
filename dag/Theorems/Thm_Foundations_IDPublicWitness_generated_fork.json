@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPublicWitness.generated_fork",
+  "title": "A repeated impersonator yields an inverter taking only the public key",
+  "statement": "Boneh\u2013Shoup, Lemma 19.17. The compiled inverter constructs the ID and Sigma headers on tape, generates transcripts before impersonation and performs the two-pass extraction. The square is taken after honest key generation."
+}
