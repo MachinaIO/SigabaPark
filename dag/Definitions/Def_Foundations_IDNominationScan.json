@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNominationScan",
+  "title": "Bounded native scan for nomination",
+  "description": "The first pass keeps the first slot with a framed accepting response. The second pass keeps the first matching chronological commitment/challenge pair. A framed index distinguishes index zero from an unsuccessful search.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

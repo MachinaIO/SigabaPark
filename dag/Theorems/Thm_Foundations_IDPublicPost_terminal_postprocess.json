@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPublicPost.terminal_postprocess",
+  "title": "Running a closed postprocessor on a live one-channel adversary",
+  "statement": "Ordinary queries continue to reach the external oracle, while the terminal request evaluates the supplied tape machine, including on adversary timeout."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDSessionRun.chronological_run",
+  "title": "Whole-run chronological challenge coupling",
+  "statement": "The equivalence is in the free oracle program, so arbitrary interactive challenge policies and subsequent continuations preserve it."
+}

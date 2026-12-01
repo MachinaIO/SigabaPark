@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedCost",
+  "title": "Uniform full cost of the marked relay",
+  "description": "The cost includes the selected slot's unary encoding, the private challenge generator, the reply capacity and the two native public verification machines.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

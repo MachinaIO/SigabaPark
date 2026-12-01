@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSessionResume",
+  "title": "Resumable four-channel verifier",
+  "description": "Every source request consumes one position of the presampled transcript stream. Only a fresh commitment appends a chronological commitment/challenge pair. The state records that pair even if the slot is closed later.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

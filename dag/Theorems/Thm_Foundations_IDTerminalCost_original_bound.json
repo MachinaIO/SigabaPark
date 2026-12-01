@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDTerminalCost.original_bound",
+  "title": "Full terminal wrapper cost in original parameters",
+  "statement": "The larger internal query clock covers the synthetic terminal request. The output capacity uses the original session parameters, avoiding a circular bound."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSessionEngine",
+  "title": "Complete request execution on shared tapes",
+  "description": "A preprocessor runs on the actual source request and the saved state. A nonempty decision frame produces exactly one external call. A second local machine consumes the source packet and the reply and reinstalls both outputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDStateRouter",
+  "title": "Dispatch from the persistent register packet",
+  "description": "Both modes receive an ordinary two-field query/state frame. The state header holds the public key and the serialized session registers.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

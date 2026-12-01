@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDContinuationPort",
+  "title": "Physical conditional forwarding and return",
+  "description": "Physical conditional forwarding and return",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

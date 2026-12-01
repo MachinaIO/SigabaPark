@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRegisterWidth.state_bound",
+  "proof_type": "prove",
+  "explanation": "Uniform width of the persistent register word"
+}

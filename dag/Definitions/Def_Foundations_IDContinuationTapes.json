@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDContinuationTapes",
+  "title": "Input and state movement around conditional calls",
+  "description": "The forwarding phase leaves both the saved source packet and the decision record on the common tape layout. The continuation consumes its scratch registers and supplies a fresh two-field input to the postprocessing machine.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

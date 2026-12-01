@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDResumeRegisters",
+  "title": "Serialization of the complete session state",
+  "description": "The bank, supply of unused transcripts and chronological open records have independent frame boundaries. An empty transcript is a valid first entry.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

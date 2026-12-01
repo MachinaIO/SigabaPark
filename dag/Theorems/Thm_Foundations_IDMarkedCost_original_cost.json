@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDMarkedCost.original_cost",
+  "title": "Uniform full cost of the marked relay",
+  "statement": "The cost includes the selected slot's unary encoding, the private challenge generator, the reply capacity and the two native public verification machines."
+}

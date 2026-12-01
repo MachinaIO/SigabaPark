@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedCoins",
+  "title": "Independent private challenge for each continuation",
+  "description": "The same program runs on either branch of the marked-slot relay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

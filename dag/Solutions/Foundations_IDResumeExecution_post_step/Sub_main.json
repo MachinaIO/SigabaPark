@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDResumeExecution.post_step",
+  "proof_type": "prove",
+  "explanation": "Compiling all source-channel continuations"
+}

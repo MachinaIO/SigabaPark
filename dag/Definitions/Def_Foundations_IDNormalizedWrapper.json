@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNormalizedWrapper",
+  "title": "Native one-port wrapper around the original four-channel adversary",
+  "description": "The hidden bank, transcript tail and chronology persist across every request. The whole execution preserves the external host state and the adversary's native output, including exhaustion of the original machine clock.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

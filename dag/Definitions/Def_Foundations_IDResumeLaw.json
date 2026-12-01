@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDResumeLaw",
+  "title": "Native execution of local slot changes",
+  "description": "The verdict is used only for a well-formed finish of a pending slot. All operations consume exactly one transcript position, including malformed requests.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

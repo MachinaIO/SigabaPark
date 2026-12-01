@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNamedClient.nominated_client",
+  "proof_type": "prove",
+  "explanation": "A single one-channel machine runs the original attacker to completion, collects its register word and returns the chronological slot and accepting response."
+}

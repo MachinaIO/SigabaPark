@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDWholeCost.full_bound",
+  "title": "Full machine cost of the resumable wrapper",
+  "statement": "The polynomial charges the original adversary, all pre- and postprocessors, the carrier tape alphabet, the initial state and all reply and state bounds."
+}

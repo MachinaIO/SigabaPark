@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPublicPost.terminal_postprocess",
+  "proof_type": "prove",
+  "explanation": "Ordinary queries continue to reach the external oracle, while the terminal request evaluates the supplied tape machine, including on adversary timeout."
+}

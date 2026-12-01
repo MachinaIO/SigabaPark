@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSessionKernel",
+  "title": "Interpretation with stateful chronological challenges",
+  "description": "The continuation receives the complete next state of the external challenger along with the local registers; the interpretation preserves their dependence.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

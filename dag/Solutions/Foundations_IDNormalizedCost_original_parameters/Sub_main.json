@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNormalizedCost.original_parameters",
+  "proof_type": "prove",
+  "explanation": "The bound charges the public parameter encoding, both verification algorithms, the original machine, the supplied transcript capacity and the slot count."
+}

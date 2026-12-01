@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDTerminalCost.original_bound",
+  "proof_type": "prove",
+  "explanation": "The larger internal query clock covers the synthetic terminal request. The output capacity uses the original session parameters, avoiding a circular bound."
+}

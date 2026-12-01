@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDTerminalMachine.final_registers",
+  "title": "Complete four-channel native terminal-state wrapper",
+  "statement": "The returned word contains the final phase, all slots, the rest of the transcript stream and the chronological commitment/challenge list."
+}

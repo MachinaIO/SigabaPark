@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNormalizedWrapper.original_adversary",
+  "proof_type": "prove",
+  "explanation": "The hidden bank, transcript tail and chronology persist across every request. The whole execution preserves the external host state and the adversary's native output, including exhaustion of the original machine clock."
+}

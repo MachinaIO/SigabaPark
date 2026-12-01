@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDWholeRelay.resumed_native",
+  "title": "Resumption of the original native attacker",
+  "statement": "Each physical handler runs two supplied closed machines and can make one stateful external call. The relay returns control to the original machine after every handler, until its original clock expires."
+}
