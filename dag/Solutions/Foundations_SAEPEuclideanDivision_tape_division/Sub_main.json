@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPEuclideanDivision.tape_division", "proof_type": "prove", "explanation": "A restoring loop on initialized registers computes the quotient and remainder of any two bounded unsigned inputs with positive divisor."}

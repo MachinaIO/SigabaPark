@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPGuardedSearch","title":"Trapdoor-free guarded OAEP transcript search","description":"For fixed mask functions, enumeration agrees exactly with decryption guarded by prior exposure of both mask addresses.","tags":["foundations","encryption","rom"]}

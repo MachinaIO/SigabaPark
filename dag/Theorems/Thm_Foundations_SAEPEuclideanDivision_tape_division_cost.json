@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPEuclideanDivision.tape_division_cost", "title": "Uniform resource bound for the exact division loop", "statement": "The fixed tape subroutine has polynomial time in the maximum starting tape length."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPSnapshotMachine","title":"Native single-run ROM cache snapshot machine","description":"An explicit oracle-free machine exports valid addresses and their raw replies from the same adaptive client invocation, even if the client times out.","tags":["foundations","encryption","rom"]}

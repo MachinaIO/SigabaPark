@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChecksumSearch","title":"Public re-encryption from exposed padding checksums","description":"Recovers the message from a checksum query and public ciphertext validation for both OAEP+ and SAEP+, with canonical parsing in the two different wire orders.","tags":["foundations","encryption","rom"]}

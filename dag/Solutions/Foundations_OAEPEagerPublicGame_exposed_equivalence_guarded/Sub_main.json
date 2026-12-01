@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPEagerPublicGame.exposed_equivalence_guarded", "proof_type": "prove", "explanation": "Substitution of trapdoor-free search preserves the entire exposed eager execution for guarded OAEP, including its final public transcript."}

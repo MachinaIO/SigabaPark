@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPBlindUnits.rsa_unit_recovery", "title": "Uniform-blinded RSA recovery from short-block predictions", "statement": "For each input unit, the squared uniform average low-block prediction score is at most full recovery success plus the explicit exceptional-ratio fraction."}

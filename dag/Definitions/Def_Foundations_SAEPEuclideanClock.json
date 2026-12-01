@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPEuclideanClock","title":"Clocked Euclidean stack decoder","description":"Two fixed passes, each bounded by the modulus bit length, compute exactly the recursive short-solution decoder using an explicit arithmetic stack.","tags":["foundations","encryption","rsa"]}

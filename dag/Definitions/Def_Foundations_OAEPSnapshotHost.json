@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPSnapshotHost","title":"Clocked terminal export of a complete ROM table","description":"The public client exports all valid sampled hash addresses with the actual raw answers and an explicit bound from its clock and ROM widths.","tags":["foundations","encryption","rom"]}

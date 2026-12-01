@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlindUnits.rsa_unit_recovery", "proof_type": "prove", "explanation": "For each input unit, the squared uniform average low-block prediction score is at most full recovery success plus the explicit exceptional-ratio fraction."}

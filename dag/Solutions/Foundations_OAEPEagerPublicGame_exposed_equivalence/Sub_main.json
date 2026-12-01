@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPEagerPublicGame.exposed_equivalence", "proof_type": "prove", "explanation": "Substitution of trapdoor-free search for exposed inverse decryption preserves the entire eager execution with a fixed raw oracle."}

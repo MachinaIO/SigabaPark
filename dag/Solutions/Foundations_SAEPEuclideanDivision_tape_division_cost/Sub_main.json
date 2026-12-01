@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPEuclideanDivision.tape_division_cost", "proof_type": "prove", "explanation": "The fixed tape subroutine has polynomial time in the maximum starting tape length."}

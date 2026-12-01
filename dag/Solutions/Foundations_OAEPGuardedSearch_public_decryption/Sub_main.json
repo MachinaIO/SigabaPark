@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPGuardedSearch.public_decryption", "proof_type": "prove", "explanation": "For every ciphertext, public image search agrees with guarded decryption restricted to exposed seed and right-mask addresses."}

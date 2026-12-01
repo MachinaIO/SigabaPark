@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPCacheSolver.native_cost", "proof_type": "prove", "explanation": "The polynomial charges the simulated client, inlined random oracle, exported cache, selection and reconstruction."}

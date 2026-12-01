@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPSnapshotCost.cache_cost", "title": "Uniform polynomial cost of the native cache snapshot", "statement": "The degree and coefficient are independent of the random oracle parameters and adaptive client."}

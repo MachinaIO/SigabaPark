@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPGuardedSearch.public_decryption", "title": "Trapdoor-free exposed guarded OAEP decryption", "statement": "For every ciphertext, public image search agrees with guarded decryption restricted to exposed seed and right-mask addresses."}
