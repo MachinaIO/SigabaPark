@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChecksumGames","title":"Adaptive CCA checksum game hops for OAEP+ and RSA-SAEP+","description":"Couples each honest three-port game to force-rejection of previously unseen checksum validations with joint-state distance bounded by the adversary clock divided by the tag space.","tags":["foundations","encryption","rom"]}

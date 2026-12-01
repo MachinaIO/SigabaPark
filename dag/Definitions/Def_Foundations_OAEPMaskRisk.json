@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPMaskRisk","title":"Adaptive guarded OAEP challenge-programming risk","description":"Bounds conflict at both the fresh seed and masked data coordinates by the old cache size times the sum of the two inverse block spaces, preserving all state and subsequent observations.","tags":["foundations","encryption","rom"]}

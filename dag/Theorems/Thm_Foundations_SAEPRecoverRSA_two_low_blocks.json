@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPRecoverRSA.two_low_blocks", "title": "RSA recovery from two short-block observations", "statement": "For every nonexceptional multiplier the Euclidean search returns the original representative from the two observed low blocks."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChallengeClients","title":"Clocked adaptive challenge programming on all three CCA ports","description":"Composes cache-size-sensitive challenge programming with guarded decryption and public oracle queries over an arbitrary native client, with a quadratic clock loss.","tags":["foundations","rom","encryption"]}

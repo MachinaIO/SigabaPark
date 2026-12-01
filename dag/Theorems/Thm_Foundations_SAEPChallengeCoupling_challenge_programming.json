@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPChallengeCoupling.challenge_programming", "title": "Adaptive SAEP+ challenge programming bound", "statement": "From any initial state, programming both raw answers changes the subsequent observation law by at most the old table length divided by the seed space."}

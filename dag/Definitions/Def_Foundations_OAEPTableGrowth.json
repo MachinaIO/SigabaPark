@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPTableGrowth","title":"ROM table growth for padded PKE decryption","description":"Uniform three-entry growth bound for honest guarded OAEP, OAEP+ and RSA-SAEP+ decryption on every supported transition.","tags":["foundations","rom","encryption"]}

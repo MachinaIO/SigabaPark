@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTwoBlocks.canonical_failure", "title": "Canonical RSA two-low-block recovery", "statement": "The algorithm recovers a canonical representative from its low residue and the low residue after multiplication, except on the bounded exceptional set."}
