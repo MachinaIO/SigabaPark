@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammableSetup.adaptiveInitialization", "proof_type": "prove", "explanation": "The joint corrupt view and empty programmable store have the stated coefficient-rounding loss against any continuation."}

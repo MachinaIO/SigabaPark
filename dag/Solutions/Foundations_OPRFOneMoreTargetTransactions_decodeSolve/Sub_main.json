@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreTargetTransactions.decodeSolve", "proof_type": "prove", "explanation": "Every solve uses the external challenger decoding and preserves the private state."}

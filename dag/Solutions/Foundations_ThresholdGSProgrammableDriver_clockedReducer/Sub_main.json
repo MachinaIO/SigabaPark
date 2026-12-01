@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammableDriver.clockedReducer", "proof_type": "prove", "explanation": "One physical reducer initializes from the incoming public key, fetches the public view and runs a three-port adaptive client."}

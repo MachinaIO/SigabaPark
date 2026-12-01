@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammablePorts.retainCorruptView", "proof_type": "prove", "explanation": "A local programmable proof or hash updates its private table while retaining the installed corrupt coalition view."}

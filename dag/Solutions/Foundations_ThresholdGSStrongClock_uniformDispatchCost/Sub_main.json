@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSStrongClock.uniformDispatchCost", "proof_type": "prove", "explanation": "A single polynomial bounds the complete ordinary reducer in its adversary cost, port processor costs and public word widths."}

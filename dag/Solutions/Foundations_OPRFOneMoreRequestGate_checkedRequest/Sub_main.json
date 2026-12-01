@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreRequestGate.checkedRequest", "proof_type": "prove", "explanation": "A clocked group-image recognizer rejects malformed second-hash requests while preserving the private state."}

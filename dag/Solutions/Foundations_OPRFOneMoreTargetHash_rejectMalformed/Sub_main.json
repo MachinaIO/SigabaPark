@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreTargetHash.rejectMalformed", "proof_type": "prove", "explanation": "Invalid second-hash requests on the installed two-channel target leave every private and external field unchanged."}
