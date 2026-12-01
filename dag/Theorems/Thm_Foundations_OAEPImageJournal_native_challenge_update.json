@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPImageJournal.native_challenge_update", "title": "Native OAEP challenge and replay update", "statement": "A genuine independent ciphertext is both returned to the caller and prepended to the tape journal."}

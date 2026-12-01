@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPBlinderMachine","title":"Uniform fixed-width native RSA blinder sampling","description":"A single machine emits two independent finite-word blinders for every generated modulus with an explicit uniform cost bound.","tags":["foundations","rsa","encryption"]}

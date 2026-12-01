@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlinderMachine.native_cost", "proof_type": "prove", "explanation": "The blinder machine costs a quadratic polynomial in the prime bit width uniformly over parameter records."}

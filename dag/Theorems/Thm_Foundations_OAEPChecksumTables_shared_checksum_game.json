@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPChecksumTables.shared_checksum_game", "title": "Shared eager ROM checksum comparison", "statement": "For the adaptive three-port OAEP+ and SAEP+ services, one eager table supplies all masks and checksum answers, with an inverse checksum-space loss per clock step against sparse validation."}

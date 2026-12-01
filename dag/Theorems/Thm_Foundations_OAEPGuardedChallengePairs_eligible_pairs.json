@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPGuardedChallengePairs.eligible_pairs", "title": "Replay-eligible guarded OAEP candidates", "statement": "Classifies public, mixed and cross-challenge candidate pairs after excluding prohibited ciphertext replays."}

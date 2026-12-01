@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPInstanceTransfer.instance_recovery", "proof_type": "prove", "explanation": "Transfers a realized blinded decoder to the all-residue RSA instance distribution and averages the exceptional loss over generated keys."}

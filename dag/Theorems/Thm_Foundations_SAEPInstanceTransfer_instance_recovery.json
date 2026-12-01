@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPInstanceTransfer.instance_recovery", "title": "Recovery averaged over RSA instances", "statement": "Transfers a realized blinded decoder to the all-residue RSA instance distribution and averages the exceptional loss over generated keys."}

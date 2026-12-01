@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPFrameStack.stack_cost", "title": "Uniform stack operation costs", "statement": "The sum of the push and pop machine costs is polynomial in the tape bound."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPHonestChecks","title":"Honest-to-exposed CCA coupling conditional on the nonchecksum masks","description":"For OAEP+ and SAEP+, the full three-port fixed-mask game with honest decryption is within clock times inverse tag space of sparse-checksum validation.","tags":["foundations","rom","encryption"]}
