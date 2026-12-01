@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalExtraction.winningTranscript",
+  "proof_type": "prove",
+  "explanation": "Every winning interval-reveal output, including the nonunit blinder branch, causes the compiled native recovery machine to return the exact RSA challenge root."
+}

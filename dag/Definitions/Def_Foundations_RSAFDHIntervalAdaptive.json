@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_RSAFDHIntervalAdaptive",
+  "title": "Adaptive finite-clock loss for memoized RSA blinders",
+  "description": "For a client issuing at most N adaptive blinding queries, replacing ideal interval blinders with the decoded compiled retry machine loses at most N times the per-address timeout probability.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature",
+    "rsa"
+  ]
+}

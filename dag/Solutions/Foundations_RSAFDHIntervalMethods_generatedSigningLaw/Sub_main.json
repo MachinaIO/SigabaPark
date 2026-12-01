@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalMethods.generatedSigningLaw",
+  "proof_type": "prove",
+  "explanation": "On every supported RSA prime pair, at every signing coordinate and for every fixed full ROM table, the actual native signer returns the restricted RSA root used in the adaptive reveal experiment."
+}

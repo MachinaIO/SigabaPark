@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalMethods.generatedSigningLaw",
+  "title": "Generated RSA interval signatures in adaptive ROM replay",
+  "statement": "On every supported RSA prime pair, at every signing coordinate and for every fixed full ROM table, the actual native signer returns the restricted RSA root used in the adaptive reveal experiment."
+}

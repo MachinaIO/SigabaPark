@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalDomination.nativeBlinderTransfer",
+  "proof_type": "prove",
+  "explanation": "An ideal interval blinder is dominated by the compiled fair-bit retry machine with additive error equal to three quarters raised to its retry count."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalPacket.checkedVerification",
+  "proof_type": "prove",
+  "explanation": "The bounded verifier checks every field width before accepting a runtime residue whose public power equals the one-based digest."
+}
