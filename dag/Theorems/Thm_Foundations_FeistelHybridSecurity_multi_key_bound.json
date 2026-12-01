@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelHybridSecurity.multi_key_bound",
+  "title": "Feistel security from three independent native PRF channels",
+  "statement": "A native three-channel distinguisher bounds compiled block cipher advantage up to the random-round and switching birthday terms."
+}

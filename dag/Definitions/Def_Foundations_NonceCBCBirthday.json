@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCBirthday",
+  "title": "Adaptive collision bound for the total number of processed CBC blocks",
+  "description": "Adaptive collision bound for the total number of processed CBC blocks.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

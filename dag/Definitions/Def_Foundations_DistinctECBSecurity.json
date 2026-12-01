@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBSecurity",
+  "title": "Uniform security of distinct-block ECB",
+  "description": "Uniform security of distinct-block ECB.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

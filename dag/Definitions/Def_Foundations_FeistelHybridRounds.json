@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelHybridRounds",
+  "title": "Individually addressable native Feistel round machines",
+  "description": "Individually addressable native Feistel round machines.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelHybridChain",
+  "title": "Telescoping the three native Feistel hybrids with fixed auxiliary keys",
+  "description": "Telescoping the three native Feistel hybrids with fixed auxiliary keys.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

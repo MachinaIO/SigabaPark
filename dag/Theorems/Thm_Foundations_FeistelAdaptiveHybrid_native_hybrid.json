@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelAdaptiveHybrid.native_hybrid",
+  "title": "Native Feistel reduction with independently memoized random rounds",
+  "statement": "Each earlier round reads an independent lazy random function, the selected round queries the single external PRF, and later rounds use fixed auxiliary keys justified by averaging."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelAdaptiveHybrid",
+  "title": "Native standard-model single-key reduction for each Feistel hybrid",
+  "description": "Native standard-model single-key reduction for each Feistel hybrid.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

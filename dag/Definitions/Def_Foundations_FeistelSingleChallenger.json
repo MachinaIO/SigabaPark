@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelSingleChallenger",
+  "title": "Native single-port Feistel challenger with local round machines",
+  "description": "Native single-port Feistel challenger with local round machines.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

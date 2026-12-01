@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelCacheMachine",
+  "title": "Clocked adaptive Feistel hybrid with a shared cache and exact capacity",
+  "description": "Clocked adaptive Feistel hybrid with a shared cache and exact capacity.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

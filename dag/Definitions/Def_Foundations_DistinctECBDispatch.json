@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBDispatch",
+  "title": "Stateful one-challenge ECB dispatch",
+  "description": "Stateful one-challenge ECB dispatch.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

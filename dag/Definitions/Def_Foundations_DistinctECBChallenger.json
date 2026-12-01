@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBChallenger",
+  "title": "Native distinguisher for the distinct-block ECB game",
+  "description": "Native distinguisher for the distinct-block ECB game.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

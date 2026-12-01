@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECBSecurity.native_reduction",
+  "title": "Distinct-block ECB native reduction",
+  "statement": "The full one-challenge game reduces to a native block cipher distinguisher with factor two in advantage and explicit tape cost."
+}

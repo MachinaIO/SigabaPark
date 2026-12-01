@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelHybridExperiment",
+  "title": "Native observation of Feistel hybrid permutations",
+  "description": "Native observation of Feistel hybrid permutations.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

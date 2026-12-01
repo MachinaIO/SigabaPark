@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelCacheTables",
+  "title": "Equivalence of the bounded native Feistel cache and independent eager tables",
+  "description": "Equivalence of the bounded native Feistel cache and independent eager tables.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}
