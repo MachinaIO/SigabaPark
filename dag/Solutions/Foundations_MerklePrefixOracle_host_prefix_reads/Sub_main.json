@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerklePrefixOracle.host_prefix_reads", "proof_type": "prove", "explanation": "Real oracle calls for Merkle internal-node prefixes"}

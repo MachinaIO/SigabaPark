@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignSenderCost.cross_recipient_cost", "proof_type": "prove", "explanation": "Uniform cost of the adaptive cross-recipient strong-signature attacker"}
