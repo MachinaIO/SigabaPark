@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSEndpointRoutesCost",
+  "title": "VESSEndpoint Routes Cost",
+  "description": "Bounds for verifier and prover packet routes, shared-cache handling, and total proof normalization, including malformed inputs.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

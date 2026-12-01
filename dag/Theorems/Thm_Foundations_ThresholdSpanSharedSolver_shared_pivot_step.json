@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanSharedSolver.shared_pivot_step",
+  "title": "Shared pivot step",
+  "statement": "The selected recursive machine occurs once in each row and its certified bound factors linearly out of the row bound."
+}

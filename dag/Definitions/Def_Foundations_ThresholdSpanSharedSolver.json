@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanSharedSolver",
+  "title": "Span Shared Solver",
+  "description": "Each row selects a reduced argument before calling the solver for the shortened system. The original matrix is retained for reverse substitution.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSProverCost",
+  "title": "VESSProver Cost",
+  "description": "Uniform polynomial bound for the complete noninteractive prover.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

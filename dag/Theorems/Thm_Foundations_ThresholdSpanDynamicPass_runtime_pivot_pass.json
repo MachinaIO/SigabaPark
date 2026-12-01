@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanDynamicPass.runtime_pivot_pass",
+  "title": "Runtime pivot pass",
+  "statement": "A single physical batch updates all augmented entries under the first runtime pivot and copies the matrix when the pivot row has no nonzero coefficient."
+}

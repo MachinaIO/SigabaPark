@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanDynamicPass.runtime_pivot_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial uniformly bounds preparation and runtime-pivot elimination on an entire packed matrix."
+}

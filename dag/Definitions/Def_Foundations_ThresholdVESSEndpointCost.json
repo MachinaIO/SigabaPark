@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSEndpointCost",
+  "title": "VESSEndpoint Cost",
+  "description": "Polynomial resource accounting for variable-width VESS packets and their clocked subroutines. All scales depend only on public dimensions.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

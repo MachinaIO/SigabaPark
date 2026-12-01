@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSVerifierCost.noninteractive_verifier_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial uniformly bounds the full public verifier, including parsing, replay, malformed-proof rejection and the shared oracle."
+}

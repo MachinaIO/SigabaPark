@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSEndpointFieldCost",
+  "title": "VESSEndpoint Field Cost",
+  "description": "Polynomial cost of the deterministic verifier replay and response check, and the honest prover's scalar updates and group replay.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPivotWriter",
+  "title": "Pivot Writer",
+  "description": "A tape writer selects a runtime operand packet from the first nonzero coefficient of a packed row. Only the packet writers occur in the scan. A subsequent arithmetic machine can consume the chosen packet once.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "linear algebra"
+  ]
+}

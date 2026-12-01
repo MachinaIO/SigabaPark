@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSVerifierCost.noninteractive_verifier_uniform",
+  "title": "Noninteractive verifier uniform",
+  "statement": "One polynomial uniformly bounds the full public verifier, including parsing, replay, malformed-proof rejection and the shared oracle."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanDynamicPass.runtime_pivot_uniform",
+  "title": "Runtime pivot uniform",
+  "statement": "One polynomial uniformly bounds preparation and runtime-pivot elimination on an entire packed matrix."
+}

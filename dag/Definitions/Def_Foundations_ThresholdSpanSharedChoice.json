@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanSharedChoice",
+  "title": "Span Shared Choice",
+  "description": "Column tests over the saved matrix carry the recursive status and solution through the postprocessing decision.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}
