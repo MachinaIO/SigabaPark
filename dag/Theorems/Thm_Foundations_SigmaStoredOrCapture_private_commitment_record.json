@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaStoredOrCapture.private_commitment_record",
+  "title": "Preserve a successful verifier-opening commitment across later requests and empty replies",
+  "statement": "Preserve a successful verifier-opening commitment across later requests and empty replies."
+}

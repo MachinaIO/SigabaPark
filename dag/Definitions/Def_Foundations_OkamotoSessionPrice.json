@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionPrice",
+  "title": "Bound the costs of private nonce generation and response retirement",
+  "description": "Bound the costs of private nonce generation and response retirement.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoSessionFork.concrete_active_fork",
+  "proof_type": "prove",
+  "explanation": "Okamoto active fork comparison with sampled keys and nonces."
+}

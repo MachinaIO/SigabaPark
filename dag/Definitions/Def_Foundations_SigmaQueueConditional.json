@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaQueueConditional",
+  "title": "Expand a physical retry into independent fresh prover and verifier tapes",
+  "description": "Expand a physical retry into independent fresh prover and verifier tapes.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaQueueNativeRecord",
+  "title": "Compare success on a prepared replay record with native witness validity",
+  "description": "Compare success on a prepared replay record with native witness validity.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

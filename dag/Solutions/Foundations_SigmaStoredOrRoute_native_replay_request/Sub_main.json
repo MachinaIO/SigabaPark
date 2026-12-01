@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaStoredOrRoute.native_replay_request",
+  "proof_type": "prove",
+  "explanation": "Recover a native witness from two replies carrying the original public header and commitment."
+}

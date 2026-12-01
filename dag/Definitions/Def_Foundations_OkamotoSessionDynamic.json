@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionDynamic",
+  "title": "Route a runtime private argument to the opening machine and retain its saved session state",
+  "description": "Route a runtime private argument to the opening machine and retain its saved session state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

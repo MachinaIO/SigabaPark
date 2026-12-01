@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionOpen",
+  "title": "Open Okamoto sessions with an external group base and keep the sampled scalar pair private",
+  "description": "Open Okamoto sessions with an external group base and keep the sampled scalar pair private.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

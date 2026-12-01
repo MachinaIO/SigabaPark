@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaIndexedRows",
+  "title": "Prefix each retry row with the original verifier session identifier",
+  "description": "Prefix each retry row with the original verifier session identifier.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

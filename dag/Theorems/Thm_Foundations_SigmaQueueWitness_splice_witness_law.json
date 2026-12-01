@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaQueueWitness.splice_witness_law",
+  "title": "The physical retry bit equals the conditional probability of a valid extracted witness for a solver implementing the specified extraction",
+  "statement": "The physical retry bit equals the conditional probability of a valid extracted witness for a solver implementing the specified extraction."
+}

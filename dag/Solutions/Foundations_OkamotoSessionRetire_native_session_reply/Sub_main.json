@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoSessionRetire.native_session_reply",
+  "proof_type": "prove",
+  "explanation": "Consume the private Okamoto handle and reject challenges of incorrect width."
+}

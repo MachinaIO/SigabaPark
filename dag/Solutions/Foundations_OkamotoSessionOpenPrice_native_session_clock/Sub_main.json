@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoSessionOpenPrice.native_session_clock",
+  "proof_type": "prove",
+  "explanation": "One uniform polynomial clocks the Okamoto private opening and responding handlers."
+}

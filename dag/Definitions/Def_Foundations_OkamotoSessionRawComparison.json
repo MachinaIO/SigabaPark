@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionRawComparison",
+  "title": "Use the native private handlers in the active capture and charge the nonce loss to both fork and attempt probabilities",
+  "description": "Use the native private handlers in the active capture and charge the nonce loss to both fork and attempt probabilities.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

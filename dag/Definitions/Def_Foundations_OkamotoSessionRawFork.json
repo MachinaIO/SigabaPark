@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionRawFork",
+  "title": "Adaptive nonce replacement for the original five-channel source with raw private session handlers",
+  "description": "Adaptive nonce replacement for the original five-channel source with raw private session handlers.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}
