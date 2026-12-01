@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSDealerBatch.distributed_tape_simulation",
+  "proof_type": "prove",
+  "explanation": "A single tape simulates the encoded list of dealer proofs and calls the observer with additive finite-precision loss."
+}

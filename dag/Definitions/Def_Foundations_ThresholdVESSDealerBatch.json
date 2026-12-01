@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSDealerBatch",
+  "title": "VESSDealer Batch",
+  "description": "Distributed VESS transcript simulation on a single bounded tape. Each dealer supplies its original board, public keys and challenge. All boards reuse the proof simulator and each invocation draws fresh coins.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

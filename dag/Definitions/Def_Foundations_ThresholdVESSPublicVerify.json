@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSPublicVerify",
+  "title": "VESSPublic Verify",
+  "description": "Public verification of a salted dealer proof makes a single ordinary hash query. It checks the canonical proof against the returned challenge and records verification in the public oracle log.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

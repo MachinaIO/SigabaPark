@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSSharedTable",
+  "title": "VESSShared Table",
+  "description": "Sequential dealer proofs use the same random-oracle table, including previously occupied addresses. The statistical charge at a proof includes all commitments programmed before it.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

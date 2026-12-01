@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSSaltedFork",
+  "title": "VESSSalted Fork",
+  "description": "Two accepted salted proofs at the same commitment address and different field challenges certify the consistency of the encrypted recipient share. The equality of the commitments is obtained from the serialized hash inputs.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

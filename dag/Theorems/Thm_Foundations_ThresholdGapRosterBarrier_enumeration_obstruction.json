@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdGapRosterBarrier.enumeration_obstruction",
+  "title": "Enumeration obstruction",
+  "statement": "For every coefficient and every fixed degree there is a population whose full-threshold roster count exceeds that polynomial."
+}

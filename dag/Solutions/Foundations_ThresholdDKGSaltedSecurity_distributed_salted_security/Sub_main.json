@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdDKGSaltedSecurity.distributed_salted_security",
+  "proof_type": "prove",
+  "explanation": "The ideal distributed key release differs from the real salted dealer experiment by the sum of its concrete shared-oracle simulation error and one encryption hybrid charge per dealer-recipient slot."
+}

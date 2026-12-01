@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanWitness.computed_recovery",
+  "title": "Computed recovery",
+  "statement": "Elimination computes coefficients from a qualified coalition matrix and the recovery tape using those coefficients recovers every shared secret."
+}

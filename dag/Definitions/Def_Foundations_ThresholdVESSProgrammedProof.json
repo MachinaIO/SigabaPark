@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSProgrammedProof",
+  "title": "VESSProgrammed Proof",
+  "description": "Salted noninteractive VESS proofs in a programmable random oracle. The hash input contains the public statement, the first commitment and an independently sampled salt. The output retains the full shared oracle state.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

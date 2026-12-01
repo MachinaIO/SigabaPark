@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSDealerBatch.uniform_batch_cost",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds the complete repeated simulator and its observer."
+}

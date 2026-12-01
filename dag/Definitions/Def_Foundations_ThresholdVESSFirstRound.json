@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSFirstRound",
+  "title": "VESSFirst Round",
+  "description": "Joint VESS first message and response strategy, sampled before the common challenge. It retains the individual bit and linking commitments across all possible verifier challenges.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

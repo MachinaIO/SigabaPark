@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSSaltedCompleteness",
+  "title": "VESSSalted Completeness",
+  "description": "Every honest salted dealer proof contains an accepting transcript for the challenge at its commitment address in the resulting shared table. The exact input width is public and independent of the dealer randomness.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSSaltedChecker.encoded_proof_verification",
+  "title": "Encoded proof verification",
+  "statement": "The public verifier parses the salted proof, looks up the full commitment address and accepts every honest dealer output."
+}

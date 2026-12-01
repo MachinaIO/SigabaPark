@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSSaltedFork.wire_fork_consistency",
+  "proof_type": "prove",
+  "explanation": "Two accepting wire proofs at the same address with different field challenges imply consistency of the decrypted recipient share with the public commitment."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanWitness.computed_extension",
+  "proof_type": "prove",
+  "explanation": "Row elimination on the coalition matrix computes a hidden direction, giving a secret-preserving shear for every unqualified coalition."
+}

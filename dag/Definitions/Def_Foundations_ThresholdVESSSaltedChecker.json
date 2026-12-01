@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSSaltedChecker",
+  "title": "VESSSalted Checker",
+  "description": "A public word verifier for salted VESS. It parses the packed responses, recomputes the complete transcript for the table challenge, and checks the entire canonical wire proof, including its public board coordinates.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}
