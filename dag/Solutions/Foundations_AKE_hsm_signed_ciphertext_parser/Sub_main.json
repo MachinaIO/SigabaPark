@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.hsm_signed_ciphertext_parser",
+  "proof_type": "prove",
+  "explanation": "Hsm signed ciphertext parser using the underlying AKEHSMPrequery theorem."
+}

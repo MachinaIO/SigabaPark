@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketSchedule",
+  "title": "Adaptive dummy-ticket ciphertext scheduling under a hidden long-term key",
+  "description": "For one recipient, encryptions of the dummy can be sampled before the run. The repeated-ciphertext bound averages over the hidden key after bounding its entire sample schedule. It applies to arbitrary adaptive readers even when the adversary decides which tickets it will use based on earlier replies.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

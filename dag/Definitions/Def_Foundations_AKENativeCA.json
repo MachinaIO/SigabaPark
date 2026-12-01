@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKENativeCA",
+  "title": "Native AKE certificate authority signing and verification ports",
+  "description": "The host installs the challenger header, forwards signing requests to the single external channel, and evaluates the actual public CA machine locally. The forgery law keeps the signing history through terminal verification and charges the concrete host a polynomial in the client and primitive costs.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

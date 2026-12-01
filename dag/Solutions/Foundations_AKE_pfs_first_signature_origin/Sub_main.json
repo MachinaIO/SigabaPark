@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.pfs_first_signature_origin",
+  "proof_type": "prove",
+  "explanation": "Pfs first signature origin using the underlying AKETwoOrigin theorem."
+}

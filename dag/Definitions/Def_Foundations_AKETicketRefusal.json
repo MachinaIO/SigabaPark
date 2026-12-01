@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketRefusal",
+  "title": "Verification-free rejection in the guarded OnlineTTP experiment",
+  "description": "The guarded adaptive host treats every unissued ticket as an immediate normal session abort. Its observable law equals the flagged comparison experiment even though its rejection path needs neither the long-term MAC secret nor the encryption secret.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

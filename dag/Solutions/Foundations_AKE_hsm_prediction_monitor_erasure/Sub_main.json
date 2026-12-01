@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.hsm_prediction_monitor_erasure",
+  "proof_type": "prove",
+  "explanation": "Hsm prediction monitor erasure using the underlying AKEHSMChallengeHost theorem."
+}

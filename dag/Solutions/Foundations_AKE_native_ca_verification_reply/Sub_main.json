@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.native_ca_verification_reply",
+  "proof_type": "prove",
+  "explanation": "Native ca verification reply using the underlying AKENativeCA theorem."
+}

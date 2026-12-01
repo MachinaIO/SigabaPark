@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_shared_rom_target",
+  "proof_type": "prove",
+  "explanation": "Adaptive shared rom target using the underlying AKEROMTargetHost theorem."
+}

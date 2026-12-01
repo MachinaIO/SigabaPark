@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMDHBound",
+  "title": "The AKE5 and AKE6 group outputs in the adaptive confirmation inequality",
+  "description": "The postprocessor sees one indexed public hash query. For AKE5 it subtracts the known mixed and ephemeral contributions. For the blinded AKE6 input it also subtracts the blinding correction. Both inequalities charge an actual clocked observer and keep the independent confirmation-guessing term.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

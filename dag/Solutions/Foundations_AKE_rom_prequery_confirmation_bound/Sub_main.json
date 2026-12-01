@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.rom_prequery_confirmation_bound",
+  "proof_type": "prove",
+  "explanation": "Rom prequery confirmation bound using the underlying AKEROMTargetConfirm theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMPrequery",
+  "title": "Adaptive prequeries against AKE3 and AKE4 ciphertext challenges",
+  "description": "The point-mass requirement of Section 21.4.1 holds for every chosen public key and plaintext and excludes the error ciphertext. The monitor records ciphertexts inside earlier HSM signing inputs and successful prior encryption challenges. An arbitrary clocked scheduler hits one of those values at most choose(T,2) times the point-mass bound in probability.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

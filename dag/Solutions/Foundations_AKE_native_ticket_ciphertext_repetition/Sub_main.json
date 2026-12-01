@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.native_ticket_ciphertext_repetition",
+  "proof_type": "prove",
+  "explanation": "Native ticket ciphertext repetition using the underlying AKETicketCollision theorem."
+}

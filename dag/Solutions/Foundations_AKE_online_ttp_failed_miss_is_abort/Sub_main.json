@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_failed_miss_is_abort",
+  "proof_type": "prove",
+  "explanation": "Online ttp failed miss is abort using the underlying AKETicketRefusal theorem."
+}

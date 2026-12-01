@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEJournalHost",
+  "title": "Adaptive OnlineTTP experiment with journal-backed ticket acceptance",
+  "description": "The issuing port records both authenticators against the same session key. On delivery either recipient uses the journal for an issued ticket and the original verifier on a miss. The full real and effective-key experiments project to their original seven-channel laws at every adversarial clock.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}
