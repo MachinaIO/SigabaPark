@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoPrivateHost.host_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial clock of all six ports including the hidden public-input fetch."
+}

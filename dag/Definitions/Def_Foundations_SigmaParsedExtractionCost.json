@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaParsedExtractionCost",
+  "title": "Charge a saved continuation by the probability of returning a valid encoded witness",
+  "description": "Charge a saved continuation by the probability of returning a valid encoded witness.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

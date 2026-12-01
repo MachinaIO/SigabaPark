@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoPrivateHost",
+  "title": "Private-state handlers share one store while the five-channel source starts with the public key only",
+  "description": "Private-state handlers share one store while the five-channel source starts with the public key only.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaParsedLogCost",
+  "title": "Uniform cost of the native record logger",
+  "description": "Uniform cost of the native record logger.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

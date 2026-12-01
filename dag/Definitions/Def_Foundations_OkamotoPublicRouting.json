@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoPublicRouting",
+  "title": "Keep sampled representation coordinates on a protected tape",
+  "description": "Keep sampled representation coordinates on a protected tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

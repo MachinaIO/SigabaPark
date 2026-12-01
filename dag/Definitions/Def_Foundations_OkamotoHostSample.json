@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoHostSample",
+  "title": "Put the external-base representation sampler output in the protected host layout",
+  "description": "Put the external-base representation sampler output in the protected host layout.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

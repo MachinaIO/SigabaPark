@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaParsedWitnessEvent",
+  "title": "Read nominated response slots and test extracted witnesses",
+  "description": "Read nominated response slots and test extracted witnesses.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

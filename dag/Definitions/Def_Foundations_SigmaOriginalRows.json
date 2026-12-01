@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOriginalRows",
+  "title": "Pair original verifier challenges with the corresponding native response slots",
+  "description": "Pair original verifier challenges with the corresponding native response slots.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

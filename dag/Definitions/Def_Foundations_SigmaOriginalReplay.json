@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOriginalReplay",
+  "title": "Each selected retry receives the original verifier challenge and original response from its matching position",
+  "description": "Each selected retry receives the original verifier challenge and original response from its matching position.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoCheckedCapture",
+  "title": "Route the source result and its public key to the external-base verifier",
+  "description": "Route the source result and its public key to the external-base verifier.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

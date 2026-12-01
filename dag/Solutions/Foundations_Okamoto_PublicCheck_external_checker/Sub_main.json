@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.Okamoto.PublicCheck.external_checker",
+  "proof_type": "prove",
+  "explanation": "One native verifier reads the external base and public representation from tape."
+}

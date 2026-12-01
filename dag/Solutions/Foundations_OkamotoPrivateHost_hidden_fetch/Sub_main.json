@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoPrivateHost.hidden_fetch",
+  "proof_type": "prove",
+  "explanation": "Private-state handlers share one store while the five-channel source starts with the public key only."
+}

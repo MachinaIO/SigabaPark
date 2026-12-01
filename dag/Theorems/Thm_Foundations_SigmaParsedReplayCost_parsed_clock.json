@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaParsedReplayCost.parsed_clock",
+  "title": "Uniform clock for the complete response parser and bounded replay driver",
+  "statement": "Uniform clock for the complete response parser and bounded replay driver."
+}

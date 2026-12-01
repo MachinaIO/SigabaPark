@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaParsedWitness.native_extraction",
+  "proof_type": "prove",
+  "explanation": "An eligible fresh response executes the native witness extractor."
+}
