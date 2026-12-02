@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.JacobianEscapes.variety_ideal_distinguisher", "proof_type": "prove", "explanation": "Assuming Φ r = c, rewriting c in P c ≠ 0 contradicts hP r : P (Φ r) = 0."}

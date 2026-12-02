@@ -1,0 +1,1 @@
+{"theorem": "AdvancedEncryption.WE.JacobianEscapes.frobenius_escape_impossibility", "proof_type": "prove", "explanation": "Forward direction uses IsReduced.eq_zero on the nilpotency witness ⟨p, h⟩; backward direction rewrites x = 0 and applies zero_pow using p ≠ 0."}
