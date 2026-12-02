@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.EncryptorVerifier.single_challenge_linear_cheating",
+  "title": "Single-challenge linear folding admits a non-zero cheating vector",
+  "statement": "Over any nontrivial commutative ring K and dimension n + 2, every single linear challenge row r : Fin (n + 2) -> K admits a non-zero vector z with inner product sum_i r i * z i = 0."
+}

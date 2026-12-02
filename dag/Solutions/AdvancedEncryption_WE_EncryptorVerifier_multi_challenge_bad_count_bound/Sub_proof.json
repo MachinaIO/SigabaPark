@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.EncryptorVerifier.multi_challenge_bad_count_bound",
+  "proof_type": "prove",
+  "explanation": "Pick a non-zero coordinate j0 of v; solving each row's linear equation for column j0 yields an explicit bijection with k × m free entries over K."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "AdvancedEncryption.WE.EncryptorVerifier.multi_challenge_bad_count_bound",
+  "title": "Exact count of bad folding matrices annihilating a non-zero residual",
+  "statement": "Over a finite field K, for any non-zero residual vector v : Fin (m + 1) -> K, the number of k × (m + 1) folding matrices R satisfying foldedEval R v = 0 equals |K|^(k * m)."
+}
