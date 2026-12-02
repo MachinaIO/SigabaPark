@@ -1,0 +1,5 @@
+{
+  "theorem": "AdvancedEncryption.WE.EncryptorVerifier.single_challenge_linear_cheating",
+  "proof_type": "prove",
+  "explanation": "If r 0 = 0 pick the first standard basis vector; otherwise set z 0 = -r 1, z 1 = r 0, and remaining coordinates to 0."
+}

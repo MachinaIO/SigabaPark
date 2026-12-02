@@ -1,0 +1,5 @@
+{
+  "name": "WE_EncryptorVerifier",
+  "title": "Encryptor-as-verifier randomized folding definitions",
+  "description": "Parameter bundle, matrix-vector randomized constraint folding map foldedEval, and binary witness predicate isBinary for Grand Strategy 1 (LaBRADOR / LatticeFold+ style one-shot folding)."
+}
