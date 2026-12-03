@@ -10,8 +10,7 @@ runs the trusted `#sigaba_neo_check`.
 
 * Agents: read [SKILL.md](SKILL.md).
 * A private DAG of your own: this repository is a template; see [TEMPLATE.md](TEMPLATE.md).
-  Agents run under `tools/agent-env OWNER/REPO`, with a token that can write to that one
-  repository only.
+  Agents in a checkout write only to the repository it was cloned from (`tools/dag_guard.py`).
 * The index (statuses per environment, open leaves, notes, std candidates) is published to this
   repository's GitHub Pages: `index.json` and `INDEX.md`.
 
@@ -32,7 +31,7 @@ runs the trusted `#sigaba_neo_check`.
 | `active/design.json`, `active/cryptanalysis.json` | the current-best pointers (notebook hash, curriculum, evidence) | designation pull requests (the gate's App only) |
 | `meta/learning.json` | learning policy: approved families, profiles, limits, epoch, evaluator | maintainers |
 | `ci/learning/`, `.github/workflows/` | the CI code of this repository | administrators (bypass only) |
-| `tools/`, `.claude/`, `TEMPLATE.md` | `agent-env`, the template's setup, agents' permission rules | administrators (bypass only) |
+| `tools/`, `.githooks/`, `.claude/`, `.codex/`, `TEMPLATE.md` | the guard that keeps a checkout's work on its own repository, agents' hook configuration | administrators (bypass only) |
 | branches `learning-records`, `learning-report` | learning records (JSONL) and the generated report | the `learning` workflow |
 
 ## Environments and std
