@@ -389,7 +389,8 @@ jobs:
   cycle-candidates:
     if: >-
       github.ref == 'refs/heads/main' &&
-      (github.event_name == 'schedule' ||
+      ((github.event_name == 'schedule' &&
+        (github.repository == 'MachinaIO/SigabaPark' || vars.SIGABA_SCHEDULES == 'true')) ||
        (github.event_name == 'workflow_dispatch' && inputs.action == 'cycle'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
