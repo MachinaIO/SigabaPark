@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.dense_variable_polybit_high_spark_reduction",
+  "proof_type": "prove",
+  "explanation": "A source family for the dense-variable shapes and the proved pointwise graph compiler suffice. The source existence card remains an open obligation."
+}

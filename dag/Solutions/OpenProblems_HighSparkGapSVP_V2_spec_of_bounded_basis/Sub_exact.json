@@ -1,0 +1,5 @@
+{
+  "theorem": "OpenProblems.HighSparkGapSVP_V2.spec_of_bounded_basis",
+  "proof_type": "prove",
+  "explanation": "Apply finite-family mixing to the image of the basis function, transfer YES/NO promises to each formula, compile the output circuit, and derive the remaining dimension, positivity and modulus conditions."
+}

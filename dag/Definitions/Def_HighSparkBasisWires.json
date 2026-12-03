@@ -1,0 +1,10 @@
+{
+  "name": "HighSparkBasisWires",
+  "title": "Small-constant graph-matrix wire compiler and bounded source contract",
+  "description": "Append a shared 256-value table, scale wire and transposed signed product to any source basis circuit; a finite source contract records the remaining integer-lattice gap and quantitative hypotheses.",
+  "tags": [
+    "circuits",
+    "gapsvp",
+    "high-spark"
+  ]
+}
