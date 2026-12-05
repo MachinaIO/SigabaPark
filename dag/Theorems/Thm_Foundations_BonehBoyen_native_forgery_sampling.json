@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_forgery_sampling",
+  "title": "Native forgery sampling",
+  "statement": "Native strong-forgery probability is bounded by the ideal signing game with multiplicative sampling loss raised to the query cap."
+}

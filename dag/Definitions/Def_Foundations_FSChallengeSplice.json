@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSChallengeSplice",
+  "title": "Clocked fork controller on fixed-width Fiat–Shamir challenge vectors",
+  "description": "The unary pivot is read from the original pass. The emitted string packs exactly the challenge function in the forking lemma, with the pivot itself drawn from the fresh vector. The same program handles every pivot and zero-width challenges.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

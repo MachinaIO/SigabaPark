@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelMACGame.query_security",
+  "proof_type": "prove",
+  "explanation": "The two typed oracle reductions make at most QL and Q calls. Their distinguishing gaps add to choose(QL,2)/p and choose(Q,2)/|Y|."
+}

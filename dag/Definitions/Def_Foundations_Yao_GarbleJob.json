@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GarbleJob","title":"Four point-and-permute row jobs per garbled gate","description":"Routes semantic keys and NAND output tokens into physical row order and serializes both PRF requests per row. The queue program preserves all other state and has an explicit instruction count.","tags":["foundations","garbling","machines"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostSetup",
+  "title": "IDHostSetup",
+  "description": "Public capacities and packet construction for randomized replay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

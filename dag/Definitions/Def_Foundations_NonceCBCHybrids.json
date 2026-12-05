@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCHybrids",
+  "title": "Adaptive nonce CBC reductions and statistical loss",
+  "description": "Adaptive nonce CBC reductions and statistical loss.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

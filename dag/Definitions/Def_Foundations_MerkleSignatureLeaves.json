@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleSignatureLeaves", "title": "Stateless and nonce-based leaf selection for indexed signatures", "description": "PRF-derived node keys, nonce and independent random leaf selection, deterministic verification and a birthday upper bound.", "tags": ["foundations", "signatures", "cryptography"]}

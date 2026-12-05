@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionForward",
+  "title": "CPA forwarding and ciphertext recording",
+  "description": "Compile the admitted encryption path that forwards the original request and records the response as a framed ciphertext.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

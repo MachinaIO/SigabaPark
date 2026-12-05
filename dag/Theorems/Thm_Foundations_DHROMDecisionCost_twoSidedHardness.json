@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMDecisionCost.twoSidedHardness",
+  "title": "Two-sided interactive DH hardness lifts to any three-port machine with a genuine public ROM and both secret-exponent decision tests with zero probability loss and uniform time-plus-description overhead",
+  "statement": "Two-sided interactive DH hardness lifts to any three-port machine with a genuine public ROM and both secret-exponent decision tests with zero probability loss and uniform time-plus-description overhead."
+}

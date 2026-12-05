@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanBufferTape",
+  "title": "Fixed-width row transitions",
+  "description": "Physical fixed-width forward and reverse buffer transitions. Each pass returns exactly the same field layout that it received.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

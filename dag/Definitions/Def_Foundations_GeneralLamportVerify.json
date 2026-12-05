@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportVerify",
+  "title": "An encoder-backed native verifier handles arbitrary candidate strings, including oversized inputs, and has an exact acceptance law",
+  "description": "An encoder-backed native verifier handles arbitrary candidate strings, including oversized inputs, and has an exact acceptance law.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

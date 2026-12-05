@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SchnorrGeneratedKey.uniform_challenge",
+  "title": "Generated Schnorr public keys and the uniform discrete-log challenge",
+  "statement": "A bounded key generator incurs its pointwise domination factor in the one-way game."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_Yao_HandlerLocal", "title": "A closed Yao handler phase on host-enabled tapes", "description": "Runs the residual Yao machine on the query and private state, preserving the host channels and writing the answer and replacement state.", "tags": ["foundations", "garbling", "reduction"]}

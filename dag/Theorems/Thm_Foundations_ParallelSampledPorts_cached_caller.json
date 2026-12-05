@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelSampledPorts.cached_caller",
+  "title": "Efficient persistent ideal outer evaluator for a native one-port PMAC caller (6.11)",
+  "statement": "Composition of the bounded-clock caller and lazy cache matches a single eager uniform outer table and an independent mask shared across the entire adversarial run."
+}

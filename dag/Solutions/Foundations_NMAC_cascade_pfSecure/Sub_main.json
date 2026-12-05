@@ -1,0 +1,1 @@
+{"theorem": "Foundations.NMAC.cascade_pfSecure", "proof_type": "prove", "explanation": "Sketch: Cascade.pfSecure_node_of (Def_Foundations_Cascade_Final) applied to Foundations.NMAC.cascade_pfSecure_uniform (constants chosen before all parameters; here specialized to fixed kappa, n, l)."}

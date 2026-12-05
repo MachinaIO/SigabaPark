@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceSealOpening.wire_law",
+  "title": "Exact all-input opening behavior of the compiled nonce AEAD",
+  "statement": "Every ciphertext has the stated bounded verifier-gated decryption law. Every noncanonical ciphertext is rejected with probability one."
+}

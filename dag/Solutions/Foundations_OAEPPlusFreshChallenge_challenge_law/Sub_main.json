@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPPlusFreshChallenge.challenge_law", "proof_type": "prove", "explanation": "All three tagged calls of the shared oracle are accounted for, including the unmasked checksum field."}

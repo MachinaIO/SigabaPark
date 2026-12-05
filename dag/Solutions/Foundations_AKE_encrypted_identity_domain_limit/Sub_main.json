@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.encrypted_identity_domain_limit",
+  "proof_type": "prove",
+  "explanation": "Encrypted identity domain limit using the underlying AKEMessageDomains theorem."
+}

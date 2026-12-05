@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGatedAECost",
+  "title": "SigncryptionGatedAECost",
+  "description": "The polynomial for the protected AE adversary charges both compiled wrappers, initial data and descriptions of all local programs.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

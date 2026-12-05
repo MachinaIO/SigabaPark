@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRawTyped",
+  "title": "Relating the total startup interpreter to typed verifier states",
+  "description": "Only reachable states and queries inside the original adversary clock require protocol laws. The interpretation also retains the external host state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

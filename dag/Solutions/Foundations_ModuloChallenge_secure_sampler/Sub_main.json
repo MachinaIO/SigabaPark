@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ModuloChallenge.secure_sampler",
+  "proof_type": "prove",
+  "explanation": "Security of binary-to-residue pseudorandom sampling (Example 3.3)."
+}

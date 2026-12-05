@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadDuplexWire",
+  "title": "Nonce Pad Duplex Wire",
+  "description": "A single wire format selects tag generation or verification while forwarding the same nonce and message to the pad backend.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

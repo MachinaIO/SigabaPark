@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.pfs_response_wire_history",
+  "proof_type": "prove",
+  "explanation": "Pfs response wire history using the underlying AKETwoWireHistory theorem."
+}

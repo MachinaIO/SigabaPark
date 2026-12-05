@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CipherPredictions",
+  "title": "CipherPredictions",
+  "description": "Concrete probability laws for message recovery, parity prediction and Internet roulette.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

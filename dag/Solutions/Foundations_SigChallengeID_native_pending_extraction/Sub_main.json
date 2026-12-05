@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_pending_extraction",
+  "proof_type": "prove",
+  "explanation": "The explicit tape machine on the full serialized verifier table emits exactly the pending primitive candidate or the empty word, with bounds determined by the number of rows and field lengths."
+}

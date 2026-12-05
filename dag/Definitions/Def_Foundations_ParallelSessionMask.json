@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelSessionMask",
+  "title": "PMAC with a binary session mask",
+  "description": "A single t-bit modular draw adds p/2^t to the PMAC bound for the entire adaptive session.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

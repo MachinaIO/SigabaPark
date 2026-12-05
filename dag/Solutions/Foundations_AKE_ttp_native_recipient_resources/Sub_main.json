@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_native_recipient_resources",
+  "proof_type": "prove",
+  "explanation": "Uniform time and state bounds for the OnlineTTP ticket exchange."
+}

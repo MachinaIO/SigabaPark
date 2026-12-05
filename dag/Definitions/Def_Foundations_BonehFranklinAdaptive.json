@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehFranklinAdaptive","title":"Adaptive marked-cache hybrid for Boneh–Franklin","description":"Projects a cache of private marked scalars onto the shared group oracle through all three channels of the private IBE game.","tags":["foundations","ibe","pairing","random-oracle"]}

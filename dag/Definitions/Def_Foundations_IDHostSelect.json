@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostSelect",
+  "title": "IDHostSelect",
+  "description": "Variable-width session lookup with an unrolled selector scan.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

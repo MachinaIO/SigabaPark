@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateSetup",
+  "title": "Aggregate BLS challenge installation",
+  "description": "A closed tape program reads the raw co-CDH instance, samples and records the possession mask, and constructs the public input for either aggregate variant.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

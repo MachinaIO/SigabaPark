@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHRuntimeWires",
+  "title": "FDHRuntimeWires",
+  "description": "The native candidate parser returns the exact forgery component on every bounded bitstring, including malformed tuples.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

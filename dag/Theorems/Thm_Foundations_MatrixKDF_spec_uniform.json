@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MatrixKDF.spec_uniform",
+  "title": "Binary-matrix hashing implements a secure KDF with a uniform cost bound",
+  "statement": "For every nonempty set Y of n-bit words with 2^(sec+m) at most 4|Y|, matrix hashing meets both KDF properties with an explicit polynomial bound and no assumptions. The full n-bit source meets the condition for n at least sec+m."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OnlineSignatureTape.online_machine_cost", "proof_type": "prove", "explanation": "A one-call online signing machine for a certified one-time key with exact signature output law and polynomial time-plus-description bound."}

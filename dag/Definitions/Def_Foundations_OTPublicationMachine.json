@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTPublicationMachine",
+  "title": "Compiled batch encryption of the database",
+  "description": "§11.6.4. Run all item encryptions using a single re-entrant AE machine. Its queue also carries the keys for every designated disclosed position. The postprocessor sees the framed keys followed by the ordered ciphertexts.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

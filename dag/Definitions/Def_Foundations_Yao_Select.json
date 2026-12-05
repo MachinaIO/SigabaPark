@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_Select","title":"Yao token selection on tape","description":"An explicit token selection machine for honest Encode and Reverse inputs, with nested pair parsing and a constant-wire input bit for Encode.","tags":["foundations","garbling","machines"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RSAFDHPairedBound",
+  "title": "RSAFDHPairedBound",
+  "description": "Finite-table success counts for the public paired-branch RSA inverter and the randomized FDH signing hybrid.",
+  "tags": [
+    "foundations",
+    "random-oracle"
+  ]
+}

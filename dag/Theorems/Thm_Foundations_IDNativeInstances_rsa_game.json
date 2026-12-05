@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDNativeInstances.rsa_game",
+  "title": "Native rsa identification game",
+  "statement": "The actual RSA Sigma named-verifier game admits the root-extraction fork bound."
+}

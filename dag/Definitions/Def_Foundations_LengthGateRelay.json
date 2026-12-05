@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_LengthGateRelay",
+  "title": "Rejecting malformed word lengths around a closed hash evaluator",
+  "description": "A length-indexed scan marks valid requests before the hash call. A rejected request returns a fixed invalid host word independently of the hash output.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

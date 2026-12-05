@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdDecC.simulator_exists_uniform", "proof_type": "prove", "explanation": "Uses the exact five-port adaptive simulator and its uniform polynomial cost bound in the ordinary PKE CCA games."}

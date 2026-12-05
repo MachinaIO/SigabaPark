@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealSubmission",
+  "title": "All-output ciphertext-integrity comparison with a compiled submission machine",
+  "description": "All-output ciphertext-integrity comparison with a compiled submission machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

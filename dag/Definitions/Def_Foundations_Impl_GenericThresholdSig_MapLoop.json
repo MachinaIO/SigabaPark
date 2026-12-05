@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_MapLoop", "title": "Apply one base machine independently to every framed input", "description": "Apply one base machine independently to every framed input. Includes shape, move_run, move_cost, kernel_cons, rounds, applyAll_run.", "tags": ["foundations", "threshold", "machine"]}

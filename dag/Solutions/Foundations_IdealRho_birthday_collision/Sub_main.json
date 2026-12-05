@@ -1,0 +1,1 @@
+{"theorem": "Foundations.IdealRho.birthday_collision", "proof_type": "prove", "explanation": "Count injective paths by the cardinality of embeddings. For a label collision, injectivity gives a linear equality over the prime field, and distinct slopes force uniqueness."}

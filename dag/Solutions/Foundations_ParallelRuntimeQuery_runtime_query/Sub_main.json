@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelRuntimeQuery.runtime_query",
+  "proof_type": "prove",
+  "explanation": "One native request consumes the next runtime address and appends the bounded reply exactly for occupied positions."
+}

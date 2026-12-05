@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveHandoff",
+  "title": "A retry for a selected original transition preserves its record and replenishes both suffixes",
+  "description": "A retry for a selected original transition preserves its record and replenishes both suffixes.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPOriginalCompletion","title":"Completion and sparse validation for the original OAEP+ CCA game","description":"The full lazy game over generated keys has exactly the shared eager output law and is within clock over tag space of sparse checksum validation.","tags":["foundations","rom","encryption"]}

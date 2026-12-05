@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedExitPort",
+  "title": "Guarded Exit Port",
+  "description": "Terminal handling for the two prefix-free experiments on the shared journal tapes.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

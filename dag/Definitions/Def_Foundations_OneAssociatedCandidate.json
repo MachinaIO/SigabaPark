@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedCandidate",
+  "title": "One Associated Candidate",
+  "description": "Compile the ciphertext and associated-data regrouping for a one-challenge MAC forgery candidate and prove its cost and freshness laws.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

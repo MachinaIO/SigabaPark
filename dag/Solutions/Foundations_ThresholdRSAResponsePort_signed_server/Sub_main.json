@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAResponsePort.signed_server", "proof_type": "prove", "explanation": "The key-independent tape server computes both signed RSA response coordinates from a runtime unit and a signed secret exponent pair."}

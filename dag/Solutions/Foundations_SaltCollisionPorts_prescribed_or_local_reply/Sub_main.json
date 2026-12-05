@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltCollisionPorts.prescribed_or_local_reply", "proof_type": "prove", "explanation": "The post-query tape machine processes a challenger salt while retaining the private countdown"}

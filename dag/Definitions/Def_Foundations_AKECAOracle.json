@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAOracle",
+  "title": "Externalizing the AKE1 certificate authority",
+  "description": "An unrestricted honest registration generates both key pairs locally. A corrupt user supplies the keys. Each accepted registration issues one signature through the external CA signing oracle, with the actual challenger journal. The simulation retains only the CA public key.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

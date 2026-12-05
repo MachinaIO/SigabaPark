@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPCandidateTape","title":"Native OAEP transcript candidate construction","description":"A clocked three-frame tape program produces the padded preimage candidate in guarded OAEP and OAEP+ wire order with uniform quadratic cost.","tags":["foundations","encryption","rom"]}

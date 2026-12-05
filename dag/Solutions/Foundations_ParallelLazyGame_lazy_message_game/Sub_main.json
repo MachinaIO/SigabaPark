@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelLazyGame.lazy_message_game",
+  "proof_type": "prove",
+  "explanation": "The PMAC message program with the native evaluator\u2019s persistent cache transition gives exactly the eager ideal outer table distribution."
+}

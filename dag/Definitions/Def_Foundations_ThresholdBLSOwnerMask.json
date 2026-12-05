@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSOwnerMask", "title": "Expand the runtime owner mask over arbitrary grouped row counts.", "description": "Expand a runtime owner bitmap using the source-selected public row schedule. False row bits replace the entire row by zero before solving.", "tags": ["threshold", "signatures", "pairings"]}

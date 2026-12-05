@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSRosterPrefix", "title": "Restrict a sampled public cap-sized roster to the length of the runtime selection bitmap.", "description": "Restrict a sampled public cap-sized roster to the length of the runtime selection bitmap.", "tags": ["threshold", "signatures", "pairings"]}

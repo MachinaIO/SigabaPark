@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericLogRange.restrict_exact", "title": "Uniform arbitrary labels reduce exactly to canonical permutations", "statement": "For any finite label space containing q distinct elements, the full real experiment is an average of experiments over permutations of Z/q, with the same group-query budget."}

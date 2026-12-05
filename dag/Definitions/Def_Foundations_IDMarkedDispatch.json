@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedDispatch",
+  "title": "IDMarkedDispatch",
+  "description": "Validate a designated verifier request on arbitrary input words and produce the payload for forwarding.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

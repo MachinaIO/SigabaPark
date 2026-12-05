@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecMask","title":"Compiled adaptive share masking","description":"A bounded tape scan consumes the actual encoded corruption set and sharing vector, replacing eligible honest shares with the fixed-width hybrid value in server order.","tags":["threshold","decryption","machines"]}

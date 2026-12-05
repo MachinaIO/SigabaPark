@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACCellFibres.collision_count",
+  "title": "Cell collision bound for CMAC",
+  "statement": "Two distinct symbolic cells coincide at at most four seeds for every odd width-matched reduction word."
+}

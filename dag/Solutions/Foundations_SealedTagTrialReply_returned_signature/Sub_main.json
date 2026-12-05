@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialReply.returned_signature",
+  "proof_type": "prove",
+  "explanation": "The physical postprocessor substitutes the dummy signature at other positions, samples and commits accepted rows, and restores the original state on denial."
+}

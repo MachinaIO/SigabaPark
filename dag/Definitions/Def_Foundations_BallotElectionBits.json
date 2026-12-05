@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotElectionBits",
+  "title": "Semantic privacy of the fixed-precision shared-key election",
+  "description": "Semantic privacy of the fixed-precision shared-key election.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

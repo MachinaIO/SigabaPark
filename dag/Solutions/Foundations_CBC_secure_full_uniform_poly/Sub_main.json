@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CBC.secure_full_uniform_poly", "proof_type": "prove", "explanation": "Apply the CBC correctness and CPA reductions to the table-free chaining loop and bound the actual forwarding factors."}

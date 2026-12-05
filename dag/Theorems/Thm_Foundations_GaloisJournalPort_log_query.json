@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisJournalPort.log_query",
+  "title": "Route a logged online GCM query",
+  "statement": "The primitive response and the private journal advance jointly on each bounded call."
+}

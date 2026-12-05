@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaSessionQueue.shared_clock",
+  "title": "Shared clock",
+  "statement": "A single clock has timeout probability at most twice the number of sessions divided by its replay budget under the marginal selection and rerun bounds."
+}

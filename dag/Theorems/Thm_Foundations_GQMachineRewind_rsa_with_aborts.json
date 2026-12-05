@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQMachineRewind.rsa_with_aborts",
+  "title": "Rsa with aborts",
+  "statement": "RSA inversion from accepted challenge atoms, allowing any outputs when the attempt fails."
+}

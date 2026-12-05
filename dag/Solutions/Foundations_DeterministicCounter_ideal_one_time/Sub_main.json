@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DeterministicCounter.ideal_one_time",
+  "proof_type": "prove",
+  "explanation": "Inject the counter offsets into the PRF domain via binary encoding, apply exact joint uniformity, and use the Foundations one-time-pad law and XOR involution."
+}

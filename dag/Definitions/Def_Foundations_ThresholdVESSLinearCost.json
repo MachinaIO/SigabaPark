@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSLinearCost",
+  "title": "Uniform cost of modular group-linear transforms",
+  "description": "Cost of producing all normalized modular VESS statement coordinates from the public board by a shared matrix worker, including its exponent roster.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

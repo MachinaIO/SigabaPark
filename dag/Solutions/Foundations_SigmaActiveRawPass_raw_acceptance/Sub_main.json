@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveRawPass.raw_acceptance",
+  "proof_type": "prove",
+  "explanation": "The two continuations retain the first request verbatim, including an arbitrary commitment encoding. A successful pass contains a response accepted by the actual Sigma verifier on that raw commitment and challenge."
+}

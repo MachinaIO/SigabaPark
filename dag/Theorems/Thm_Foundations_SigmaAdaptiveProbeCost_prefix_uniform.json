@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveProbeCost.prefix_uniform",
+  "title": "The native stopping-position probe has uniform polynomial cost",
+  "statement": "The native stopping-position probe has uniform polynomial cost."
+}

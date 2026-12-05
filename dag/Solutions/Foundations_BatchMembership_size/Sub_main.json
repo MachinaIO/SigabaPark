@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BatchMembership.size",
+  "proof_type": "prove",
+  "explanation": "Use subtree induction for parser correctness and payload width. Induct on the height for the digest count. A unary branch costs one digest, and a binary branch uses the binary entropy upper bound obtained from log x \u2264 x \u2212 1."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShannonSecrecy.key_cardinality",
+  "title": "Shannon’s key cardinality lower bound (Theorem 2.5)",
+  "statement": "{K M C : Type} [Fintype K] [Nonempty K] [Fintype M] [Nonempty M]\n    (E : K → M → C) (D : K → C → M) (hc : ∀ k m, D k (E k m) = m)\n    (hs : Perfect (encryptLaw E)) : Fintype.card M ≤ Fintype.card K"
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPSelectedImageTape", "title": "Tape implementation of the selected accepted challenge", "description": "Inject the target at the selected accepted challenge, advance the countdown and prepend the emitted ciphertext to the replay journal on tape.", "tags": ["foundations", "random-oracle-model"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisIVDomains",
+  "title": "Adaptive variable-IV domain collision bound",
+  "description": "When transcript choices precede revelation of the uniform hash key, n pairs of distinct nonces with at least one nonempty hashed IV share a high domain with probability at most n(B+1)/2^96.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

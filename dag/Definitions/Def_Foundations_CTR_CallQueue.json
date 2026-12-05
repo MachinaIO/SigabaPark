@@ -1,0 +1,1 @@
+{"name":"Foundations_CTR_CallQueue","title":"Polynomial CTR call-queue preparation","description":"Build consecutive framed PRF calls by incrementing the reversed counter.","tags":["foundations","counter-mode","cost"]}

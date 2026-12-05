@@ -1,0 +1,1 @@
+{"name": "Foundations_MerklePrefixCoins", "title": "Random prefix keys and chronological slots at a transcript atom", "description": "Uniform prefix-indexed and slot-indexed key tables induce the same bounded adaptive transcript probabilities.", "tags": ["foundations", "cryptography", "signatures"]}

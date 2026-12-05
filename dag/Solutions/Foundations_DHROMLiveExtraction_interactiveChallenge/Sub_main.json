@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMLiveExtraction.interactiveChallenge",
+  "proof_type": "prove",
+  "explanation": "The compiled interactive-DH inverter runs the supplied adaptive client and postprocesses its actual ROM log in the runtime DH challenge game."
+}

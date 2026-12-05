@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHChallengeCost",
+  "title": "FDHChallengeCost",
+  "description": "A uniform polynomial charges the complete ROM cache seeded from the actual TDF challenge, the packet decoder and the entire two-port client.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

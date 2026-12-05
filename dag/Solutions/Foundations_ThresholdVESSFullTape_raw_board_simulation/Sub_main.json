@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSFullTape.raw_board_simulation",
+  "proof_type": "prove",
+  "explanation": "The single tape parses the original modular-subgroup dealer board and simulates the serialized interactive proof transcript for a fixed common challenge, with finite-precision error at most (3Nd+N)q/2^t."
+}

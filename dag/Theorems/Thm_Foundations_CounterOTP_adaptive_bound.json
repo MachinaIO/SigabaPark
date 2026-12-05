@@ -1,0 +1,1 @@
+{"name": "Foundations.CounterOTP.adaptive_bound", "title": "Adaptive counter-password guessing bound (Theorem 18.4, oracle-query model)", "statement": "Before counter wrap, at most b verifier guesses and l honest transcripts give success at most b/card(Y) plus the l+1-query PRF distinguishing bound."}

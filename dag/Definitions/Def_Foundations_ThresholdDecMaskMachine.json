@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecMaskMachine","title":"CCA hybrid mask machine and cost","description":"The local machine takes a canonical corruption-set encoding and the sampled share vector and returns the exact vector of hybrid components with a uniform polynomial cost.","tags":["threshold","decryption","machines"]}

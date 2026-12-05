@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HMAC.nest_impl_exists", "proof_type": "prove", "explanation": "Specialize the existing polynomial machine construction to the fixed setting and absorb the fixed lengths into the leading coefficient."}

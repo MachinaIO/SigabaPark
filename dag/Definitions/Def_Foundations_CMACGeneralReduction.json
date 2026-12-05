@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACGeneralReduction",
+  "title": "Adaptive block-oracle evaluation of arbitrary single-key CMAC messages",
+  "description": "Adaptive block-oracle evaluation of arbitrary single-key CMAC messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

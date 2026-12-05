@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCStrip",
+  "title": "Tape program stripping the CBC initialization vector from replies",
+  "description": "Tape program stripping the CBC initialization vector from replies.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

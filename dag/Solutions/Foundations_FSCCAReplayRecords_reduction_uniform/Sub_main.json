@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSCCAReplayRecords.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Every selected original response is retained together with the retry result. Erasing the records recovers the original failure monitor. The bound is over the joint law of the actual key, stopped batch and replayed responses."
+}

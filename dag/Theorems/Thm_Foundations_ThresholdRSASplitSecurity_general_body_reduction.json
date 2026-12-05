@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdRSASplitSecurity.general_body_reduction",
+  "title": "General body reduction",
+  "statement": "For either corrupted server and every randomized body machine the genuine two-server split-RSA left/right experiment reduces to the ordinary left/right port with one clocked ordinary adversary, explicit cost, signed-key shift loss and bounded residue-sampling loss."
+}

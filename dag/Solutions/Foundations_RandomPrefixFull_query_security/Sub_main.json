@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomPrefixFull.query_security",
+  "proof_type": "prove",
+  "explanation": "For adaptive testers making Q queries, two prefix-compatible oracle programs bracket the acceptance gap at additive cost choose(Q,2) times the pairwise prefix-conflict probability. Distinct messages may have equal encodings."
+}

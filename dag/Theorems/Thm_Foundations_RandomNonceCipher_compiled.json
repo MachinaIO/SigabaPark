@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomNonceCipher.compiled",
+  "title": "Randomized derived-key encryption on tape",
+  "statement": "Theorem 5.2 construction. Fresh uniform public nonces derive the inner keys and are recoverable from the ciphertext. The implementation supports randomized inner encryption and has a uniform polynomial cost."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisVerifyPacket.verification_request",
+  "proof_type": "prove",
+  "explanation": "Retain the submitted tag and ciphertext while requesting the mask from the same physical primitive."
+}

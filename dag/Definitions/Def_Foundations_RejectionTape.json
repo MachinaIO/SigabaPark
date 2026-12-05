@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionTape",
+  "title": "Replay-aware decryption on six tapes",
+  "description": "Compile the replay checker into a forwarding routine with an explicit polynomial clock. Restore the input query and private history.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

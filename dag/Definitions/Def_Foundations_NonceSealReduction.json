@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealReduction",
+  "title": "Adaptive integrity experiment routed to the nonce-MAC signing host",
+  "description": "Adaptive integrity experiment routed to the nonce-MAC signing host.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

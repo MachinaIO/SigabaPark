@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSNormalizeTranscript",
+  "title": "VESSNormalize Transcript",
+  "description": "Total bounded decoder of the 4 fields of a salted dealer transcript. Noncanonical frames and trailing bits yield the protocol decoder’s empty fields.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

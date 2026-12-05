@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MaskedChainPlant.one_raw_block_padding", "proof_type": "prove", "explanation": "For eight-bit data blocks and a two-bit length field, a full one-block message occupies two padded blocks. Its last mask has index one, outside a vector of length one plus floor(log2 1). This distinguishes the raw block limit from the padded-block loss parameter."}

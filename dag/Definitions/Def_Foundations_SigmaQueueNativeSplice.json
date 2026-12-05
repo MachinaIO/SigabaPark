@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaQueueNativeSplice",
+  "title": "Relate the normalized native backend hit to witness validity for every fresh continuation and prepared record",
+  "description": "Relate the normalized native backend hit to witness validity for every fresh continuation and prepared record.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

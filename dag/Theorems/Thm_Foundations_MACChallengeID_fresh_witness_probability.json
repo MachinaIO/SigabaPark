@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.fresh_witness_probability",
+  "title": "Whole-run MAC fresh-witness bound",
+  "statement": "Every successful adaptive impersonation outside the replay event yields a verifier-accepted pair whose challenge has the correct width and occurs nowhere in the probing history."
+}

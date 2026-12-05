@@ -1,0 +1,1 @@
+{"name": "Foundations_CW_TapeRouter", "title": "Carter-Wegman tape router", "description": "Proves exact parsing, nonce and tag routing, and degree-six relay overhead.", "tags": ["foundations", "machines", "reduction"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerklePrefixCoins.prefix_slot_mixture", "proof_type": "prove", "explanation": "Uniform prefix-indexed and slot-indexed key tables induce the same bounded adaptive transcript probabilities."}

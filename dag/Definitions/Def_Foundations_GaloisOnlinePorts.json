@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisOnlinePorts",
+  "title": "Shared-key native GCM encryption and verification",
+  "description": "Both ports of an arbitrary adaptive caller use the same privately initialized hash key and the same physical block primitive.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

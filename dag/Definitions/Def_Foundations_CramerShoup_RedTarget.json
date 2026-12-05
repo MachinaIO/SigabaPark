@@ -1,0 +1,6 @@
+{
+  "name": "Foundations_CramerShoup_RedTarget",
+  "title": "Committing to the Cramer–Shoup target and extracting a winning collision",
+  "description": "A valid pair receives the uniform external key. The first two fields of a collision query satisfy the symmetric hash experiment's final test with probability one.",
+  "tags": ["foundations", "cramer-shoup", "reductions"]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.assembled_host_cost",
+  "title": "Assembled host cost",
+  "statement": "Bound the cost of the assembled signing-and-verification-channel host by explicit public resource terms."
+}

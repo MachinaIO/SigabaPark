@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisStreamSeal.seal_ciphertext",
+  "proof_type": "prove",
+  "explanation": "The returned mask authenticates the associated data and exactly the ciphertext produced by the bitwise CTR machine."
+}

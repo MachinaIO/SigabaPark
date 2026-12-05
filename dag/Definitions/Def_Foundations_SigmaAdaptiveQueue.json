@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveQueue",
+  "title": "Clocked sparse replay queue with record-preserving suffix refresh",
+  "description": "Clocked sparse replay queue with record-preserving suffix refresh.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

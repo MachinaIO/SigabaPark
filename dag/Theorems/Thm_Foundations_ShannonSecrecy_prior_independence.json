@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShannonSecrecy.prior_independence",
+  "title": "Perfect secrecy and independent ciphertexts (Theorem 2.4)",
+  "statement": "{M C : Type} (L : M → PMF C) (μ : PMF M) :\n    (Perfect L → Independent μ L) ∧\n    ((∀ m, μ m ≠ 0) → Independent μ L → Perfect L)"
+}

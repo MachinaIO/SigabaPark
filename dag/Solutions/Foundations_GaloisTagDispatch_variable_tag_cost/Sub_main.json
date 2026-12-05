@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisTagDispatch.variable_tag_cost",
+  "proof_type": "prove",
+  "explanation": "The complete variable-length tag subroutine has a public constant times (B+1)^6(t+1)^2 as its clock and description bound."
+}

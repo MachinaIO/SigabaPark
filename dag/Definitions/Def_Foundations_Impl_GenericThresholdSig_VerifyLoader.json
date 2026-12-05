@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_VerifyLoader", "title": "Bounded verification loader on signature candidates of arbitrary length", "description": "Bounded verification loader on signature candidates of arbitrary length. Includes shape_win, shape_gate, shape_good, shape, route_run, count_route.", "tags": ["foundations", "threshold", "machine"]}

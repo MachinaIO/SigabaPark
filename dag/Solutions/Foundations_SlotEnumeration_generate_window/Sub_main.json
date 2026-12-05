@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SlotEnumeration.generate_window", "proof_type": "prove", "explanation": "Induct on the binary carry and borrow, on the number of increments, and on the emitted slots. Prove the list membership equivalence including repeated epoch slots and apply the bounded tape compiler cost theorem."}

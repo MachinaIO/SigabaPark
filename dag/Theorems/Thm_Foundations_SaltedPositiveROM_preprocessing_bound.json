@@ -1,0 +1,1 @@
+{"name": "Foundations.SaltedPositiveROM.preprocessing_bound", "title": "Positive-query salted preprocessing inversion bound", "statement": "For any offline randomized preprocessing of the entire random function into ell advice bits and any adaptive online inverter using Q ≥ 1 queries, success is at most 20(ell Q/(|S||D|) + Q/|D|) when |D| ≤ |Y|."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShannonSecrecy.predicate_tests",
+  "proof_type": "prove",
+  "explanation": "Perfect secrecy and arbitrary ciphertext tests (Theorem 2.3)."
+}

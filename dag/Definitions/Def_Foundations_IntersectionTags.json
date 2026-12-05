@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IntersectionTags",
+  "title": "Honest private-set-intersection output",
+  "description": "The tag matching step of the oblivious PRF protocol in Boneh–Shoup §12.9.",
+  "tags": [
+    "foundations",
+    "private-set-intersection"
+  ]
+}

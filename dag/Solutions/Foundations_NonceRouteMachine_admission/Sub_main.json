@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceRouteMachine.admission",
+  "proof_type": "prove",
+  "explanation": "Combine the six-tape execution law with the instruction-count and compiler bounds."
+}

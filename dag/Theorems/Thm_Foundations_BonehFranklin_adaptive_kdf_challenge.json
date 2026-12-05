@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.adaptive_kdf_challenge",
+  "title": "Adaptive kdf challenge",
+  "statement": "A native KDF challenge supplies both the public header and the real or random key to the eager-ROM adaptive IBE hybrid."
+}

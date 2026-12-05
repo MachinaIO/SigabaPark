@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaCompose",
+  "title": "SigmaCompose",
+  "description": "Honest commitment strategies, AND and OR constructions, explicit extractors and simulators.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

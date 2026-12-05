@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardCost", "title": "Uniform cost of the outer PRF adversary, including its tape alphabet", "description": "Proves a uniform polynomial bound on the complete outer adversary including its tape count, state space and clock.", "tags": ["foundations", "prf", "nmac", "machine"]}

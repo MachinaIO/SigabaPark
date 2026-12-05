@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACMaskPermutation",
+  "title": "The actual CMAC doubling schedule permutes fixed-width blocks for every odd reduction word",
+  "description": "The actual CMAC doubling schedule permutes fixed-width blocks for every odd reduction word.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

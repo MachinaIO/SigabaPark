@@ -1,0 +1,1 @@
+{"name":"Foundations_CommittedPadMachines","title":"Costed DDH pad-pair samplers","description":"The real pad pair uses one modular draw and the dummy pair uses two, with explicit total variation and cost for a supplied encoded scalar multiplication evaluator.","tags":["foundations","sigma-protocol","machines"]}

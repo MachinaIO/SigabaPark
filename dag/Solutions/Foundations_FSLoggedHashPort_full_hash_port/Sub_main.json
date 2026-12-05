@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSLoggedHashPort.full_hash_port",
+  "proof_type": "prove",
+  "explanation": "Apply the verified apply_hash lemma to the specified inputs."
+}

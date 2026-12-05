@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdCipherBudget", "title": "A correct ciphertext-padding example proving that correctness alone cannot bound raw ciphertext cost.", "description": "A correct ciphertext-padding example proving that correctness alone cannot bound raw ciphertext cost.", "tags": ["foundations", "threshold", "tape-machines"]}

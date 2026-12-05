@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltCollisionOutput.bounded_field_decoder", "proof_type": "prove", "explanation": "The strict output parser implements the native two-variable decoder"}

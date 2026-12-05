@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECipherCollision",
+  "title": "AKE1 ciphertext repetitions under an honest encryption key",
+  "description": "For a supported plaintext with a distinct equal-length alternative, the collision probability of two independent encryptions is exactly the advantage of a native two-query CCA distinguisher. The bound charges its actual clock and description. Neither encryption determinism nor a separate ciphertext unpredictability assumption is required.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

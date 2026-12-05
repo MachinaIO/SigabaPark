@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPSnapshotMachine.cache_law", "proof_type": "prove", "explanation": "The oracle-free machine produces the exact encoded cache of a single adaptive run, including the actual replies."}

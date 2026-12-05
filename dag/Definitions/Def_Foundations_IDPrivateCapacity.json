@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateCapacity",
+  "title": "Tape capacities for private verifier states and honest replies",
+  "description": "Each live row is charged at the first verifier's clock. The whole request and the continuation packet fit even when all sessions are pending simultaneously.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadAdmission",
+  "title": "Nonce admission and routing to the native nonce-pad compiler (Theorem 7.10)",
+  "description": "Nonce admission and routing to the native nonce-pad compiler (Theorem 7.10).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

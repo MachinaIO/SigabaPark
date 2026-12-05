@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECBFairGame.randomized_overhead",
+  "title": "Uniform overhead of the randomized ECB challenger",
+  "statement": "A uniform polynomial in the two fixed-side cost factors and the adversary cost bounds the complete randomized reduction."
+}

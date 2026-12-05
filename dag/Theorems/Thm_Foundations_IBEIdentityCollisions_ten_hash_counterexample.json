@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IBEIdentityCollisions.ten_hash_counterexample",
+  "title": "Ten adaptive identity candidates exceed the per-key collision allowance",
+  "statement": "Ten adaptive identity candidates exceed the per-key collision allowance."
+}

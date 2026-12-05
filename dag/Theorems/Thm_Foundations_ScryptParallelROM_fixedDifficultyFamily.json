@@ -1,0 +1,1 @@
+{"name": "Foundations.ScryptParallelROM.fixedDifficultyFamily", "title": "Single-packet evaluation at difficulty equal to the domain size", "statement": "The same difficulty family beats each proposed constant in the cumulative cost bound once the domain is large enough."}

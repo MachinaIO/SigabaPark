@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake1_adaptive_nonce_collision",
+  "proof_type": "prove",
+  "explanation": "Ake1 adaptive nonce collision using the underlying AKEOneNonce theorem."
+}

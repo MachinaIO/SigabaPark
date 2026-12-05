@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.assembled_host_execution",
+  "proof_type": "prove",
+  "explanation": "Execute the assembled host under step-indexed port invariants."
+}

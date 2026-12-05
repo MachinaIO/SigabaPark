@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayCutoff",
+  "title": "SigmaReplayCutoff",
+  "description": "A one-unit expected potential decrease per live round bounds timeout of the actual shared-clock machine.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.master_search_bits",
+  "proof_type": "prove",
+  "explanation": "The native d-CDH assumption bounds successful master scalar search with explicit packet and evaluation cost."
+}

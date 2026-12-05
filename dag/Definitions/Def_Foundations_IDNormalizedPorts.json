@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNormalizedPorts",
+  "title": "Native normalized source-channel family",
+  "description": "Every request uses the same carrier tape block and a single external channel. The state and input capacities are computed before the client runs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

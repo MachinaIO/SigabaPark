@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectGeneratedFork",
+  "title": "Three-channel direct impersonation implies one-way key inversion",
+  "description": "Boneh\u2013Shoup, Theorem 19.14. Only special soundness and the public verifier's laws are used. The original generator supplies the public key in both games. No witness or honest transcript is supplied to the inverter.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

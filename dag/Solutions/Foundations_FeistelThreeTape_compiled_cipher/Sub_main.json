@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelThreeTape.compiled_cipher",
+  "proof_type": "prove",
+  "explanation": "Split the raw key and block, run the clocked PRF inside three keyed Feistel rounds, and reassemble. Reverse the keys and swap halves to decrypt."
+}

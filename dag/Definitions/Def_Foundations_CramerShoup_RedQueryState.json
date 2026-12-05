@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedQueryState","title":"The packed state of the adaptive reduction machines","description":"A common flat or nested packet retains the key material, challenge header, witness and replay ciphertext, with an invariant proved for the actual game parameters.","tags":["foundations","cramer-shoup","reductions"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdBLSPackedKernel.masked_solution", "title": "Elimination on the padded matrix returns a masking direction that kills every selected owner row.", "statement": "Elimination on the padded matrix returns a masking direction that kills every selected owner row."}

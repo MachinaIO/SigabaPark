@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveFork",
+  "title": "Forking a witness-independent probe",
+  "description": "Rewinds a single-verifier impersonator from a concurrent probing state, bounds recovery of a differently labelled valid witness and computes discrete logarithms from representation collisions.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

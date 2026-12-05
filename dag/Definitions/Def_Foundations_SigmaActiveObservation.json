@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveObservation",
+  "title": "Reading the final native verdict from the recorded conversation",
+  "description": "Strict decoding is checked at the verifier interface on all raw commitments and responses, including malformed ones. Sampling one challenge is equivalent to sampling the singleton challenge vector of the book impersonation experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

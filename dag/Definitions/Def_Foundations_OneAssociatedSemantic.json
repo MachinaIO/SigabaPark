@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSemantic",
+  "title": "One Associated Semantic",
+  "description": "Route the rejection experiment to the one-challenge cipher oracle with local MAC signing and prove the single-query budget.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

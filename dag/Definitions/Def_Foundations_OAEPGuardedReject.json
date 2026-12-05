@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPGuardedReject","title":"Guarded OAEP rejection of unexposed decryptions","description":"Bounds false acceptance when the right mask was unexposed by the sum of a seed-cache hit and a fresh digest match, preserving every oracle update for the continuation.","tags":["foundations","encryption","rom"]}

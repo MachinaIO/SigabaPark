@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorFamily.native_family",
+  "proof_type": "prove",
+  "explanation": "One signing-oracle machine realizes the four stateful selector operations."
+}

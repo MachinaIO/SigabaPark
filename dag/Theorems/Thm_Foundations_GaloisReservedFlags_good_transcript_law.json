@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisReservedFlags.good_transcript_law",
+  "title": "Couple unrestricted GCM transcripts up to a lane collision",
+  "statement": "Retain the verifier key alongside the full successful transcript, and return failure on a domain collision."
+}

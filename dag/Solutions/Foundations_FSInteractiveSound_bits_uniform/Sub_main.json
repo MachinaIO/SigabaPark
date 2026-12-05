@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSInteractiveSound.bits_uniform",
+  "proof_type": "prove",
+  "explanation": "An interactive soundness error of at most two to the negative security parameter implies the stable clock/forgery bit bound under the local verifier law."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPOracleHardness.independent_rom_hardness", "title": "Independent-ROM partial one-wayness for guarded OAEP", "statement": "Preserves the exact partial-inversion probability via a polynomial-cost native family."}

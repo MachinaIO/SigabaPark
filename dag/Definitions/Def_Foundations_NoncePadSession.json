@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadSession",
+  "title": "The complete native nonce-MAC game driven by a block-pad oracle",
+  "description": "The complete native nonce-MAC game driven by a block-pad oracle.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.RSATDF.anonymous_exchange_uniform", "title": "Anonymous RSA exchange with uniform tape costs", "statement": "The caller exchanges an RSA public key and its trapdoor image. The parties agree perfectly and the eavesdropper reduces to RSA inversion with explicit uniform costs and the bounded RSA generation defect."}

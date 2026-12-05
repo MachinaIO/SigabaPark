@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSProductQueue", "title": "Compile a matrix of public factors into jobs for a common product machine.", "description": "Compile a matrix of public factors into jobs for a common product machine. Each row starts from the same runtime coalition bitmap.", "tags": ["threshold", "signatures", "pairings"]}

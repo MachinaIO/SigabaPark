@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceQueryAdmission",
+  "title": "Six-tape validation and freshness check for native nonce queries",
+  "description": "Six-tape validation and freshness check for native nonce queries.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

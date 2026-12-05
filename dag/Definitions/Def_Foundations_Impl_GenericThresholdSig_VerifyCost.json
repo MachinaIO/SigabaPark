@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_VerifyCost", "title": "Uniform cost of checking an untrusted threshold signature", "description": "Uniform cost of checking an untrusted threshold signature. Includes route_cost, end_cost, det_verifier, cost_uniform.", "tags": ["foundations", "threshold", "machine"]}

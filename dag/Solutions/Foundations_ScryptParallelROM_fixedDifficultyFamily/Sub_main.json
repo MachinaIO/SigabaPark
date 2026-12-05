@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ScryptParallelROM.fixedDifficultyFamily", "proof_type": "prove", "explanation": "The same difficulty family beats each proposed constant in the cumulative cost bound once the domain is large enough."}

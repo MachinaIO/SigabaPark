@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AdaptiveOTUnopened",
+  "title": "Full ciphertext database and exposed nonchallenge keys in ideal adaptive OT",
+  "description": "Strong designated-item experiment for §11.6.4 with ideal-function keys. Item zero is the unopened item (the public ordering is arbitrary). The adversary receives all ciphertexts and every other decryption key, including for items it has yet to request. The one-time encryption reduction builds this complete view using a bounded tape formatter.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACBaseView.native_to_query_bound",
+  "proof_type": "prove",
+  "explanation": "Single-key complete-block CMAC forgery in terms of the underlying block function."
+}

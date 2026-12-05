@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.native_privacy_hybrid_identity",
+  "title": "Native privacy hybrid identity",
+  "statement": "The native adaptive privacy probability splits exactly into the uniform-key cipher endpoint and two clock-scaled signed gaps."
+}

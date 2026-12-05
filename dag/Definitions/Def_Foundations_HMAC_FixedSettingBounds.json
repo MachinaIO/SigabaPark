@@ -1,0 +1,1 @@
+{"name": "Foundations_HMAC_FixedSettingBounds", "title": "Fixed-setting HMAC cost bounds", "description": "Absorbs fixed lengths into the leading coefficient and bounds the fixed-input forwarding reduction independently of security levels.", "tags": ["foundations", "hmac", "machines"]}

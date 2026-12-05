@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LinearSigma.odd_order_sampling_obstruction", "proof_type": "prove", "explanation": "No decoding of a fixed-clock machine output has the uniform law on three scalars. This rules out the exact uniform randomizer in the generic linear Sigma protocol already at order three."}

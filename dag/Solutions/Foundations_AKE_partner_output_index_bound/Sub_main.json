@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.partner_output_index_bound",
+  "proof_type": "prove",
+  "explanation": "Partner output index bound using the underlying AKEUniformPartner theorem."
+}

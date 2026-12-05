@@ -1,0 +1,12 @@
+{
+ "name": "Foundations_WinternitzR_Pre",
+ "title": "Winternitz reduction: the preparation machine",
+ "description": "The preparation of the Winternitz reduction: sample the position and the keys, compute the full chain table with the chain loop for N(d+1) chains (cost(g)^6), and output the encoded simulation state (run_preW, cost_preW_le).",
+ "tags": [
+  "foundations",
+  "signature",
+  "winternitz",
+  "reduction",
+  "machines"
+ ]
+}

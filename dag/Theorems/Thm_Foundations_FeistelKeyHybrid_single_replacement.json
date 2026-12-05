@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelKeyHybrid.single_replacement",
+  "title": "Native single-key reduction for one round of an all-keyed Feistel network",
+  "statement": "At any designated position a single ordinary PRF challenger compares a keyed round and a random round. The other two rounds use independently sampled keys fixed by averaging."
+}

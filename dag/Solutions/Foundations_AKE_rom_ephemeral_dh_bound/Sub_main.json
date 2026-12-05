@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.rom_ephemeral_dh_bound",
+  "proof_type": "prove",
+  "explanation": "Rom ephemeral dh bound using the underlying AKEROMResponder theorem."
+}

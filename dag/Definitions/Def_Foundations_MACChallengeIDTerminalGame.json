@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDTerminalGame",
+  "title": "MACChallenge IDTerminal Game",
+  "description": "Terminal submission after cache isolation in the real MAC game.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

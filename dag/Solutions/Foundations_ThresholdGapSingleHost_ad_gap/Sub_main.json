@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapSingleHost.ad_gap", "proof_type": "prove", "explanation": "Adaptive Game 22.11 with its per-AD server budgets reduces to one hidden encryption at each clock position."}

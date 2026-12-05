@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineMissRead",
+  "title": "Full delivery law for an unissued OnlineTTP ticket",
+  "description": "On a detected miss the private read determines the exact delivery event, session update, journal and log.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashPrediction.offset_bound",
+  "proof_type": "prove",
+  "explanation": "An exactly uniform additive offset over any nonzero residue modulus preserves the difference-prediction bound for adaptive second-message prediction."
+}

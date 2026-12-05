@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBankSamplingError",
+  "title": "Statistical error of a finite public transcript bank",
+  "description": "A bounded discrepancy in transcript expectations accumulates at most once per draw, even for an arbitrary randomized continuation of the entire bank.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

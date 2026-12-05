@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHGeneratedForgery",
+  "title": "RSAFDHGeneratedForgery",
+  "description": "For fixed RSA parameters the generated-key ROM forgery indicator is the independent average of the bounded RSA inversion replay over complementary addresses, keys, native coins and FDH hash cells.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

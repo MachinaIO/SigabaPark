@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashOffsetCost",
+  "title": "Uniform cost of the compiled masked hash",
+  "description": "Explicit polynomial cost for parsing the key, running and decoding the source hash, masking and framing the digest.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

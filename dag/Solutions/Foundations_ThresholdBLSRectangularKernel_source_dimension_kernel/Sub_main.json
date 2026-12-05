@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRectangularKernel.source_dimension_kernel", "proof_type": "prove", "explanation": "One fixed-dimension packed solver yields a valid direction for every admissible grouped source matrix and smaller source dimension."}

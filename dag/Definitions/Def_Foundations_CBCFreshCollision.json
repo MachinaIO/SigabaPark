@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCFreshCollision",
+  "title": "Multi-query CBC universal hashing",
+  "description": "A common fresh last block gives a prefix-free CBC distinguisher, at most Q(L+1) base queries, the base-function gap, Q squared times (L+1) squared divided by the alphabet size, and the birthday term.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

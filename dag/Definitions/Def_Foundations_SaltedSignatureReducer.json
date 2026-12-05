@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedSignatureReducer", "title": "A one-channel machine reducing a salted forgery to a base signature", "description": "The single-channel reducer composes timed adversary execution, request forwarding and forgery extraction.", "tags": ["foundations", "cryptography", "signatures"]}

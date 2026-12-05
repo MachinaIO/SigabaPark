@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadCandidatePort.candidate_game",
+  "title": "Nonce-MAC terminal game",
+  "statement": "The compiled candidate test followed by the packaged verifier gives the strong-forgery verdict."
+}

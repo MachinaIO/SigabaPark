@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IndexedParityHash.machine_collision_bound",
+  "proof_type": "prove",
+  "explanation": "A compiled parity test for every unequal input pair bounds its native keyed collision probability by a single PRF term plus the exact ideal parity probability."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedRawSecurity", "title": "Raw salted-signature forgery bound on the native signing host", "description": "For canonical legal forgeries the original machine clock covers input fields and log slots, giving the raw signature reducer plus the native TCR client.", "tags": ["foundations", "cryptography", "signatures"]}

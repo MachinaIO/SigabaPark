@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFDHSenderTape.sender_uniform", "title": "Uniform quartic bound for the DH OPRF sender machine", "statement": "The executable OPRF sender exponentiation on the validated-input interface has cost at most the fixed DH constant times (bit width+1)^4."}

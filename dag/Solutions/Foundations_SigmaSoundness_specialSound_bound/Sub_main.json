@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigmaSoundness.specialSound_bound", "proof_type": "prove", "explanation": "Two winning challenges for the same deterministic strategy would extract a witness to its false statement. Count the winning challenges and average over the private strategy law."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotLedgerBudget.adaptive_prefix_budget",
+  "proof_type": "prove",
+  "explanation": "Apply the verified uniform lemma to the specified inputs."
+}

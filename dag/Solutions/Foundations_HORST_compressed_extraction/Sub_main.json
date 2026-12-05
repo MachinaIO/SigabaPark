@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HORST.compressed_extraction", "proof_type": "prove", "explanation": "An accepted HORST forgery on a distinct message gives either an unopened HORS preimage or a collision in the Merkle compression function."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNativeInstances.rsa_game",
+  "proof_type": "prove",
+  "explanation": "The actual RSA Sigma named-verifier game admits the root-extraction fork bound."
+}

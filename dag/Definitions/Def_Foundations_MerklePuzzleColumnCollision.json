@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleColumnCollision",
+  "title": "Cross-key block coincidences",
+  "description": "A finite ideal-cipher union bound for collisions among marker and label images across distinct keys.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

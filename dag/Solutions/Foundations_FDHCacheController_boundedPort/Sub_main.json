@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHCacheController.boundedPort",
+  "proof_type": "prove",
+  "explanation": "The compiled tape controller updates its unary capacity exactly when the adaptive host inserts a fresh root, and realizes the capped reply and private state."
+}

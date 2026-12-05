@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdPacketWiring","title":"Non-destructive bounded threshold packet wiring","description":"Compiles finite register assignments of nested tuples, preserving source fields for reuse after probabilistic sharing or encryption.","tags":["threshold","decryption","machines"]}

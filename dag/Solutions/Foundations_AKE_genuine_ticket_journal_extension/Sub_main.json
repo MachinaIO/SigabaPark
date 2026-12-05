@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.genuine_ticket_journal_extension",
+  "proof_type": "prove",
+  "explanation": "Genuine ticket journal extension using the underlying AKEJournalHost theorem."
+}

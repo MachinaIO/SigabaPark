@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PermutationJoin",
+  "title": "A two-pass finite permutation oracle algorithm for consistent keys",
+  "description": "A two-pass finite permutation oracle algorithm for consistent keys.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "security-games"
+  ]
+}

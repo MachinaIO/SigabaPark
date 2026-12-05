@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHVerificationCall.digestPacket",
+  "proof_type": "prove",
+  "explanation": "The one-port native verifier passes the bounded digest and request prefix to the compiled public check."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashPairBudget.multi_bound",
+  "proof_type": "prove",
+  "explanation": "Condition on the adversary output, upper bound a collision by the union over unordered pairs, and instantiate computational UHF security with a two-tape program that prints each candidate pair."
+}

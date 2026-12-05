@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPivotSearch",
+  "title": "Span Pivot Search",
+  "description": "The pivot search reads each packed field coefficient on a bounded tape. It returns the first nonzero column as a unary index, or the empty word when the complete coefficient row is zero.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

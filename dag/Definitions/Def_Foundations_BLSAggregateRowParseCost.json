@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRowParseCost",
+  "title": "Uniform key and message validation cost",
+  "description": "For both aggregate variants the raw row validation circuit has uniformly polynomial clock and description cost in its input bound and the two explicit recognizer costs.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

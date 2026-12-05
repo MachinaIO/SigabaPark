@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaCircuit.nonlinear_protocol",
+  "proof_type": "prove",
+  "explanation": "Section 20.2.1. The constructed protocol for any finite system of encrypted-input multiplication gates has completeness, special soundness and special HVZK in the actual public group."
+}

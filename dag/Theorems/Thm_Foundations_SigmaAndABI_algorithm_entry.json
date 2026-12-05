@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAndABI.algorithm_entry",
+  "title": "Algorithm entry",
+  "statement": "Every standard AND algorithm routes its shared and paired fields to the original component calls."
+}

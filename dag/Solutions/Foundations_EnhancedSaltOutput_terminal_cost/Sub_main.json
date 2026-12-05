@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EnhancedSaltOutput.terminal_cost", "proof_type": "prove", "explanation": "The raw enhanced terminal port extracts the forged salt as well as its message"}

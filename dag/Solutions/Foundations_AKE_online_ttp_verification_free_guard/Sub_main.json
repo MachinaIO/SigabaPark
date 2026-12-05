@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_verification_free_guard",
+  "proof_type": "prove",
+  "explanation": "Online ttp verification free guard using the underlying AKETicketRefusal theorem."
+}

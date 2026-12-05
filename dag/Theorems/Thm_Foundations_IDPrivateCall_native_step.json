@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateCall.native_step",
+  "title": "Sampling and installing a verifier transition on tape",
+  "statement": "The snapshot preserves the original request and bank while the native verifier runs. The install phase consumes a single sample from that run."
+}

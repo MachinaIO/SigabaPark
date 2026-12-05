@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSWitnessTape",
+  "title": "VESSWitness Tape",
+  "description": "Secret slope construction from the packed Shamir polynomial and encryption coins. The dealer computes the shares, folds the Chaum–Pedersen witnesses, and selects each OR response slope by its encrypted share bit.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

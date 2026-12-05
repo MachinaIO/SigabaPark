@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSBatchCoveredCoupling",
+  "title": "Full ordered ROM batch coupling from eligible saved-prefix coverage",
+  "description": "The secret and public decryptors share the hash trace of the submitted batch. A pre-existing coordinate requires only its matching eligible saved frame. Fresh acceptance is charged once per submitted item; identity components and malformed proofs require no extraction. Supports are those of the actual retained retries. The coupling includes the complete returned list and state.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

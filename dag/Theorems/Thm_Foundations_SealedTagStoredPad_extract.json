@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagStoredPad.extract",
+  "title": "Recover the MAC pair from a selected private pad",
+  "statement": "Variable-length payloads are opened using the full selected pad. Missing or unselected records produce the empty output."
+}

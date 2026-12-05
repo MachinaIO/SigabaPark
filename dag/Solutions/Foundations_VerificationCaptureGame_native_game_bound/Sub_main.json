@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationCaptureGame.native_game_bound",
+  "proof_type": "prove",
+  "explanation": "Native verification-query success is bounded by the sum of signing-only capture games, with a frozen signing history after selection."
+}

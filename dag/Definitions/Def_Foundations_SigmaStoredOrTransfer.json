@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrTransfer",
+  "title": "Tagged direct-verifier fork and native witness extraction",
+  "description": "Two accepting runs on distinct challenges feed the tag-aware native extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

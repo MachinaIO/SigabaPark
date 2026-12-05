@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_MachFSI_I", "title": "RSA machine I: y^d mod n on every input", "description": "An explicit deterministic tape machine (bounded loader) for the RSA inverter I(sk, y) = y^d mod n, which on every input word outputs the 2l-bit word of some value below n, with a polynomial cost bound.", "tags": ["foundations", "rsa", "machines"]}

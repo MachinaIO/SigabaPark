@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashPrediction.oneTime_bound",
+  "title": "One-time authentication from a PUF (Theorem 7.12)",
+  "statement": "The forgery probability is at most epsilon for every mixture of zero- or one-query strategies on a domain with at least two messages."
+}

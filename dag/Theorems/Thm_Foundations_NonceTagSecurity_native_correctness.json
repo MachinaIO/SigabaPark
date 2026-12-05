@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceTagSecurity.native_correctness",
+  "title": "Native Carter\u2013Wegman nonce-MAC security with implemented algorithms (native correctness)",
+  "statement": "The implemented nonce signer and verifier are perfectly correct for the supplied hash and PRF machines."
+}

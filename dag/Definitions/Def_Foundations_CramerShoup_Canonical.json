@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_Canonical","title":"Canonical subgroup-field candidate reduction","description":"Explicit deterministic tape stage reducing arbitrary field words modulo p to the public group width, with run law and uniform cost.","tags":["foundations","cramer-shoup","machines"]}

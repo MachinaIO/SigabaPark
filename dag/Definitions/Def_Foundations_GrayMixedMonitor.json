@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayMixedMonitor",
+  "title": "A stopping oracle program for mixed one-key PMAC",
+  "description": "The compiled query tree stops before consulting a padded-final zero. The remaining symbolic Gray addresses admit an injective encoding, and the tree has an explicit primitive call budget.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

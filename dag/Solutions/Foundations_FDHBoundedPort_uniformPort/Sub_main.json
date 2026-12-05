@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHBoundedPort.uniformPort",
+  "proof_type": "prove",
+  "explanation": "Uniform total cost of a bounded adaptive FDH oracle call."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRequestRoute.channel_uniform",
+  "title": "Uniform request routing cost",
+  "statement": "A uniform four-channel request dispatcher for public marked-slot and normalized verifier traffic."
+}

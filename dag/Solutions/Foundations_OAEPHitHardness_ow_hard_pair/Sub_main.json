@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPHitHardness.ow_hard_pair", "proof_type": "prove", "explanation": "Ordinary one-wayness for the actual trapdoor draw rules out nonnegligible matching pairs in a polynomial native client transcript."}

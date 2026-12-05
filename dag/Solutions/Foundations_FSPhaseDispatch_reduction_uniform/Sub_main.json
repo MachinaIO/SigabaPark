@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSPhaseDispatch.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The guest receives the full answer returned at each of its original ports. Two suffix bits identify whether the query is before, at, or after the selected call of a designated port. The two writes occur after the guest finishes its query, so a buffered request on a different port is safe. The counter saturates; the control retains the guest coin across both writes."
+}

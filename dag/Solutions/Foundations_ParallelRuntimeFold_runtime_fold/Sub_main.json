@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelRuntimeFold.runtime_fold",
+  "proof_type": "prove",
+  "explanation": "One bounded loop reads a variable number of binary blocks, running the supplied evaluator and accumulating the XOR while ignoring padded iterations."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectedInstall.original_selector", "proof_type": "prove", "explanation": "Run the original selection machine on its public input while carrying the ordinary challenge key."}

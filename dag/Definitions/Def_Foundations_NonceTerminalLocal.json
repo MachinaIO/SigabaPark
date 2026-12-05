@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceTerminalLocal",
+  "title": "Bounded local output processing",
+  "description": "Apply a closed machine to the final oracle-adversary output with an empty state and charge the serializers.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

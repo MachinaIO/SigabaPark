@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.eight_port_realization",
+  "proof_type": "prove",
+  "explanation": "Realization of all eight operations by the initialized native host family."
+}

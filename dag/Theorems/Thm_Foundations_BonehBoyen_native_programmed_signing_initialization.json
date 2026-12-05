@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_programmed_signing_initialization",
+  "title": "Native programmed signing initialization",
+  "statement": "One clocked machine produces the BB verification key and every programmed signing row from the same q-SDH ticket."
+}

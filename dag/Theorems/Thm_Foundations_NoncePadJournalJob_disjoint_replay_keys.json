@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadJournalJob.disjoint_replay_keys",
+  "title": "Signing and terminal replay keys",
+  "statement": "Separate nonce and message/nonce keys on a single binary journal exactly implement the two different freshness predicates."
+}

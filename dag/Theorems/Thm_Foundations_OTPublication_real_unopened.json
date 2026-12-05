@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OTPublication.real_unopened",
+  "title": "Privacy of a designated unopened item",
+  "statement": "A bounded adversary viewing the published PRF-keyed ciphertexts and every other item key distinguishes equal-length messages with advantage at most the sum of two PRF losses and one encryption loss."
+}

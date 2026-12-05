@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadSigner.local_seal",
+  "title": "Seal an external pad with real local MAC evaluation",
+  "statement": "Charge and evaluate the MAC on the actual message, mask the message and signature, and return the exact ciphertext and replay record."
+}

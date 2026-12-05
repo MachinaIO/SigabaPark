@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.LogFieldSolver.self_reduction",
+  "proof_type": "prove",
+  "explanation": "Sample a T-bit shift, call the average-case solver once, reject noncanonical predictions with the implemented group verifier, and subtract the saved shift. Compare the induced scalar distribution with uniform via the fair-bit total variation bound."
+}

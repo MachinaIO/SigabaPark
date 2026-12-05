@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.Okamoto.PublicCheck.checker_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform quartic bound for verification with a runtime base."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPChecksumGames.rsa_checksum_game", "title": "RSA-SAEP+ adaptive checksum rejection", "statement": "Bounds the joint adaptive CCA game distance for rejecting new checksum validations by one inverse checksum space per clock step."}

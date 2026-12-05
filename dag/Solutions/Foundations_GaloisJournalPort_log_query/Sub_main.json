@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisJournalPort.log_query",
+  "proof_type": "prove",
+  "explanation": "The primitive response and the private journal advance jointly on each bounded call."
+}

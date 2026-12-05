@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCTagMachine.evaluation",
+  "title": "Native CBC-MAC evaluation",
+  "statement": "On every bounded list of fixed-width blocks the explicit clocked machine returns the frame of the zero-IV CBC tag."
+}

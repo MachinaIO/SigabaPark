@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CipherWordTest",
+  "title": "CipherWordTest",
+  "description": "The word equality postprocessor and its compiled size, time and probability laws.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

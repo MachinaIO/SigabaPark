@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACNormalizedGame.full_domain_tag",
+  "title": "CMACNormalized Game full domain tag",
+  "statement": "For every raw message, including partial final blocks and leading zero blocks, the actual CMAC tag equals CBC on its normalized address."
+}

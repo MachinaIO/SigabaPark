@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawSecurity.empty_challenge_domains", "proof_type": "prove", "explanation": "When no legal challenge plaintext and AD pair exists the two raw oracle kernels coincide."}

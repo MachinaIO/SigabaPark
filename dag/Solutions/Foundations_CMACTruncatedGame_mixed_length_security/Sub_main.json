@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACTruncatedGame.mixed_length_security",
+  "proof_type": "prove",
+  "explanation": "The implemented single-key tags on all raw messages of at most T bits reduce to a bounded-query block test plus an explicit mask and CBC collision loss, for every truncation width."
+}

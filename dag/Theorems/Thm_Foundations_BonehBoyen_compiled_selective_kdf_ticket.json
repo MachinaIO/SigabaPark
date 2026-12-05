@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.compiled_selective_kdf_ticket",
+  "title": "Compiled selective kdf ticket",
+  "statement": "The native KDF challenge passes through an explicit pair-checking and filtering machine into the adaptive selective IBE experiment with exact accepted mass."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleLocalSymmetry",
+  "title": "Plaintext symmetry at one unknown key",
+  "description": "Relabeling plaintexts at a single ideal key preserves the public protocol and its adaptive log until the selected key is first queried, even when Alice repeats keys.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBQueue",
+  "title": "ECB input queue",
+  "description": "Compiled tape program splits a runtime message into fixed-width blocks and prepares framed block cipher calls.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

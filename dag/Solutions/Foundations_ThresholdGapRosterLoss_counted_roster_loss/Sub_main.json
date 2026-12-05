@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRosterLoss.counted_roster_loss", "proof_type": "prove", "explanation": "The adaptive single-challenge reduction has an explicit binomial loss accounting for the initial corrupt coalition."}

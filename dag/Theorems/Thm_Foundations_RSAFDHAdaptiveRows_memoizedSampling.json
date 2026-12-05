@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHAdaptiveRows.memoizedSampling",
+  "title": "For every adaptive probabilistic client, drawing native RSA rows on first access exactly reproduces the independent eager bank, including its timeout behavior",
+  "statement": "For every adaptive probabilistic client, drawing native RSA rows on first access exactly reproduces the independent eager bank, including its timeout behavior."
+}

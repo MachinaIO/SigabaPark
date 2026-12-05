@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenRootSchedule",
+  "title": "Two root-schedule embeddings for adaptive Boneh–Boyen signatures",
+  "description": "Both public root-schedule responders reproduce their scalar reference signing journals, with explicit exceptional requests. A fresh message and nonce colliding with an earlier root tag gives the hidden coefficient by scalar division.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

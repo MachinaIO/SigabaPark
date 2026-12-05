@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHTDFSigningCall.trapdoorSigner",
+  "title": "Fixed-trapdoor full-domain hash signing in the ROM",
+  "statement": "Fixed-trapdoor full-domain hash signing in the ROM. The native signer issues the private hash call and runs the given inversion machine with the same complete table and logs."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBankRouting",
+  "title": "IDBankRouting",
+  "description": "Bounded physical challenge bank, source fetch and chronological commitment log.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

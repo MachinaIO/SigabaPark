@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNominationOrder.first_index",
+  "proof_type": "prove",
+  "explanation": "The winning row is selected in verifier-slot order. Identical challenge pairs in several log positions nominate their earliest occurrence."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenDBDHWrapper","title":"Framed DBDH challenge wrapper for IBE","description":"Transforms the committed assumption distribution into five separately framed challenge elements, preserving exact gain and providing an explicit uniform security-loss factor.","tags":["foundations","pairing","reduction","machine"]}

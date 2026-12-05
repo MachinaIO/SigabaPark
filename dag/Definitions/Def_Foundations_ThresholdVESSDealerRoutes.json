@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSDealerRoutes",
+  "title": "VESSDealer Routes",
+  "description": "Packet routes for honest dealer sampling, private cache lookup, affine response replay and serialization with the sampled salt.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

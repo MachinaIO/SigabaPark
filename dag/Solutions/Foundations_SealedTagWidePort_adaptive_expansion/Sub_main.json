@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagWidePort.adaptive_expansion",
+  "proof_type": "prove",
+  "explanation": "A single bit machine expands each runtime IV into indexed PRF requests while preserving the adaptive outer computation."
+}

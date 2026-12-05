@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RainbowTable.native_certificate_budget",
+  "title": "Space and native certificate verification cost",
+  "statement": "Charges both words of every retained row, the verifier description once, and verifier time per candidate. Bounds the cost even when queried endpoints or stored endpoints repeat."
+}

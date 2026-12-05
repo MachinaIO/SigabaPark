@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaORView",
+  "title": "SigmaORView",
+  "description": "A fair-bit OR transcript simulator with separate public commitments and response shares.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

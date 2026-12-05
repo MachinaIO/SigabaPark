@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_CombineCost", "title": "Determinism and uniform polynomial cost of threshold combination", "description": "Determinism and uniform polynomial cost of threshold combination. Includes det_prep, det_checker, det_machine, prep_cost, pre_cost, post_cost, cost_uniform.", "tags": ["foundations", "threshold", "machine"]}

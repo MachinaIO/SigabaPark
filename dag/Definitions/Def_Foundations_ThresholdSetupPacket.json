@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSetupPacket","title":"Compiled threshold setup reply and private state transition","description":"The setup packet checks the parser remainder, threshold count and target-corruption marker, and writes the public view together with the private session state.","tags":["threshold","machines","security"]}

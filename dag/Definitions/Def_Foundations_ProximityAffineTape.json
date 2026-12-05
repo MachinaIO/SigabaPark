@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ProximityAffineTape",
+  "title": "Native affine field computation for the server messages",
+  "description": "Native affine field computation for the server messages.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

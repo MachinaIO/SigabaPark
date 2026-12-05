@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSExchange.accepted_escrow_recovers",
+  "proof_type": "prove",
+  "explanation": "Apply the verified BLSExchange.recover law to the parameters of the statement."
+}

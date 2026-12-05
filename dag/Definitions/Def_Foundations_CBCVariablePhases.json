@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCVariablePhases",
+  "title": "Clocked CBC tag forwarding routine with zero IV and arbitrary aligned lengths up to the block cap",
+  "description": "Clocked CBC tag forwarding routine with zero IV and arbitrary aligned lengths up to the block cap.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

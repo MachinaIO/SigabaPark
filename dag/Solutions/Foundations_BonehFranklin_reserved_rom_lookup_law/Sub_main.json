@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.reserved_rom_lookup_law",
+  "proof_type": "prove",
+  "explanation": "Reserving a scalar at one first-lookup index has exactly the randomized state refinement of ordinary memoization under an arbitrary adaptive oracle client."
+}

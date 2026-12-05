@@ -1,0 +1,1 @@
+{"name": "Foundations.ClockOTP.verification_window", "title": "Windowed time-based password verification (section 18.5.1)", "statement": "An unused in-window token is accepted, a retained token is rejected, and the verifier makes at most twice the skew plus one oracle calls."}

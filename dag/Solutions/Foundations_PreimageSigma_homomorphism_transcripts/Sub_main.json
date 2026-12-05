@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PreimageSigma.homomorphism_transcripts",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.12. Honest transcripts are accepting, distinct accepting challenges extract a preimage, and simulation is exact under uniform group sampling."
+}

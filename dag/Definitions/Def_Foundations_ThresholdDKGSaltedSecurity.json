@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdDKGSaltedSecurity",
+  "title": "DKGSalted Security",
+  "description": "Real dealer witnesses and the public DKG simulator in a single experiment, including the accumulated proof-programming and ciphertext hybrid errors.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETwoChecks",
+  "title": "Both authenticators on successful AKE2 delivery",
+  "description": "Every completed AKE2 delivery identifies an actual peer certificate and user signature in the received bytes. Both deterministic public verifiers accept. The first-role and second-role signature messages occupy disjoint canonical encodings, including for adversarial public keys and ciphertexts.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

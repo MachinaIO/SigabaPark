@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRelay",
+  "title": "IDRelay",
+  "description": "The generic compiled statistical transcript reduction with variable-length public keys and a uniform polynomial cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

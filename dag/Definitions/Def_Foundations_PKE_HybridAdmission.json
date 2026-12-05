@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridAdmission",
+  "title": "Capped ciphertext-history admission test",
+  "description": "A bounded frame scan checks history capacity on both PKE channels and ciphertext membership on the decryption channel, with a primitive-count formula.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

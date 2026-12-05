@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDResponseCost",
+  "title": "Sig Challenge IDResponse Cost",
+  "description": "Bound the clock and state count of the complete prover-response port.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

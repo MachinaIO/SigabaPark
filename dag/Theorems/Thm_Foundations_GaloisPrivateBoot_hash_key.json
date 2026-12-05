@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisPrivateBoot.hash_key",
+  "title": "Initialize the GCM hash key from the primitive",
+  "statement": "Return the public input while storing the actual reserved-block reply in private machine state."
+}

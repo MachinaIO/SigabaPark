@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialExchange",
+  "title": "Compile a single stateful MAC transaction",
+  "description": "The same physical bit routine runs the quota gate, forwards the selected or dummy request to a stateful signer, and samples the encryption reply and the next private state.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

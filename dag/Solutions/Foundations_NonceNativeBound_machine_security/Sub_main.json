@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceNativeBound.machine_security",
+  "proof_type": "prove",
+  "explanation": "For a native word adversary the success bound adds the typed pad-function distinguishing gap and the maximum of the difference-universal hash error and reciprocal tag modulus."
+}

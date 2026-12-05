@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAndClosed.protocol_uniform",
+  "title": "Native concurrent AND composition of Sigma protocols",
+  "statement": "The five native machines satisfy completeness, special soundness on arbitrary strings and special HVZK on the product relation. One polynomial bounds total implementation cost in the fixed-width interfaces and the two component costs."
+}

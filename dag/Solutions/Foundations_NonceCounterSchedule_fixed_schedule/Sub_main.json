@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCounterSchedule.fixed_schedule",
+  "proof_type": "prove",
+  "explanation": "Reindex a product of finite ordinals and embed its range into bit strings. Apply the batched PRF generator theorem and the uniform prefix XOR law."
+}

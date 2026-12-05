@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSKernelBudget.preparation_budget", "proof_type": "prove", "explanation": "The complete grouped solver input machine has a uniform polynomial cost in field width, dimension, owner count and row count."}

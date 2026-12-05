@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSTripleNormalize",
+  "title": "Total transcript decoder for ROM packet machines",
+  "description": "The tape re-encodes all three fields and compares the result with the original word. Any missing field, truncated frame or trailing bit produces the same three empty fields as the trusted protocol decoder.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

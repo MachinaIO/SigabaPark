@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCARecord","title":"Compiled CCA challenge history update","description":"A bounded deterministic tape machine appends the accepted challenge AD to the local replay table, preserving previous entries and empty or repeated tags.","tags":["threshold","decryption","machines"]}

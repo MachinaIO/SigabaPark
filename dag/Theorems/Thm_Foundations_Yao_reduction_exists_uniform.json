@@ -1,0 +1,1 @@
+{"name": "Foundations.Yao.reduction_exists_uniform", "title": "Uniform polynomial cost for Yao garbling reduction machines", "statement": "A single coefficient and degree, fixed before the shape and PRF parameters, bound the cost polynomially in their sum and the machine costs. The oracle machine realizes the full Yao hybrid reduction law."}

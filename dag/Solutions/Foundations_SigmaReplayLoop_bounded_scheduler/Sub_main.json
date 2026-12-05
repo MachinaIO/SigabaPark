@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayLoop.bounded_scheduler",
+  "proof_type": "prove",
+  "explanation": "One global replay clock over the entire queue, with an exact law for state-dependent randomized replay."
+}

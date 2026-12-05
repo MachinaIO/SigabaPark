@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixPacket",
+  "title": "Native guarded-prefix routing cost",
+  "description": "Explicit clock-plus-description bound for the combined scan and routing machine.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_PairPrep", "title": "The closed preparation machine of the NMAC collision finder", "description": "Compiles the fresh-answer simulation and randomized pair selector into one machine with the exact law and a uniform polynomial cost.", "tags": ["foundations", "prf", "nmac", "machine"]}

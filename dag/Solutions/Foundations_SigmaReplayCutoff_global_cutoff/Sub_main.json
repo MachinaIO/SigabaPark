@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayCutoff.global_cutoff",
+  "proof_type": "prove",
+  "explanation": "A one-unit expected potential decrease per live round bounds timeout of the actual shared-clock machine."
+}

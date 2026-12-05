@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEAdaptiveROM",
+  "title": "Adaptive shared-oracle IBE experiment",
+  "description": "A clocked three-port adversary uses the same lazy hash table as the two transformed IBE algorithms, with external-identity challenge restrictions.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

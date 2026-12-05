@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrBookInversion",
+  "title": "Five-channel OR identification implies inversion of one branch key",
+  "description": "Boneh\u2013Shoup, Theorem 19.22. The left side is the original active identification experiment after honest key generation. The inverter receives one independently drawn public challenge, generates the other key, probes using its known witness, and forks the actual five-channel source on two challenges.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

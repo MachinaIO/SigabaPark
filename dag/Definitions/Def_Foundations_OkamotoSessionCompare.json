@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionCompare",
+  "title": "Okamoto active fork comparison with sampled keys and nonces",
+  "description": "Okamoto active fork comparison with sampled keys and nonces.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSRuntimeGroups", "title": "A single capped output machine reconstructs owner-grouped rows using the runtime boundary tape.", "description": "A single capped serializer takes its owner boundaries on tape, consumes one fixed-width framed share per row and ignores trailing padded shares.", "tags": ["threshold", "signatures", "pairings"]}

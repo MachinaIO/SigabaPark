@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHSignatureKeys",
+  "title": "Native TDP key generation for full-domain signatures",
+  "description": "The compiled signature initializer samples exactly the native TDP key pair and preserves the ROM state.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}

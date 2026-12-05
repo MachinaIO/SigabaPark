@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdAdaptiveSetup","title":"Adversarial corruption-set selection before key generation","description":"One bit-independent simulator handles randomized selection of the corrupt coalition with retained adversary state in both ElGamal CPA and threshold GS AD-only CCA experiments.","tags":["foundations","threshold","reduction"]}

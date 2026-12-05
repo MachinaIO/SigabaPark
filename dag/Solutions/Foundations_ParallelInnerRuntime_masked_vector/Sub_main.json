@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelInnerRuntime.masked_vector",
+  "proof_type": "prove",
+  "explanation": "The combined native machine computes the position mask at runtime before each underlying oracle call and satisfies the explicit relay cost bound."
+}

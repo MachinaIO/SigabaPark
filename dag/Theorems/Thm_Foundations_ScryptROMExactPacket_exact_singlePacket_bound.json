@@ -1,0 +1,1 @@
+{"name": "Foundations.ScryptROMExactPacket.exact_singlePacket_bound", "title": "Exact one-packet Scrypt lower bound under domain room", "statement": "Every fixed batch computing the printed Scrypt function correctly on all oracles at input zero uses at least n d² bits of cumulative memory when d>0 and d²(d+1)<2^n."}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ReceiverDHReduction",
+  "title": "ReceiverDHReduction",
+  "description": "A tape-machine embedding of the receiver decision channel into the double-interactive Diffie\u2013Hellman challenge.",
+  "tags": [
+    "foundations",
+    "random-oracle"
+  ]
+}

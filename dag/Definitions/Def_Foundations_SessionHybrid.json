@@ -1,0 +1,1 @@
+{"name": "Foundations_SessionHybrid", "title": "HOTP real-to-ideal for persistent machines", "description": "A costed challenge parser and block encoder compile a persistent HOTP adversary and a final bit-machine observer to the existing PRF-to-PRG reduction.", "tags": ["foundations", "identification"]}

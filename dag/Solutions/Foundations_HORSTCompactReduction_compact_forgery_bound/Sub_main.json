@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HORSTCompactReduction.compact_forgery_bound", "proof_type": "prove", "explanation": "The compact HORST forgery probability is bounded by the compression collision finder and the HORS single-challenge inverter."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedPost",
+  "title": "Native verified local and external return paths",
+  "description": "The marker is a unary index bounded by the number of slots. Fresh private coins are used only by a local opening. The external reply comes from tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

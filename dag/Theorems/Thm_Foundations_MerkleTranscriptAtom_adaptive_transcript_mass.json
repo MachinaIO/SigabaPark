@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleTranscriptAtom.adaptive_transcript_mass", "title": "Adaptive transcript mass", "statement": "Adaptive signing transcripts have equal atomic probabilities when both trees agree on the visited prefixes."}

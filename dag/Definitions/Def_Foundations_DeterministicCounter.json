@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DeterministicCounter",
+  "title": "Deterministic counter-mode keystream",
+  "description": "Binary counters starting at zero and a variable-length XOR mask, with a uniform ideal ciphertext law on one use.",
+  "tags": [
+    "foundations",
+    "prf",
+    "reduction"
+  ]
+}

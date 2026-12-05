@@ -1,0 +1,1 @@
+{"name": "Foundations.CounterToken.online_issue", "title": "Online counter-based OTP issuance on a bit machine", "statement": "Each call returns exactly the PRF output at the current counter and the state to use for the next call, including wraparound. The tape program has an explicit cost bound."}

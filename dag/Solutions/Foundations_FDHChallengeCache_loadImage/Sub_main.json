@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHChallengeCache.loadImage",
+  "proof_type": "prove",
+  "explanation": "The closed seeded ROM cache reads its planted image from a genuine TDF challenge and reproduces an adaptive two-port transcript."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPHitHardness.partial_hard_hit", "title": "Guarded OAEP right-mask hits are negligible", "statement": "Partial one-wayness for the actual trapdoor draw rules out nonnegligible right-mask hits by any polynomial native ROM client."}

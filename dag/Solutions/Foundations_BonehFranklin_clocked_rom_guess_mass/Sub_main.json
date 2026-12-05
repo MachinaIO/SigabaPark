@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.clocked_rom_guess_mass",
+  "proof_type": "prove",
+  "explanation": "In the native adaptive privacy game each transcript with a selected target has exactly reciprocal-clock-budget mass after checking an independent first-lookup index."
+}

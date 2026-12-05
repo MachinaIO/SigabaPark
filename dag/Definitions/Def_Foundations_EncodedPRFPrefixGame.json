@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFPrefixGame",
+  "title": "Prefix-free oracle simulation",
+  "description": "On reachable states the native prefix check always succeeds for nonempty encoder outputs. The clocked wrapper forwards exactly one encoded request per source query.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

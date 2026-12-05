@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDOptionalPort",
+  "title": "Conditional verifier forwarding port",
+  "description": "A bounded external call issues exactly the selected four-channel payload, including a forwarded empty message, and leaves every register intact on a local decision.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

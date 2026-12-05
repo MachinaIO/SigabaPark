@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHTDFSigningCall",
+  "title": "FDHTDFSigningCall",
+  "description": "Compiled trapdoor inversion after a stateful private ROM call.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

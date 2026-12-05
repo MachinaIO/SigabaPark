@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCBatchHash",
+  "title": "CBC computational multi-query hashing",
+  "description": "The common suffix capacity restriction can be eliminated from the printed security bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

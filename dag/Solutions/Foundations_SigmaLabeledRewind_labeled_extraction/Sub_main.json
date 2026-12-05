@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaLabeledRewind.labeled_extraction",
+  "proof_type": "prove",
+  "explanation": "Disintegration by a recorded challenge yields the extraction bound from the actual continuation without an assumed answer kernel."
+}

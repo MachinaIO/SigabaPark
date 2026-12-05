@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommitCoinFlip.sender_forcing",
+  "proof_type": "prove",
+  "explanation": "Sender forcing probability from binding with an explicit fork (Section 3.12)."
+}

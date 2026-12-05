@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadRequest.draw_real_iv",
+  "title": "Sample the real counter IV after admission",
+  "statement": "The online request sends a fresh IV to the pad oracle and saves its original message, private log and admission decision across the call."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyQueryTape",
+  "title": "Uniform tape validation and message selection for adaptive LOR requests",
+  "description": "Uniform tape validation and message selection for adaptive LOR requests.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

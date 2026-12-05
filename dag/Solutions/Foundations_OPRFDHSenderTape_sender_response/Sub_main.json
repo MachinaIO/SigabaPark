@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFDHSenderTape.sender_response", "proof_type": "prove", "explanation": "On canonical subgroup encodings the concrete sender tape outputs the encoding of the incoming element raised to its key, for every key below the subgroup order."}

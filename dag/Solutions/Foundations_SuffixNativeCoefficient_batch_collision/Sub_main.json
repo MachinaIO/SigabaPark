@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SuffixNativeCoefficient.batch_collision",
+  "proof_type": "prove",
+  "explanation": "The fixed Q-message cascade collision experiment admits coefficient Q(L+1) against clocked base-PRF testers and additive choose(Q,2)/2^k."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedEncArgs","title":"Preparing the local symmetric encryption call","description":"A tape program selects the stored key from either of the two actual private packet layouts, builds the AE algorithm input, and carries the challenge prefix only for a fresh admitted request.","tags":["foundations","cramer-shoup","reductions"]}

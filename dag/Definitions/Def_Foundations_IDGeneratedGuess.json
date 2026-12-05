@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedGuess",
+  "title": "Repeated impersonation reduces to a single honest verifier",
+  "description": "Boneh\u2013Shoup, Lemma 19.6. Among the explicit public marked-slot machines, one achieves at least the repeated success probability divided by the number of slots. Its choice precedes key generation and every transcript draw.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

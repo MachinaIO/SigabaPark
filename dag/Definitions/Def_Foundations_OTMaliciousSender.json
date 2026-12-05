@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTMaliciousSender",
+  "title": "Adaptive transfer with correct-or-random keys",
+  "description": "Boneh–Shoup §11.6.4, p. 457. A malicious sender selects its ciphertext from its full view. In the substituted-key branch of a correct-or-random OPRF the replacement key is independent conditional on that view. Replacing the actual receiver's decryption by rejection costs one AE integrity term. Adaptive composition includes the OPRF simulation error at each invocation.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayFrozenCost",
+  "title": "Uniform cost for paired selected-session recording and native extraction",
+  "description": "Uniform cost for paired selected-session recording and native extraction.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

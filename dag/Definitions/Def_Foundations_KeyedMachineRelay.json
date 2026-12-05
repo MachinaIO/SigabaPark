@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_KeyedMachineRelay",
+  "title": "Native query translation with an arbitrary closed-machine evaluator",
+  "description": "The implementation allocates the evaluator's work tapes inside each handler. Host replies and host state are preserved for any stateful probabilistic oracle.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_QuadraticPairingFE",
+  "title": "Quadratic functional decryption on certified pairings",
+  "description": "Proves the honestly generated dual-basis ciphertext decrypts to the specified bilinear form in the target subgroup.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

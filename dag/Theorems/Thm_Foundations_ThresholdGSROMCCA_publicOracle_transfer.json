@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdGSROMCCA.publicOracle_transfer", "title": "Threshold GS CCA bound with two explicit public-oracle proof clients", "statement": "The typed witness-bearing threshold GS client and strong-CCA client give the factor-two zero-knowledge advantage bound for a statement-only simulator running on the shared public hash."}

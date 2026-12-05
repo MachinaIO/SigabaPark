@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderDecCall",
+  "title": "Replay-sensitive decryption request routing",
+  "description": "Route decryption requests after replay classification. Exact replays return an empty reply, altered-header replays return the failure tag, and fresh ciphertexts alone reach the host decryption port.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

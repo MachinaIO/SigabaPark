@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedMarked",
+  "title": "A marked-slot adversary independent of the generated verification key",
+  "description": "A single runtime machine reads the ordinary challenger's public game input. The selected slot and adversary output have their original joint distribution after honest key generation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

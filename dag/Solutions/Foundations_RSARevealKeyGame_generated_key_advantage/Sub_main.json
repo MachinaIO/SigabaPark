@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealKeyGame.generated_key_advantage", "proof_type": "prove", "explanation": "The repeated-RSA advantage for generated prime pairs and uniform coins, for the exact book interval."}

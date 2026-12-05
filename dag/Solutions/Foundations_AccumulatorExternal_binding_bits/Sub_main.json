@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AccumulatorExternal.binding_bits",
+  "proof_type": "prove",
+  "explanation": "Retain the modulus from the public challenge as an auxiliary frame. Parse the adversary output, evaluate the hash, and apply the certified prime-label reduction."
+}

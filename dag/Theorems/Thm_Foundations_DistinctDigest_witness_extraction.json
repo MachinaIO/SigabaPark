@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctDigest.witness_extraction",
+  "title": "Birthday sample witness and comparison bound",
+  "statement": "Precompute one digest per sampled message and search for a pair. With probability at least one half the search returns distinct messages with equal digests, and it makes at most k(k\u22121)/2 pair checks on every input."
+}

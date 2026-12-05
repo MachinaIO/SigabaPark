@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDVerifiedTransition.complete_step",
+  "proof_type": "prove",
+  "explanation": "Stateful register installation with native verification"
+}

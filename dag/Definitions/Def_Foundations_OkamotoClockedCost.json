@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoClockedCost",
+  "title": "Polynomial cost for external key sampling, normalized recovery and collision processing",
+  "description": "Polynomial cost for external key sampling, normalized recovery and collision processing.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.DDHOT.wrapper_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the DDH view transformation using three modular power instructions and bounded framing, followed by the adversary."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHDecisionScan",
+  "title": "Interactive decision-oracle scan for DH signcryption",
+  "description": "An adaptive decision-oracle program extracting the first verified DH coordinate from an adversarial query history and counting the calls.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signcryption"
+  ]
+}

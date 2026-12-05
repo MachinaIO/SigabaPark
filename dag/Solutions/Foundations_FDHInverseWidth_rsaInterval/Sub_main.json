@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHInverseWidth.rsaInterval",
+  "proof_type": "prove",
+  "explanation": "A supported full-domain inverse output has the digest width, whereas the RSA signer returns a root at the strictly larger modulus width."
+}

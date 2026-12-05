@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeHost",
+  "title": "Native PRF and fresh-key host experiment identities",
+  "description": "Native PRF and fresh-key host experiment identities.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

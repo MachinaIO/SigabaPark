@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelInnerTag.inner_distinguisher",
+  "proof_type": "prove",
+  "explanation": "Each fixed-mask machine implements every adaptive PMAC reply through the inner block oracle followed by a private outer evaluator."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPExposedClient.plus_three_port_relay", "proof_type": "prove", "explanation": "Under TDF correctness and the uniform padding-domain law, the honest OAEP+ CCA output distribution is within the adversary clock divided by the tag space of the public relay client."}

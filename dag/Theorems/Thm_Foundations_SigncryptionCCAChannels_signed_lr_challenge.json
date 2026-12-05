@@ -1,0 +1,1 @@
+{"name": "Foundations.SigncryptionCCAChannels.signed_lr_challenge", "title": "Signed lr challenge", "statement": "Encrypt-then-sign confidentiality over the ordinary two-channel CCA oracle"}

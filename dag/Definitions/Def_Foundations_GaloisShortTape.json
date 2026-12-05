@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisShortTape",
+  "title": "Costed GCM prefix tag machine",
+  "description": "Run GHASH and masking on the concrete tapes and transmit the first t wire bits. The uniform cost includes the entire tag computation, composition and the terminal prefix scan.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

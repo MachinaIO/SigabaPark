@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ElGamalRangeSigma.integer_range_proof",
+  "title": "Integer range proof",
+  "statement": "The integer range language, protocol correctness, special soundness, simulation acceptance and d-fold ordinary-DDH simulation loss hold for the same proof."
+}

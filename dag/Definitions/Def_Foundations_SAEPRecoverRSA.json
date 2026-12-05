@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPRecoverRSA","title":"RSA representative recovery from two low blocks","description":"The Euclidean short-solution decoder recovers the RSA representative for every nonexceptional multiplier under the prime-factor size bounds.","tags":["foundations","rsa","encryption"]}

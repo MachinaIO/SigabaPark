@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.public_verification_adapter_cost",
+  "proof_type": "prove",
+  "explanation": "Uniform local and inliner costs for the one-signing-channel public-verifier adapter."
+}

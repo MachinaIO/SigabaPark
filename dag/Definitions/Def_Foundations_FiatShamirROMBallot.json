@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMBallot",
+  "title": "Soundness of encrypted-bit ballot transcripts",
+  "description": "The two Chaum–Pedersen branches encode an opening to zero or one. The shared bounded ROM yields a linear query loss against an invalid ciphertext.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

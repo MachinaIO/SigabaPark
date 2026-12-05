@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeProvision",
+  "title": "Broadcast device provisioning from the setup tape",
+  "description": "A compiled selector retrieves exactly the root-to-device key array, with explicit polynomial cost and no setup key embedded in finite control.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

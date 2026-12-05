@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.native_weak_active_security",
+  "proof_type": "prove",
+  "explanation": "Native weak-active identification reduction to MAC security with verification queries."
+}

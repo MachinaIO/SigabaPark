@@ -1,0 +1,1 @@
+{"name": "Foundations_LinearSigma_Plumbing", "title": "Linear Sigma tape calls", "description": "Explicit bounded fair-bit sampler, fail-safe verifier length check, and arithmetic calls preserving saved argument frames.", "tags": ["foundations", "sigma protocols"]}

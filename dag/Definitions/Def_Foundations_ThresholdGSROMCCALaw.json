@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdGSROMCCALaw","title":"Exact adaptive CCA simulation for public share-proof programs","description":"The actual public-oracle client reconstructs the threshold hybrid via Shamir privacy and interpolation while respecting ciphertext validation and the AD blacklist.","tags":["foundations","threshold","random-oracle"]}

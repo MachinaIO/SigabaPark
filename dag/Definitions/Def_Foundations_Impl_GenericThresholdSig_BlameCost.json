@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_BlameCost", "title": "Blame-set equality and uniform cost of the signature checking loop", "description": "Blame-set equality and uniform cost of the signature checking loop. Includes run_bad, map_cost, concat_cost, machine_uniform.", "tags": ["foundations", "threshold", "machine"]}

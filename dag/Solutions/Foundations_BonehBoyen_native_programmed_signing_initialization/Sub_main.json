@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_programmed_signing_initialization",
+  "proof_type": "prove",
+  "explanation": "One clocked machine produces the BB verification key and every programmed signing row from the same q-SDH ticket."
+}

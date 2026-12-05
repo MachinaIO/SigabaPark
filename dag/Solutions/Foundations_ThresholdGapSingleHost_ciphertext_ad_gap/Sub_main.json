@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapSingleHost.ciphertext_ad_gap", "proof_type": "prove", "explanation": "For full CCA gap security the ciphertext and associated data jointly index the challenge ledger and a single hidden query suffices at each hybrid."}

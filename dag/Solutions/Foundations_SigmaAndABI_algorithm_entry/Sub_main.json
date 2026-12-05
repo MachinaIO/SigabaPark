@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndABI.algorithm_entry",
+  "proof_type": "prove",
+  "explanation": "Every standard AND algorithm routes its shared and paired fields to the original component calls."
+}

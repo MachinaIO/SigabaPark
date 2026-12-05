@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DualMaskPrefixGame.query_security",
+  "proof_type": "prove",
+  "explanation": "On any finite set of distinct classified messages the two independent CMAC masks meet the adaptive prefix bound with loss choose(Q,2)/|X|."
+}

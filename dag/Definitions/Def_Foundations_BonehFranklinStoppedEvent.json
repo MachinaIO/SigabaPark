@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinStoppedEvent",
+  "title": "Boneh Franklin Stopped Event",
+  "description": "Completing the indexed simulation recovers the joint native output, game state and hash history. Restriction to the chosen legal lookup recovers the corresponding live event probability.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

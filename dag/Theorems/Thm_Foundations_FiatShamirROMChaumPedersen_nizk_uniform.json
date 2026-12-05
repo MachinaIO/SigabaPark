@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMChaumPedersen.nizk_uniform",
+  "title": "Adaptive ROM proof simulation for the concrete Chaum–Pedersen machines",
+  "statement": "For k proof calls and Q total calls the shared-table transcripts have statistical distance at most k times the sum of Q times the maximum nonce mass and the explicit dyadic simulation error. The Sigma tapes have a uniform quartic cost."
+}

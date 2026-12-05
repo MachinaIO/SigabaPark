@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionAEPorts.mixedChannels",
+  "title": "The compiled ROM-hybrid adversary interleaves local stateful and external protected channels with the exact transcript of the mixed client",
+  "statement": "The compiled ROM-hybrid adversary interleaves local stateful and external protected channels with the exact transcript of the mixed client."
+}

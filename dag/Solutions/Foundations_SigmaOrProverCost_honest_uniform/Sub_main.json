@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrProverCost.honest_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds both choices of the real branch for the compiled first move and response."
+}

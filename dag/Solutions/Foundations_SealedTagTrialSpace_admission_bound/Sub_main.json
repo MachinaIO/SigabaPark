@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialSpace.admission_bound",
+  "proof_type": "prove",
+  "explanation": "The private row, public ciphertext and full retained pad remain bounded even for malformed requests, denial and an exhausted simulation quota."
+}

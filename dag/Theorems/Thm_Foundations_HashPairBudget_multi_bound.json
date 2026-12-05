@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashPairBudget.multi_bound",
+  "title": "Multi-query UHF from computational UHF (Lemma 7.1)",
+  "statement": "The success probability of any explicit machine outputting at most Q admissible messages is bounded by binomial(Q,2) times the uniform pair-printer cost divided by 2 to the single-pair security level."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.predictor_test",
+  "proof_type": "prove",
+  "explanation": "Advantage of the explicit randomized next-bit transformation (Theorem 3.4)."
+}

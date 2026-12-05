@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPLowBlockLaw.padded_to_unit_prediction", "proof_type": "prove", "explanation": "The low-block success probability of a public predictor on uniform padded words is at most twice its average unit prediction score plus four divided by the lower prime bound."}

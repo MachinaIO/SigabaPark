@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_public_key_installation",
+  "proof_type": "prove",
+  "explanation": "Signature setup, bounded accepting submissions, and the actual public verification kernel."
+}

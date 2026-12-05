@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ClockCache.reachable_window", "proof_type": "prove", "explanation": "Acceptance enforces distinct cached tokens and supplies a witness slot for each. All witnesses for the live cache lie in the clipped interval from i-3c to i+c. The cardinality of the image of this interval bounds the number of distinct tokens."}

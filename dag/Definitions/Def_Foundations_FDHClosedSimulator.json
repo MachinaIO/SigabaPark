@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHClosedSimulator",
+  "title": "FDHClosedSimulator",
+  "description": "Closed fixed-public-key FDH simulator for the full bounded message domain.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

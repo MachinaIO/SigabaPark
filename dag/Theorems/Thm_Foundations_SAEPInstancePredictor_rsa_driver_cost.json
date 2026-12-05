@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPInstancePredictor.rsa_driver_cost", "title": "Cost of the sampled RSA predictor driver", "statement": "The complete machine from the RSA challenge input through both blinded predictions has one fixed-polynomial cost bound."}

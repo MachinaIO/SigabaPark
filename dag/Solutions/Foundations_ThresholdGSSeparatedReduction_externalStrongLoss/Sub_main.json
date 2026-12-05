@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSSeparatedReduction.externalStrongLoss", "proof_type": "prove", "explanation": "Replacing the shared programmable challenger by an ordinary external strong challenger costs at most the query budget times the hash budget times the local state or answer discrepancy."}

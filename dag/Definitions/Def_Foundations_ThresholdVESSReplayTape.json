@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSReplayTape",
+  "title": "VESSReplay Tape",
+  "description": "Clocked transcript replay for salted verification. The tape computes the response slots and the modular group coordinates of the proof.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

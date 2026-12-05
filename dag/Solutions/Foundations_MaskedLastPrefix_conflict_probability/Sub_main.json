@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MaskedLastPrefix.conflict_probability",
+  "proof_type": "prove",
+  "explanation": "Any two distinct nonempty messages have prefix-comparable masked encodings with probability at most one divided by the alphabet size."
+}

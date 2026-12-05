@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PolyKeyedRelay.native_security",
+  "title": "The native polynomial hash-then-PRF reduction, Boneh\u2013Shoup \u00a77.3.2 (native security)",
+  "statement": "For prime 2\u1d37\u22121, the compiled Mersenne polynomial hash incurs the outer square-root cost loss plus choose(Q,2)(\u2113+1)/2\u1d37."
+}

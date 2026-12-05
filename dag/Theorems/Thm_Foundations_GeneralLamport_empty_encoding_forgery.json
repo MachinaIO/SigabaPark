@@ -1,0 +1,1 @@
+{"name": "Foundations.GeneralLamport.empty_encoding_forgery", "title": "Empty encoding on a singleton message space", "statement": "A containment-free encoding can have an empty codeword on a singleton domain. Its forgery succeeds for every secret table and every verification function with zero signature queries."}

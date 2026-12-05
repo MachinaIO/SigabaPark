@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOnlinePorts.shared_observer",
+  "title": "Shared-key native GCM encryption and verification",
+  "statement": "Both ports of an arbitrary adaptive caller use the same privately initialized hash key and the same physical block primitive."
+}

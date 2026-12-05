@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.complete_verifier_port",
+  "title": "Complete verifier port",
+  "statement": "Execute the complete verifier port on live and rejected requests against a verification channel."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRequestRoute.channel_requests",
+  "proof_type": "prove",
+  "explanation": "A uniform four-channel request dispatcher for public marked-slot and normalized verifier traffic."
+}

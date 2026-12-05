@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SignedBezout.root_identity",
+  "title": "Signed-exponent root identity in Shamir’s trick",
+  "statement": "Boneh–Shoup Theorem 10.6, algebraic conclusion for arbitrary relatively prime signed exponents. The root formula uses the computed extended-gcd coefficients."
+}

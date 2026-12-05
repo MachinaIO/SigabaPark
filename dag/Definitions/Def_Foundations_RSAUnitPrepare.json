@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RSAUnitPrepare",
+  "title": "RSA unit test and conditional inverter",
+  "description": "GCD preprocessing, conditional dispatch, and all-residue inverter execution law. The finite Miller–Rabin witness set is used only in the arithmetic verification and does not affect the machine.",
+  "tags": [
+    "foundations",
+    "rsa"
+  ]
+}

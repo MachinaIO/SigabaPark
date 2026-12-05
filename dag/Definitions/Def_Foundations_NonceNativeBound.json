@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceNativeBound",
+  "title": "Native nonce-MAC security under Carter\u2013Wegman signing laws",
+  "description": "For a native word adversary the success bound adds the typed pad-function distinguishing gap and the maximum of the difference-universal hash error and reciprocal tag modulus.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

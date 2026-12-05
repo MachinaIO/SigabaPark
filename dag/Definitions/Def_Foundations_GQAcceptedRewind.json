@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQAcceptedRewind",
+  "title": "GQAcceptedRewind",
+  "description": "RSA inversion from accepted challenge atoms, allowing any outputs when the attempt fails.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

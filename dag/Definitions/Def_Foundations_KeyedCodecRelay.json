@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_KeyedCodecRelay",
+  "title": "Forwarding a clocked hash-then-PRF query",
+  "description": "A closed evaluator machine computes the encoded hash request. The outer challenger supplies the answer and handles malformed queries through its codec.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

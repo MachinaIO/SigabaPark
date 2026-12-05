@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoCheckedClock.routed_clock",
+  "proof_type": "prove",
+  "explanation": "One polynomial clocks key generation, public-only execution, verification and protected return."
+}

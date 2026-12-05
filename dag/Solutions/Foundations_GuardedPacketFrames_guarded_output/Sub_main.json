@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPacketFrames.guarded_output",
+  "proof_type": "prove",
+  "explanation": "The binary packet program extracts the encoded request and retained history from the output frame."
+}

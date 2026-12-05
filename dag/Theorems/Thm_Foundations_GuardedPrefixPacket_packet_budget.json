@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedPrefixPacket.packet_budget",
+  "title": "Native guarded-prefix routing cost",
+  "statement": "Explicit clock-plus-description bound for the combined scan and routing machine."
+}

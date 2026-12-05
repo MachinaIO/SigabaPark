@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelSinglePort",
+  "title": "Padded common tape bank for a live Feistel port and two local round evaluators",
+  "description": "Padded common tape bank for a live Feistel port and two local round evaluators.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

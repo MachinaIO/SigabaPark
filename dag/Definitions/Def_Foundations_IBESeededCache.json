@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBESeededCache",
+  "title": "Uniform seeded ROM dictionary stage for adaptive IBE",
+  "description": "An explicit deterministic tape program handles a supplied per-call digest, reproduces the shared table on hits and misses, and has polynomial cost in physical query and word bounds.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

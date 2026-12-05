@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PRFOutputBlocksSingle",
+  "title": "Single-query PRF-to-PRG reduction",
+  "description": "The wrapper asks the PRF challenger for one public input, packs the answer into the generator challenge, and executes an arbitrary decision machine. Both branches and the complete cost factor are proved.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

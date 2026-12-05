@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagFinalDecision.fresh_verdict",
+  "title": "Open a fresh candidate and verify its MAC",
+  "statement": "Scan the entire public log, test the candidate grammar, unmask the payload and check its tag."
+}

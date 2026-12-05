@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagIntegrityDriver.observer_cost",
+  "proof_type": "prove",
+  "explanation": "Charge the outer time clock, the physical encryption port and the final freshness and verification port."
+}

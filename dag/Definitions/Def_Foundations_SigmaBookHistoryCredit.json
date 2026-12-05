@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookHistoryCredit",
+  "title": "Expected aggregate replay credit is at most twice the session bound",
+  "description": "Expected aggregate replay credit is at most twice the session bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

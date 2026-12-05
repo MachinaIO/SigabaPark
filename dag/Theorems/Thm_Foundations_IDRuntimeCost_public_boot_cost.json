@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRuntimeCost.public_boot_cost",
+  "title": "Uniform cost of bootstrapping from the public input",
+  "statement": "The exponent is fixed for the protocol's channel counts. Costs include the initializer, the original adversary, and every pre- and postprocessor."
+}

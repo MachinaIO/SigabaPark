@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinCacheIndex",
+  "title": "Boneh Franklin Cache Index",
+  "description": "A bounded tape reads the cache table and tests the reserved fresh lookup index. The cache index test has a uniform quadratic machine cost.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

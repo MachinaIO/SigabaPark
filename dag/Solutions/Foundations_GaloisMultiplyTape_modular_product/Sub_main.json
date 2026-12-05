@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisMultiplyTape.modular_product",
+  "proof_type": "prove",
+  "explanation": "Prove the coefficient shift with short XOR reduction mask, iterate shift-and-add for each multiplier bit, and decode in the concrete polynomial quotient."
+}

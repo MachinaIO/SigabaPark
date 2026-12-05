@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagFreshSecurity.fresh_mac_bits",
+  "proof_type": "prove",
+  "explanation": "Bound the fresh independent pad branch by a one-time MAC forgery with an explicit uniform bit-cost budget."
+}

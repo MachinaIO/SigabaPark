@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.nested_length_secrecy",
+  "proof_type": "prove",
+  "explanation": "Exact secrecy under equal-length key-averaged secrecy and legal equal-length inputs to the missing layer (Theorem 2.12)."
+}

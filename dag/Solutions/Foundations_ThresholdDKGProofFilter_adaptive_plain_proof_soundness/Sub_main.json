@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGProofFilter.adaptive_plain_proof_soundness", "proof_type": "prove", "explanation": "For bounded submitted packets below the explicit literal-machine cost margin, ordinary proof soundness gives equality of the real and relation-filtered distributed board under all adaptive schedules."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyFixedGame.secure_bits",
+  "proof_type": "prove",
+  "explanation": "The field and clock losses enter as explicit natural numbers in the bit inequality. The statement includes zero-query adversaries."
+}

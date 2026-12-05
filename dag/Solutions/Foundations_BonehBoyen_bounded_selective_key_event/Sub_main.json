@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.bounded_selective_key_event",
+  "proof_type": "prove",
+  "explanation": "Bounded private sampling in the selective extraction machine preserves a quantified fraction of every key event."
+}

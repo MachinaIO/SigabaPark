@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.KeyedMachineRelay.native_translation",
+  "title": "Native query translation with an arbitrary closed-machine evaluator (native translation)",
+  "statement": "Compiling a bounded word evaluator into a forwarding routine preserves the full law for arbitrary stateful probabilistic hosts with bounded answers and gives an explicit cost multiplier."
+}

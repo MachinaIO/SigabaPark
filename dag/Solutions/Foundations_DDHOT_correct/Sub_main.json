@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DDHOT.correct",
+  "proof_type": "prove",
+  "explanation": "Expand the four message laws, then cancel the selected Diffie-Hellman pad in ZMod q."
+}

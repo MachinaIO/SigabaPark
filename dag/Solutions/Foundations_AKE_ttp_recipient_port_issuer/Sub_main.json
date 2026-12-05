@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_recipient_port_issuer",
+  "proof_type": "prove",
+  "explanation": "OnlineTTP issuer law for a single recipient port."
+}

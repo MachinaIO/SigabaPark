@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_WireRoute","title":"Unary addressing of a serialized Yao wire bank","description":"A constant-tape program reads fixed-width wire tokens by their serialized unary indices. Its bounded scan implements the gate convention for forward references and has an explicit polynomial instruction count.","tags":["foundations","garbling","machines"]}

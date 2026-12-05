@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSSharedProofPort",
+  "title": "A statement-only proof tape sharing the native tagged cache with the hash tape",
+  "description": "A statement-only proof tape sharing the native tagged cache with the hash tape.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

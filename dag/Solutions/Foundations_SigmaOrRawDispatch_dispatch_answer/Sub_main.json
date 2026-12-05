@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawDispatch.dispatch_answer",
+  "proof_type": "prove",
+  "explanation": "The raw response port reads the live slot, computes the reply and publishes the permitted bank update."
+}

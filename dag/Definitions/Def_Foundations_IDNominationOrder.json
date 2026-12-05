@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNominationOrder",
+  "title": "First winning slot and earliest chronological challenge",
+  "description": "The winning row is selected in verifier-slot order. Identical challenge pairs in several log positions nominate their earliest occurrence.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

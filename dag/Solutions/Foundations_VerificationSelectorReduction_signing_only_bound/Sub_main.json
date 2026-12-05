@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorReduction.signing_only_bound",
+  "proof_type": "prove",
+  "explanation": "Verification-query success is bounded by the sum of actual signing-only forgery probabilities over all clock slots."
+}

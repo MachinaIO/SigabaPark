@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAHashWords.costed_evaluator",
+  "proof_type": "prove",
+  "explanation": "Use the two placed modular-exponentiation programs and the bounded-loader cost certificate."
+}

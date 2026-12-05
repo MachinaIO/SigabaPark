@@ -1,0 +1,1 @@
+{"name":"Foundations_Impl_GenericThresholdDec_KeyLoop","title":"Key-generation laws for both generic threshold schemes","description":"Connect the independent key-generation machine to each scheme's IID base key distribution under an explicit bounded-output packing obligation.","tags":["foundations","threshold","machine"]}

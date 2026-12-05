@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHCacheCapacity.boundedExecution",
+  "title": "Adaptive FDH root cache at the native client clock",
+  "statement": "Stopping insertions one entry above the clock preserves the entire two-port ROM execution on generated challenges."
+}

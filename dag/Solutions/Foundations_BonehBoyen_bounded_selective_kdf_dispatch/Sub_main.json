@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.bounded_selective_kdf_dispatch",
+  "proof_type": "prove",
+  "explanation": "The adaptive selective client with bounded setup and extraction draws preserves a pointwise fraction of the native transcript law."
+}

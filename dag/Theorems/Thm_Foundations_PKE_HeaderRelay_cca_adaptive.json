@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.HeaderRelay.cca_adaptive",
+  "title": "Adaptive CCA relay with the exact ciphertext/header replay rule",
+  "statement": "Adaptive CCA relay with the exact ciphertext/header replay rule."
+}

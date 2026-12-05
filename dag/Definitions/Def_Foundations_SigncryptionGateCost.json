@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGateCost",
+  "title": "SigncryptionGateCost",
+  "description": "A fixed polynomial in the client clock and reply width bounds the full admission wrapper overhead, including control states and description length.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.native_terminal_submission",
+  "proof_type": "prove",
+  "explanation": "Terminal submission after cache isolation in the real MAC game."
+}

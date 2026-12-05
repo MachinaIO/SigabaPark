@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixEncodedGame.adaptive_game",
+  "proof_type": "prove",
+  "explanation": "On every adaptive branch, the combined encoding and history machine reproduces the exact host trace and both fallback outcomes."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.bb_ticket_encryption_machine",
+  "title": "Bb ticket encryption machine",
+  "statement": "The selective ticket encryptor implements the installed two-element derivation and cipher with native ciphertext framing."
+}

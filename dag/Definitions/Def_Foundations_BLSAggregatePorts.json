@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePorts",
+  "title": "Aggregate signing and message hash handlers",
+  "description": "The raw two-field keyed hash path checks framing, subgroup membership and message recognition; signing gates requests on the remaining quota and updates the persistent state.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

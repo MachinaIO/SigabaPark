@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SchnorrNamedFork.native_extraction",
+  "proof_type": "prove",
+  "explanation": "The named-verifier fork extracts a discrete logarithm using the compiled Schnorr machines."
+}

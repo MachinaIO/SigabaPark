@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateCorrect","title":"Exact BLS and aggregate BLS verification on certified curves","description":"The actual target product equation accepts exactly the encoded sum of secret-key and hash exponent products modulo q, including duplicate entries and both aggregate hash conventions.","tags":["foundations","pairing","signature"]}

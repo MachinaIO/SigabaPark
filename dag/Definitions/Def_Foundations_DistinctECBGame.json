@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBGame",
+  "title": "Interactive semantic security on distinct-block messages",
+  "description": "Parses framed runtime messages, verifies distinctness, matching lengths and capacity, and runs a one-shot game against arbitrary oracle machines.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

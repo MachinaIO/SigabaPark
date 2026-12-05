@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQSigmaCost.native_uniform",
+  "title": "Uniform Sigma machine cost",
+  "statement": "Uniform cost of all five RSA Sigma tape entries."
+}

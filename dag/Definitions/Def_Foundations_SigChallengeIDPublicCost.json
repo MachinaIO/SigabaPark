@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPublicCost",
+  "title": "Sig Challenge IDPublic Cost",
+  "description": "Uniform local and inliner costs for the one-signing-channel public-verifier adapter.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

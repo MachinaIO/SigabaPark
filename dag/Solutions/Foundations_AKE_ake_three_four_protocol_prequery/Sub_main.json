@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_three_four_protocol_prequery",
+  "proof_type": "prove",
+  "explanation": "Ake three four protocol prequery using the underlying AKEHSMGameMonitor theorem."
+}

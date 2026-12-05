@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSRecordBudget",
+  "title": "Uniform tape cost of a successful signed ElGamal record continuation",
+  "description": "The concrete Schnorr extractor cost is bounded by its committed uniform clock and description certificate. Public argument routing and signed modular exponentiation have polynomial cost in the same public parameters.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

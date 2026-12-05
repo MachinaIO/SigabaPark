@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSUniformSession",
+  "title": "Stable one-session ROM reduction with fixed second-phase tape parameters",
+  "description": "Both second-phase machines are chosen from public ROM and machine parameters and the preselected index. No tape description or clock depends on the realized cache, candidate, verifier challenge, or runtime output lengths.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

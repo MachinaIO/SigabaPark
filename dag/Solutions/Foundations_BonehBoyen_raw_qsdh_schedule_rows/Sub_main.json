@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.raw_qsdh_schedule_rows",
+  "proof_type": "prove",
+  "explanation": "The queue initializer routes the native q-SDH ticket into each programmed row without revealing the hidden scalar."
+}

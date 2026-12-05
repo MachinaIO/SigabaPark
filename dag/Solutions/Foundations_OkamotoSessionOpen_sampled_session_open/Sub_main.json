@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoSessionOpen.sampled_session_open",
+  "proof_type": "prove",
+  "explanation": "Open Okamoto sessions with an external group base and keep the sampled scalar pair private."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisJournalFields.extract_keys",
+  "proof_type": "prove",
+  "explanation": "The tape machine extracts replay keys from an arbitrary raw request and the actual encryption response."
+}

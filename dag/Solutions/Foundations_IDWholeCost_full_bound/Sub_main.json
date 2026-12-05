@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDWholeCost.full_bound",
+  "proof_type": "prove",
+  "explanation": "The polynomial charges the original adversary, all pre- and postprocessors, the carrier tape alphabet, the initial state and all reply and state bounds."
+}

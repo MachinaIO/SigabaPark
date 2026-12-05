@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CommittedOuterSecurity.compiled_views_ddh", "proof_type": "prove", "explanation": "Combines both finite-precision transcript endpoints with the gate-indexed one-challenge reduction."}

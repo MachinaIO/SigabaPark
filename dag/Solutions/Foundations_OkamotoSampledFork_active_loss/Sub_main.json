@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoSampledFork.active_loss",
+  "proof_type": "prove",
+  "explanation": "The active Okamoto fork with native external-base key generation and finite-key statistical loss."
+}

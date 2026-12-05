@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayInitialized.bitmap_cutoff",
+  "proof_type": "prove",
+  "explanation": "Native selected-session replay from the original bitmap, coins and challenges, with its shared cutoff probability and uniform total cost."
+}

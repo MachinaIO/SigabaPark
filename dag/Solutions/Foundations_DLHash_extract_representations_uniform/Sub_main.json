@@ -1,0 +1,1 @@
+{"theorem": "Foundations.DLHash.extract_representations_uniform", "proof_type": "prove", "explanation": "Boneh\u2013Shoup Fact 10.3. The explicit modular extractor returns the scalar of the discrete logarithm with probability one. One numerical coefficient bounds time plus description length by a quartic in the group width."}

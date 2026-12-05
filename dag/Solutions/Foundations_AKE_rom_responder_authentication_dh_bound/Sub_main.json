@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.rom_responder_authentication_dh_bound",
+  "proof_type": "prove",
+  "explanation": "Rom responder authentication dh bound using the underlying AKEROMResponder theorem."
+}

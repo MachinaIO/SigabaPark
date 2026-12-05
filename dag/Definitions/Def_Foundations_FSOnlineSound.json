@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSOnlineSound",
+  "title": "Native one-session Fiat–Shamir dispatcher including the final verifier call",
+  "description": "The guest's output triggers the last verifier service even on timeout. Tagging the last service captures proofs whose address the guest never queried. The external verifier is invoked only at the selected fresh address. The complete ROM state and the recorded address/challenge are preserved.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

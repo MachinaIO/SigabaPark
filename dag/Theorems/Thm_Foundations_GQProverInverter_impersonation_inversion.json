@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQProverInverter.impersonation_inversion",
+  "title": "Impersonation inversion",
+  "statement": "Two independent challenges on the saved first move of a GQ prover yield an RSA root."
+}

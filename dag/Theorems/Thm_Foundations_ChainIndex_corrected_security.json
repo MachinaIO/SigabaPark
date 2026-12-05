@@ -1,0 +1,1 @@
+{"name": "Foundations.ChainIndex.corrected_security", "title": "Corrected n-use S/key under the printed iterate assumption", "statement": "For the shifted initialization, adaptive impersonation by a history machine has the desired bit security under one-step preimage hardness at levels 1 through n, including the first and last usable rounds."}

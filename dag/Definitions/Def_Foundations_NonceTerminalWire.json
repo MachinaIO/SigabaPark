@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceTerminalWire",
+  "title": "Terminal machine tuple adapters",
+  "description": "Compile the one-channel pass-through request and response encodings and unpack the candidate output for the final machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

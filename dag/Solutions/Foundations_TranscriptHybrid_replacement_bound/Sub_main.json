@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TranscriptHybrid.replacement_bound",
+  "proof_type": "prove",
+  "explanation": "Section 20.4.2. Replacing Q conversations changes the final success probability by at most Q times the worst of the explicit one-transcript distinguishing advantages."
+}

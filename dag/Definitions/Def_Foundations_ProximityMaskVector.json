@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ProximityMaskVector",
+  "title": "Batched field-mask conversion",
+  "description": "Compiled conversion of a PRF output stream into a sequence of field-pair encodings, with exact product law for independent input blocks and an explicit joint distance bound.",
+  "tags": [
+    "foundations",
+    "prf"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDResumeCircuit.post_cost",
+  "proof_type": "prove",
+  "explanation": "The input contains the request, saved registers, the delivered challenge and the validated verdict bit. The output contains the answer and the complete register word to install before resuming the adversary."
+}

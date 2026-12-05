@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashExtensionPair.multi_pair_bound",
+  "proof_type": "prove",
+  "explanation": "Every list distribution supported on at most Q entries has collision probability at most choose(Q,2) times the concrete two-query bound."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPUnsignedDecoder","title":"Unsigned Euclidean short-witness decoder","description":"The decoder uses canonical residues, candidate counts, reflected indices and unsigned ceiling division on return.","tags":["foundations","rsa","encryption"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomPrefixHybrid",
+  "title": "Random prefix encoding experiments",
+  "description": "Joint source and encoded function games, fallback acceptance and a union bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

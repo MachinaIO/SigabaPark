@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBESelectiveGrowth.asymptotic_transfer",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBESelectiveGrowth.transfer law to the parameters of the statement."
+}

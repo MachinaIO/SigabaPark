@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSTrace", "title": "Accountable BLS rejects exactly the faulty contributors or returns a verifying signature with its signer set.", "description": "Accountable BLS rejects exactly the faulty contributors or returns a verifying signature with its signer set.", "tags": ["threshold", "signatures", "pairings"]}

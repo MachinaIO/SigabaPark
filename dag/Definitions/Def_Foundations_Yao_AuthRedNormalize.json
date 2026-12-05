@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedNormalize","title":"Normalizing hostile authenticity outputs","description":"An explicit bounded parser converts an ill-formed output into exactly one empty token per output position.","tags":["foundations","garbling","reductions"]}

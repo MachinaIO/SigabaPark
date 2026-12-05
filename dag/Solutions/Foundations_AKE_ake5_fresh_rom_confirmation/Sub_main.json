@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake5_fresh_rom_confirmation",
+  "proof_type": "prove",
+  "explanation": "Ake5 fresh rom confirmation using the underlying AKEROMConfirmation theorem."
+}

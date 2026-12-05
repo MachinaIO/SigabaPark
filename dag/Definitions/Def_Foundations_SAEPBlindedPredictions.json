@@ -1,0 +1,1 @@
+{"name": "Foundations_SAEPBlindedPredictions", "title": "Native paired RSA predictor execution", "description": "The two randomized predictor calls receive the public modulus and their independently blinded ciphertexts, while both outputs and the decoding context are retained.", "tags": ["foundations", "rsa", "machines"]}

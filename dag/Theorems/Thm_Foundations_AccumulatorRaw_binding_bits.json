@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AccumulatorRaw.binding_bits",
+  "title": "Binding of raw-message RSA accumulator openings",
+  "statement": "For every bounded prime-valued hash evaluator and every challenge distribution, a contradictory raw-message opening gives a strong-RSA root with no probability loss. The explicit cost factor includes the hash evaluation and routing."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdRSASplitPayload",
+  "title": "RSASplit Payload",
+  "description": "RSA auxiliary encryption with an arbitrary randomized symmetric body machine, a single corrupted exponent and two signed-exponent response shares. A shared sample of the preimage drives both the symmetric body and the header. The output frames the symmetric ciphertext before the three header fields.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

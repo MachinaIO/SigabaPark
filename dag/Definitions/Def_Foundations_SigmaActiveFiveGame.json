@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveFiveGame",
+  "title": "Exact projection between the five-channel oracle and the original active ID game, retaining all malformed-query and spent-session behavior",
+  "description": "Exact projection between the five-channel oracle and the original active ID game, retaining all malformed-query and spent-session behavior.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

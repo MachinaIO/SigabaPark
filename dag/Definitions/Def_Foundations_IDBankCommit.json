@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBankCommit",
+  "title": "IDBankCommit",
+  "description": "Install the reply and new state at the requested slot in the physical verifier bank.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

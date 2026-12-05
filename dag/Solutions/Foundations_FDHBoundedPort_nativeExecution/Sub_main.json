@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHBoundedPort.nativeExecution",
+  "proof_type": "prove",
+  "explanation": "The native signing and hashing ports realize the saturated adaptive inversion oracle and rebuild its complete runtime state after every call."
+}

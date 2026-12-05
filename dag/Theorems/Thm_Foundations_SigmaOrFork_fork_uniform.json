@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrFork.fork_uniform",
+  "title": "Uniform OR extractor cost",
+  "statement": "A single polynomial bounds the OR extractor dispatcher for arbitrary component machines."
+}

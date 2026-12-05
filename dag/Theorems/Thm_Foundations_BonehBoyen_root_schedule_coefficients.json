@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.root_schedule_coefficients",
+  "title": "Root schedule coefficients",
+  "statement": "The public coefficient list evaluates to the product of all scheduled linear factors."
+}

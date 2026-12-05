@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadVerified.packaged_verification",
+  "proof_type": "prove",
+  "explanation": "The pad-only verifier returns the packaged Carter\u2013Wegman verification decision on each admitted message, candidate and nonce."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BezoutInverseMachine",
+  "title": "Single-input modular inverse machine",
+  "description": "An explicit bounded-loader machine runs extended Euclid on two W-bit runtime operands and returns the W-bit modular inverse coefficient, with polynomial clock and description bound.",
+  "tags": [
+    "foundations",
+    "machines",
+    "number-theory"
+  ]
+}

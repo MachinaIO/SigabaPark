@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSNativeBranches",
+  "title": "Signature forking and repeated-identification with serialized replay passes",
+  "description": "Both passes start the same two-port tape machine on identical private coins and the same initial signing bank. Only the suffix of the challenge stream changes. The identification wrapper invokes the same physical pass once and submits its named session and response to the verifier.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

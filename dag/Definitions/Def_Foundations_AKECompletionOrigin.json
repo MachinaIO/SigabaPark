@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECompletionOrigin",
+  "title": "Honest peer credentials in AKE1 completions outside the CA event",
+  "description": "On either role a finishing query carries the certificate naming the reported peer. If its identity belongs to an honest registered user, the certificate contains that user's registered public keys except when the current query is detected as an ordinary EUF-CMA candidate. Its stamp need not match the original stamp on the same payload.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

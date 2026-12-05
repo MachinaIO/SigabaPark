@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposeForward",
+  "title": "Encoded hash-query forwarding",
+  "description": "A six-tape clean encoder can forward each query of a clocked word adversary while preserving its exact output law.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCBranchPaths",
+  "title": "Adaptive CBC smoothing for branch-dependent prefix-free query histories (Theorem 6.3)",
+  "description": "Adaptive CBC smoothing for branch-dependent prefix-free query histories (Theorem 6.3).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

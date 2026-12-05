@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdGSSoundness","title":"False DH proof extraction from inconsistent threshold GS openings","description":"Scans submitted shares, selecting the first verified wrong share. For arbitrary adversarial trial distributions, inconsistent opening probability is bounded by extracted false-proof probability.","tags":["foundations","threshold","soundness"]}

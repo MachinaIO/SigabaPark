@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSigningBudget.public_forgery_cost",
+  "proof_type": "prove",
+  "explanation": "A single public cost bounds clocked capture, input fixing, both host channels and terminal parsing for every sampled encryption key and bit."
+}

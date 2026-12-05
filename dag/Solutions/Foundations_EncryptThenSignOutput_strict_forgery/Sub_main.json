@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignOutput.strict_forgery", "proof_type": "prove", "explanation": "Strict ciphertext-forgery extraction on a tape"}

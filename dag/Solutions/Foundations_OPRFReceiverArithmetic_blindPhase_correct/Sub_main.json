@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverArithmetic.blindPhase_correct", "proof_type": "prove", "explanation": "The first variable-input receiver tape returns the true blinded group element."}

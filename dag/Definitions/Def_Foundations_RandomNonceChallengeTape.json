@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceChallengeTape",
+  "title": "Fresh nonce and PRF query preparation from a bounded raw request",
+  "description": "Fresh nonce and PRF query preparation from a bounded raw request.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

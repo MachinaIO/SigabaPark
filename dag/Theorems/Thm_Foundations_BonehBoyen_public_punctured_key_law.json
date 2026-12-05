@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.public_punctured_key_law",
+  "title": "Public punctured key law",
+  "statement": "Using only the two DBDH source points, punctured off-target extraction has exactly the honest key distribution."
+}

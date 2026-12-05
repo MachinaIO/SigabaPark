@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanRestoreCost",
+  "title": "Span Restore Cost",
+  "description": "Uniform description and clock bound for a complete modular back substitution step, including two runtime vectors and the pivot lookup.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

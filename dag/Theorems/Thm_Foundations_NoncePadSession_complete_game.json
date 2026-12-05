@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadSession.complete_game",
+  "title": "The complete native nonce-MAC game driven by a block-pad oracle",
+  "statement": "The entire packaged nonce-MAC experiment agrees with the no-reuse router, sampled independent keys, block-pad backend and freshness check."
+}

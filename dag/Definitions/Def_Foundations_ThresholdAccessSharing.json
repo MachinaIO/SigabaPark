@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdAccessSharing","title":"Generic sharing for authorized sets","description":"Constructs the independent additive row for each authorized set and proves reconstruction and joint perfect privacy for every coalition containing no authorized set.","tags":["foundations","threshold","secret-sharing","access-structure"]}

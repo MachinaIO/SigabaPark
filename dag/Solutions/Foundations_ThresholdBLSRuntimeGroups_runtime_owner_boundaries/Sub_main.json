@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRuntimeGroups.runtime_owner_boundaries", "proof_type": "prove", "explanation": "A single capped output machine reconstructs owner-grouped rows using the runtime boundary tape."}

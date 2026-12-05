@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AccumulatorSignedPower.extract",
+  "title": "A costed machine extracts a root from arbitrary signed accumulator openings",
+  "statement": "For any RSA unit-group accumulator with conflicting membership and nonmembership openings, including a negative coefficient, the explicit machine outputs a canonical residue whose p-th power is the public generator. Its cost satisfies an explicit uniform polynomial bound in modulus and exponent widths."
+}

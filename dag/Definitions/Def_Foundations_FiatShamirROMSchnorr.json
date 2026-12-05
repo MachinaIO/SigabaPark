@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMSchnorr",
+  "title": "Schnorr signing simulation with dyadic nonces",
+  "description": "The actual bounded-tape sampler gives a finite point-mass bound and every allowed message and commitment fits the explicit length cap.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

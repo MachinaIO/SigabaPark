@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Yao.Standalone.security_uniform", "proof_type": "prove", "explanation": "Combines the compiled garbling machines and both uniform reductions under the PRF assumption and explicit computational and statistical budgets."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacyExchange.stateful_challenge",
+  "proof_type": "prove",
+  "explanation": "Run the prepared challenge and postprocessing on a common tape bank with a stateful external host."
+}

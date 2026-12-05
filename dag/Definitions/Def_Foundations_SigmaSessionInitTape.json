@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSessionInitTape",
+  "title": "Stable compaction of selected fixed-width replay records on tape",
+  "description": "Stable compaction of selected fixed-width replay records on tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

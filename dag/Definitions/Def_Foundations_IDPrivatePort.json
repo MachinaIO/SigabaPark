@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivatePort",
+  "title": "Native postprocessor for the private verifier bank",
+  "description": "The saved request is combined with a sampled local transition. Forwarded and malformed requests discard that sample. Beginning impersonation changes the phase without changing the bank.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

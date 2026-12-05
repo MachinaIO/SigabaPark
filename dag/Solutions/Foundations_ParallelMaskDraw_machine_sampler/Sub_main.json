@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelMaskDraw.machine_sampler",
+  "proof_type": "prove",
+  "explanation": "A bounded native tape program draws the session residue and its continuation agrees exactly with finite-bit sampling."
+}

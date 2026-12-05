@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadFiltered",
+  "title": "Native pad-only forger with both replay filters",
+  "description": "The machine samples one hash key, runs the original forger and issues external calls only to the pad oracle, with the exact filtered execution law for any pad backend.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

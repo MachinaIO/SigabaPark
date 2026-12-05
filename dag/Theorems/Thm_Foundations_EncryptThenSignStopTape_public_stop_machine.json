@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptThenSignStopTape.public_stop_machine", "title": "Public stop machine", "statement": "The public stopping predicate runs two bounded tape history scans and native signature verification"}

@@ -1,0 +1,1 @@
+{"name": "Foundations.CounterCheck.online_verify", "title": "State transition for online HOTP verification", "statement": "The explicit verifier outputs its acceptance bit and the incremented private state exactly on equality, retaining the original state on rejection. The supporting cost theorem bounds the complete machine."}

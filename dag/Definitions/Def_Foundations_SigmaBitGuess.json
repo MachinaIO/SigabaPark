@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBitGuess",
+  "title": "Finite-bit session selection",
+  "description": "A fair-bit tape sampler selects verifier sessions with an exact dyadic loss and a quadratic machine cost in the chosen width.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

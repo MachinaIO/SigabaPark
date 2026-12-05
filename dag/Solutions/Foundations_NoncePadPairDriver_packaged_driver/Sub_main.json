@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadPairDriver.packaged_driver",
+  "proof_type": "prove",
+  "explanation": "The packaged Carter\u2013Wegman forgery experiment equals the averaged native driver experiment over the pair journal."
+}

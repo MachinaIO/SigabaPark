@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPowerAccumulator",
+  "title": "Boneh Boyen Power Accumulator",
+  "description": "The clocked accumulator evaluates a scalar and point dot product using a single reused loop.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

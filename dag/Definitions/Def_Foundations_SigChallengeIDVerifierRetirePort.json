@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDVerifierRetirePort",
+  "title": "Native verifier retirement",
+  "description": "Returns the saved challenge and phase on a live index and preserves the table on an invalid index.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

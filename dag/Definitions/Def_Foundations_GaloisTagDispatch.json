@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisTagDispatch",
+  "title": "Compile a variable-length authentication operation",
+  "description": "One program selects both lengths on the input tape, computes concrete GHASH, applies the supplied mask and returns the configured tag prefix.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

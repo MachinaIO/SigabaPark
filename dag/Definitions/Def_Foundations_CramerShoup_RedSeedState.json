@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_RedSeedState",
+  "title": "Deriving challenge state while preserving the line exponent",
+  "description": "Both input layouts feed a common public-key and challenge pipeline. Its exact state law preserves the supplied key or empty field and the exponent used in local decryption.",
+  "tags": [
+    "foundations",
+    "cramer-shoup",
+    "reductions"
+  ]
+}

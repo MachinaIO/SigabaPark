@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHSigncryptionDerive.agreement",
+  "title": "Machine-level DH input agreement for static and ephemeral signcryption",
+  "statement": "For supported prime-field exponents, the clocked sender and receiver DH component calls followed by the ROM derivation machine return exactly the same key and ROM state in both variants. The bound charges two DH evaluations and one KDF call."
+}

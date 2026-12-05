@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSFixedGame.clocked_fixed_game", "proof_type": "prove", "explanation": "For a fixed public coalition the clocked ordinary BLS adversary retains the explicit fair-bit success factor, averaged over keys and the shared random oracle."}

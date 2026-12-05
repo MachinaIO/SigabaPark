@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSStrongClockLoss.clockedFixedLoss", "proof_type": "prove", "explanation": "The adversary clock and the encryption and validation hash budget bound the full strong GS transcript error for an explicit three-port machine."}

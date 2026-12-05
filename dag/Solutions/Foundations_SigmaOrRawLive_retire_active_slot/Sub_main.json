@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawLive.retire_active_slot",
+  "proof_type": "prove",
+  "explanation": "Consume exactly the indexed private state and return the response payload."
+}

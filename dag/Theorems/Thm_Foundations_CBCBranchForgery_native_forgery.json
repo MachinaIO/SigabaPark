@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCBranchForgery.native_forgery",
+  "title": "Packaged CBC forgery bound with prefix-freeness on each checking-machine history",
+  "statement": "Packaged CBC forgery bound with prefix-freeness on each checking-machine history."
+}

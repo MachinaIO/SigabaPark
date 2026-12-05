@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSEndpointArithmetic",
+  "title": "VESSEndpoint Arithmetic",
+  "description": "Resource bounds for native board preparation and modular transcript replay. The scalar matrix and the group-operation queue are both counted.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

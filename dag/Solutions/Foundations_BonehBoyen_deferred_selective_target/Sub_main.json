@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.deferred_selective_target",
+  "proof_type": "prove",
+  "explanation": "The random DBDH target plus its setup-dependent correction can be replaced with a fresh uniform target at the selected challenge."
+}

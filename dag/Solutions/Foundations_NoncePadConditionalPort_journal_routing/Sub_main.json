@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadConditionalPort.journal_routing",
+  "proof_type": "prove",
+  "explanation": "The tape port makes exactly the admitted call and retains an arbitrary serialized journal on rejection."
+}

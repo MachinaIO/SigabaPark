@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_master_forgery_bits",
+  "title": "Native master forgery bits",
+  "statement": "A parsed forgery disclosing the master scalar gives a bounded d-CDH reduction."
+}

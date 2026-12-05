@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookCoinMark.commitment_stable",
+  "proof_type": "prove",
+  "explanation": "Changing later private coins and verifier challenges preserves the marked commitment."
+}

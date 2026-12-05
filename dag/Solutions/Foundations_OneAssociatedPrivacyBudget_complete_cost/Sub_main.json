@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacyBudget.complete_cost",
+  "proof_type": "prove",
+  "explanation": "The privacy inliner charges both routing clocks, their shared tape bank, external ciphertext width, local signing and the full host description."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMSignature","title":"Signature correctness and forgery games with a shared random oracle","description":"Ordinary, strong and query-limited forgery in the idealized ROM, with explicit key generation, signing, verification and adversary machines.","tags":["foundations","signature","random-oracle"]}

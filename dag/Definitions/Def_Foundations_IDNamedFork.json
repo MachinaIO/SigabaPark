@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNamedFork",
+  "title": "IDNamedFork",
+  "description": "Native clocked commitment machine in a replay experiment with named response and shared commitment prefix.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

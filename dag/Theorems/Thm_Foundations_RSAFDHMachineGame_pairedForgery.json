@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHMachineGame.pairedForgery",
+  "title": "Ideal-bit randomized RSA-FDH forgery in the eager ROM",
+  "statement": "Ideal-bit randomized RSA-FDH forgery in the eager ROM. The word machine has the same fresh-forgery event as the honest paired game used in the factor-two inversion reduction."
+}

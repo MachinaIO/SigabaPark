@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AdaptiveOTPrivacy",
+  "title": "Adaptive OT sender-view simulation and unopened-item confidentiality",
+  "description": "Boneh–Shoup §11.6.4. Index privacy composes for adaptive randomized choices sharing an index-independent OPRF sender-view simulator. For a designated unopened item under independent ideal-function keys, the only message-dependent field is one symmetric challenge ciphertext. Its concrete bound charges the complete decision machine conditional on other item coins.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

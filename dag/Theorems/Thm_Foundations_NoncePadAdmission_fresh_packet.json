@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadAdmission.fresh_packet",
+  "title": "Nonce admission and routing to the native nonce-pad compiler (Theorem 7.10)",
+  "statement": "A native signing router suppresses repeated nonces and prepares a fresh pad query with updated serialized nonce history."
+}

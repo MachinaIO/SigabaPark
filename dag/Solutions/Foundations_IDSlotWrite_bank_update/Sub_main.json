@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSlotWrite.bank_update",
+  "proof_type": "prove",
+  "explanation": "Replace one variable-width verifier record and preserve the prefix and suffix on tapes."
+}

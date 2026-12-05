@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceTagSecurity.native_correctness",
+  "proof_type": "prove",
+  "explanation": "The implemented nonce signer and verifier are perfectly correct for the supplied hash and PRF machines."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDNominationOrder.first_index",
+  "title": "First winning slot and earliest chronological challenge",
+  "statement": "The winning row is selected in verifier-slot order. Identical challenge pairs in several log positions nominate their earliest occurrence."
+}

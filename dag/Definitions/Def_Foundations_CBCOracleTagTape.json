@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCOracleTagTape",
+  "title": "Initialize and finalize zero-IV CBC for an exact-length oracle query",
+  "description": "Initialize and finalize zero-IV CBC for an exact-length oracle query.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

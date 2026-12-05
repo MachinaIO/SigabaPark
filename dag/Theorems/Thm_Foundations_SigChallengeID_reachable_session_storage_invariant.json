@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.reachable_session_storage_invariant",
+  "title": "Reachable verifier and storage invariant",
+  "statement": "Checks challenge width and attempt accounting under every session operation, including failed requests."
+}

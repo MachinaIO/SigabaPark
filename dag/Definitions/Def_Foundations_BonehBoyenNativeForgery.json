@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenNativeForgery",
+  "title": "Strong forgery probability under bounded denominator sampling",
+  "description": "Native strong-forgery probability is bounded by the ideal signing game with multiplicative sampling loss raised to the query cap.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

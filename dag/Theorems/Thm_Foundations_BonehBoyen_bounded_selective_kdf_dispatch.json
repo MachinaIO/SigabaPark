@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.bounded_selective_kdf_dispatch",
+  "title": "Bounded selective kdf dispatch",
+  "statement": "The adaptive selective client with bounded setup and extraction draws preserves a pointwise fraction of the native transcript law."
+}

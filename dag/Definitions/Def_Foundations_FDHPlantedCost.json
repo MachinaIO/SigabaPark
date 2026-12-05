@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHPlantedCost",
+  "title": "FDHPlantedCost",
+  "description": "A single polynomial bounds the complete native selective-target FDH inverter, including the planted ROM cache, target processors, TDF evaluator and candidate extraction.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagIntegritySecurity.real_integrity",
+  "title": "MAC-then-counter-mode ciphertext integrity",
+  "statement": "The concrete integrity bound charges the compiled PRF machine, one bounded one-time MAC trial per encryption position, a fresh-pad trial and the birthday probability."
+}

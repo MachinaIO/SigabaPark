@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayRecord",
+  "title": "Tape validation of replay records and construction of the canonical special-extraction request",
+  "description": "Tape validation of replay records and construction of the canonical special-extraction request.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

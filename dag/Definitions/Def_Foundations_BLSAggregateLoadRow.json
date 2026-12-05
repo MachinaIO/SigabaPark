@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateLoadRow",
+  "title": "Native adaptive aggregate row loading",
+  "description": "Retrieves the message mark, per-key mask, and possession mask from the evolving private table and returns the wire row together with its updated dictionary.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

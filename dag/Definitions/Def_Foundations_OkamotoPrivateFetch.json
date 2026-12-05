@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoPrivateFetch",
+  "title": "A hidden fetch returns the public key and preserves the secret state",
+  "description": "A hidden fetch returns the public key and preserves the secret state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

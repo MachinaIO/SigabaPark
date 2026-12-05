@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceExposeWire",
+  "title": "Public nonce and raw left-or-right query formatting",
+  "description": "Public nonce and raw left-or-right query formatting.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPExposedClient", "title": "Public relay simulation of the checksum-padding CCA experiment", "description": "Compare the honest three-port CCA game to the public relay simulation with explicit decryption error and a shared visible transcript.", "tags": ["foundations", "random-oracle-model"]}

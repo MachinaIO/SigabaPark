@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangePrivacy",
+  "title": "Group-element co-CDH reduction for optimistic escrow",
+  "description": "For each co-CDH instance, uniform masks generate the honest public view, and every escrow extractor returns the co-CDH answer with exactly its honest-view probability under the explicit raw twist arithmetic law.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

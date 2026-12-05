@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalKeys.generatedKeyTransfer",
+  "proof_type": "prove",
+  "explanation": "The probability of an adaptive native forgery is at most its average under the RSA assumption key law plus the two bounded prime-generation failure probabilities."
+}

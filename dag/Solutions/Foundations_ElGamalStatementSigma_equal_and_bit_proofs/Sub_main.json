@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ElGamalStatementSigma.equal_and_bit_proofs",
+  "proof_type": "prove",
+  "explanation": "Examples 20.1\u201320.3 prove two-key plaintext equality, reencryption and bit plaintext membership using explicit linear and OR Sigma protocols."
+}

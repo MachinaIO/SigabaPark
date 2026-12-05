@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQDirectTape",
+  "title": "GQDirectTape",
+  "description": "Feed two recorded challenge-response pairs from the arbitrary three-channel impersonator and its original public key into the RSA arithmetic extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

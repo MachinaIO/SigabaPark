@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACRawBridge",
+  "title": "Word-level CMAC encoding agrees with the guarded prefix game",
+  "description": "Word-level CMAC encoding agrees with the guarded prefix game.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

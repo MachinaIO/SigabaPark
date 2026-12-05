@@ -1,0 +1,1 @@
+{"name": "Foundations_SAEPBoundedTerminal", "title": "Clock-bounded terminal decoder contract for blinded RSA", "description": "RSA inversion transfer requires the decoder law only on predictor answers bounded by the predictor clock.", "tags": ["foundations", "rsa"]}

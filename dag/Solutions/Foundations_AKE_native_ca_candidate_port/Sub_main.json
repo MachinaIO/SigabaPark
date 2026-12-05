@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.native_ca_candidate_port",
+  "proof_type": "prove",
+  "explanation": "Native ca candidate port using the underlying AKECAPortMark theorem."
+}

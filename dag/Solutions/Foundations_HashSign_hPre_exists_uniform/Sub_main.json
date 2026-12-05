@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashSign.hPre_exists_uniform", "proof_type": "prove", "explanation": "Proved in Def_Foundations_HashSign_Uniform (hPre_uniform): HashSignPre.preSpec with preK = const (Pp 0 pS pH + 3)^10 and preK_ub (Pp 0 pS pH <= 16 (|pwS| + |pwH| + 1)); degree 10."}

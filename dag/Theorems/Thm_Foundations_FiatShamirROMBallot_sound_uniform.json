@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMBallot.sound_uniform",
+  "title": "ROM soundness of the encrypted-bit ballot OR proof",
+  "statement": "For the verifier of Section 20.3.1 in the additive challenge-group formulation, an adaptive clocked machine outputs an accepted ciphertext with no bit opening with probability at most (time+1)/2^outLen."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.clocked_unmarked_extraction",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehFranklin.Extraction.unmarked law."
+}

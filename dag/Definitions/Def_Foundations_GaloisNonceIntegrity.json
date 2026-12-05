@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisNonceIntegrity",
+  "title": "Galois Nonce Integrity",
+  "description": "Bound adaptive old-nonce and fresh-nonce submissions under independently uniform masks and a uniform GHASH key.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

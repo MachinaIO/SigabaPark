@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceChallengeSecurity.native_reduction",
+  "proof_type": "prove",
+  "explanation": "Boneh\u2013Shoup Theorem 5.5 with two explicit native reductions, concrete cost bounds and advantage loss twice the PRF advantage plus the original query clock times the semantic-security advantage."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinEagerCipher",
+  "title": "Boneh Franklin Eager Cipher",
+  "description": "Full adaptive public observations in the native three-port BF experiment are reproduced by an independently sampled group-valued table, retaining the complete IBE state.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

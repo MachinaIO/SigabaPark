@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_Loop","title":"Variable-length keyed cascade loop machine","description":"One re-entrant copy of the base PRF evaluates a tuple of up to ell blocks. The proof includes the setup iteration, idle rounds, and zero-length blocks.","tags":["foundations","prf","cascade","machines"]}

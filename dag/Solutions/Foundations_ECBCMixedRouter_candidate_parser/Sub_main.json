@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCMixedRouter.candidate_parser",
+  "proof_type": "prove",
+  "explanation": "An accepted terminal word supplies exactly two framed strings with the stated message and tag length limits."
+}

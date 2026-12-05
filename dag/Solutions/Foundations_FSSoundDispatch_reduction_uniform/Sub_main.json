@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSoundDispatch.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Before sampling the interactive challenge the service receives the addressed statement and commitment. Ordinary calls use the shared lazy oracle. The single selected fresh call installs the verifier reply and retains that address and value. No continuation or private coin is stored by the service."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.challenge_cipher_uniform_cost",
+  "title": "Challenge cipher uniform cost",
+  "statement": "The entire challenge-encryption stage has a uniform polynomial machine cost."
+}

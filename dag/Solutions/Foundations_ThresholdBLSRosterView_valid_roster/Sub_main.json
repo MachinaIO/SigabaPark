@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRosterView.valid_roster", "proof_type": "prove", "explanation": "The runtime installer returns exactly the selected public keys and the permitted leaked scalars."}

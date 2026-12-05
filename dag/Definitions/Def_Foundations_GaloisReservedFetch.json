@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisReservedFetch",
+  "title": "Fetch the hash key and expand adaptive GCM queries",
+  "description": "The reserved zero-block lookup and every runtime IV-based counter lookup use one and the same physical primitive.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

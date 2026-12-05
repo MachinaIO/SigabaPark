@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PRFOutputBlocksReduction",
+  "title": "Theorem 4.8 with an explicit PRF adversary",
+  "description": "For arbitrary distinct scheduled points, the compiled single-channel adversary produces the precise generator-game output distribution in both worlds. Its multiplicative cost factor is independent of the distinguisher.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

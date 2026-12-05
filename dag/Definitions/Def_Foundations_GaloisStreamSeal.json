@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisStreamSeal",
+  "title": "Seal a truncated-tag GCM ciphertext from the counter stream",
+  "description": "The returned mask authenticates the associated data and exactly the ciphertext produced by the bitwise CTR machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

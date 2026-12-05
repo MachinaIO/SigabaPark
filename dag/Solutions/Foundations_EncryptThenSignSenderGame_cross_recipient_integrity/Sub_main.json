@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignSenderGame.cross_recipient_integrity", "proof_type": "prove", "explanation": "Strong-signature extraction across adaptive sender-to-recipient encryption"}

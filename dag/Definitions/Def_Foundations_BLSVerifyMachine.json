@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSVerifyMachine","title":"BLS pairing equality on a clocked tape machine","description":"Compose two calls to an encoded pairing evaluator and a bounded comparator on subgroup inputs, carrying the second argument through the first call.","tags":["foundations","pairing","signature","machine"]}

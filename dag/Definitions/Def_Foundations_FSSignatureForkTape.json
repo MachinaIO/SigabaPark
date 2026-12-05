@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSignatureForkTape",
+  "title": "Exact ROM signature fork with a native signing bank and controller",
+  "description": "The assembled tape returns the named index and both transcripts of the stable fork game for every supplied guest satisfying the fixed-coin single-pass law.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

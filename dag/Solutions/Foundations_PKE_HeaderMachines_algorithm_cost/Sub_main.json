@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.HeaderMachines.algorithm_cost",
+  "proof_type": "prove",
+  "explanation": "Apply the verified construction and game law at the stated parameters."
+}

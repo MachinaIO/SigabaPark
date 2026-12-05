@@ -1,0 +1,1 @@
+{"name": "Foundations.CarterWegman.reduction_exists_uniform", "title": "Uniform Carter-Wegman reduction", "statement": "Every MAC adversary has a PRF reduction with the specified game law, degree-86 encoded-length overhead and degree-six hash-cost overhead."}

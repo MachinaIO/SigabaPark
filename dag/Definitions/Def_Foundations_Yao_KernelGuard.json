@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_KernelGuard","title":"One-shot consumed-state and query guard","description":"Wraps a successful-query worker in a compiled guard that returns the exact encoded empty reply for malformed or repeated requests, for all possible intermediate worker outputs.","tags":["foundations","garbling","reduction","machines"]}

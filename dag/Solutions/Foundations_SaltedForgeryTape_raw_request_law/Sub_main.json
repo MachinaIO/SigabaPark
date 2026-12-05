@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedForgeryTape.raw_request_law", "proof_type": "prove", "explanation": "Fresh-salt requests and nested forgery extraction for the ordinary and enhanced signature reductions have concrete tape machines and uniform cost bounds."}

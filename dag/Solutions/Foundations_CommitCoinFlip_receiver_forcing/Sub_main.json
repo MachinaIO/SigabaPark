@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommitCoinFlip.receiver_forcing",
+  "proof_type": "prove",
+  "explanation": "Receiver forcing bias from hiding with compiled cost (Section 3.12)."
+}

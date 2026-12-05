@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveStop.earliest_transition",
+  "title": "The selected transition count is the first prefix reaching the marked verifier query",
+  "statement": "The selected transition count is the first prefix reaching the marked verifier query."
+}

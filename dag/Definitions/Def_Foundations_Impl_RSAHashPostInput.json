@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashPostInput",
+  "title": "Decoding full binary RSA collision transcripts",
+  "description": "A bounded nine-tape machine strips two layers of frames, makes the message bases explicit and emits the six arithmetic operands.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "machine"
+  ]
+}

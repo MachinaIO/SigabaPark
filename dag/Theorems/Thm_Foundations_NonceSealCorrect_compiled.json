@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceSealCorrect.compiled",
+  "title": "Compiled nonce encrypt-then-MAC with associated data",
+  "statement": "The public bit machines implement a correct nonce AEAD scheme with explicit combined cost when the component nonce lengths and authenticated message spaces agree."
+}

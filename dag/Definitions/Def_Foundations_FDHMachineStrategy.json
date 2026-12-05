@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHMachineStrategy",
+  "title": "FDHMachineStrategy",
+  "description": "Exact finite-coin replay of any native two-channel FDH forger.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

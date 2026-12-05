@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotLedgerBudget",
+  "title": "Adaptive prefix space and aggregate native ballot-cache cost",
+  "description": "Adaptive prefix space and aggregate native ballot-cache cost.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

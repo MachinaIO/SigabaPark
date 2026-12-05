@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NextBitEnds",
+  "title": "NextBitEnds",
+  "description": "Input and output tape adapters for a next-bit distinguisher.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

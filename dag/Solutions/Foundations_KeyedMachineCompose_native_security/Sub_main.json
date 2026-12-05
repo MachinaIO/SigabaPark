@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.KeyedMachineCompose.native_security",
+  "proof_type": "prove",
+  "explanation": "Native hash-then-PRF advantage is at most a square-root term from the compiled outer adversary cost plus a birthday term from hash collisions."
+}

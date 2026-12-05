@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdRSASplit.share_bias", "title": "Statistical bias of the second RSA exponent share", "statement": "Every randomized test distinguishes the shifted integer share from the uniform share with advantage at most d divided by n squared."}

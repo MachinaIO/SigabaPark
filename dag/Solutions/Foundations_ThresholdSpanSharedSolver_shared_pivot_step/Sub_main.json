@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanSharedSolver.shared_pivot_step",
+  "proof_type": "prove",
+  "explanation": "The selected recursive machine occurs once in each row and its certified bound factors linearly out of the row bound."
+}

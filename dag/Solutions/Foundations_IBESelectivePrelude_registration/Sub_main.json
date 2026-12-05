@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBESelectivePrelude.registration",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBESelectivePrelude.launch law to the parameters of the statement."
+}

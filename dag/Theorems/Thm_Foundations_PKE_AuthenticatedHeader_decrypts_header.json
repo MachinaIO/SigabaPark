@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.AuthenticatedHeader.decrypts_header",
+  "title": "Correct decryption with the original associated data",
+  "statement": "Correct decryption with the original associated data."
+}

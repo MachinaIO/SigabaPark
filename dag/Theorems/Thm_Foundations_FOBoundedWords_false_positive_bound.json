@@ -1,0 +1,1 @@
+{"name": "Foundations.FOBoundedWords.false_positive_bound", "title": "Adaptive FO false positives on the shared ROM", "statement": "Compares the native hidden-query event with a trapdoor-free public-image list, at loss Q times unpredictability."}

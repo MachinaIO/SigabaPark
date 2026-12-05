@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ConversationDirectMachine.direct_impersonator_native", "proof_type": "prove", "explanation": "The public-key machine simulates the history before the verifier challenge and then runs the supplied response machine."}

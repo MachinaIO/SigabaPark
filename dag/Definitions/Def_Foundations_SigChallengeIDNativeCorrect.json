@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDNativeCorrect",
+  "title": "Sig Challenge IDNative Correct",
+  "description": "Honest correctness of the guarded implementations used by the native reductions.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

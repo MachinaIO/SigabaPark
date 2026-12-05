@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShamirBoundary.root_machine",
+  "proof_type": "prove",
+  "explanation": "Compute the inverse coefficient, the product and its integer quotient, evaluate two signed group powers, and handle the unit modulus and exponents of magnitude at most one with bounded routing stages."
+}

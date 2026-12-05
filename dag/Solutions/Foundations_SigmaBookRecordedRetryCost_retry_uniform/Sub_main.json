@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookRecordedRetryCost.retry_uniform",
+  "proof_type": "prove",
+  "explanation": "Sampling and recording a fresh continuation have a combined uniform polynomial bound."
+}

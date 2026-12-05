@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleSlotRequests.forwarded_path_log", "title": "Forwarded path log", "statement": "An exact log of the index-message pairs sent to the external signer on a simulated signing path."}

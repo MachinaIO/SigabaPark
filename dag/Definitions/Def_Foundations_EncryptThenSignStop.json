@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignStop", "title": "Stopping at a strong-signature forgery in encrypt-then-sign", "description": "The stopping strong-signature attacker simulates all four signcryption channels and returns a fresh signature at the first decryption discrepancy.", "tags": ["foundations", "cryptography", "signatures"]}

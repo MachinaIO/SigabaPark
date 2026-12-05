@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialBound.trial_integrity",
+  "title": "Replace MAC trial risks by physical costs",
+  "statement": "Bound the real ciphertext integrity experiment by its block-function gap, IV birthday term, costed one-signature trials and costed fresh-pad trial."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMResponder",
+  "title": "Right-role authentication and secrecy extraction for AKE5 and AKE6",
+  "description": "The right role knows its static scalar. The reader removes its contribution from the mixed coordinate and corrects the peer's blinding term. The secrecy reader instead selects the ephemeral coordinate directly. Both readers consume a single serialized public ROM query in the existing adaptive observer game.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

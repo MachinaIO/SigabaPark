@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedForwardViews", "title": "Tape views for a salted signing-query reduction", "description": "Tape programs guard admissible signing requests, retain salts and frame signing replies.", "tags": ["foundations", "cryptography", "signatures"]}

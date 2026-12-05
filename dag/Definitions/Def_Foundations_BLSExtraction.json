@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSExtraction","title":"Costed recovery from an accepted marked BLS signature","description":"Decoding of the actual fixed-width signature word and the scalar-machine run law recovering the co-CDH target under the target-power comparison law.","tags":["foundations","pairing","signature","machine"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDrawPacket",
+  "title": "IDDrawPacket",
+  "description": "Framing and input capacity for a sampled replay packet.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

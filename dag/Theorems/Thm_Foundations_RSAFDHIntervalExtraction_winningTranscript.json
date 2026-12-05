@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalExtraction.winningTranscript",
+  "title": "Native RSA extraction on winning reveal transcripts",
+  "statement": "Every winning interval-reveal output, including the nonunit blinder branch, causes the compiled native recovery machine to return the exact RSA challenge root."
+}

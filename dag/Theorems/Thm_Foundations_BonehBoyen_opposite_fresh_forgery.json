@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.opposite_fresh_forgery",
+  "title": "Opposite fresh forgery",
+  "statement": "A fresh second-orientation tag with nonzero nonce yields an inverse-DH answer after normalizing the forged point."
+}

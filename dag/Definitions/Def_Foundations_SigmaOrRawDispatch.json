@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawDispatch",
+  "title": "The raw response port reads the live slot, computes the reply and publishes the permitted bank update",
+  "description": "The raw response port reads the live slot, computes the reply and publishes the permitted bank update.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

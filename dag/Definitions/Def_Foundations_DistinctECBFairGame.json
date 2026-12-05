@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBFairGame",
+  "title": "Exact distinct-block ECB reduction with a randomized native wrapper",
+  "description": "Exact distinct-block ECB reduction with a randomized native wrapper.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "security-games"
+  ]
+}

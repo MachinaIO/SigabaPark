@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCSharpReduction.query_bound",
+  "proof_type": "prove",
+  "explanation": "Expanding an adaptive prefix-free CBC query tree gives at most QL block queries and additive loss Q\u00b2L\u00b2/(2\u00b72\u207f)."
+}

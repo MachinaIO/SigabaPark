@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RainbowTable",
+  "title": "Endpoint storage and distinct coverage",
+  "description": "Fixed-width serialization and conceptual chain positions for counting the storage and coverage of a rainbow table.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

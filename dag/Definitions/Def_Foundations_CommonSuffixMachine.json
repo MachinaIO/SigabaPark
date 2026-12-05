@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommonSuffixMachine",
+  "title": "Common-suffix collision tester",
+  "description": "The compiled tester queries fresh extensions and compares the replies.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

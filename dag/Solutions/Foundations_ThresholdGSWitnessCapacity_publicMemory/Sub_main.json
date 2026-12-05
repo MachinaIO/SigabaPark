@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSWitnessCapacity.publicMemory", "proof_type": "prove", "explanation": "A public batch workspace suffices for the external proof client against every stateful oracle of the advertised reply width."}

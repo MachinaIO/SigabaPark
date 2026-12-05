@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSSharedHonest.closed_honest_port",
+  "title": "Honest proof generation on the logged shared hash tape",
+  "statement": "Honest proof generation on the logged shared hash tape."
+}

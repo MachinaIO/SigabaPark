@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCounterSchedule.interactive_query_reduction",
+  "proof_type": "prove",
+  "explanation": "Use the independent nonce-row law, sample a fresh row at each new nonce, and apply the uniform XOR law. Account for oracle calls in the stateful translation of the adversary."
+}

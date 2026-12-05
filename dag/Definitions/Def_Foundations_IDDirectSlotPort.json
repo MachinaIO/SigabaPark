@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectSlotPort",
+  "title": "Embedding the direct identification channels in a single repeated slot",
+  "description": "Begin passes unchanged. Every open and finish is addressed to slot zero, and the original verifier reply is delivered to the resumed three-channel machine. The transcript channel is unreachable.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

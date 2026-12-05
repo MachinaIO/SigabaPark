@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.prefix_machine",
+  "proof_type": "prove",
+  "explanation": "Compiling any fixed-position prefix predictor into the actual unpredictability experiment (Theorems 3.4 and 3.6)."
+}

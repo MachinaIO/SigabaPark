@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCMixedWire",
+  "title": "Mixed-length ANSI ECBC tag",
+  "description": "The packaged tag equals the truncated two-table construction simultaneously on all source words of length at most nL.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

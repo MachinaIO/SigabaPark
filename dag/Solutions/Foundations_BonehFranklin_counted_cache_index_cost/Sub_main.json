@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.counted_cache_index_cost",
+  "proof_type": "prove",
+  "explanation": "The cache index test has a uniform quadratic machine cost."
+}

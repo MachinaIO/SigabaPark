@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPChallengeReadHit.plus_seed_read", "title": "OAEP+ challenge seed and checksum read comparison", "statement": "Retaining the right-mask binding, removing the challenge seed-mask and checksum bindings costs at most the probability of reading either hidden address in the continuation."}

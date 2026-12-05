@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleSlotRequests", "title": "Indexed requests actually forwarded by a planted Merkle path", "description": "An exact log of the index-message pairs sent to the external signer on a simulated signing path.", "tags": ["foundations", "cryptography", "signatures"]}

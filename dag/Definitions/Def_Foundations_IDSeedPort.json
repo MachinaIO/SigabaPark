@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSeedPort",
+  "title": "Initializing the saved registers from a submitted public input",
+  "description": "The seed machine can draw coins. Initialization returns the empty reply and stores its complete output for subsequent requests.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

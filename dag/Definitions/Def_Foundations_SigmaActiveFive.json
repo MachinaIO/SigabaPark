@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveFive",
+  "title": "Five-channel active identification compiler for two private prover handlers and three direct verifier operations",
+  "description": "Five-channel active identification compiler for two private prover handlers and three direct verifier operations.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

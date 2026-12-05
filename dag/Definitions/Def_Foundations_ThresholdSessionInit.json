@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSessionInit","title":"Total public-key session initialization","description":"The common-layout initialization routine resets private state, bounds arbitrary input and embeds the ordinary verification or encryption key on supported game views.","tags":["threshold","machines"]}

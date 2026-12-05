@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.freeze_standard",
+  "title": "Freezing the standard permutation in the adaptive 3E experiment",
+  "statement": "When the last secret key differs from each earlier key, independently sampling the standard permutation and solving for the last public permutation preserves the exact real-game test probability."
+}

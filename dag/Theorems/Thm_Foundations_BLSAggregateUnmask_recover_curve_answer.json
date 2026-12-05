@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateUnmask.recover_curve_answer",
+  "title": "Curve-machine extraction from an aggregate correction",
+  "statement": "Given the public encoded aggregate and correction point and a nonzero selection count below the group order, the two scalar-machine calls recover the encoded challenge product."
+}

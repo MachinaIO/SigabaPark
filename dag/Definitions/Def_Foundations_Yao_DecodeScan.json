@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_DecodeScan","title":"Fixed-width scan of arbitrary Yao output candidates","description":"On well-formed token pairs, a scan of raw candidate slices with exact end-of-input detection computes the specified decoder on every candidate, including malformed encodings and zero outputs.","tags":["foundations","garbling","machines"]}

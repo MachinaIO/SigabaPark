@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MaskedNonceCBC.adaptive_iv_hybrid",
+  "title": "Adaptive PRF masking of CBC initialization vectors",
+  "statement": "Theorem 5.7 PRF hybrid. The program samples an independent block cipher key and simulates the full raw nonce query interface. An ideal PRF gives the ordinary random-IV CBC response with its IV omitted."
+}

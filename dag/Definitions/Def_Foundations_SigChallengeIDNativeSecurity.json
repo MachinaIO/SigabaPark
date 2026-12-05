@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDNativeSecurity",
+  "title": "Sig Challenge IDNative Security",
+  "description": "Native active identification reduction to the standard signature forgery game.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

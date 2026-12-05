@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_Prep","title":"Loading a variable-length keyed cascade","description":"A deterministic tape program rewrites an encoded PRF invocation into the initial state of the re-entrant cascade loop, with an explicit quadratic cost bound.","tags":["foundations","prf","cascade","machines"]}

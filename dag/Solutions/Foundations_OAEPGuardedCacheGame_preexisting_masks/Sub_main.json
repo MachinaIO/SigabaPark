@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPGuardedCacheGame.preexisting_masks", "proof_type": "prove", "explanation": "The three-port guarded CCA game can reject when either mask address is new while retaining the lazy oracle updates, with error at most the clock times three times the clock plus one divided by the seed space."}

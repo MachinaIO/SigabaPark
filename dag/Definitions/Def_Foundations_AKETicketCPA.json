@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketCPA",
+  "title": "OnlineTTP encryption hybrids for the two recipient tickets",
+  "description": "The actual CPA oracle encrypts the issuer key or a fixed dummy of the same length. Its ciphertext goes into the recipient's genuine MAC message. After both replacements the ticket pair is independent of the key returned to the session. Each recipient still receives its own fresh encryption and tag.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBESeededCache.shared_dictionary",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBESeededCache.run law to the parameters of the statement."
+}

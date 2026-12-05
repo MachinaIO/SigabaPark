@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelSampledPorts.sampled_caller",
+  "title": "One-port to three-port PMAC caller compiler (6.11)",
+  "statement": "The native machine samples one t-bit mask, runs arbitrary adaptive caller A, and uses external ports one and zero for inner and outer calls. Its bound charges its native clock and description."
+}

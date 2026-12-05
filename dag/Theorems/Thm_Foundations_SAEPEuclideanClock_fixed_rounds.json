@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPEuclideanClock.fixed_rounds", "title": "Clocked stack evaluation of the short RSA congruence decoder", "statement": "Two fixed-length passes over a stack compute the same solution as the certified recursive Euclidean decoder."}

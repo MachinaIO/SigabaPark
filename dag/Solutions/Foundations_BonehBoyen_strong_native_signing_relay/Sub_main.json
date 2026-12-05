@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.strong_native_signing_relay",
+  "proof_type": "prove",
+  "explanation": "With the installed PRF-based signer the closed relay exactly preserves every native forgery and signed entry."
+}

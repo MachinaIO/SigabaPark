@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPImageJournal.native_challenge_update", "proof_type": "prove", "explanation": "A genuine independent ciphertext is both returned to the caller and prepended to the tape journal."}

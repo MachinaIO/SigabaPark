@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ROMModeMachine.domainSeparation_uniform", "proof_type": "prove", "explanation": "The same machine on a mode bit and n-bit input realizes two independent ideal functions on n-bit messages. Equality holds for the entire output distribution of any adaptive client. The exact cost is per mode evaluation."}

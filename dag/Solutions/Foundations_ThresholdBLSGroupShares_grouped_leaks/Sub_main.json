@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupShares.grouped_leaks", "proof_type": "prove", "explanation": "The runtime owner bitmap exposes each selected row and emits one empty field for every withheld row."}

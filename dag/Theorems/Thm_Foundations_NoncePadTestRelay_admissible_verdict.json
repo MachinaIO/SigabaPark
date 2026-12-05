@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadTestRelay.admissible_verdict",
+  "title": "Nonce Pad Test Relay admissible verdict",
+  "statement": "Each canonical candidate tuple invokes the backend on nonce concatenated with message, compares its actual response with the candidate, and retains the backend state."
+}

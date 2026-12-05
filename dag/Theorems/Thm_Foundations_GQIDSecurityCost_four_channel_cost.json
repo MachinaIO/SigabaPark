@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQIDSecurityCost.four_channel_cost",
+  "title": "Four channel cost",
+  "statement": "A single fixed polynomial bounds the entire RSA inverter compiled from an arbitrary four-channel attacker."
+}

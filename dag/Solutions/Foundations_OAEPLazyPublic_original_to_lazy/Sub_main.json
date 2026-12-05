@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPLazyPublic.original_to_lazy", "proof_type": "prove", "explanation": "The entire adaptive CCA game is within A.time divided by the checksum-space size of an experiment with public re-encryption search and one lazy oracle."}

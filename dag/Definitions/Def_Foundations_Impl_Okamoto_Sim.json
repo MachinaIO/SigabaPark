@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto_Sim",
+  "title": "Okamoto Sim implementation",
+  "description": "Two independent t-bit blocks drive public-base multi-exponentiation to reconstruct an accepting commitment and output both response scalars.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

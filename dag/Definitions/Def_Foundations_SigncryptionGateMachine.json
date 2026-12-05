@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGateMachine",
+  "title": "SigncryptionGateMachine",
+  "description": "The compiled AE confidentiality adversary suppresses protected requests before selection and preserves the AE challenger transcript for either challenge bit.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

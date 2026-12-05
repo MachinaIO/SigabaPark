@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisTerminalObserver.terminal_trial",
+  "proof_type": "prove",
+  "explanation": "A single primitive-channel machine processes encryption queries and checks only the candidate emitted at halting or timeout."
+}

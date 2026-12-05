@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PreimageSigma",
+  "title": "PreimageSigma",
+  "description": "B\u00e9zout extraction and uniform-translation simulation for group preimages and RSA roots.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

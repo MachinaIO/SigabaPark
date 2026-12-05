@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CramerShoup.reductions_existC",
+  "proof_type": "prove",
+  "explanation": "Explicit inlined machines implement the DDH, TCR, KDF and AE reductions. The TCR machine commits before releasing the public view and returns its recorded collision witness. The AE machine maintains a replay log coupled to its external challenge oracle. Their exact experiment laws and a single uniform cost certificate give the four witnesses."
+}

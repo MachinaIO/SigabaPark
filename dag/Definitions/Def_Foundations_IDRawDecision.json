@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRawDecision",
+  "title": "Random decisions in a physical request handler",
+  "description": "The dispatcher accepts a mixture of canonical forwarding decisions, including the empty local branch. This law applies even before a valid key is loaded.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

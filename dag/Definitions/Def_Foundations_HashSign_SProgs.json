@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_SProgs", "title": "Hash-and-sign: view programs of the routines of B_S", "description": "View programs (Prog 42) of the fetch, unused and input channels of the routines of B_S (Boneh-Shoup Theorem 13.1) with their pure semantics; rdN frame/length lemmas (pres_rdN, len_rdN_o, len_rdN_x).", "tags": ["foundations", "hash-and-sign", "reduction"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BallotElectionHybrid.shared_key_privacy",
+  "title": "Privacy of a shared-key election with one persistent random-oracle cache",
+  "statement": "Privacy of a shared-key election with one persistent random-oracle cache."
+}

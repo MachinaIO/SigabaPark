@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMSigning",
+  "title": "Shared-table signing simulation for Fiat–Shamir signatures",
+  "description": "The adaptive fixed-key proof keeps the full signed-message history and the bounded ROM table. The programming and transcript errors are explicit.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSBlameGame.adaptive_blame_simulation", "proof_type": "prove", "explanation": "Across adaptive GS requests, ordinary decryption plus computed public blame simulates the joint state and outputs within the clock times the false-proof extraction bound."}

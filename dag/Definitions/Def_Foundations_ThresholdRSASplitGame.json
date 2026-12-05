@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdRSASplitGame",
+  "title": "RSASplit Game",
+  "description": "A single ordinary left/right tape adversary for two-server split RSA over all residues and any randomized symmetric body machine. A positive mask is fixed by averaging over the same public interval for both bits.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

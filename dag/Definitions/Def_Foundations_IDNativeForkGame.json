@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNativeForkGame",
+  "title": "IDNativeForkGame",
+  "description": "The normalized native named-verifier game has the forking acceptance law.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

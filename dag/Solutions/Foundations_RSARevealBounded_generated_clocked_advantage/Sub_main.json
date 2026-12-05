@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealBounded.generated_clocked_advantage", "proof_type": "prove", "explanation": "The all-residue repeated RSA advantage bound using the finite, timeout-aborting blinding-table experiment."}

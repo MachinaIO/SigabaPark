@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RepeatedID.eavesdrop_fork_bound",
+  "title": "Tight repeated identification reduction",
+  "statement": "Lemma 19.17. The public-key forker receives simulated views and extracts a valid witness with probability at least epsilon squared over r minus epsilon over N."
+}

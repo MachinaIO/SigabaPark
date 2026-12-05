@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateSumCharges",
+  "title": "Combining aggregate stage polynomials",
+  "description": "A single parameter-independent polynomial bounds the setup, recovery and three public port charges.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

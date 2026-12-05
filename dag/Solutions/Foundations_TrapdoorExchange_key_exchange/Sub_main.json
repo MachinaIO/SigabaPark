@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TrapdoorExchange.key_exchange",
+  "proof_type": "prove",
+  "explanation": "Map each one-wayness sample to the corresponding execution, use exact inversion on the sampled domain, and reframe the eavesdropper transcript without changing the distribution of its guess."
+}

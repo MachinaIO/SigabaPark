@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.cipher_oracle_endpoint",
+  "title": "Cipher oracle endpoint",
+  "statement": "One bit-independent client using the actual cipher oracle gives the eager uniform-key endpoint on both bits."
+}

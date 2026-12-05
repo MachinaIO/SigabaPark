@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanRestoreTape.reverse_pivot_step",
+  "proof_type": "prove",
+  "explanation": "The clocked machine restores one pivot from a packed row, target and runtime solution vector using a full dot product and modular division."
+}

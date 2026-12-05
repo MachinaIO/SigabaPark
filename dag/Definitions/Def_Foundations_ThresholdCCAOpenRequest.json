@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAOpenRequest","title":"Validated target ciphertext selection","description":"Extracts the ordinary decryption request from a canonical bounded ciphertext vector while retaining the auxiliary request, associated data and private state.","tags":["threshold","decryption","machines"]}

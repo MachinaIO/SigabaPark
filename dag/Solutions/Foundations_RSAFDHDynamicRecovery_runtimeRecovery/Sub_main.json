@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHDynamicRecovery.runtimeRecovery",
+  "proof_type": "prove",
+  "explanation": "The same checked gcd-dispatch machine recovers the RSA challenge from a positive marked blinder and a valid candidate for arbitrary residue challenges, including nonunits."
+}

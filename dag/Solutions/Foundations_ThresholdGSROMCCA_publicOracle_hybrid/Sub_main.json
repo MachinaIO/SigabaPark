@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSROMCCA.publicOracle_hybrid", "proof_type": "prove", "explanation": "The strong-CCA client and simulated-share threshold GS challenger have exactly the same output and final AD blacklist over one shared bounded random function for each LR bit."}

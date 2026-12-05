@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleScheduledGame.stateful_security", "title": "Stateful security", "statement": "Ordinary fresh-message forgery with a distinct bounded leaf schedule reduces to the PRF distinguisher and the indexed-signature forger."}

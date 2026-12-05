@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeSimulation",
+  "title": "Optimistic exchange escrow simulation and unchecked recovery",
+  "description": "A bijective transformation of the two uniform masks and native G1 operations generate the honest escrow on a co-CDH instance; decryption of junk produces junk.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

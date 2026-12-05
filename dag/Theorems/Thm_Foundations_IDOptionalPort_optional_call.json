@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDOptionalPort.optional_call",
+  "title": "Exact external call or local continuation",
+  "statement": "A bounded external call issues exactly the selected four-channel payload, including a forwarded empty message, and leaves every register intact on a local decision."
+}

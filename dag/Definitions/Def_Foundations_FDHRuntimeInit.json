@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHRuntimeInit",
+  "title": "FDHRuntimeInit",
+  "description": "The native initializer builds the forger input, runtime image, pivot countdown and empty private cache from the actual one-wayness challenge.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

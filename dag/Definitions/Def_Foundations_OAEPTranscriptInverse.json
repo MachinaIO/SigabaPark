@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPTranscriptInverse","title":"Extraction of padded preimages from public query pairs","description":"A search over cached mask and seed queries with public reencryption, a tight candidate count, soundness and recovery on a double public hit.","tags":["foundations","rom","encryption"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisOnlineCanonical",
+  "title": "Identify GCM encryption on the guarded block oracle",
+  "description": "Every canonical request encrypts correctly with long or short IVs, partial blocks and truncated tags.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

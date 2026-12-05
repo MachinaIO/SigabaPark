@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayClosedQueue.shared_clock_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds the combined queue, replay splicer and supplied backend. The machine realizes the finite iteration on every correctly shaped queue state."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveAffine",
+  "title": "Compiled elliptic-curve chord and tangent formulas",
+  "description": "Uses finite-field straight-line tape programs to compute both affine addition formulas and encodes their output coordinates in the certified curve representation.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

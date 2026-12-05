@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ShamirBoundary",
+  "title": "Shamir root extraction for all coprime integer exponents",
+  "description": "Explicitly handles modulus one, zero exponents, and positive and negative unit exponents. The cost bound includes normalization, arithmetic, output selection, and all machine descriptions.",
+  "tags": [
+    "foundations",
+    "number-theory",
+    "machine"
+  ]
+}

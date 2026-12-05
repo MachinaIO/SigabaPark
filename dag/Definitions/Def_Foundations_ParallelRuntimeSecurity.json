@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeSecurity",
+  "title": "Adaptive PMAC with native component machines",
+  "description": "Independent evaluator keys and one sampled mask give a two-primitive bound for adaptive indexed messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinFreeze",
+  "title": "Boneh Franklin Freeze",
+  "description": "Presampling the single marked challenge header leaves the full adaptive three-port law unchanged.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

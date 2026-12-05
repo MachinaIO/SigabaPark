@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSNativeAdmission.boolean_relation_checker",
+  "proof_type": "prove",
+  "explanation": "Apply the verified admission lemma to the specified inputs."
+}

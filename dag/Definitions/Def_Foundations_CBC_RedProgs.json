@@ -1,0 +1,1 @@
+{"name": "Foundations_CBC_RedProgs", "title": "CBC mode: reduction tape programs", "description": "Tape programs of the block-cipher-adversary handler routine of the CBC reduction (Theorem 5.4): stage B with the IV, the chained rounds querying m_b[j] xor c_j, and the answer c_0 || ... || c_v.", "tags": ["implementation", "foundations", "symmetric-encryption"]}

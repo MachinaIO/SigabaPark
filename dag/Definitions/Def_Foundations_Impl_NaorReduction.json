@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_NaorReduction",
+  "title": "Naor commitment from a secure pseudorandom generator",
+  "description": "Explicit fixed-mask PRG distinguishers answer adaptive queries and have a uniform polynomial cost factor. Averaging yields hiding, and the tape construction satisfies the complete commitment specification.",
+  "tags": [
+    "foundations",
+    "commitment",
+    "reduction",
+    "prg"
+  ]
+}

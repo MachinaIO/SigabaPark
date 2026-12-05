@@ -1,0 +1,1 @@
+{"theorem": "Foundations.TripleIdealCipher.three_chain_probability", "proof_type": "prove", "explanation": "Bound the chance of d labels sharing an input/output pair by planting independent outputs at a witness subset. Outside this event each ordered pair of first and last transcript entries admits at most d middle labels. Sum these bounds over the eagerly sampled family."}

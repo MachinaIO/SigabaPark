@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleKeyExposure",
+  "title": "Adaptive probability of exposing the selected key",
+  "description": "Bounds the probability that a forward or inverse ideal-cipher query names the selected puzzle key by summing the conditional probability of first exposure.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

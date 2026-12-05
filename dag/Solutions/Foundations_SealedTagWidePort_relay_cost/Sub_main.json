@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagWidePort.relay_cost",
+  "proof_type": "prove",
+  "explanation": "Count both the preparation relay and all block calls using the compiled clocks and description sizes."
+}

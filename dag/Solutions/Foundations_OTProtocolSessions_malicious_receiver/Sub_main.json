@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OTProtocolSessions.malicious_receiver",
+  "proof_type": "prove",
+  "explanation": "A single-session statistical simulation by a one-query receiver simulator extends to adaptive sessions and the total number of extracted queries is bounded by the session count."
+}

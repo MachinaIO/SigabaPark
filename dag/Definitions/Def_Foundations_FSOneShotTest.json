@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSOneShotTest",
+  "title": "Adaptive ROM advantage with a stateful single-use computational-HVZK oracle",
+  "description": "The actual challenger flag is carried through the adaptive run. The ROM advantage is bounded by the commitment-programming term and the dyadic hybrid factor times this stateful test advantage.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

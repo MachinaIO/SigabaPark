@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostPost",
+  "title": "IDHostPost",
+  "description": "Dynamic lookup of the commitment and both challenge-response pairs followed by the supplied extractor machine.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAHistoryProjection","title":"AD-only local history for the ordinary CCA simulator","description":"Projects complete adaptive transcripts to the reduced history, preserving all outputs when only the ordinary challenger retains the target ciphertexts.","tags":["threshold","decryption","reduction"]}

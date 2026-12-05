@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateCountRecover",
+  "title": "Aggregate recovery from the native selected row count",
+  "description": "A bounded unary-to-binary tape program feeds the modular inverse and correction removal machines with the final count, signature and accumulated point.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

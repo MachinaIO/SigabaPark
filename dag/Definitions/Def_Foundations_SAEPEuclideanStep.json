@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPEuclideanStep","title":"Euclidean witness elimination for short affine RSA recovery","description":"Reduces a bounded hidden high-block congruence to one modulo its slope and reconstructs a witness by exact division.","tags":["foundations","rsa","encryption"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ComposePairPrinter.native_bound",
+  "title": "Native hash-then-PRF bound using a costed UHF adversary",
+  "statement": "Equation (7.19) with a clocked forwarding reducer, a costed pair printer in the actual UHF experiment, and the supplied wire encoders."
+}

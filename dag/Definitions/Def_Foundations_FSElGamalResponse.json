@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSElGamalResponse",
+  "title": "Unique accepting Schnorr responses at signed ElGamal addresses",
+  "description": "The input is the complete captured batch. Selection checks the proof under the saved challenge and binds the public key, both ciphertext components, and the commitment to the saved address. Schnorr uniqueness covers repeated addresses and rules out another accepted ciphertext at the challenge address.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

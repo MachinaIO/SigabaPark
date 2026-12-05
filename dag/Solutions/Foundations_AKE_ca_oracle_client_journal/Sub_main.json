@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_oracle_client_journal",
+  "proof_type": "prove",
+  "explanation": "Ca oracle client journal using the underlying AKECAOracleClient theorem."
+}

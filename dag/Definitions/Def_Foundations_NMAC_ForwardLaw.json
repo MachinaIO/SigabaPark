@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardLaw", "title": "Simulation law for the NMAC outer-PRF forwarding reduction", "description": "Proves the semantics of deferred key sampling and bounded replies for the outer PRF hop.", "tags": ["foundations", "prf", "nmac", "machine"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SchnorrID.eav_spec", "proof_type": "prove", "explanation": "The sampling hypothesis bounds the security parameter by the sampling width. Apply the bounded-prefix wrapper, the explicit machine implementation and the rewinding reduction under LawsC."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.HeaderBudget.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "One concrete ordinary CCA machine realizes the authenticated-header experiment in both challenge worlds and has uniformly polynomial cost in the input sizes."
+}

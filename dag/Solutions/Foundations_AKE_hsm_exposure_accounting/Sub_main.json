@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.hsm_exposure_accounting",
+  "proof_type": "prove",
+  "explanation": "Hsm exposure accounting using the underlying AKEPartner theorem."
+}

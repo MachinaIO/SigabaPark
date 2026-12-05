@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOnlineCanonical.valid_verification",
+  "title": "Identify actual GCM tag verification on the word machine",
+  "statement": "Every canonical attempt returns the equality bit with the truncated tag of the submitted associated data and ciphertext."
+}

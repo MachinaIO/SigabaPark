@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenNonceException",
+  "title": "Boneh Boyen Nonce Exception",
+  "description": "A certified fresh signature gives a master-message solution, a polynomial correction solution, or an unqueried message whose nonce agrees with the polynomial. The total probability of guessing a previously unread nonce after adaptive signing is at most the reciprocal field order.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

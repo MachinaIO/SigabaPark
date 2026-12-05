@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPublicMachine",
+  "title": "Sig Challenge IDPublic Machine",
+  "description": "Initialize a verifier from the primitive input and mount it beside the signing oracle.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

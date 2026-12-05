@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveReplay.generatedForgery",
+  "proof_type": "prove",
+  "explanation": "The generated-key ROM forgery indicator has the exact law of a bounded reveal-tree replay using the native machine coins and keys in the support of the real generator."
+}

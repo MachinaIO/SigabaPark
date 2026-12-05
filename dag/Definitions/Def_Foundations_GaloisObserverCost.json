@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisObserverCost",
+  "title": "Charge both GCM ports to block-cipher security",
+  "description": "The difference between real and permutation experiments for the two native ports satisfies the concrete indistinguishability bound.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ROMSigncryption",
+  "title": "ROM signcryption and sender-corruption games",
+  "description": "Ciphertext integrity, CCA confidentiality and sender-corruption forward secrecy with one persistent public random oracle.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signcryption"
+  ]
+}

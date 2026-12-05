@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTerminalLocality.old_contract_impossible", "title": "Finite-clock obstruction to unrestricted terminal decoding", "statement": "For modulus 35 and high-block parameter one, arbitrary predictor-answer lengths prevent any fixed-clock decoder from satisfying the unrestricted contract."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignIntegrity.ciphertext_integrity_law", "proof_type": "prove", "explanation": "A strong signature adversary has exactly the ciphertext integrity winning distribution after identity selection."}

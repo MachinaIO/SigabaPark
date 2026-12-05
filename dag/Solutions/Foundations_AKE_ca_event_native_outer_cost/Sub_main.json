@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_event_native_outer_cost",
+  "proof_type": "prove",
+  "explanation": "Ca event native outer cost using the underlying AKECAAdaptivePorts theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FeistelRoundTape",
+  "title": "Deterministic tape evaluation of a keyed Feistel round",
+  "description": "Deterministic tape evaluation of a keyed Feistel round.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

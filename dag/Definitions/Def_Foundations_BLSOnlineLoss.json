@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSOnlineLoss","title":"Adaptive bounded-sampling loss for BLS","description":"A pointwise survival factor per sample yields a multiplicative success bound for any adaptive BLS forger using the private table.","tags":["foundations","signature","random-oracle","reduction"]}

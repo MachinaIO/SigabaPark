@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAUnitAverage",
+  "title": "Lossless averaging over RSA unit challenges",
+  "description": "Averaging the failure probabilities separately at every modulus transfers the original unit success exactly if the all-residue machine succeeds on every nonunit.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "security-reduction"
+  ]
+}

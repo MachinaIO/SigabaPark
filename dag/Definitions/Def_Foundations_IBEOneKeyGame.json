@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEOneKeyGame",
+  "title": "One-key success probability in the ten-input IBE game",
+  "description": "Computes the distinguishing advantage of the legal one-extraction client in a uniform random function using the underlying IBE decryption law.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

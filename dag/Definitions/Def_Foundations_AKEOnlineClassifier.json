@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineClassifier",
+  "title": "OnlineTTP partner classification from serialized public traffic",
+  "description": "The classifier recovers the enrollment status, the nonce pair, the peer and ticket, and the public issuance index. For honest peers, the first completion for an issuance is fresh; a compatible later completion can consume its session index. Both delivery orders use the same rule.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

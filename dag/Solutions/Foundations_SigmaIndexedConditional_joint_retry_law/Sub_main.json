@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIndexedConditional.joint_retry_law",
+  "proof_type": "prove",
+  "explanation": "Project the indexed physical queue to the joint distribution of outstanding sessions."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQCheckedFork.packet_extractor_uniform",
+  "proof_type": "prove",
+  "explanation": "Compiled extraction from two arbitrary packets accepted by the checked GQ machine with shared key and commitment and distinct challenges."
+}

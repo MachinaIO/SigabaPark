@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Yao.obliviousC_uniform", "proof_type": "prove", "explanation": "Instantiate the corrected-law hybrid inequality with the explicit uniformly polynomial one-shot reductions."}

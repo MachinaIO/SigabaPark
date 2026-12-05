@@ -1,0 +1,1 @@
+{"name":"Foundations_ConversationNativeForkBound","title":"Native repeated-impersonation witness bound","description":"Bounds the real attack by the success of a public-key tape witness extractor and one-conversation tests, including transcript and challenge-vector sampling errors.","tags":["foundations","identification","machines"]}

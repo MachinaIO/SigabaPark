@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdBLSGroupSlopes.kernel_slope_tape", "title": "Compile the runtime grouped solver output into the actual tape of per-row public-key slopes.", "statement": "Compile the runtime grouped solver output into the actual tape of per-row public-key slopes."}

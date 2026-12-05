@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSFixedProof",
+  "title": "VESSFixed Proof",
+  "description": "The shape test reconstructs the unique fixed-width candidate from the decoded fields and compares its serialization with the entire input word.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

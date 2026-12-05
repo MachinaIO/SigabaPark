@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltCollisionSecurity", "title": "Salted signature security against two raw adversaries", "description": "Ordinary salted forgery security against a raw signature adversary and raw TCR adversary", "tags": ["foundations", "cryptography", "signatures"]}

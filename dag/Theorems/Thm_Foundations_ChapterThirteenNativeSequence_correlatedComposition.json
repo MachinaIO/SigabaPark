@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ChapterThirteenNativeSequence.correlatedComposition",
+  "title": "A native three-machine composition preserves each sampled record through its routing and terminal stages on the true sampling support",
+  "statement": "A native three-machine composition preserves each sampled record through its routing and terminal stages on the true sampling support."
+}

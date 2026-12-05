@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeReply",
+  "title": "Typed forwarding and derived-key encryption with the nonce history restored",
+  "description": "Typed forwarding and derived-key encryption with the nonce history restored.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

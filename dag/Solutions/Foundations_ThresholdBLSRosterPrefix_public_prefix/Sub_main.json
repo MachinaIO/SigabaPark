@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRosterPrefix.public_prefix", "proof_type": "prove", "explanation": "A bounded parser restricts the sampled public roster to the runtime selection length."}

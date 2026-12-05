@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashBidMachine.public_increment", "proof_type": "prove", "explanation": "Section 8.12. The tape program increments the encoded modular bid component and preserves the hash digest. Its uniform polynomial cost depends on modulus width and digest bound, and is independent of the original bid and opening."}

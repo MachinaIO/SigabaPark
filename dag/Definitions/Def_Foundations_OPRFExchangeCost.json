@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OPRFExchangeCost",
+  "title": "Uniform cost of the multiround exchange",
+  "description": "Uniform cost of the entire exchange including parsing, state routing, both private parties, all alternating rounds and the receiver's final step.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

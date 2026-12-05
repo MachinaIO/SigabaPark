@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSConversationInstall",
+  "title": "Native installation of an encoded zero-knowledge conversation",
+  "description": "Native installation of an encoded zero-knowledge conversation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

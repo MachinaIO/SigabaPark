@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSPublicVerify.public_hash_verification",
+  "title": "Public hash verification",
+  "statement": "Verification queries the ordinary public oracle at the serialized commitment and salt; every honest dealer proof is accepted with probability one and the public query is logged."
+}

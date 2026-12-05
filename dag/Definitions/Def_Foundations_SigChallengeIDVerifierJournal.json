@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDVerifierJournal",
+  "title": "Fresh native verifier challenge and retained row",
+  "description": "Uses explicit coin instructions to generate the challenge and returns exactly the value retained with the session phase.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

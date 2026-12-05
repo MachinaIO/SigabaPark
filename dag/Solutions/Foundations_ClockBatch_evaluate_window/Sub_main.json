@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ClockBatch.evaluate_window", "proof_type": "prove", "explanation": "Compose the binary divider, saturating slot enumerator, dynamic PRF request packer, and bounded reentrant evaluation loop. Each PRF argument is generated from the runtime key and the next binary slot."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_ImplCore","title":"Assembling the five Yao machines with three explicit token algorithms","description":"Installs the verified Encode, Decode and Reverse machines. Raw honest-input laws for the two supplied Garble and Eval machines suffice for every field of LawsC. The assembly has an exact additive cost.","tags":["foundations","garbling","machines"]}

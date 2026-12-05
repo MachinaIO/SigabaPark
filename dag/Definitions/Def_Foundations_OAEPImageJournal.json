@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPImageJournal","title":"Native independent challenge image and replay journal","description":"The accepted challenge subroutine samples and returns one image while writing precisely that ciphertext to the replay journal on tape.","tags":["foundations","rom","encryption"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FreshNonceHybrid.derived_key_game",
+  "proof_type": "prove",
+  "explanation": "Condition on previously used nonces, factor out the fresh coordinate of the completed random table, and induct on the adversary program."
+}

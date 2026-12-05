@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndABIRuns",
+  "title": "AND protocol machine laws",
+  "description": "All five standard machine calls produce the prescribed composition of their branch outputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

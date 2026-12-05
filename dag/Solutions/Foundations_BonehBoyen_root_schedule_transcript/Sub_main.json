@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.root_schedule_transcript",
+  "proof_type": "prove",
+  "explanation": "Both public root-schedule responders reproduce their scalar reference signing journals, with explicit exceptional requests."
+}

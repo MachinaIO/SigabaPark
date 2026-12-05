@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceExposeMachine",
+  "title": "Costed adaptive left-or-right challenger with nonce publication",
+  "description": "Costed adaptive left-or-right challenger with nonce publication.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

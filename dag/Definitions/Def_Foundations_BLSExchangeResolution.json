@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeResolution",
+  "title": "Optimistic BLS exchange with contract-bound resolution",
+  "description": "Tracy verifies both BLS signatures and routes each to the counterparty named in the contract, for every subgroup-valid escrow accepted by Bob.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

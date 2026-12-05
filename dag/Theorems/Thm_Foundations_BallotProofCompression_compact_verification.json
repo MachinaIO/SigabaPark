@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BallotProofCompression.compact_verification",
+  "title": "Verification equivalence for compact and expanded encrypted-bit ballots",
+  "statement": "Verification equivalence for compact and expanded encrypted-bit ballots."
+}

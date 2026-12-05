@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashCollision.root_probability",
+  "title": "Each collision of the RSA unit-group hash yields a root of the challenge",
+  "statement": "For every joint challenge and collision-candidate law, applying the explicit Bezout formula succeeds at least as often as the pair collides. This is the algebraic unit-challenge reduction in Theorem 10.7."
+}

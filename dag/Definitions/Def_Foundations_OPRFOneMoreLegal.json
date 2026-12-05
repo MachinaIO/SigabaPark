@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFOneMoreLegal","title":"Legality of online one-more DH challenge indices","description":"Shows that every pair emitted on a supported path of the adaptive receiver reduction references an actual challenge in the target ledger.","tags":["foundations","oprf","random-oracle"]}

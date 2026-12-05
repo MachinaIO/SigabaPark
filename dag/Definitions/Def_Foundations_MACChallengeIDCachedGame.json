@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDCachedGame",
+  "title": "MACChallenge IDCached Game",
+  "description": "Identify execution of the native cached adapter inside the actual MAC verification-query experiment.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

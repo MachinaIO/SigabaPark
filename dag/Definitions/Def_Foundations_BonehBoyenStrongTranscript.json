@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenStrongTranscript",
+  "title": "Interpolation at the master, signing and forgery coordinates",
+  "description": "The polynomial and function experiments agree jointly on the master coordinate, adaptive signatures and final forgery coordinate.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

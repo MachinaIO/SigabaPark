@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisPrivateBoot.hash_key",
+  "proof_type": "prove",
+  "explanation": "Return the public input while storing the actual reserved-block reply in private machine state."
+}

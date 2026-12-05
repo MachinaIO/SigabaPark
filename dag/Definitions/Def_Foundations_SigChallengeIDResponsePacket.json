@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDResponsePacket",
+  "title": "Sig Challenge IDResponse Packet",
+  "description": "Stage a signing call only for an enabled prover and the selected challenge width.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

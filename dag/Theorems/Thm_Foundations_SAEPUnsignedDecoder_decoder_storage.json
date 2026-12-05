@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPUnsignedDecoder.decoder_storage", "title": "Bit bounds and stack storage for unsigned descent", "statement": "Every reachable frame fits the register width and the encoded return stack occupies at most a fixed number of bits per descent round."}

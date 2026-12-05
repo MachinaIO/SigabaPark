@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagWidePort.canonical_pad",
+  "title": "Assemble the serialized wide-pad reply",
+  "statement": "On a canonical IV with positive primitive input width, the real online response is the typed wide PRF value."
+}

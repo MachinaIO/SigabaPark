@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACIdealAddresses",
+  "title": "CMACIdeal Addresses",
+  "description": "Charge the CBC prefix loss and all address collisions to a transcript produced by an independent random function on raw messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

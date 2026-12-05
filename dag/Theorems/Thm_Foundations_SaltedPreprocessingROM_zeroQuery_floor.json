@@ -1,0 +1,1 @@
+{"name": "Foundations.SaltedPreprocessingROM.zeroQuery_floor", "title": "Zero-query floor in salted inversion with preprocessing", "statement": "A zero-query online inverter in Definition 18.3 succeeds with probability at least the reciprocal dictionary size. A bound purely proportional to Q therefore requires a positive-query convention."}

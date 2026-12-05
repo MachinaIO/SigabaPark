@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_IndexTape", "title": "Tape program recognizing threshold index sets", "description": "Tape program recognizing threshold index sets. Includes round_run, code_run, shape_code, count_code.", "tags": ["foundations", "threshold", "machine"]}

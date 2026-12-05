@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_CPALaw", "title": "The law of B_cpa's main handler routine", "description": "law_main: on layout q [] (encS ko) the main routine realizes oj0, the emulated challenger EtM.cpaEmu with S(k_m, .), against any host oracle with bounded answers.", "tags": ["reduction", "foundations", "authenticated-encryption", "turing-machines"]}

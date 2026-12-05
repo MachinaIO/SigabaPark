@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AccumulatorPower",
+  "title": "Costed modular multiply-and-power machine",
+  "description": "A deterministic 42-tape machine evaluates b times a to the k modulo n with all four operands supplied in framed binary form.",
+  "tags": [
+    "foundations",
+    "accumulator",
+    "machines"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_adaptive_mac_verification",
+  "title": "Adaptive OnlineTTP accepted-miss extraction",
+  "statement": "For a clocked adversary the probability of an accepted fresh ticket is bounded by that of a verification win in the recipient-indexed MAC monitor."
+}

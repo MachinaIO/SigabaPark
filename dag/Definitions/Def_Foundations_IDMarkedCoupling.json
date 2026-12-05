@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedCoupling",
+  "title": "Joint whole-run coupling of the public marked game",
+  "description": "The external challenger retains its complete state. All nonselected verifier states are the projections of the local slot bank.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

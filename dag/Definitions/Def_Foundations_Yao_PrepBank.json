@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepBank","title":"Successful-query Yao wire-record bank machine","description":"Splits the one-shot seed and materializes a fixed-width indexed bank of all wire records, retaining the circuit and host cache with polynomial cost.","tags":["foundations","garbling","machines"]}

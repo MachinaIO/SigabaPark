@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherPaths",
+  "title": "Components of a cyclic matching with no three-edge path",
+  "description": "Components of a cyclic matching with no three-edge path.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

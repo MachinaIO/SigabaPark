@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPDigestBound","title":"Guarded OAEP fresh data-mask validation bound","description":"Bounds acceptance by the inverse digest space on an unexposed data-mask coordinate of the shared bit-string oracle.","tags":["foundations","rom","encryption"]}

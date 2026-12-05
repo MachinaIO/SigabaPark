@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBudgetPoly",
+  "title": "Polynomial resource bounds for relation-indexed games",
+  "description": "The index may contain arbitrary statement and witness types.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

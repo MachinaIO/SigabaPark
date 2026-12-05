@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPDigestBound.validation_bound", "title": "Fresh OAEP data-mask validation probability", "statement": "The actual shared-oracle call passes canonical validation with probability at most the inverse digest space."}

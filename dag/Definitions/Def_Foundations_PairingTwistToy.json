@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PairingTwistToy",
+  "title": "Twist arithmetic certificate for the order-three fixture",
+  "description": "Explicit three-point addition and scalar multiplication tables instantiate the twist law needed by quadratic public encryption and optimistic escrow simulation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

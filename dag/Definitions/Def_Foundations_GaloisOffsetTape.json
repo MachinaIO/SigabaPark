@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisOffsetTape",
+  "title": "Compile an arbitrary public inc32 offset",
+  "description": "The fixed-width addition keeps the high 96 bits unchanged and wraps the low 32 bits.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

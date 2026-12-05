@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDHonest",
+  "title": "GQIDHonest",
+  "description": "The actual honest transcript distribution and unconditional completeness of GQ for the specified challenge range.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

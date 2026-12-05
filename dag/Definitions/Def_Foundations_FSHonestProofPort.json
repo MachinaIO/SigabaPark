@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSHonestProofPort",
+  "title": "Physical one-query Fiat\u2013Shamir prover with private retained witness state",
+  "description": "Physical one-query Fiat\u2013Shamir prover with private retained witness state.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

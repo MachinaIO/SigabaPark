@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrSessionAccess",
+  "title": "Read and retire a dynamically selected private OR state",
+  "description": "Read and retire a dynamically selected private OR state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.native_public_verification_adapter",
+  "title": "Native public verification adapter",
+  "statement": "Initialize a verifier from the primitive input and mount it beside the signing oracle."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignPublicStop.public_signature_forgery", "proof_type": "prove", "explanation": "The public stopping event gives a freshly verified strong signature, with success exactly equal to its probability."}

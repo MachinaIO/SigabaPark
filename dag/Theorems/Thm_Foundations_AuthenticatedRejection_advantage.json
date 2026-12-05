@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AuthenticatedRejection.advantage",
+  "title": "CCA distinguishing bound from rejecting fresh decryption queries",
+  "statement": "For either CCA query regime, the real distinguishing advantage is at most the rejecting-game advantage plus the two rejecting experiments\u2019 probabilities of a fresh accepted decryption. First game hop of Boneh\u2013Shoup Theorem 9.1."
+}

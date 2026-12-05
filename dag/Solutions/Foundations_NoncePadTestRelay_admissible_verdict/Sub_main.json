@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadTestRelay.admissible_verdict",
+  "proof_type": "prove",
+  "explanation": "Each canonical candidate tuple invokes the backend on nonce concatenated with message, compares its actual response with the candidate, and retains the backend state."
+}

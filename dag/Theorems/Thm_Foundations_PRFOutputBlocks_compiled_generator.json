@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PRFOutputBlocks.compiled_generator",
+  "title": "Compiled generator and exact fixed-schedule experiment laws",
+  "statement": "For every PRF and every injective schedule, the explicitly costed generator outputs the concatenation of the evaluations. Its challenge laws match both fixed-schedule oracle experiments."
+}

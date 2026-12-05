@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSUnframe.unframe_words", "proof_type": "prove", "explanation": "Remove exactly one tuple layer, preserving empty words and rejected answers."}

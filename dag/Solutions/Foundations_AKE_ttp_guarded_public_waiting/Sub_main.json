@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_guarded_public_waiting",
+  "proof_type": "prove",
+  "explanation": "The full waiting and corrupt-roster invariant survives all seven channels of every guarded ciphertext hybrid and gives the public classifier on a reachable completion."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashAuthGame.machine_security",
+  "proof_type": "prove",
+  "explanation": "The explicit signer and verifier are perfectly correct. Every one-time machine forger succeeds with probability at most epsilon. The implementation cost includes both clocks and descriptions."
+}

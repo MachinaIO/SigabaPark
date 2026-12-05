@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.general_kdf_five_hybrid_budget",
+  "proof_type": "prove",
+  "explanation": "The general product-domain KDF hybrid charges the graph loss only on KDF terms and includes the pairing comparator cost."
+}

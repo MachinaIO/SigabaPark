@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisByteTape.ghash",
+  "title": "Costed byte-input GHASH machine for equation (9.18)",
+  "statement": "For public byte counts below 2^64, the bit machine pads the associated data and ciphertext separately, appends both 64-bit big-endian byte counts, and evaluates their GHASH polynomial in the specified binary quotient. Its explicit cost bound uses the number of absorbed blocks including the length block."
+}

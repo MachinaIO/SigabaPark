@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSlotWorker",
+  "title": "Boneh Boyen Slot Worker",
+  "description": "The bounded worker returns the signed quotient and its schedule tag on a framed row.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

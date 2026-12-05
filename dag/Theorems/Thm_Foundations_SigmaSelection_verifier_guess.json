@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaSelection.verifier_guess",
+  "title": "Guessing the successful verifier",
+  "statement": "Lemma 19.6, probability step. Guessing a uniform verifier index independently divides the successful output probability by the number of verifiers."
+}

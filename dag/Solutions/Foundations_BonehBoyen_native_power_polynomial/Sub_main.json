@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_power_polynomial",
+  "proof_type": "prove",
+  "explanation": "Public powers read from either native signature hardness ticket evaluate a polynomial commitment of the specified degree."
+}

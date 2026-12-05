@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateLocal.local_draw",
+  "proof_type": "prove",
+  "explanation": "For a well-formed slot label the dispatched machine samples the actual verifier with the public key and that slot's saved private state."
+}

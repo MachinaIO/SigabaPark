@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ROMKDF.queryGuessBound_uniform", "proof_type": "prove", "explanation": "Theorem 8.10 at the level of the explicit KDF machine and ROM distinguisher: the distinguishing advantage is bounded by success of the simulated query list, and by Q times success of a fixed list slot. The oracle-free tape compilation of the list simulator is a separate claim."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisLaneSecurity.bounded_distance",
+  "proof_type": "prove",
+  "explanation": "For any transcript event, the distinguishing gap under one shared uniform primitive is bounded by the ideal probability of a used or reserved high lane."
+}

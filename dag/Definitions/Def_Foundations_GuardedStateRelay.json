@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedStateRelay",
+  "title": "Guarded State Relay adaptive relay",
+  "description": "A native stateful packet encoder forwards adaptive requests while retaining the serialized state.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

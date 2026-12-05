@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_OneShotLocal","title":"Yao one-shot hybrid after prefetching host responses","description":"Maps the serialized prefix table back to each host point and proves the local answer law equals the step hybrid for every host, including malformed-length host responses and colliding row identifiers.","tags":["foundations","garbling","reduction","probability"]}

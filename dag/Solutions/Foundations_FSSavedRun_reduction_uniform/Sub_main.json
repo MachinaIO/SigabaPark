@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSavedRun.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Record the live continuation and incoming state at every external call of the one original run. For any slot, the joint law of the prefix, reply and eventual outcome is identical to pausing before that slot, sampling its reply, and running the saved continuation with fresh private randomness. This keeps correlations between slots."
+}

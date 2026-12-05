@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.serialized_partner_completions",
+  "proof_type": "prove",
+  "explanation": "Serialized partner completions using the underlying AKEPublicClassifier theorem."
+}

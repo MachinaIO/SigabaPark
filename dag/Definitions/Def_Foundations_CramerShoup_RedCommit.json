@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedCommit", "title": "Preparing a target commitment and installing the returned hash key", "description": "Two explicit tape machines prepare the target and saved exponents, then derive the real game state using the returned key. Both have uniform polynomial cost bounds.", "tags": ["foundations", "cramer-shoup", "reductions"]}

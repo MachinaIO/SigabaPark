@@ -1,0 +1,1 @@
+{"name": "Foundations_HKDFChain", "title": "HKDF-Expand with feedback and a one-octet block counter (§8.10.5)", "description": "HKDF-Expand with feedback and a one-octet block counter (§8.10.5)", "tags": ["primitive", "foundations", "cryptography"]}

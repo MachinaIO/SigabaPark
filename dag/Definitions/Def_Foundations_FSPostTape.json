@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSPostTape",
+  "title": "Costed tape assembly for programmable ROM transcript packets",
+  "description": "The explicit tape program decodes a nested conversation and returns the proof, framed hash address, and programmed challenge with a uniform quadratic cost bound.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPUnsignedDecoder.unsigned_stack_recovery", "title": "Fixed-clock unsigned Euclidean reconstruction", "statement": "Two iterations of modulus bit length implement unsigned descent and ascent with the same answer as the signed affine short-witness solver."}

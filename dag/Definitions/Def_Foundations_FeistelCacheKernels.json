@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelCacheKernels",
+  "title": "Local keyed evaluation and memoized random evaluation on native tapes",
+  "description": "Local keyed evaluation and memoized random evaluation on native tapes.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

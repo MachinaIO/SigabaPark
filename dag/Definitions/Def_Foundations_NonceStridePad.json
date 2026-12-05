@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceStridePad",
+  "title": "Full pad semantics of counter mode on partial final blocks",
+  "description": "Full pad semantics of counter mode on partial final blocks.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

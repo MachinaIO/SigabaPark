@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SuffixPlantedSlot",
+  "title": "A native base-PRF tester at one cascade hybrid cell",
+  "description": "A native base-PRF tester at one cascade hybrid cell.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

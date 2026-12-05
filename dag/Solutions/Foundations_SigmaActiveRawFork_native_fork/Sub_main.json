@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveRawFork.native_fork",
+  "proof_type": "prove",
+  "explanation": "The two fresh challenge tapes share the private probing history and all remaining source coins. The actual extractor receives the two raw responses."
+}

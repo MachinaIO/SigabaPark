@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_adaptive_mac_verification",
+  "proof_type": "prove",
+  "explanation": "For a clocked adversary the probability of an accepted fresh ticket is bounded by that of a verification win in the recipient-indexed MAC monitor."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.reachable_journal_storage",
+  "proof_type": "prove",
+  "explanation": "Bound the actual signing transcript during an adaptive run by the signer clock and the identification adversary clock."
+}

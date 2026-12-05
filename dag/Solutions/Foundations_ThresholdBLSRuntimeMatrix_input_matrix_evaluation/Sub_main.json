@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRuntimeMatrix.input_matrix_evaluation", "proof_type": "prove", "explanation": "Evaluate the runtime dense matrix and vector in a shared dot-product loop."}

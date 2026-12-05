@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACCallerPackage",
+  "title": "Packaged CMAC verification and complete-block forgery with the single-key tag table",
+  "description": "Packaged CMAC verification and complete-block forgery with the single-key tag table.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

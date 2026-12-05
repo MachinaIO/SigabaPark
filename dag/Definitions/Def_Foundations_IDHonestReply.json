@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHonestReply",
+  "title": "Reachable ordinary-verifier and transcript bounds",
+  "description": "The honest transcript budget charges both prover machines and the first verifier machine. At most one handle is ever allocated by the external slot.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

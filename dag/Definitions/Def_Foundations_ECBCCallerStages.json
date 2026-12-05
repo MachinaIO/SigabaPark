@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCCallerStages",
+  "title": "Split one serialized ECBC key into independent halves and route the two jobs",
+  "description": "Split one serialized ECBC key into independent halves and route the two jobs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

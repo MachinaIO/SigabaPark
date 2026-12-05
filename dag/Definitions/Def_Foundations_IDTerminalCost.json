@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDTerminalCost",
+  "title": "Full terminal wrapper cost in original parameters",
+  "description": "The larger internal query clock covers the synthetic terminal request. The output capacity uses the original session parameters, avoiding a circular bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

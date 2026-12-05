@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_MachCommon", "title": "Common words of the RSA trapdoor machines", "description": "natWord equals the little-endian toBits of the tape programs; the secret-key word skWord (n in 2l bits, then d in 2l + size e bits) shared by the RSA trapdoor machines.", "tags": ["foundations", "rsa", "machines"]}

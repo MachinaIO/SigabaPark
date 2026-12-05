@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQDirectCost.compiled_cost",
+  "proof_type": "prove",
+  "explanation": "Public widths, exponent size and three-channel attacker cost suffice for one uniform polynomial."
+}

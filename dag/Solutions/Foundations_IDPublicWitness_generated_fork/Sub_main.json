@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPublicWitness.generated_fork",
+  "proof_type": "prove",
+  "explanation": "Boneh\u2013Shoup, Lemma 19.17. The compiled inverter constructs the ID and Sigma headers on tape, generates transcripts before impersonation and performs the two-pass extraction. The square is taken after honest key generation."
+}

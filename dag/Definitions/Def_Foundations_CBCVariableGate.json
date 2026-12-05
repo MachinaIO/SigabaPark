@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCVariableGate",
+  "title": "Alignment and length guard for variable-block-count CBC oracle queries",
+  "description": "Alignment and length guard for variable-block-count CBC oracle queries.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

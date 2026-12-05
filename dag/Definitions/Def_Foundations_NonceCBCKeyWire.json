@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCKeyWire",
+  "title": "Encoding and splitting independent CBC and PRF keys",
+  "description": "Encoding and splitting independent CBC and PRF keys.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

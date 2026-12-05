@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSigningQuery","title":"Full adaptive signing query port","description":"Implements the active, rejected and inactive signing paths against the real single-channel signer, preserving the joint host state.","tags":["threshold","signature","machines"]}

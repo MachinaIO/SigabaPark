@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.graph_kdf_experiment",
+  "proof_type": "prove",
+  "explanation": "The element-only selective simulator uses a graph-distributed KDF ticket directly without rejection."
+}

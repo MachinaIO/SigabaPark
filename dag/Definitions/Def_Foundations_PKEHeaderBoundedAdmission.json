@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderBoundedAdmission",
+  "title": "Uniform bounds for authenticated-header query parsing",
+  "description": "Bounded canonical-query recognition. Enumerating only lengths up to the adversary clock gives a polynomial program even for sparsely encoded, arbitrarily large declared message lengths.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

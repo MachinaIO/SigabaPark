@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPOriginalCompletion.original_sparse", "proof_type": "prove", "explanation": "After sampling the RSA modulus the original SAEP+ CCA game admits sparse checksum validation with the stated clock loss."}

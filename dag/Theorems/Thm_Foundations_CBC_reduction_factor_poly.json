@@ -1,0 +1,1 @@
+{"name": "Foundations.CBC.reduction_factor_poly", "title": "Uniform polynomial bound on the CBC forwarding factor", "statement": "The same coefficient and degree bound the explicit CBC forwarding factor for every parameter tuple and challenge bit."}

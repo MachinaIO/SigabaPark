@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMMixedLogBound.nativeClock",
+  "proof_type": "prove",
+  "explanation": "The mixed decision and hash client logs at most its native clock many public queries, and their framed encoding has the displayed quadratic length bound."
+}

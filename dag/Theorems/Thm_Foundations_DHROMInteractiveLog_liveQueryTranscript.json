@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMInteractiveLog.liveQueryTranscript",
+  "title": "Recording public ROM addresses in an interactive DH client preserves its full joint output and the state of every live decision oracle",
+  "statement": "Recording public ROM addresses in an interactive DH client preserves its full joint output and the state of every live decision oracle."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCIAdapter",
+  "title": "Selected plaintext and invalid request conversion to the CI host",
+  "description": "Selected plaintext and invalid request conversion to the CI host for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

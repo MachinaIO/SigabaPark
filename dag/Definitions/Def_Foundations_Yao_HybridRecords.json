@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridRecords","title":"Fixed-stride Yao hybrid wire records","description":"Compiles the fixed-layout wire bank from permutation bits, clear-wire frames, keys and ideal masks, including wire comparisons with the hybrid index and a polynomial operation count.","tags":["foundations","garbling","reduction","machines"]}

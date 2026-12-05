@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTPublicationBridge",
+  "title": "PRF replacement for a published encrypted database",
+  "description": "Boneh–Shoup §11.6.4. Replace the real PRF's item keys by independent uniform blocks in the published ciphertext database. The adversary can see the keys at any fixed disclosed indices; all encryptions run on the same compiled randomized machine with independent coins.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

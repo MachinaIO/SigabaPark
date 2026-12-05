@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBESelectiveGrowth",
+  "title": "Negligibility transfer for selective IBE birthday accounting",
+  "description": "A polynomial factor times a negligible selective advantage plus the birthday correction remains negligible for super-polynomial identity spaces.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

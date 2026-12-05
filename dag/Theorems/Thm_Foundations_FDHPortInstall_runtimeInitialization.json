@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHPortInstall.runtimeInitialization",
+  "title": "TDP challenge initialization with a cache capacity counter",
+  "statement": "The native TDF challenge input initializes the full inversion state, including the public key, challenge image, guessed pivot and unary free-slot count."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_HybridROMCache","title":"Polynomial tape lookup in the encapsulation reduction's lazy oracle","description":"Realizes lookup of a bounded ROM table by a clocked oracle-free machine, with an explicit presence flag.","tags":["foundations","rom","machines"]}

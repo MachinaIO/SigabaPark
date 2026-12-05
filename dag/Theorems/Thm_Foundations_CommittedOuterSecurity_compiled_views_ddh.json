@@ -1,0 +1,1 @@
+{"name": "Foundations.CommittedOuterSecurity.compiled_views_ddh", "title": "DDH bound for the two native committed-circuit views", "statement": "Combines both finite-precision transcript endpoints with the gate-indexed one-challenge reduction."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.unrestricted_registration_domain",
+  "proof_type": "prove",
+  "explanation": "Unrestricted registration domain using the underlying AKERegistrationDomains theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceWordGame",
+  "title": "Native nonce-MAC word queries and typed signing histories",
+  "description": "Every native word adversary induces an adaptive typed query program of depth at most its clock. Against a signer and verifier implementing the tag table its strong-forgery law agrees with the logged typed experiment on all word requests and candidate outputs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

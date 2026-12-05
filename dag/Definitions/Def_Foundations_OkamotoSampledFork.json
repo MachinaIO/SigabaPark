@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSampledFork",
+  "title": "The active Okamoto fork with native external-base key generation and finite-key statistical loss",
+  "description": "The active Okamoto fork with native external-base key generation and finite-key statistical loss.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

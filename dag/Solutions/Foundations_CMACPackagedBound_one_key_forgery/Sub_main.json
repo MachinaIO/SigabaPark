@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACPackagedBound.one_key_forgery",
+  "proof_type": "prove",
+  "explanation": "Single-key complete-block CMAC forgery against the underlying block function."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialSemantic.faithful_trial",
+  "proof_type": "prove",
+  "explanation": "The machine preserves both the terminal forgery and the real signing log."
+}

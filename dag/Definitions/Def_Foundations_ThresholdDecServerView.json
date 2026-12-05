@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecServerView","title":"Indexed server view in the threshold CCA simulator","description":"The setup reply projects indexed shares while local decryption consumes raw keys. Opening all servers agrees with the erased-key simulator on every well-formed AD and arbitrary ciphertext.","tags":["threshold","encryption","security"]}

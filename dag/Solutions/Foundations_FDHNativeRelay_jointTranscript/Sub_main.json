@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHNativeRelay.jointTranscript",
+  "proof_type": "prove",
+  "explanation": "Fixed-key ROM FDH preimage simulation on native tapes. For adaptive hash and signing queries, the TDP forward evaluator and shared root host reproduce the real transcript, including both histories, with zero statistical loss."
+}

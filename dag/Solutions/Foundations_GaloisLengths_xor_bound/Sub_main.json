@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisLengths.xor_bound",
+  "proof_type": "prove",
+  "explanation": "Show that the two input lengths separate transcripts of different shape and that zero-padding is injective at each fixed length. Bound the number of keys where the nonconstant polynomial difference evaluates to the prescribed field element."
+}

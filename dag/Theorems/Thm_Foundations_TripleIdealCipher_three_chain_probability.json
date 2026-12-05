@@ -1,0 +1,1 @@
+{"name": "Foundations.TripleIdealCipher.three_chain_probability", "title": "Three-chain probability under adaptive ideal-cipher queries", "statement": "For every cutoff d the chance of querying a three-edge chain for independent secret labels is at most d*q^2/k^3+n^2*choose(k,d)/n^d, for k keys and n blocks."}

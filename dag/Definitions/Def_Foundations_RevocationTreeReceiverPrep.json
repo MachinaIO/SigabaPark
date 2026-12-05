@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeReceiverPrep",
+  "title": "Subset-cover receiver request packing",
+  "description": "Parses a selected header and packed device key array, extracts the selected slot, and prepares the two-stage decryption request.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.bounded_stopped_ticket_acceptance",
+  "title": "Bounded stopped ticket acceptance",
+  "statement": "The native target event transfers to the stopped dispatcher with explicit clock loss."
+}

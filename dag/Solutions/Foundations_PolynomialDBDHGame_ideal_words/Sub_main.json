@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PolynomialDBDHGame.ideal_words",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PolynomialDBDHGame.ideal_word_law law to the parameters of the statement."
+}

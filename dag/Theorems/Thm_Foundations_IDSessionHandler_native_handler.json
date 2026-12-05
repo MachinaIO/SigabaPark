@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDSessionHandler.native_handler",
+  "title": "Stateful oracle law for the compiled request engine",
+  "statement": "Input is the original query and persistent state. Both directions use the native tape frame encoding, with an explicit limit on external answer bits."
+}

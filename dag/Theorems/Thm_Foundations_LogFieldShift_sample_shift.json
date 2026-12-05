@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.LogFieldShift.sample_shift",
+  "title": "Prime-field discrete-log randomization machine",
+  "statement": "For every encoded prime-field challenge and coin width the polynomial-cost tape machine returns the shifted challenge and the fair offset used."
+}

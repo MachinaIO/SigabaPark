@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_LeftoverKDF",
+  "title": "Public-seed universal hashing for key derivation",
+  "description": "Compiles a two-universal deterministic evaluator and proves the squared leftover-hash bound in KDF Attack Game 11.3 for finite word sets.",
+  "tags": [
+    "foundations",
+    "kdf",
+    "universal-hashing"
+  ]
+}

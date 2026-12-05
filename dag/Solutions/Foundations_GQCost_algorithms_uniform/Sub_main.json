@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQCost.algorithms_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial cost of the GQ protocol algorithms in binary widths and sampling precision."
+}

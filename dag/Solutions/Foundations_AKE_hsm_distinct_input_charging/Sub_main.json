@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.hsm_distinct_input_charging",
+  "proof_type": "prove",
+  "explanation": "Hsm distinct input charging using the underlying AKEHSMCharges theorem."
+}

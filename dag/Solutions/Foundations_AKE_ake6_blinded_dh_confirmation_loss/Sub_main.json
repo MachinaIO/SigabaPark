@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake6_blinded_dh_confirmation_loss",
+  "proof_type": "prove",
+  "explanation": "Ake6 blinded dh confirmation loss using the underlying AKEROMDHBound theorem."
+}

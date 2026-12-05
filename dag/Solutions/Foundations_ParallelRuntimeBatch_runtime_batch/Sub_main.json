@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelRuntimeBatch.runtime_batch",
+  "proof_type": "prove",
+  "explanation": "A clocked native batch scans runtime addresses and retains each occupied reply with a proved storage bound."
+}

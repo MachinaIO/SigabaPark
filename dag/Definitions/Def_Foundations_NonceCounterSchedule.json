@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceCounterSchedule",
+  "title": "Disjoint nonce counter ranges",
+  "description": "For distinct nonces the flattened schedule of all block counters is injective, with address nonce times message capacity plus the within-message counter.",
+  "tags": [
+    "foundations",
+    "prf"
+  ]
+}

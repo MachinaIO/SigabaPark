@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdGSPrivatePorts.private_relay_ports", "title": "Every port of the physical GS relay preserves its hidden setup state and the ordinary host state.", "statement": "Every port of the physical GS relay preserves its hidden setup state and the ordinary host state."}

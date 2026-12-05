@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleIndexCache", "title": "Enforcing the distinct-index budget of a Merkle reduction", "description": "A stateful deterministic-signature cache with a distinct-index query bound and exact replay on compatible traces.", "tags": ["foundations", "cryptography", "signatures"]}

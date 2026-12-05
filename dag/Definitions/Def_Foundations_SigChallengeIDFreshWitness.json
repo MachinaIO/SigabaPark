@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDFreshWitness",
+  "title": "Freshness after arbitrary further interaction",
+  "description": "Establishes for all reachable active-game states that a retained impersonation challenge has the specified width and was never submitted in the probing phase when the replay flag is clear.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

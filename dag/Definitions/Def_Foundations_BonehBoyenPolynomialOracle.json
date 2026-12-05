@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPolynomialOracle",
+  "title": "Signing from polynomial coefficients and public d-CDH powers",
+  "description": "The public-power polynomial signing simulator and the planted scalar signer have equal adaptive journals.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

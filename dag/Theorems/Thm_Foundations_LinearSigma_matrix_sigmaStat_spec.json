@@ -1,0 +1,1 @@
+{"name": "Foundations.LinearSigma.matrix_sigmaStat_spec", "title": "Statistical Sigma protocol for a matrix of representation equations", "statement": "Realizes the public matrix equations of Figure 19.8 over a prime-order module, with explicit bounded samplers, charged arithmetic machines and polynomial total cost."}

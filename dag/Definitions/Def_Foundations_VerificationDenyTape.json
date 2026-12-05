@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationDenyTape",
+  "title": "Native verification replay on arbitrary serialized requests and an authenticated signing history",
+  "description": "Native verification replay on arbitrary serialized requests and an authenticated signing history.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

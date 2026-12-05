@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommitCoinFlip.receiver_bias",
+  "proof_type": "prove",
+  "explanation": "The receiver’s bias toward zero is half its distinguishing gap between commitments of the two bits (§3.12)."
+}

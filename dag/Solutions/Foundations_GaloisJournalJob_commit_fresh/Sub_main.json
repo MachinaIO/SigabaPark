@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisJournalJob.commit_fresh",
+  "proof_type": "prove",
+  "explanation": "The native decision checks either the nonce or the complete ciphertext record and updates the bounded journal."
+}

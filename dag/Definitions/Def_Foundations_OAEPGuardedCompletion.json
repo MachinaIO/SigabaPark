@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPGuardedCompletion","title":"Exact lazy-to-eager transfer for the original guarded OAEP CCA game","description":"The joint client output and replay journal of the original lazy game equal those of its eager finite-table interpretation for all adaptive clients.","tags":["foundations","rom","encryption"]}

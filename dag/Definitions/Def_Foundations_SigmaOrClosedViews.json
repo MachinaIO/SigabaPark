@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedViews",
+  "title": "Decoded OR transcript distributions",
+  "description": "Native fixed-challenge views for the two branches of an OR witness.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

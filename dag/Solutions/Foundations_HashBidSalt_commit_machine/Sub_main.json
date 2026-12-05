@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashBidSalt.commit_machine", "proof_type": "prove", "explanation": "Section 8.12. Samples a fresh uniform n-bit opening, hashes the framed bid and opening, and returns the commitment and opening. Its explicit polynomial cost covers the sampler, two routings and the supplied hash machine."}

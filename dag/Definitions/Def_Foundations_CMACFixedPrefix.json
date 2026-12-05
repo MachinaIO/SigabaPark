@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACFixedPrefix",
+  "title": "Single-key CMAC on two full blocks with a fixed prefix",
+  "description": "For any fixed first block including zero, an adaptive choice of second blocks costs at most Q+2 primitive calls and ideal smoothing loss 2Q/2^n.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

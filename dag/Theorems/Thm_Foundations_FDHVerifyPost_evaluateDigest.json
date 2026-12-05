@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHVerifyPost.evaluateDigest",
+  "title": "Native width and digest comparison for the FDH verifier",
+  "statement": "The bounded verifier postprocessor executes public TDP evaluation, checks the input and signature lengths, and compares its decoded image with the received digest."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_signed_collision_bits",
+  "title": "Native signed collision bits",
+  "statement": "Reading two native signature records yields a costed q-SDH solver for a fresh collision in either orientation."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSPackedKernel.packed_matrix_cost", "proof_type": "prove", "explanation": "The preparation machine cost is polynomial in width, dimension, owner count and total row count."}

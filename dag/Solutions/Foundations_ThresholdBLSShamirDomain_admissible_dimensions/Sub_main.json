@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirDomain.admissible_dimensions", "proof_type": "prove", "explanation": "A Shamir roster and degree are realizable exactly when the degree is below the roster size and the roster size is below the field order."}

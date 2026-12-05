@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaProverCost.fork_uniform",
+  "title": "Fork uniform",
+  "statement": "One polynomial bounds both prover invocations and the finishing machine."
+}

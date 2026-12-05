@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_Scan","title":"Scanning arbitrary Cramer–Shoup ciphertext fields","description":"Exact bounded tape semantics for frame reads on malformed as well as well-formed inputs, and for retaining a bounded ciphertext suffix field.","tags":["foundations","cramer-shoup","machines"]}

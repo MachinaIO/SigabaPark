@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyUniform.secure_full",
+  "proof_type": "prove",
+  "explanation": "Theorem 5.1 for all native adversaries at once, under an explicit bit condition independent of the adversary."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IntersectionSessions",
+  "title": "Sequential OPRF views in private set intersection",
+  "description": "Defines explicit real fixed-key session kernels, simulators, and a PRF oracle program querying the union of the two sets. Client and server transcript bounds allow stateful dependence on the previous sessions.",
+  "tags": [
+    "foundations",
+    "privacy",
+    "oprf"
+  ]
+}

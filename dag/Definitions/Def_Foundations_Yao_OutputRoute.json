@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_OutputRoute","title":"Compiled output-wire projection for Yao","description":"An explicit deterministic machine reads the circuit's unary output indices and the final bank of fixed-width records, selects each declared wire in order, and serializes the result. Cost is polynomial in the bank and output sizes.","tags":["foundations","garbling","machines"]}

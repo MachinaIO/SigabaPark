@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateTableSpace",
+  "title": "Size of the serialized aggregate table",
+  "description": "Bounds the actual serialized dictionary by its number of entries and the tagged message and group widths.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

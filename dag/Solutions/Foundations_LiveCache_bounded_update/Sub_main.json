@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LiveCache.bounded_update", "proof_type": "prove", "explanation": "Prove that the post-check cache is already pruned at the checking slot. Apply the reachable-window capacity invariant at that slot, then induct along the timestamp-ordered history and invoke the bit-machine transition law."}

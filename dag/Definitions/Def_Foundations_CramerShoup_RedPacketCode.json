@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedPacketCode","title":"Compiling reduction packet operations","description":"Composes framed field projections, bounded concatenation, framing and equality selection into a deterministic tape machine with precise scratch and word semantics.","tags":["foundations","cramer-shoup","reductions"]}

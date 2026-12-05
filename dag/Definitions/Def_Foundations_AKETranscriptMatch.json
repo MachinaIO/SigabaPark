@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETranscriptMatch",
+  "title": "Public partnering for AKE2, AKE3 and AKE4",
+  "description": "Boneh\u2013Shoup, Theorems 21.2\u201321.4. AKE2 tests just the first flight when classifying a responder. AKE3 compares both directions while discarding signature bytes. AKE4 compares both encrypted flows byte for byte.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSExchangeRecipients.wrong_recipient",
+  "proof_type": "prove",
+  "explanation": "Apply the verified BLSExchangeRecipients.substituted law to the parameters of the statement."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialDriver",
+  "title": "Compile a stopped MAC trial and its final forgery",
+  "description": "One machine runs the original adaptive adversary against the selected signing host and returns its candidate with the exact external signing state.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceRoutePlan.privacy_request",
+  "proof_type": "prove",
+  "explanation": "Apply the admission law to a duplicated input. The accepted path parses the four fields and prepends the nonce to the saved log. The rejected path emits a dummy request and retains the old log."
+}

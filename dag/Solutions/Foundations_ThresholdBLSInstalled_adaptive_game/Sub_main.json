@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSInstalled.adaptive_game", "proof_type": "prove", "explanation": "A single ordinary BLS machine runs initialization and services every adaptive request without leaking its private row coefficients."}

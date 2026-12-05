@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNominationJudge",
+  "title": "The named verifier accepts the physical chronological nomination",
+  "description": "When slots share a commitment and challenge, the serialized index denotes their first common chronological entry. The response still passes the actual Sigma acceptance test at precisely that challenge.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

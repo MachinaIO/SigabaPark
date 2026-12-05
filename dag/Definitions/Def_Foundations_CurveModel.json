@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveModel",
+  "title": "Certified coordinate arithmetic in the affine elliptic-curve group",
+  "description": "Identifies natural-coordinate addition and bounded double-and-add with the group law on the corresponding short Weierstrass curve over the prime field.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

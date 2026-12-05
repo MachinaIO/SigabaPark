@@ -1,0 +1,16 @@
+import Definitions.Def_Foundations_SaltedNativeSecurity
+
+open Foundations Foundations.SaltedNativeSecurity SigabaNeo Cslib SaltedTargetRelay SaltedNativeBridge SaltedRawSecurity SaltedKeyGame
+open Foundations.RandomizedDigestSign (input)
+open Foundations.MerkleSlotExtraction (test)
+
+theorem Foundations.SaltedNativeSecurity.native_signature_security (p : TCRHash.Params) (h : Impl TCRHash.sig) (b : Signature.Params) (s : Impl Signature.sig)
+    (hw : TCRHash.WellDefined p h) (hm : 2*p.keyLen+2*p.digestLen+2∈b.msgLens) (A : Machine 1)
+    (Q : ℕ) [NeZero Q] (hq : A.time≤Q) :
+    let H := NativeSaltedSignature.digest p h
+    let real := (Signature.keyGen b s).bind fun k =>
+      (A.runWith (honest p (fun r m => signer b s k.2 (input H r m))) (publicWord b k.1) []).map
+        (test (valid p H (verdict b s k.1)))
+    real true ≤ ((Signature.forgeExp b s none (reducer p h s A)).map (test (Signature.Wins b))) true +
+      (Q:ENNReal)*(SaltedTargetGame.game p h (challenger p h b s A Q)) true := by
+  sorry

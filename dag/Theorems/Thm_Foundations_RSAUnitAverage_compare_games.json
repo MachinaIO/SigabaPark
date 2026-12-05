@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAUnitAverage.compare_games",
+  "title": "Lossless averaging of RSA inversion probabilities",
+  "statement": "A full-residue inverter which dominates a unit inverter on each unit and succeeds on every nonunit has at least its unit-game success probability."
+}

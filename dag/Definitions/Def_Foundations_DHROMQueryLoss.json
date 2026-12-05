@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMQueryLoss",
+  "title": "DHROMQueryLoss",
+  "description": "A fixed public ROM query index captures the DH-coordinate hit event up to the hash client clock factor in the actual receiver-interactive challenge.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_BlameTape", "title": "Checking a labeled signature share by calling the ordinary verifier", "description": "Checking a labeled signature share by calling the ordinary verifier. Includes accept_iff, result_shape, result_run, check_run, det_check, result_cost.", "tags": ["foundations", "threshold", "machine"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDNativeForkGame.native_fork",
+  "title": "Native named-verifier security",
+  "statement": "The acceptance advantage of the clocked native verifier game satisfies the tight fork bound."
+}

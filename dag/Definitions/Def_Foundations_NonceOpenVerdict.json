@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceOpenVerdict",
+  "title": "Joint canonicality and tag-verification output gate",
+  "description": "Joint canonicality and tag-verification output gate.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

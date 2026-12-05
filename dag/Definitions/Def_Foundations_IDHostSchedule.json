@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostSchedule",
+  "title": "IDHostSchedule",
+  "description": "Two native invocations with shared private coins and data-dependent splicing of the second challenge bank.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

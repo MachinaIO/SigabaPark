@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSUniformSession.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Both second-phase machines are chosen from public ROM and machine parameters and the preselected index. No tape description or clock depends on the realized cache, candidate, verifier challenge, or runtime output lengths."
+}

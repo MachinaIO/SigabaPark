@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanPaddedRounds.fixed_width_rounds",
+  "title": "Fixed width rounds",
+  "statement": "Two fixed-count iterations over padded buffers agree with first-pivot elimination and reverse substitution, including inconsistent matrices."
+}

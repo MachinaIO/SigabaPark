@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveRowWriter.native_row",
+  "title": "Encode the earliest reached stopping position as a fixed-width row with the original saved record",
+  "statement": "Encode the earliest reached stopping position as a fixed-width row with the original saved record."
+}

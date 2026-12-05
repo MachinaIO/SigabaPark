@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOneFlows",
+  "title": "The certified two-flow encryption-based AKE1 protocol",
+  "description": "Boneh\u2013Shoup, Fig. 21.1, pp. 858\u2013859. A certified identity binds both public keys. The responder signs the nonce, ciphertext and initiator identity. The initiator also checks the identity inside the decrypted message.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

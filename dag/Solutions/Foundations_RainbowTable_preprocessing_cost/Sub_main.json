@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RainbowTable.preprocessing_cost",
+  "proof_type": "prove",
+  "explanation": "Generating r endpoint pairs for t-column width-preserving chains performs precisely rt column evaluations and serializes to 2nr bits."
+}

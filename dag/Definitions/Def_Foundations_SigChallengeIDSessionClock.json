@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSessionClock",
+  "title": "Clock bound on session allocation and serialized space",
+  "description": "Every execution allocates at most as many combined sessions as the adversary clock, giving an explicit bound on the entire packet.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

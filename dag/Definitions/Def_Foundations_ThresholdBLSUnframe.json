@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSUnframe", "title": "Remove exactly one tuple layer, preserving empty words and rejected answers.", "description": "Strip one public layer of tuple framing. Empty groups and the rejected empty oracle answer both have their exact source serialization.", "tags": ["threshold", "signatures", "pairings"]}

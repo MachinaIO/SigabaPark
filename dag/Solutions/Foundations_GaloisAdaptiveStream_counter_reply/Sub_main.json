@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisAdaptiveStream.counter_reply",
+  "proof_type": "prove",
+  "explanation": "For every admitted IV the compiled observer obtains precisely the mask and payload words in counter order."
+}

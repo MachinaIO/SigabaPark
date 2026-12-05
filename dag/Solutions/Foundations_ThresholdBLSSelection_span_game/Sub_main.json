@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelection.span_game", "proof_type": "prove", "explanation": "Span-program BLS preserves the ordinary forgery game with multiple rows per selected party."}

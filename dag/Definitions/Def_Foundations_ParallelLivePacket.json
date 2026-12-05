@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelLivePacket",
+  "title": "Parallel Live Packet",
+  "description": "Retain the sampled session word across every call to the masked-address evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

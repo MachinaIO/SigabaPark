@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdSig.correct", "proof_type": "prove", "explanation": "Follow each index from the honest key tuple through the component algorithm and ordered reconstruction."}

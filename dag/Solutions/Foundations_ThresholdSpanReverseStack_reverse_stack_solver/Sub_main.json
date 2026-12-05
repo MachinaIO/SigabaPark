@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanReverseStack.reverse_stack_solver",
+  "proof_type": "prove",
+  "explanation": "Forward elimination followed by reverse pivot substitution returns exactly the recursive solver result, including inconsistent systems."
+}

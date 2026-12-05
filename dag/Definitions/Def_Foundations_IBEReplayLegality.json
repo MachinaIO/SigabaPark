@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEReplayLegality",
+  "title": "Adaptive IBE transcript legality",
+  "description": "Every accepted challenge slot excludes past and future extraction queries and is the unique challenge in the adaptive interpreter.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

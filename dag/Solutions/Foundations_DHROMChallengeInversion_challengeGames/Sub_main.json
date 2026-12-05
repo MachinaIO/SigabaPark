@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMChallengeInversion.challengeGames",
+  "proof_type": "prove",
+  "explanation": "The concrete ROM log-extraction machine under the two DH challenges computes the same experiment on sampled exponents and the native hash transcript."
+}

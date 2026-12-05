@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCVariableReduction.native_translation",
+  "title": "Native zero-IV CBC inner PRF adversary for all aligned messages up to a block cap",
+  "statement": "Native zero-IV CBC inner PRF adversary for all aligned messages up to a block cap."
+}

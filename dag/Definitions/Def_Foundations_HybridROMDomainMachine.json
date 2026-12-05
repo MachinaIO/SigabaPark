@@ -1,0 +1,1 @@
+{"name":"Foundations_HybridROMDomainMachine","title":"Costed domain-checked preimage test for TDF encapsulation","description":"An oracle-free tape composition performs the public membership test, evaluates the candidate image, and checks equality while rejecting out-of-domain inputs.","tags":["foundations","rom","machines"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations.Yao.impl_exists_uniform", "title": "Uniform polynomial cost for Yao garbling impl machines", "statement": "A single coefficient and degree, fixed before the shape and PRF parameters, bound the cost polynomially in their sum and the machine costs. The all-input Encode law makes this claim false even for constant PRFs."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenPRFSigner","title":"Clocked strong-signature postprocessing for an evaluated PRF","description":"Computes and serializes the ordinary and exceptional cases of the SG signer with finite-field and elliptic-curve programs.","tags":["foundations","pairing","signature","machine"]}

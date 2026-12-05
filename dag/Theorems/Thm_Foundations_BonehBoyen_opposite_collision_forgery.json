@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.opposite_collision_forgery",
+  "title": "Opposite collision forgery",
+  "statement": "Two distinct subgroup signatures accepted by the native verifier at colliding second-orientation tags give an accepted clocked q-SDH answer."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagOneSignature",
+  "title": "Selected-IV one-signature oracle simulator",
+  "description": "For each selected encryption position, the simulator runs the clocked source adversary and forwards at most one message to the real signing host. Its terminal MAC forgery probability equals the selected trial with zeroed unselected tags.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

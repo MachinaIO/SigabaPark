@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBHandler",
+  "title": "Adaptive bounded ECB request handler",
+  "description": "Adaptive bounded ECB request handler.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

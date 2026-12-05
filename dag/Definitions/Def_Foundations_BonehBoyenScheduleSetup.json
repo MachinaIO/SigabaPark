@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenScheduleSetup",
+  "title": "Boneh Boyen Schedule Setup",
+  "description": "One clocked machine produces the BB verification key and every programmed signing row from the same q-SDH ticket. Uniformly sampling the unknown exponent makes incorrect initialization have mass at most schedule length over field order.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

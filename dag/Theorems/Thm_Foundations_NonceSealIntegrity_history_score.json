@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceSealIntegrity.history_score",
+  "title": "Adaptive integrity history and score of the compiled nonce AEAD",
+  "statement": "The enriched integrity history projects exactly to the compiled AEAD history, and every canonical forgery within the MAC message domain scores at most its translated MAC forgery, including oversized ciphertexts."
+}

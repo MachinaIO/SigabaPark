@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadNative.typed_oracle",
+  "title": "Realize the table-backed MAC-then-encrypt oracle",
+  "statement": "A single primitive-channel machine implements the typed encryption oracle on arbitrary adaptive requests for every keyed or ideal counter function."
+}

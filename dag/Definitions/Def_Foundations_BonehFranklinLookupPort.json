@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinLookupPort",
+  "title": "Boneh Franklin Lookup Port",
+  "description": "A single bounded tape samples and memoizes the mask, locates the reserved index, and evaluates the source point with pointwise control of the native lookup law.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

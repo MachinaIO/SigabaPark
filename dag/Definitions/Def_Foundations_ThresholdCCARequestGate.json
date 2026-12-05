@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCARequestGate","title":"CCA session and syntax branching","description":"Runs the canonical encryption or opening request test only for active sessions, proves its equivalence to the game's parser and domain checks, and bounds the shared gate's size.","tags":["threshold","decryption","machines"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.QuadraticPairingCipher.public_decryption",
+  "title": "Bounded output decoding for public quadratic functional encryption",
+  "statement": "Bounded output decoding for public quadratic functional encryption."
+}

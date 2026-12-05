@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSDealerBatch.uniform_batch_cost",
+  "title": "Uniform batch cost",
+  "statement": "One polynomial bounds the complete repeated simulator and its observer."
+}

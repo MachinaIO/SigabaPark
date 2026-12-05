@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSolverBudget.actual_solver_composition", "proof_type": "prove", "explanation": "Compose a certificate for the packed solver machine cost with the complete grouped input preparation cost."}

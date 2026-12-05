@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceTagSecurity.native_security",
+  "proof_type": "prove",
+  "explanation": "For a difference-universal hash, native nonce-forgery probability is at most the induced pad-function distinguishing gap plus max(\u03b5,2\u207b\u02b7)."
+}

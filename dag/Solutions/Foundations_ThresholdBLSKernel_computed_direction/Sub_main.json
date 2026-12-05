@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSKernel.computed_direction", "proof_type": "prove", "explanation": "A deterministic scan computes a masking direction annihilating every row of an unauthorized coalition."}

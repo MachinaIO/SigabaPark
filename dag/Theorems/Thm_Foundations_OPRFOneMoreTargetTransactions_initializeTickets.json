@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFOneMoreTargetTransactions.initializeTickets", "title": "Every prefetched external ticket is recorded exactly once in both the private store and the ordinary challenge ledger.", "statement": "Every prefetched external ticket is recorded exactly once in both the private store and the ordinary challenge ledger."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSemantic.challenge_simulation",
+  "proof_type": "prove",
+  "explanation": "Average the fixed-key routing identity over the independently sampled keys."
+}

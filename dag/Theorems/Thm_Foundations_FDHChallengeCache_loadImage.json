@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHChallengeCache.loadImage",
+  "title": "The closed seeded ROM cache reads its planted image from a genuine TDF challenge and reproduces an adaptive two-port transcript",
+  "statement": "The closed seeded ROM cache reads its planted image from a genuine TDF challenge and reproduces an adaptive two-port transcript."
+}

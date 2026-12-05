@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveNominatedCost.recorded_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform cost of the native recorder, stopping-position sweep and complete bounded retry driver."
+}

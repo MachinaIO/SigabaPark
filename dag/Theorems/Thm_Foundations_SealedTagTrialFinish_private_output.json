@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialFinish.private_output",
+  "title": "Extract a fresh forgery from both live histories",
+  "statement": "Given the source output and the private state, the terminal tape machine issues the decoded forgery and preserves the journal."
+}

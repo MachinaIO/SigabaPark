@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCounterSchedule.interactive_query_reduction",
+  "title": "Nonce-based counter-mode adaptive oracle reduction",
+  "statement": "For arbitrary adaptive adversaries, the ideal experiments have identical output and nonce history. The translated program makes at most L times machine time in PRF queries and satisfies the factor-two advantage bound."
+}

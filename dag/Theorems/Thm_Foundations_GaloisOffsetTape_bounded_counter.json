@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOffsetTape.bounded_counter",
+  "title": "Compile an arbitrary public inc32 offset",
+  "statement": "The fixed-width addition keeps the high 96 bits unchanged and wraps the low 32 bits."
+}

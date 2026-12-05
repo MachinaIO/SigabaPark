@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_signed_collision_loss",
+  "proof_type": "prove",
+  "explanation": "One fixed journal position recovers any colliding signature among Q entries with at most linear loss in Q and explicit clock cost."
+}

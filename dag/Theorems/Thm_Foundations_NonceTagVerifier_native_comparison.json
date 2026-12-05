@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceTagVerifier.native_comparison",
+  "title": "Compile a deterministic nonce signer into a signer/verifier pair (native comparison)",
+  "statement": "For any deterministic signer, the compiled nonce verifier implements equality with the signed tag on valid keys, messages and nonces."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGSeq_Uniform","title":"Uniform polynomial cost for sequential PRG composition","description":"Bounds the cost of each tape program, the re-entered generator and the hybrid reduction by fixed polynomials of the public sizes.","tags":["foundations","prg","complexity"]}

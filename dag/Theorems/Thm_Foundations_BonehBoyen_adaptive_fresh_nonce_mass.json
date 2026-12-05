@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_fresh_nonce_mass",
+  "title": "Adaptive fresh nonce mass",
+  "statement": "An unseen forged coordinate of a uniform function matches the proposed nonce with exact conditional probability one over the field order."
+}

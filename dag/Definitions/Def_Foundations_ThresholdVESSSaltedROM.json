@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSSaltedROM",
+  "title": "VESSSalted ROM",
+  "description": "Noninteractive dealer proof using a salted Fiat–Shamir hash. The simulator runs the bounded public-board tape on the sampled hash challenge. Its output includes the programmed table used by subsequent dealers and observers.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

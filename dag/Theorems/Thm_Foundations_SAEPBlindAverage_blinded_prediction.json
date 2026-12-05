@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPBlindAverage.blinded_prediction", "title": "Squared success of the blinded RSA predictor", "statement": "Independent blinders and independent predictor coins recover the RSA preimage with at most the exceptional-ratio mass lost from squared average prediction success."}

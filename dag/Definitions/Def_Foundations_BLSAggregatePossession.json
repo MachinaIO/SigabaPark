@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePossession",
+  "title": "Aggregate possession hash service",
+  "description": "The native port checks key subgroup membership, reuses the same possession mask as challenge setup, and shifts the hash only for foreign keys.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

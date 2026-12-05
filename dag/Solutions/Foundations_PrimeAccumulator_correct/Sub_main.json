@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PrimeAccumulator.correct",
+  "proof_type": "prove",
+  "explanation": "Isolate the member factor in the product. In the collision-free case the query prime is coprime to every factor, so Bézout verifies the nonmembership equation."
+}

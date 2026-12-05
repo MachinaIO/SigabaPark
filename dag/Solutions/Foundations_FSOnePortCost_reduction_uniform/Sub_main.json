@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOnePortCost.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The explicit cost charges the two prepare machines, resume machine, capped working word, guest clock, and all control states and tape transition rows."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirSetupBudget.shamir_installer_budget", "proof_type": "prove", "explanation": "Bound the complete Shamir installer for every public dimension, runtime coalition and bounded mask sampler."}

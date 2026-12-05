@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSHVZKPivotTape",
+  "title": "Native prepare and resume packets for the selected ROM HVZK transaction",
+  "description": "The head reads the public label, forwards the untouched request and saves the label and serialized table. The reply gate classifies an empty external response before invoking the total transcript decoder and programming the recovered table.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

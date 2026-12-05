@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCKeySplit",
+  "title": "Independent halves of the packaged ECBC key in the native PRF experiment",
+  "description": "Independent halves of the packaged ECBC key in the native PRF experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

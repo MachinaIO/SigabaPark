@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDForkBankWires.native_splice",
+  "proof_type": "prove",
+  "explanation": "Adaptive splicing of two ordinary challenge-bank inputs at the nominated unary position."
+}

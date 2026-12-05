@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostCertificate",
+  "title": "Sig Challenge IDHost Certificate",
+  "description": "Bound the cost of the assembled signing-and-verification-channel host by explicit public resource terms.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

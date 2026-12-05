@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.root_collision_recovery",
+  "title": "Root collision recovery",
+  "statement": "A fresh message and nonce colliding with an earlier root tag gives the hidden coefficient by scalar division."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.packed_forgery_bits",
+  "proof_type": "prove",
+  "explanation": "The fixed-generator q-SDH assumption bounds packed valid fresh-tag forgery tapes after charging input framing and clocked output extraction."
+}

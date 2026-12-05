@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanFixedCost",
+  "title": "Uniform complete matrix solver cost",
+  "description": "The solver pays for two microsteps in each pass through one loop body. The loop construction charges its body clock once per iteration.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

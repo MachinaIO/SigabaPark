@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FinalBlockMaskTape",
+  "title": "Final-block XOR encoding",
+  "description": "The binary tape encoding masks the last key-width block with XOR and preserves every preceding bit.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

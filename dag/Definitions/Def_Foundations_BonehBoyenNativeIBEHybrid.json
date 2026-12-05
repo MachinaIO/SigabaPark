@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenNativeIBEHybrid",
+  "title": "Native selective IBE simulator in the uniform-key cipher hybrid",
+  "description": "The selective hybrid invokes the installed native setup and extraction machines and passes its one legal message pair to the native cipher game.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

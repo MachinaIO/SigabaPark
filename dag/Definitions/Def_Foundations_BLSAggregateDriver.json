@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateDriver",
+  "title": "Closed native aggregate co-CDH machine",
+  "description": "Instantiates the closed tape driver using bounded setup, all oracle ports and the adaptive terminal extractor; bounds total cost in the local machines and packet capacities.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

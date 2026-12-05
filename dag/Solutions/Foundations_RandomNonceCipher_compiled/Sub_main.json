@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomNonceCipher.compiled",
+  "proof_type": "prove",
+  "explanation": "Randomized derived-key encryption on tape."
+}

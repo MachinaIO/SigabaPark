@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.honest_correct",
+  "proof_type": "prove",
+  "explanation": "Every correct signature implementation over n-bit challenges yields concrete identification machines satisfying ID.Correct, with key and response lengths bounded by the primitive clocks."
+}

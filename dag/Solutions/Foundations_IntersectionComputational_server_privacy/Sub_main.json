@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionComputational.server_privacy",
+  "proof_type": "prove",
+  "explanation": "Apply the single-session insertion hybrid for the fixed server input and show that the ideal experiment depends only on the number of client identifiers."
+}

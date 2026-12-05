@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSBatchLookup.reduction_uniform",
+  "title": "Unqueried signed ElGamal ciphertexts in a mixed shared-cache batch",
+  "statement": "Evaluating a fixed batch at one shared table preserves every previously unseen coordinate's uniform marginal. The joint law allows repetitions. This discharges the marginal premise of the signed ElGamal fresh-ciphertext bound."
+}

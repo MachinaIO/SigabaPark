@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPExposedDecryption","title":"Exact public decryption for exposed OAEP checksums","description":"The public transcript search equals checksum-exposed trapdoor decryption for every ciphertext for either OAEP+ or SAEP+ with fixed masks.","tags":["foundations","encryption","rom"]}

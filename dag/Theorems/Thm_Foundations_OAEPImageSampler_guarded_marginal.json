@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPImageSampler.guarded_marginal", "title": "Native guarded OAEP challenge image", "statement": "The native sampler reproduces the ciphertext marginal of a valid guarded challenge from an empty table."}

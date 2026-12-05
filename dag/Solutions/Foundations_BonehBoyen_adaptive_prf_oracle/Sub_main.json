@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_prf_oracle",
+  "proof_type": "prove",
+  "explanation": "The private signing journal and all adversarial outputs are preserved under the stateful PRF interpreter."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.uniform_qsdh_schedule_cost",
+  "title": "Uniform qsdh schedule cost",
+  "statement": "The full public schedule generator has uniform polynomial cost in its row count, encoded capacities and installed source scalar evaluator bound."
+}

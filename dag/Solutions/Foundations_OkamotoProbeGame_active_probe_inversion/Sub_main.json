@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoProbeGame.active_probe_inversion",
+  "proof_type": "prove",
+  "explanation": "In the Okamoto active identification experiment, the actual concurrent probing machine and arithmetic collision machine achieve the rewind and distinct-witness factors."
+}

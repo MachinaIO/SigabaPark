@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoHostKeys",
+  "title": "The sampled Okamoto key initializes the hidden public-input port and all five local handlers",
+  "description": "The sampled Okamoto key initializes the hidden public-input port and all five local handlers.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

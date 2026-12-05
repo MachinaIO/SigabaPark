@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHROMSlot.guessBound",
+  "proof_type": "prove",
+  "explanation": "For every Q-query ROM signature forger one fixed slot captures at least a 1/(Q+1) fraction of its ordinary forgery probability, counting final verification as the extra slot. This identifies the probability loss before compiling the FDH inverter."
+}

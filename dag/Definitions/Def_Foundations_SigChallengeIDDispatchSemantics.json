@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDDispatchSemantics",
+  "title": "Sig Challenge IDDispatch Semantics",
+  "description": "Identify the dispatched request with the prover signing predicate and the verifier finish entry.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

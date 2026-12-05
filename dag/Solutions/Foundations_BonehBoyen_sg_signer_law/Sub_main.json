@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.sg_signer_law",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.SGMachine.run law."
+}

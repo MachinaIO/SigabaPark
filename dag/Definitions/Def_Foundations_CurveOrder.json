@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveOrder",
+  "title": "Order of the certified elliptic-curve generator",
+  "description": "Uses the discriminant and the on-curve certificate to construct a nonsingular mathlib point, and checks its prime order using the certified scalar multiplication. Proves equality of public point encodings exactly modulo q.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

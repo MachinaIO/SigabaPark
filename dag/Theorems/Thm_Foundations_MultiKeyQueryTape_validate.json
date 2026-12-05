@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyQueryTape.validate",
+  "title": "Adaptive left-or-right query validation on tape",
+  "statement": "Theorem 5.1 validator. The clocked tape program agrees with the native left-or-right decoder on every bounded request, including malformed inputs."
+}

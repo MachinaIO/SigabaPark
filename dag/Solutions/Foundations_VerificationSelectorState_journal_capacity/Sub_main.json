@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorState.journal_capacity",
+  "proof_type": "prove",
+  "explanation": "Remaining selection slots bound the maximum serialized history growth."
+}

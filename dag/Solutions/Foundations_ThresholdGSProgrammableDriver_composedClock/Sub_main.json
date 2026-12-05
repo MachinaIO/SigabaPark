@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammableDriver.composedClock", "proof_type": "prove", "explanation": "The physical reducer cost accounts for its preprocessing, state space, controller and all dispatch handlers."}

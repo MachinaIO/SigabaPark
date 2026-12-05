@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateCountRow",
+  "title": "Joint aggregate correction and selected row count",
+  "description": "An explicit tape program applying the correction and updating a unary multiplicity for one loaded row.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

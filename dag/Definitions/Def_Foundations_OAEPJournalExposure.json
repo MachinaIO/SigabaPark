@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPJournalExposure","title":"Joint journal exposure for honest OAEP challenges","description":"Parse candidate seeds from both ROM journals and bound the honest guarded OAEP and OAEP+ challenge gaps by preexisting entries, joint hits and a bounded guessing probability.","tags":["foundations","random-oracle-model"]}

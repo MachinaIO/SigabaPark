@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPPlusFreshChallenge.challenge_law", "title": "OAEP+ uniform masked challenge word", "statement": "All three tagged calls of the shared oracle are accounted for, including the unmasked checksum field."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdExchangePackets","title":"Costed local batch packet machines","description":"Three concrete machines preserve the message and private state, prepare the ordinary oracle request with its continuation, and return the combined batch with the original state.","tags":["threshold","machines","reductions"]}

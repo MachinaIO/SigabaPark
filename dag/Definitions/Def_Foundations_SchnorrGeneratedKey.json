@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SchnorrGeneratedKey",
+  "title": "Generated Schnorr public keys and the uniform discrete-log challenge",
+  "description": "A bounded key generator incurs its pointwise domination factor in the one-way game.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

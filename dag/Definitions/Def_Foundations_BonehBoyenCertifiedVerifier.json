@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenCertifiedVerifier",
+  "title": "Boneh Boyen Certified Verifier",
+  "description": "A native accepting subgroup forgery at a fresh nonce yields the d-CDH target. A native accepting subgroup forgery outside the root schedule yields an accepted q-SDH answer. Certified twist arithmetic discharges the group-action hypothesis in the real stopped DBDH simulation.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

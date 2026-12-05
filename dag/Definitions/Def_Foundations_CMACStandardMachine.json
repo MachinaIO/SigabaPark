@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACStandardMachine",
+  "title": "CMAC at a fixed key, including the standard subkey schedule",
+  "description": "The machine computes its own zero-block encryption, derives both masks, classifies and pads the raw input, chains the blocks, and returns the framed truncated tag. The branch at the zero-length input uses the second mask.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDChallengeBankTape",
+  "title": "IDChallengeBankTape",
+  "description": "Physical challenge bank with ordered commitment logging and a quadratic cost bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

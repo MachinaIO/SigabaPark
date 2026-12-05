@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedStateUpdate","title":"Updating the replay or witness on tape","description":"A single tape machine writes a selected new field and returns the answer and updated private state to the reduction routine, with a uniform cost certificate.","tags":["foundations","cramer-shoup","reductions"]}

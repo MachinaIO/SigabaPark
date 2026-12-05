@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSDDHCost.reduction_uniform",
+  "title": "Uniform full-input cost of the DDH decision machine",
+  "statement": "The polynomial accounts for routing the three raw group words, obtaining the adaptive messages, multiplying by the DDH mask and resuming the test. Both stage machines contribute their own description lengths and clocks."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.nonce_domain",
+  "proof_type": "prove",
+  "explanation": "For a nonzero second secret scalar the nonce map is a bijection, and inversion of this map sends every nonzero denominator to an admissible nonce. At zero the message minus the first secret scalar admits no nonce."
+}

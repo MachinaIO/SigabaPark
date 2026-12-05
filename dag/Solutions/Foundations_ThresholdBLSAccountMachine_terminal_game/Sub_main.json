@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountMachine.terminal_game", "proof_type": "prove", "explanation": "The accountable machine performs installation, adaptive sign and hash forwarding, and final hash and extraction."}

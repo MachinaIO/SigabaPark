@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineReachableView",
+  "title": "Public transcript synchronization for the OnlineTTP driver",
+  "description": "Every reachable public log parses canonically and recovers the current corrupt roster and the nonce and peer state of every live waiting session.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

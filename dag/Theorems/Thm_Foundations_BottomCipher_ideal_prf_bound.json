@@ -1,0 +1,1 @@
+{"name": "Foundations.BottomCipher.ideal_prf_bound", "title": "Ideal-cipher HMAC bottom PRF security", "statement": "Boneh\u2013Shoup Theorem 8.5. For a randomized adaptive adversary with Q direct forward or inverse queries, the advantage against E_m(k)+k is at most 2Q/|B|, even when the entire standard-query function is available."}

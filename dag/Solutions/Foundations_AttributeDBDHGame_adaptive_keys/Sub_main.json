@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AttributeDBDHGame.adaptive_keys",
+  "proof_type": "prove",
+  "explanation": "Apply the verified AttributeDBDHGame.real_game law to the parameters of the statement."
+}

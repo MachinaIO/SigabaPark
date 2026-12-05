@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureRows","title":"Compiled signature-component extraction","description":"A bounded tape loop processes paired index and signature frames, checking clipped index lengths and retaining the first matching component even when its signature is empty.","tags":["threshold","signature","machines"]}

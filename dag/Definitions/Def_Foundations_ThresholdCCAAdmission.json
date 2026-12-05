@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAAdmission","title":"Canonical CCA query grammar on bounded tapes","description":"Recognizes equal-length left-right plaintexts and legal associated data, or an opening with legal associated data, including malformed and overlong fields in the bounded adversary query model.","tags":["threshold","decryption","machines"]}

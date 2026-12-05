@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSProductCost.matrix_cost", "proof_type": "prove", "explanation": "The full scalar slope matrix has a uniform polynomial cost in word width, rows and columns."}

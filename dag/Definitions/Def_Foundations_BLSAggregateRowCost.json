@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRowCost",
+  "title": "Joint adaptive aggregate row machine cost",
+  "description": "Counts all three dictionary accesses, the supplied transfer, mask subtraction, both curve calls, and the multiplicity update in a uniform polynomial.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityServerOracle.full_server_transcript",
+  "title": "The complete server transcript under field-valued PRF subkeys",
+  "statement": "For t distinct labels the wrapper uses at most t PRF queries. Its keyed experiment exactly matches the full server transcript including public counters and responses, and its uniform-function experiment is a simulator independent of both location vectors."
+}

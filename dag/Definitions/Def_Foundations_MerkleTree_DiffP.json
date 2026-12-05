@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleTree_DiffP","title":"Tape program for the last distinct Merkle hash inputs","description":"Two bounded transcript cursors select the last differing input pair, with the complete finite-machine output law and polynomial cost.","tags":["foundations","hash","machines"]}

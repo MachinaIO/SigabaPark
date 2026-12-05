@@ -1,0 +1,1 @@
+{"name": "Foundations_CW_TapeSign", "title": "Signing routine with an explicit tape layout", "description": "Instantiates the Carter-Wegman signing routine on an explicit no-op program and proves its oracle law.", "tags": ["foundations", "machines", "reduction"]}

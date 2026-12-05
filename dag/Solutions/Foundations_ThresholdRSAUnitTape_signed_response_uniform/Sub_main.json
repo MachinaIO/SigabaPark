@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAUnitTape.signed_response_uniform", "proof_type": "prove", "explanation": "A runtime signed-exponent RSA partial inversion and optional unit multiplier use public modular inversion, with a fixed polynomial time and description bound independent of the modulus and exponent values."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinIndexedSimulator",
+  "title": "Adaptive single-index DBDH embedding for Boneh–Franklin",
+  "description": "On a real DBDH ticket the master-free simulator has exactly the full adaptive output law of honest scalar extraction and pairing with the same index and abort rule. A public query for a programmed identity returns the same special base point and records the lookup.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

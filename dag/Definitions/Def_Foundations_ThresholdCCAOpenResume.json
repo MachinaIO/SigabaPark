@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAOpenResume","title":"CCA opening reply assembly","description":"Authenticates the ordinary decryption response against the requested associated data, inserts its result at the target server and preserves the private session with polynomial cost.","tags":["threshold","decryption","machines"]}

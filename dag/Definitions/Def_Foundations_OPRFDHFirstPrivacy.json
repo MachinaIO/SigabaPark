@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFDHFirstPrivacy","title":"OPRF1 malicious-sender view with a full-group oracle","description":"For a public random function including the identity, simulation of the sender's whole view costs at most 1/q even with arbitrary oracle-table-dependent postprocessing.","tags":["foundations","oprf","random-oracle"]}

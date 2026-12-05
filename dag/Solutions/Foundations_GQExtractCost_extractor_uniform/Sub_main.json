@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQExtractCost.extractor_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial cost of the compiled GQ root extractor."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BirthdayPacked.compiled_search",
+  "title": "Compiled birthday table collision extraction",
+  "statement": "For every hash function and sample, the nine-tape machine outputs a correctly serialized pair of distinct colliding messages whenever the packed table contains such a pair. Its bit cost satisfies the explicit polynomial budget."
+}

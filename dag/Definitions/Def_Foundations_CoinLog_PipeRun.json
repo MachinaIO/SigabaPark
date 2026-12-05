@@ -1,0 +1,1 @@
+{"name": "Foundations_CoinLog_PipeRun", "title": "Two-pass pipeline machine: pass 2 and the emission", "description": "start_BB: pass 2 starts on a translate (shiftCfg) of its start configuration; law_BB through Compose.law_shift; runs_emit for the output encodeTuple [o1, o2].", "tags": ["machine-kit", "foundations", "rewinding"]}

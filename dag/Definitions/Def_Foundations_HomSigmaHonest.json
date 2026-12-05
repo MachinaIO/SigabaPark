@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomSigmaHonest",
+  "title": "HomSigmaHonest",
+  "description": "Honest and simulated encoding laws for the homomorphism compiler.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

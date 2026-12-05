@@ -1,0 +1,1 @@
+{"name": "Foundations_CacheTransition", "title": "TOTP replay cache state transition", "description": "A uniform tape machine constructs the live timestamp table, prunes expired cache records, and inserts the current record on success.", "tags": ["foundations", "identification"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeOrderDigits.subgroup_reduction", "proof_type": "prove", "explanation": "Use the subgroup order formula and the Pohlig\u2013Hellman digit criterion, then Nat.mod_mul and CRT uniqueness."}

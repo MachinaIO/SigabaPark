@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealRecoveryCost.uniform_root_recovery_cost", "proof_type": "prove", "explanation": "Physical RSA quotient and factor recovery have uniform polynomial cost"}

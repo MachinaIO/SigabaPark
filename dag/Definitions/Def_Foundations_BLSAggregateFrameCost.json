@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateFrameCost",
+  "title": "Aggregate frame validation cost",
+  "description": "Counts the decoder program, full re-encoding and comparison for any input width.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

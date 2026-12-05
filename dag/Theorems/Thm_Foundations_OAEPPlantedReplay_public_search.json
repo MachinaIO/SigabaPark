@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPPlantedReplay.public_search", "title": "Replay-eligible checksum search", "statement": "Private challenge checksum entries can be removed from decryption search on every eligible ciphertext."}

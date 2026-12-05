@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPOriginalCompletion.original_sparse", "title": "Sparse validation for generated RSA moduli", "statement": "After sampling the RSA modulus the original SAEP+ CCA game admits sparse checksum validation with the stated clock loss."}

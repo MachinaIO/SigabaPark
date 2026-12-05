@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPSnapshotCost","title":"Uniform polynomial cost of native ROM snapshots","description":"Bounds the cost of inlining the bounded cache and terminal export for an arbitrary adaptive single-port machine.","tags":["foundations","encryption","rom"]}

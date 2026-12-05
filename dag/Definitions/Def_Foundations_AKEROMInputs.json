@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMInputs",
+  "title": "The group inputs to the AKE5 and AKE6 random oracle",
+  "description": "Boneh\u2013Shoup, pp. 895\u2013896. Additive notation is used for the cyclic group. Each role computes its input from its local scalars and the public peer elements. AKE5 binds both identities; AKE6 uses blinded static keys.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

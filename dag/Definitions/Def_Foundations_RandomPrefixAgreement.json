@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomPrefixAgreement",
+  "title": "Exact ideal guarded transcript agreement",
+  "description": "The stopped ideal games agree before a conflict for an arbitrary keyed map.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

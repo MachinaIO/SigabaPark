@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenRandomTarget",
+  "title": "Delaying the random DBDH target through adaptive extraction",
+  "description": "The random DBDH target plus its setup-dependent correction can be replaced with a fresh uniform target at the selected challenge.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

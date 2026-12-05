@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateBounded.bounded_adaptive_challenger",
+  "title": "Bounded adaptive aggregate BLS security on co-CDH",
+  "statement": "For either aggregate scheme with N below the subgroup order, the shared-table reduction samples entries with a logarithmic retry budget and bounds eligible forgery probability by 2.721(Q+1) times its success on the certified co-CDH challenge."
+}

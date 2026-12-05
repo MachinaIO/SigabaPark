@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQTape",
+  "title": "GQTape",
+  "description": "Tape machines for GQ commitment, response, verification and simulation with canonical unit encodings.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

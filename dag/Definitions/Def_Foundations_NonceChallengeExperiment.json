@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeExperiment",
+  "title": "Exactness of the history cap and the typed fresh-nonce transition",
+  "description": "Exactness of the history cap and the typed fresh-nonce transition.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

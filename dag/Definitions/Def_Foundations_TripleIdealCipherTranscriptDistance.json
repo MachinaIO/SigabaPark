@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherTranscriptDistance",
+  "title": "Relative transcript coefficients and conditional distinguishing advantage",
+  "description": "Relative transcript coefficients and conditional distinguishing advantage.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

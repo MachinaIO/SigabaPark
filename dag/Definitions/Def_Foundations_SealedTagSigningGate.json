@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagSigningGate",
+  "title": "Choose the MAC signing query by its admitted position",
+  "description": "The bit machine scans allowed message lengths and compares the private count. Every other physical request uses a word outside the MAC domain, including when the empty message is admissible.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

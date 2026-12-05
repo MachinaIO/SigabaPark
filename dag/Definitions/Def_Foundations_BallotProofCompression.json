@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotProofCompression",
+  "title": "Verification equivalence for compact and expanded encrypted-bit ballots",
+  "description": "Verification equivalence for compact and expanded encrypted-bit ballots.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrProverCost",
+  "title": "SigmaOrProverCost",
+  "description": "One polynomial bounds both choices of the real branch for the compiled first move and response.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

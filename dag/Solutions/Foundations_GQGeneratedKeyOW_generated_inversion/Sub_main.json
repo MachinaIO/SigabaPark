@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQGeneratedKeyOW.generated_inversion",
+  "proof_type": "prove",
+  "explanation": "Boneh\u2013Shoup, Example 19.5. A machine given the generated public key must return any valid encoded witness. The same machine inverts an ordinary uniform RSA challenge, up to the bounded sampling error of the honest generator."
+}

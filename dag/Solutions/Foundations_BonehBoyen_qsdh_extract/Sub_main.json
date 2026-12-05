@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.qsdh_extract",
+  "proof_type": "prove",
+  "explanation": "A valid verification equation for a master exponent given by a polynomial, and a non-root offset c, yield the exact inverse exponent required by q-SDH. The quotient is directly evaluable from source-group powers."
+}

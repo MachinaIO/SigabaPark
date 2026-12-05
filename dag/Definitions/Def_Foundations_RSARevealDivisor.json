@@ -1,0 +1,1 @@
+{"name": "Foundations_RSARevealDivisor", "title": "Inverting an RSA challenge from a nonunit blinder", "description": "A tape gcd, division, factoring-key and decryption machine for a nonzero nonunit blinder and the original RSA challenge.", "tags": ["foundations", "cryptography", "signatures"]}

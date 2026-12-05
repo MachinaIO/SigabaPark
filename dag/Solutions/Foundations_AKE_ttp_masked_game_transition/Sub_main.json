@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_masked_game_transition",
+  "proof_type": "prove",
+  "explanation": "Both real and effective-key postprocessing commute with the masked seven-channel client when the challenge slot and roster satisfy the precise invariants."
+}

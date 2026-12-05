@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQMachineRewind.rsa_extraction",
+  "title": "Rsa extraction",
+  "statement": "Actual replay on a binary RSA challenge followed by checked two-packet GQ extraction."
+}

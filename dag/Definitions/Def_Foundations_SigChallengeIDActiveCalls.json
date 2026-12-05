@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDActiveCalls",
+  "title": "Active signing and verification calls",
+  "description": "The guarded native scheme implements total active oracle calls and identifies successful fresh verifier completions with the primitive forgery predicates.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

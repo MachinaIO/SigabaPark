@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.LogFieldSolver.self_reduction",
+  "title": "Costed random self-reduction for prime-field discrete logarithms",
+  "statement": "The same machine works on every encoded group element, returns only failure or its correct canonical logarithm, and differs from uniform average-case success by at most q divided by two to the T. Its explicit cost factor multiplies the average-case solver cost."
+}

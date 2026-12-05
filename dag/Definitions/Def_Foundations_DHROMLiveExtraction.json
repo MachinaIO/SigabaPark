@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMLiveExtraction",
+  "title": "DHROMLiveExtraction",
+  "description": "The compiled interactive-DH inverter runs the supplied adaptive client and postprocesses its actual ROM log in the runtime DH challenge game.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

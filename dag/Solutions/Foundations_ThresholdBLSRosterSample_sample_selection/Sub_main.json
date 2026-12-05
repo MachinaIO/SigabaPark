@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRosterSample.sample_selection", "proof_type": "prove", "explanation": "The cap sized sampler and selector implement independent private draws and source selection."}

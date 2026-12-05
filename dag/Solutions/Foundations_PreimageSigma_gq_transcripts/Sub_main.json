@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PreimageSigma.gq_transcripts",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.13. The RSA-root protocol on units has completeness, special soundness and exact special HVZK for a prime public exponent."
+}

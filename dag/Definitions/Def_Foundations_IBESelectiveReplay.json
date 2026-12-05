@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBESelectiveReplay",
+  "title": "Adaptive identity replay after selective hash-slot commitment",
+  "description": "For arbitrary adaptive clients and fixed base coins, the selective replay agrees with the adaptive run exactly on admissible recorded actions; injective slot tapes admit one guess on legal challenge transcripts.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

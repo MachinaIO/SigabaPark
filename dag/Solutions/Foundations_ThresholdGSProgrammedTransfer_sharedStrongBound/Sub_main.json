@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammedTransfer.sharedStrongBound", "proof_type": "prove", "explanation": "The threshold distinguishing gap is bounded by the shared programmable strong gap plus twice one real-versus-simulated proof-client gap."}

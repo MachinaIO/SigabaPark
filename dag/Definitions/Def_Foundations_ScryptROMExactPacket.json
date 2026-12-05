@@ -1,0 +1,1 @@
+{"name": "Foundations_ScryptROMExactPacket", "title": "Scrypt memory lower bound for an exact single packet", "description": "At zero input every nonzero address divisible by d+1 must be present, forcing memory at least n*d^2 when d^2*(d+1)<2^n.", "tags": ["foundations", "scrypt", "random-oracle"]}

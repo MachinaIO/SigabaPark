@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDVerifierOpenPort",
+  "title": "Native verifier-open handler",
+  "description": "Both active-game variants have their actual verifier-open law on the full serialized state, including permission checks and uniform challenges.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

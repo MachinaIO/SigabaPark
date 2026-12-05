@@ -1,0 +1,1 @@
+{"name": "Foundations_StreamCipher_ReductionUniform", "title": "Stream reduction compatible with the cipher implementation", "description": "Places the reduction post-processor and its fixed-degree analysis in separate namespaces from the implementation.", "tags": ["foundations", "stream-cipher"]}

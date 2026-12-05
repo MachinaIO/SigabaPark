@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadDriver.real_pad_cost",
+  "title": "Bit cost for the online signed-pad caller",
+  "statement": "The cost includes the description and the full time bound of each sampled transaction and inlining of the original adversary."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSAdaptiveConversationBudget",
+  "title": "Uniform cost of a checked transcript-generating ROM verifier port",
+  "description": "The whole local proof request includes the checker, transcript generator, the saved statement, the simulator table, and the resume/rollback gates. The clock of the assembled proof procedure bounds its untrusted raw output.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

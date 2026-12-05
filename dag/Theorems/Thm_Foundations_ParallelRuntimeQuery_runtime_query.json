@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeQuery.runtime_query",
+  "title": "Parallel Runtime Query runtime query",
+  "statement": "One native request consumes the next runtime address and appends the bounded reply exactly for occupied positions."
+}

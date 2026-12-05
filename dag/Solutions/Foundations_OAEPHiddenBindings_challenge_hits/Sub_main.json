@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPHiddenBindings.challenge_hits", "proof_type": "prove", "explanation": "The public-output difference between the overriding and ordinary hash services is bounded by the marked-hit probability in the ordinary service."}

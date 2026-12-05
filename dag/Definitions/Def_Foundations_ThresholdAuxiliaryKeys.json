@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdAuxiliaryKeys","title":"Finite-support fixing of auxiliary server keys","description":"An auxiliary key sample in support attains at least the mixed signature success or the absolute CCA gap. The witness is selected independently of the ordinary challenge key.","tags":["threshold","security","averaging"]}

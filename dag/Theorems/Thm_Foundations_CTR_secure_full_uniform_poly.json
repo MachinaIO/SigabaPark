@@ -1,0 +1,1 @@
+{"name": "Foundations.CTR.secure_full_uniform_poly", "title": "CTR security with a fixed PRF cost exponent and polynomial reduction loss", "statement": "Uniform coefficients bound the complete CTR implementation with exponent six in PRF cost. The challenge loss depends only on public cipher parameters."}

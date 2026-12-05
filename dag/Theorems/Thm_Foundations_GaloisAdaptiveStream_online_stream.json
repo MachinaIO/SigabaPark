@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisAdaptiveStream.online_stream",
+  "title": "Adaptive GCM counter stream observer",
+  "statement": "Each adaptive request of the original bit machine is routed through the IV parser, the counter schedule and the primitive word machine."
+}

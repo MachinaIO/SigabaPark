@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKERandomization",
+  "title": "One-query distinguishing machine for deterministic public encryption",
+  "description": "Boneh–Shoup §11.3.1 (p. 438). A single challenge suffices. The attacker appends a fixed message to the public-key input, encrypts it on its own tapes, and outputs one exactly when its reference equals the oracle response.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

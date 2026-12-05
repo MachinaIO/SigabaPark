@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSigningPort.signing_port",
+  "title": "Verification Signing Port signing port",
+  "statement": "The signing handler invokes the challenger and updates the private selector journal."
+}

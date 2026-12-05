@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECBAdmission.valid_messages",
+  "title": "Tape admission for distinct-block ECB",
+  "statement": "Theorem 4.1 admissible message domain. The bounded raw tape decision accepts exactly concatenations of at most L distinct n-bit blocks and rejects partial or duplicated blocks."
+}

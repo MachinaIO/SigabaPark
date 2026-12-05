@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadTestRelay.pad_only_tests",
+  "proof_type": "prove",
+  "explanation": "One explicit machine samples its hash key once and answers all adaptive tag tests using only the external pad oracle."
+}

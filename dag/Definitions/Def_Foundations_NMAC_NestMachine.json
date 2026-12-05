@@ -1,0 +1,1 @@
+{"name":"Foundations_NMAC_NestMachine","title":"NMAC and the two-key nest by two re-entrant cascades","description":"Builds deterministic inner and outer cascade machines linked by carry-along composition. Proves their run laws and a polynomial cost with uniform constants.","tags":["foundations","prf","nmac","hmac","machines"]}

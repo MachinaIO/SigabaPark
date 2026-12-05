@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostPacket",
+  "title": "IDHostPacket",
+  "description": "Framed projections and product evaluation on a shared machine input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

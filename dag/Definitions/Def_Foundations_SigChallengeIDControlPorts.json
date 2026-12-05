@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDControlPorts",
+  "title": "Native identification control routines",
+  "description": "Six-tape programs retrieve a public input or saved answer and set the phase bit while preserving the session tail.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

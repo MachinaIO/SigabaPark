@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreNativePorts.nativeSolve", "proof_type": "prove", "explanation": "The forwarding tape returns the secret exponentiation of the submitted encoded group element and increments the solve ledger once."}

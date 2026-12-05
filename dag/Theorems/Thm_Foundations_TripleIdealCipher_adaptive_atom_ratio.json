@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.adaptive_atom_ratio",
+  "title": "Likelihood of an adaptive transcript at fixed external tables",
+  "statement": "For any adaptive transcript reachable with three fixed distinct keys, if the normalized observed edges contain no three-edge path and contain h distinct edges, its correlated probability is at least (1 − 2h²/n) times its independent probability."
+}

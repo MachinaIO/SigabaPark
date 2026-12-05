@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PRFOutputBlocks.ideal_exact",
+  "title": "Distinct PRF evaluations give exactly uniform generator bits in the ideal game",
+  "statement": "Boneh-Shoup Theorem 4.8, ideal-game identity. Making t fixed distinct valid queries through the Foundations PRF oracle and concatenating all outputs gives exactly t times the output width uniform bits, with zero statistical loss."
+}

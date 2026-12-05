@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardInline", "title": "Inlining the NMAC outer-PRF handler", "description": "Proves the outer PRF reduction law for an inlined routine satisfying the query simulation contract.", "tags": ["foundations", "prf", "nmac", "machine"]}

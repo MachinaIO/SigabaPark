@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCSharpCollision",
+  "title": "CBC hashing with a common fresh last block and the half-square term",
+  "description": "CBC hashing with a common fresh last block and the half-square term.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

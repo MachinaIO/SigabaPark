@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelThreeGame.query_reduction",
+  "proof_type": "prove",
+  "explanation": "Transport word queries through the two-half codec, use the supplied evaluator law, and apply the keyed Luby\u2013Rackoff query theorem to the resulting bounded adversary."
+}

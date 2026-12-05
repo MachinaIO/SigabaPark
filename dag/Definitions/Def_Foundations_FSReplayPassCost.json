@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSReplayPassCost",
+  "title": "Uniform two-port replay cost for identification and signature extraction",
+  "description": "The loader reads two frames, including every saved private bit and the public input. Its cost is linear in the source machine cost plus the serialized input length. The transition table covers both original ports.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

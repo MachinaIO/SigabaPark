@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHDynamicGame.generatedForgery",
+  "title": "Generated-key ROM forgery is bounded by the runtime image-only simulation returning the original adversary output, with the clock plus one query loss under method laws on well-sized hash tables",
+  "statement": "Generated-key ROM forgery is bounded by the runtime image-only simulation returning the original adversary output, with the clock plus one query loss under method laws on well-sized hash tables."
+}

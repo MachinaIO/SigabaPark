@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaProverSecurity",
+  "title": "Fair-bit special-soundness reduction",
+  "description": "Fair-bit special-soundness reduction.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

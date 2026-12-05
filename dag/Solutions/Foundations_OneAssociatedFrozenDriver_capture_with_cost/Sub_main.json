@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedFrozenDriver.capture_with_cost",
+  "proof_type": "prove",
+  "explanation": "Preserve the selected raw decryption query and the joint host state even when the original attacker halts early or reaches its clock."
+}

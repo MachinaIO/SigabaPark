@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_WordHashEncoder",
+  "title": "Machine encoders for raw, length-checked hash domains",
+  "description": "Malformed source requests are translated to a word one bit too long for the target codec. Valid requests use the actual deterministic evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

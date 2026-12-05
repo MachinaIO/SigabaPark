@@ -1,0 +1,1 @@
+{"theorem": "Foundations.StreamCipher.secure_full_uniform_poly", "proof_type": "prove", "explanation": "The explicit carry composition has a uniformly polynomial coefficient. The handler supplies the uniform reduction loss."}

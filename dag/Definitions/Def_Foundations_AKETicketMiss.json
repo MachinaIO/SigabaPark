@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketMiss",
+  "title": "Recognizing unissued authenticators on the seven-channel OnlineTTP wire",
+  "description": "The detector reconstructs the current recipient, peer, both nonces and the submitted ticket, then checks the private issuance journal. Its abort result is the normal closed-session wire status and log update for the same packet.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

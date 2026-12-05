@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPacketRetirement",
+  "title": "Sig Challenge IDPacket Retirement",
+  "description": "Move the parsed request and selected session table through an isolated tape bank.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

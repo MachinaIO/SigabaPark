@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdBLSCurveBudget.twist_scalar_loop", "title": "The concrete G2 scalar multiplication budget is polynomial whenever the point size, scalar width and twist addition budget are polynomial.", "statement": "The concrete G2 scalar multiplication budget is polynomial whenever the point size, scalar width and twist addition budget are polynomial."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadConditionalPort.journal_routing",
+  "title": "Silent nonce-pad oracle routing",
+  "statement": "The tape port makes exactly the admitted call and retains an arbitrary serialized journal on rejection."
+}

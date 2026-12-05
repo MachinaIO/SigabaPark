@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMorePrefetchDriver.prefetchThenReceive", "proof_type": "prove", "explanation": "The physical extra-port prefix initializes a stateful host before the original tape starts."}

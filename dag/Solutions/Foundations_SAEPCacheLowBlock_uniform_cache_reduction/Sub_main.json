@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPCacheLowBlock.uniform_cache_reduction", "proof_type": "prove", "explanation": "Select one cache slot over the entire joint distribution of keys and padded words, apply the low-block distribution bridge and use the clocked slot solver cost certificate."}

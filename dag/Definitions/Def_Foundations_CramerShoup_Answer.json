@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_Answer","title":"Symmetric decryption result checking","description":"A deterministic uniform-cost tape stage checks the two-field symmetric decryption result and message space and returns the specified acceptance word or rejection, including malformed component outputs.","tags":["foundations","cramer-shoup","machines"]}

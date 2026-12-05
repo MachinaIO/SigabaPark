@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ConvergentDepth.bounded_indices",
+  "proof_type": "prove",
+  "explanation": "Apply the verified all lemma to the specified inputs."
+}

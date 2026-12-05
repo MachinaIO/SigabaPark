@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPChecksumDecryptionLaw.eligible_decryption", "title": "Trapdoor-free sparse checksum decryption", "statement": "On a covered checksum cache the replay-eligible sparse service returns exactly the public search answer."}

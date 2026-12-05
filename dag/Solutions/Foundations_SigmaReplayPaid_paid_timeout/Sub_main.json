@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayPaid.paid_timeout",
+  "proof_type": "prove",
+  "explanation": "Paid timeout through the compiled interface."
+}

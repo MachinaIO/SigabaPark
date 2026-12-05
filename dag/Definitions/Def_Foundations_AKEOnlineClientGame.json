@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineClientGame",
+  "title": "Full experiment transition for masked OnlineTTP clients",
+  "description": "Both real and effective-key postprocessing commute with the masked seven-channel client when the challenge slot and roster satisfy the precise invariants.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

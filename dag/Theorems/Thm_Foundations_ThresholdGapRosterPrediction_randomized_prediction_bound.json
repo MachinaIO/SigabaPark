@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdGapRosterPrediction.randomized_prediction_bound",
+  "title": "Randomized prediction bound",
+  "statement": "Against a fresh uniform proper coalition, any randomized list of at most Q guesses succeeds with probability at most Q divided by the number of proper coalitions."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.Winternitz.impl_exists_uniform", "title": "Uniform faithful Winternitz implementation with a supplied encoder", "statement": "A single parameter-independent polynomial in the dimensions, security levels, evaluator and encoder costs bounds a faithful implementation at every positive word length."}

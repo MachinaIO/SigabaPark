@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptThenSignSetup.mixed_single_forgery_bound", "title": "Mixed single forgery bound", "statement": "The mixed encrypt-then-sign confidentiality advantage costs one CCA advantage and the advantage of one privately randomized strong-signature forger."}

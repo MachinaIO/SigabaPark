@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagIdealAssembly.fresh_bit_bound",
+  "title": "Fresh-IV bound with arbitrary output parsing",
+  "statement": "An invalid output contributes zero. Every admitted length yields a costed one-time MAC forger and one uniform bit bound across candidate lengths."
+}

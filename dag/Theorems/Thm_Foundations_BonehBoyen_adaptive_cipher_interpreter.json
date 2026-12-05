@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_cipher_interpreter",
+  "title": "Adaptive cipher interpreter",
+  "statement": "The one-channel cipher interpreter preserves the full state of an adaptive three-channel client."
+}

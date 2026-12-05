@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FeistelNativeGame",
+  "title": "Native Feistel real and ideal permutation games",
+  "description": "Native Feistel real and ideal permutation games.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

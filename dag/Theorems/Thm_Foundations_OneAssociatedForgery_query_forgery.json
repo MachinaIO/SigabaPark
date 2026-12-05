@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedForgery.query_forgery",
+  "title": "One-challenge decryption forgery bound",
+  "statement": "Compare a fresh, domain-admitted decryption query with the MAC verification experiment on the same message and tag."
+}

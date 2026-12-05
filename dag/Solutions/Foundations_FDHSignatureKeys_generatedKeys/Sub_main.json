@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHSignatureKeys.generatedKeys",
+  "proof_type": "prove",
+  "explanation": "The compiled signature initializer samples exactly the native TDP key pair and preserves the ROM state."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleDerivationGame", "title": "Merkle nonce-signature security through the key-derivation PRF", "description": "A prefix oracle distinguisher transfers the bounded nonce-signature forgery event to indexed-signature security.", "tags": ["foundations", "cryptography", "signatures"]}

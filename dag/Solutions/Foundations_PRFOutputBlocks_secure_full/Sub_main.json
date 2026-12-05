@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PRFOutputBlocks.secure_full",
+  "proof_type": "prove",
+  "explanation": "Compile the scheduled queries into a forwarding routine, deliver its concatenation to the decision machine, and apply the exact real and ideal laws."
+}

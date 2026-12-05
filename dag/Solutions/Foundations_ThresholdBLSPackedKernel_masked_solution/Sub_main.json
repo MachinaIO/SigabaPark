@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSPackedKernel.masked_solution", "proof_type": "prove", "explanation": "Elimination on the padded matrix returns a masking direction that kills every selected owner row."}

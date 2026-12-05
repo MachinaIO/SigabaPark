@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyFixedIndex.adaptive_law",
+  "proof_type": "prove",
+  "explanation": "The machine runs the submitted adversary with a two-bit schedule, forwards one designated raw request, and runs local fresh-key encryptors at the other positions. Host replies are truncated at the public cap."
+}

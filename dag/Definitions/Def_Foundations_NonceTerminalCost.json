@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceTerminalCost",
+  "title": "Uniform terminal processing budget",
+  "description": "Bound the terminal wrapper clock and description size using the state counts and tape counts of the two routines.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

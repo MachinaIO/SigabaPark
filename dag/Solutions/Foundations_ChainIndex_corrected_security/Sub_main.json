@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ChainIndex.corrected_security", "proof_type": "prove", "explanation": "Bound each possible first attempt by inversion at level n-q using the existing costed transcript reconstruction machine, then sum the costs. The zero-use case has success probability zero."}

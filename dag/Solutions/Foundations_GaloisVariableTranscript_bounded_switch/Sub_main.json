@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisVariableTranscript.bounded_switch",
+  "proof_type": "prove",
+  "explanation": "For arbitrary adaptive packet choices, the real GCM transcript changes by at most one keyed PRP observer gap plus choose(Q(L+2),2)/2^128 when switched to a single shared uniform primitive table."
+}

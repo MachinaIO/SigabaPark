@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncodedPRFPadGame.machine_transfer",
+  "proof_type": "prove",
+  "explanation": "A single explicit reduction has identical real and ideal output laws for every oracle machine. It handles oversized queries and aligned or empty inputs and includes a uniform bound on its cost."
+}

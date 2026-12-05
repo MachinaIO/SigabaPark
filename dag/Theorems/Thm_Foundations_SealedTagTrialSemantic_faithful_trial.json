@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialSemantic.faithful_trial",
+  "title": "Realize the one-signature trial",
+  "statement": "The machine preserves both the terminal forgery and the real signing log."
+}

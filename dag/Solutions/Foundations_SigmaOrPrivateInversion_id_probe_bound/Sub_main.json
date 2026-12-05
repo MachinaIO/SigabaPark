@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrPrivateInversion.id_probe_bound",
+  "proof_type": "prove",
+  "explanation": "OR inversion with the private ID oracle including retirement on wrong-width challenges."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ChapterThirteenPrivateStore.reachableStore",
+  "title": "A mixed-oracle client forwards live calls and simulates private calls on an encoded reachable store, preserving its joint output and external state",
+  "statement": "A mixed-oracle client forwards live calls and simulates private calls on an encoded reachable store, preserving its joint output and external state."
+}

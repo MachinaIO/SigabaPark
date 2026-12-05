@@ -1,0 +1,1 @@
+{"name": "Foundations_EnhancedDigestSignature", "title": "Enhanced-TCR compression of one-time signatures", "description": "Random-salt enhanced-TCR compression, honest verification and the one-time forgery split allowing a changed salt.", "tags": ["foundations", "signatures", "cryptography"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEMemoizedKeys",
+  "title": "Shared random-oracle state in honest AKE5 and AKE6",
+  "description": "For a fresh group transcript, the second role receives the entire key and confirmation material drawn for the first. A repeated transcript accesses the existing table entry with both invocations counted.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

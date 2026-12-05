@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSNativeSnapshot.reduction_uniform",
+  "title": "Native PTM configuration and remaining clock at an external query",
+  "statement": "A paused machine stores the native multitape configuration, pending channel, destination state and remaining clock. Supplying a reply performs the original receive transition and resumes at that clock. An arbitrary final verifier computation can be appended after adversary termination."
+}

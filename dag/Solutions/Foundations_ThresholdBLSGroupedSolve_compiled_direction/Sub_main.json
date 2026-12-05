@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupedSolve.compiled_direction", "proof_type": "prove", "explanation": "The compiled grouped span machine returns a direction that masks every row owned by the chosen unauthorized coalition."}

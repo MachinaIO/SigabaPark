@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveHandoff.selected_trial",
+  "proof_type": "prove",
+  "explanation": "A retry for a selected original transition preserves its record and replenishes both suffixes."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteCheck",
+  "title": "Nonce freshness checker",
+  "description": "Extract the nonce from a recognized query and check for duplicates on a framed history tape.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

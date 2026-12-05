@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdHostedBatch","title":"Stateful ordinary-host transaction with randomized preparation","description":"A costed forwarding phase samples the local auxiliary batch, performs a real host query and executes its continuation. Continuation obligations apply only to reachable local samples.","tags":["threshold","oracle","machines"]}

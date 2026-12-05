@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelHybridSecurity.multi_key_bound",
+  "proof_type": "prove",
+  "explanation": "A native three-channel distinguisher bounds compiled block cipher advantage up to the random-round and switching birthday terms."
+}

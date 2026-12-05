@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DecayBudget.bit_arithmetic",
+  "proof_type": "prove",
+  "explanation": "Concrete bit losses for adding errors and multiplying by bounded factors (Fact 2.6)."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSDisclosure.selected_share_view", "proof_type": "prove", "explanation": "The tape releases only the scalar words selected by the runtime mask."}

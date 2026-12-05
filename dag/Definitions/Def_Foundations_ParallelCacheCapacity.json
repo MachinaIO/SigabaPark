@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelCacheCapacity",
+  "title": "Message-count cap for the native PMAC outer cache",
+  "description": "Message-count cap for the native PMAC outer cache.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

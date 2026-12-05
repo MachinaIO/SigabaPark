@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdGSGroupPayload.permutation_kdf_security",
+  "title": "Threshold privacy with a permutation KDF",
+  "statement": "A permutation KDF on the shared group element and a multiplicative payload mask give threshold advantage at most twice the ordinary tagged-DH bound for the two reduction tests."
+}

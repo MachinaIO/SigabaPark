@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDGuard",
+  "title": "Guarded native calls",
+  "description": "A bounded native tape program checks adversarial inputs and calls the supplied signing or verification machine with explicit time and size estimates.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

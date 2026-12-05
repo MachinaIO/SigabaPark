@@ -1,0 +1,1 @@
+{"name": "Foundations_SignThenEncryptDummy", "title": "The real-to-dummy ciphertext integrity hop for sign-then-encrypt", "description": "Exact PKE CCA simulation of the two ciphertext-integrity games using real or dummy protected signatures.", "tags": ["foundations", "cryptography", "signatures"]}

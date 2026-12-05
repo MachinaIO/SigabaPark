@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeGate",
+  "title": "Tape admission for a bounded nonce history and raw left-or-right request",
+  "description": "Tape admission for a bounded nonce history and raw left-or-right request.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

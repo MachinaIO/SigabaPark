@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayCR",
+  "title": "Birthday success in the Foundations collision-resistance game",
+  "description": "Instantiate the deterministic hash law at each supported setup key, and transfer the independent-sample birthday lower bound through the machine and the real collision experiment.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrActive",
+  "title": "Active security of OR identification",
+  "description": "The inverter places the one-way challenge on a hidden branch, uses a fresh witness to answer probes and tests the extracted witness against the external public key.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

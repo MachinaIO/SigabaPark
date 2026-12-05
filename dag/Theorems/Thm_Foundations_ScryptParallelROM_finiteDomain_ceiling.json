@@ -1,0 +1,1 @@
+{"name": "Foundations.ScryptParallelROM.finiteDomain_ceiling", "title": "Finite-domain ceiling on cumulative parallel ROM memory", "statement": "With unrestricted parallel width, querying the entire finite domain in a single packet computes Figure 18.6 exactly. For each inverse constant some difficulty exceeds the proposed all-parameter cumulative-memory lower bound."}

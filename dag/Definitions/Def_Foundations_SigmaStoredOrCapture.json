@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrCapture",
+  "title": "Preserve a successful verifier-opening commitment across later requests and empty replies",
+  "description": "Preserve a successful verifier-opening commitment across later requests and empty replies.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

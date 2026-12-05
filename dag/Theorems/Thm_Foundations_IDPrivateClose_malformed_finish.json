@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateClose.malformed_finish",
+  "title": "Local finish behavior on every reachable private slot",
+  "statement": "The ordinary verifier checks the canonical zero handle. A malformed finish preserves a live private register, while every successful lookup retires it."
+}

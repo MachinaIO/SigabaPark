@@ -1,0 +1,1 @@
+{"name": "Foundations.StreamCipher.secure_full_uniform_poly", "title": "Uniform polynomial cost and loss for the stream cipher", "statement": "Absolute coefficients and degrees bound both the stream implementation overhead and its security loss."}

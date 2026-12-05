@@ -1,0 +1,1 @@
+{"name": "Foundations_TargetDigestGame", "title": "Guessing the target of an adaptive randomized-digest forgery", "description": "Adaptive signing transcripts and two-stage target selection independent of the challenge salt.", "tags": ["foundations", "signatures", "cryptography"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateVerifier.native_cost",
+  "proof_type": "prove",
+  "explanation": "One execution of the first verifier supplies both the public challenge and the private register. The second verifier consumes the same register verbatim. Malformed native output uses the identification interface's decoding rule."
+}

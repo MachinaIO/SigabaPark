@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHBoundedPort.nativeExecution",
+  "title": "Two-port bounded-cache FDH execution",
+  "statement": "The native signing and hashing ports realize the saturated adaptive inversion oracle and rebuild its complete runtime state after every call."
+}

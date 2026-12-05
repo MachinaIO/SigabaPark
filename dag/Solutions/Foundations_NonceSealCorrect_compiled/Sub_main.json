@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceSealCorrect.compiled",
+  "proof_type": "prove",
+  "explanation": "Split the key and decompose the honest encryption support into a ciphertext and a tag. Bound their encoded lengths, invoke perfect component correctness, then apply the program cost bounds."
+}

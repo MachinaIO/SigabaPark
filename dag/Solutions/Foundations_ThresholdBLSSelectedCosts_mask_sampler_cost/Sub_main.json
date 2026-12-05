@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectedCosts.mask_sampler_cost", "proof_type": "prove", "explanation": "Bound the capped masked sampler and width conversion uniformly."}

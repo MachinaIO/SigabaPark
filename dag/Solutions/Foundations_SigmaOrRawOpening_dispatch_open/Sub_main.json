@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawOpening.dispatch_open",
+  "proof_type": "prove",
+  "explanation": "Run a native commitment on the raw open port and preserve the phase and capacity rules."
+}

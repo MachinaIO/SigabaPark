@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FDHPublicClock",
+  "title": "FDHPublicClock",
+  "description": "The public hash log of the ROM signature forgery experiment grows at most once per adversary step.",
+  "tags": [
+    "foundations",
+    "random-oracle"
+  ]
+}

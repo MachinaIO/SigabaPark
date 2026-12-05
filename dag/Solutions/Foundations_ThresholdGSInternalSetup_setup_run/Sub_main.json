@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSInternalSetup.setup_run", "proof_type": "prove", "explanation": "A tape samples the coalition shares and builds the public verification keys from the input public key."}

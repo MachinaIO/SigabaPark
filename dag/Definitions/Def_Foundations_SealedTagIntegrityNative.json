@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagIntegrityNative",
+  "title": "Realize the complete fixed-key integrity trial",
+  "description": "Every online encryption and the last verification query share the external counter PRF and the recorded transcript, including on malformed final outputs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

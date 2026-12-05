@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSession",
+  "title": "Interactive session simulation",
+  "description": "Simulates all active identification channels by public session management and calls to signing and decision interfaces.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

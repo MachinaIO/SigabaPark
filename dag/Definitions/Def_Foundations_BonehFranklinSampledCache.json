@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinSampledCache",
+  "title": "Boneh Franklin Sampled Cache",
+  "description": "An internally sampled bounded tape implements the reserved ROM cache lookup with a uniform pointwise probability guarantee.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

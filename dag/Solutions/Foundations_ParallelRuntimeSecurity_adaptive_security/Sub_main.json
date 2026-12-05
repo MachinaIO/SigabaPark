@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelRuntimeSecurity.adaptive_security",
+  "proof_type": "prove",
+  "explanation": "Independent evaluator keys and one sampled mask give a two-primitive bound for adaptive indexed messages."
+}

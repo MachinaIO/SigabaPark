@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctDigest",
+  "title": "Distinct-message birthday bound for arbitrary digest distributions at the book sample count",
+  "description": "Distinct-message birthday bound for arbitrary digest distributions at the book sample count. Boneh\u2013Shoup Lemma 8.2, p. 294.",
+  "tags": [
+    "foundations",
+    "collision-resistance",
+    "probability"
+  ]
+}

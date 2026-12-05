@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectedPort",
+  "title": "Verification selector cost",
+  "description": "The selector has an explicit instruction-count clock and finite control bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

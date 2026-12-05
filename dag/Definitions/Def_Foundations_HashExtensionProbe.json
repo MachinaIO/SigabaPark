@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashExtensionProbe",
+  "title": "Two-query PRF equality machine",
+  "description": "Forwards two fixed requests using six-tape handlers, stores the first full answer, and returns the equality bit from the second.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

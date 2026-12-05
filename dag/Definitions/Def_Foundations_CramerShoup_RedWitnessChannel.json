@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedWitnessChannel","title":"Packed collision witness update during decryption","description":"Connects the target hash, padded candidate, collision machine and witness register update, returning the original query with its updated private tape.","tags":["foundations","cramer-shoup","reductions"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BallotOraclePrivacy.cached_ballot_privacy",
+  "title": "Statistical ballot privacy with an occupied random-oracle table",
+  "statement": "Statistical ballot privacy with an occupied random-oracle table."
+}

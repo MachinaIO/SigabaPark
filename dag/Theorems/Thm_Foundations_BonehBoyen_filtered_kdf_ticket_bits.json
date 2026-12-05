@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.filtered_kdf_ticket_bits",
+  "title": "Filtered kdf ticket bits",
+  "statement": "Native KDF bit security transfers through the clocked selective header test with its uniform composition cost."
+}

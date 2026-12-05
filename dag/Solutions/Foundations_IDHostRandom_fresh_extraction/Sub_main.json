@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDHostRandom.fresh_extraction",
+  "proof_type": "prove",
+  "explanation": "A randomized closed scheduler invoking the extractor on the common public input."
+}

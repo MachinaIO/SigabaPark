@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawResponse.raw_validation",
+  "title": "Validate canonical response frames and unary handles on tape",
+  "statement": "Validate canonical response frames and unary handles on tape."
+}

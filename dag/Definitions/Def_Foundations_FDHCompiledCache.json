@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHCompiledCache",
+  "title": "Compiled FDH root lookup and pivot transition",
+  "description": "The local tape handler uses the runtime public key for TDP evaluation and realizes both adaptive FDH ports up to their observable reply, updated phase and root cache.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}

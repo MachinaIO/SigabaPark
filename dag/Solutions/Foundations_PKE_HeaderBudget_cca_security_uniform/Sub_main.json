@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.HeaderBudget.cca_security_uniform",
+  "proof_type": "prove",
+  "explanation": "Ordinary or single-challenge source CCA security transfers to the corresponding authenticated-header game with one polynomial bound independent of the parameters and adversary."
+}

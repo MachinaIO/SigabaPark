@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSPostTape.reduction_uniform",
+  "title": "Costed tape assembly for programmable ROM transcript packets",
+  "statement": "The explicit tape program decodes a nested conversation and returns the proof, framed hash address, and programmed challenge with a uniform quadratic cost bound."
+}

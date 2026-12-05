@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSElGamalDDH.reduction_uniform",
+  "title": "DDH mask hop for multiplicative ElGamal with adaptive messages",
+  "statement": "Two explicit tests parse the stable DDH word distribution. The fresh independent group mask erases the message bit for any retained adversary state and continuation that receives the masked group element."
+}

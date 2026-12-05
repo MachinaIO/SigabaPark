@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoClockedFork",
+  "title": "The native wrapper forks on a single sampled key and preserves its secret for collision arithmetic",
+  "description": "The native wrapper forks on a single sampled key and preserves its secret for collision arithmetic.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

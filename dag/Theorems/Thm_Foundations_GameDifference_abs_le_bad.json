@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GameDifference.abs_le_bad",
+  "title": "Difference lemma on a common game distribution",
+  "statement": "Boneh-Shoup v0.6, Theorem 4.7, p. 136. The absolute difference in event probabilities is at most the bad-event probability, with coefficient one, whenever the events agree off bad on the support."
+}

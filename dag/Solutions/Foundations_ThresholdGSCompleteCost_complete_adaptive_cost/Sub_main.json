@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSCompleteCost.complete_adaptive_cost", "proof_type": "prove", "explanation": "The full GS reduction has uniform polynomial total tape cost including key setup and adaptive forwarding."}

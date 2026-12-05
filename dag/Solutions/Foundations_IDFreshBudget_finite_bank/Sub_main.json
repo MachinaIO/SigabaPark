@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDFreshBudget.finite_bank",
+  "proof_type": "prove",
+  "explanation": "The normalized four-channel client asks at most one challenge per slot on every possible path."
+}

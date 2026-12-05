@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelLiveRelay.native_cost",
+  "title": "Parallel Live Relay native cost",
+  "statement": "The total time and description length of the wrapped machine satisfy the explicit composition of the component compiler bounds."
+}

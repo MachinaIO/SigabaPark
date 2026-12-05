@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSRecordUnmask.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The tape invokes the committed Schnorr extractor on its two accepting transcripts. It retains the public key and masked message, then computes the negative modular power using the recovered exponent. The secret decryption exponent is absent from the input and appears only in the correctness theorem."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixTransition",
+  "title": "Routing a guarded prefix query and extending its private history (Theorem 6.9)",
+  "description": "Routing a guarded prefix query and extending its private history (Theorem 6.9).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

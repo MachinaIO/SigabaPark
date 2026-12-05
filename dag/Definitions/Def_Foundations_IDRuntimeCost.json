@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRuntimeCost",
+  "title": "Uniform cost of bootstrapping from the public input",
+  "description": "The exponent is fixed for the protocol's channel counts. Costs include the initializer, the original adversary, and every pre- and postprocessor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

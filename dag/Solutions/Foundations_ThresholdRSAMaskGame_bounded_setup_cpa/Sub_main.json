@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAMaskGame.bounded_setup_cpa", "proof_type": "prove", "explanation": "The full-residue RSA CPA game with the bounded tape initializer differs from the real game by the secret exponent shift and the two-mask sampling loss."}

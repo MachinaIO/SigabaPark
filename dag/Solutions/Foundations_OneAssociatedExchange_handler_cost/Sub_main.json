@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedExchange.handler_cost",
+  "proof_type": "prove",
+  "explanation": "The native exchange has explicit state and step bounds for the complete local-cipher invocation, host signature transport and replay installation."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSKernelBudget", "title": "Uniform grouped solver preparation budget", "description": "The complete grouped solver input machine has a uniform polynomial cost in field width, dimension, owner count and row count.", "tags": ["threshold", "signatures", "pairings"]}

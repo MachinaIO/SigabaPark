@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GrayAlignedBudget.high_index_security",
+  "proof_type": "prove",
+  "explanation": "The aligned security bound holds for every message length when the inverse-field Gray index lies in the upper half of the field."
+}

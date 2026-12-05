@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoClosedKey.external_key_uniform",
+  "title": "Uniform external-input Okamoto key generator",
+  "statement": "A single finite-clock key generator accepts any challenge element as input. Two scalar draws induce the displayed statistical loss after any randomized finite-output observation."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_QueryGuardMachine","title":"Uniform-cost tape validation of a Yao one-shot query","description":"A fixed-tape machine returns the one-shot parser's exact validity bit for every bounded query, with an explicit polynomial clock and description bound.","tags":["foundations","garbling","machines"]}

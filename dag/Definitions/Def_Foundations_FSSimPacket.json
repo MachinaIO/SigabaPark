@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSimPacket",
+  "title": "Native sampler for a simulated Fiat–Shamir signing-bank entry in the ROM",
+  "description": "The tape draws the challenge itself and invokes the protocol's actual simulator on the public statement. Its output retains the challenge next to the raw simulator response, including when the implementation returns malformed data.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

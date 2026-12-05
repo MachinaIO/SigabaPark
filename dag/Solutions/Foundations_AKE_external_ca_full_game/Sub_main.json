@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.external_ca_full_game",
+  "proof_type": "prove",
+  "explanation": "External ca full game using the underlying AKECAInteraction theorem."
+}

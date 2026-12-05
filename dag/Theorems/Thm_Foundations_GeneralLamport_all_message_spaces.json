@@ -1,0 +1,1 @@
+{"name": "Foundations.GeneralLamport.all_message_spaces", "title": "General Lamport classification for arbitrary message spaces", "statement": "For every containment-free encoding, either the message space contains just one message with an empty support, or the concrete one-time PRF and inversion bound holds for all adaptive attackers."}

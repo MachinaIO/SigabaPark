@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealRecovery.factored_blinder_recovery", "proof_type": "prove", "explanation": "Recovering the interactive RSA challenge from the selected marked slot"}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreSerialInvariant.journalScore", "proof_type": "prove", "explanation": "The score of the physically serialized answer journal equals the source score even when unused tickets remain in the ordinary challenge ledger."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndABILaws",
+  "title": "SigmaAndABILaws",
+  "description": "Every standard AND algorithm routes its shared and paired fields to the original component calls.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

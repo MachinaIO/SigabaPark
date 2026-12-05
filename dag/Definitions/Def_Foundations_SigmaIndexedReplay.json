@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaIndexedReplay",
+  "title": "Compile the stopping-position queue with indexed replay records",
+  "description": "Compile the stopping-position queue with indexed replay records.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

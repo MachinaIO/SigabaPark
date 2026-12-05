@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSLocalSession.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The guessed prefix and the resumed source use the same fixed-capacity local hash service. A separate deterministic tape inserts the verifier's reply in that cache. All random bits used by the slot sampler and in-domain ROM calls are drawn by the displayed machines."
+}

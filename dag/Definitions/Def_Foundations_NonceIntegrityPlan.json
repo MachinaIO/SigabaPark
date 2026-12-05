@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityPlan",
+  "title": "All-domain integrity admission serialization",
+  "description": "On every bounded query, implement the canonical integrity parser and update the private nonce history only on admission.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

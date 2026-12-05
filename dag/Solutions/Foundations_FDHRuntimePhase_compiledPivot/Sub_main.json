@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimePhase.compiledPivot",
+  "proof_type": "prove",
+  "explanation": "The native FDH pivot controller decrements its dynamic slot, installs the chosen message, and routes the runtime challenge and cache updates."
+}

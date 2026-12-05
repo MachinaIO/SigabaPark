@@ -1,0 +1,1 @@
+{"theorem": "Foundations.FOElGamalInversion.cdh_inverter_cost", "proof_type": "prove", "explanation": "A fixed-width scalar sampler, packing and subtraction implement the CDH reduction with a uniform polynomial bound."}

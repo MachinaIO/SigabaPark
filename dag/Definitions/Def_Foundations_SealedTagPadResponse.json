@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagPadResponse",
+  "title": "Handle the real counter-pad reply",
+  "description": "After a fresh counter pad arrives from the external primitive, the machine signs, masks and records an admitted request or restores the journal after denial.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

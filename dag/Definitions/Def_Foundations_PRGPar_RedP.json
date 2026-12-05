@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGPar_RedP","title":"Parallel hybrid reduction on the queue machine","description":"Proves that the uniform prefix, challenge block and generated suffix have the original parallel hybrid law, including inactive hybrid indices and zero-length outputs.","tags":["foundations","prg","reduction"]}

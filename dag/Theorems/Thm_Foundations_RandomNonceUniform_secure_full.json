@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomNonceUniform.secure_full",
+  "title": "Concrete full CPA security for randomized derived-key encryption",
+  "statement": "Theorem 5.2 for every native CPA adversary under explicit bounds on the nonce space and the security bits of both inputs."
+}

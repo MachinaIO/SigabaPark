@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawDispatch.dispatch_answer",
+  "title": "The raw response port reads the live slot, computes the reply and publishes the permitted bank update",
+  "statement": "The raw response port reads the live slot, computes the reply and publishes the permitted bank update."
+}

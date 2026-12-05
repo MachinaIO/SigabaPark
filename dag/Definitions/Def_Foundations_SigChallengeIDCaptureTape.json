@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDCaptureTape",
+  "title": "Native extraction from the verifier session table",
+  "description": "A bounded uniform tape machine locates an attempt by unary index and emits the two-field forgery candidate, accounting for all serialized rows.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Impl_GenericThresholdSig_EmbeddedOracle","title":"Setup and signing with one embedded base key","description":"Erasing the target secret preserves every honest setup disclosure, and querying its ordinary signing oracle gives the same full signature-share distribution.","tags":["threshold","security","foundations"]}

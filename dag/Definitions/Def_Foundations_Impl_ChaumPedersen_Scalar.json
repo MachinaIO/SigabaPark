@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_ChaumPedersen_Scalar",
+  "title": "ChaumPedersen Scalar machines",
+  "description": "Explicit scalar response and extractor programs on encoded DH-triple inputs, with ModArith arithmetic and quartic cost bounds.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECBFairGame.randomized_overhead",
+  "proof_type": "prove",
+  "explanation": "A uniform polynomial in the two fixed-side cost factors and the adversary cost bounds the complete randomized reduction."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagFinalGrammar.admit_candidate",
+  "title": "Parse and admit the final forgery candidate",
+  "statement": "A bounded program tests exact IV width and payload bounds and protects the replay query and the data to open."
+}

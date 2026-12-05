@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQMachineRewind.rsa_with_aborts",
+  "proof_type": "prove",
+  "explanation": "RSA inversion from accepted challenge atoms, allowing any outputs when the attempt fails."
+}

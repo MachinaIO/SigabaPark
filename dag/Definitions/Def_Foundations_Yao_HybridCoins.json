@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridCoins","title":"Polynomial randomness for a Yao one-shot hybrid answer","description":"Restricts each wire's uniform random function to the distinct gate points used by the circuit, preserving all correlations across repeated gate identifiers and bounding the required fair bits.","tags":["foundations","garbling","reduction","probability"]}

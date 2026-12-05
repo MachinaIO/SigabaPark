@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SubsetSumGenerator.coordinate_uniform_wrong",
+  "title": "Section 3.7.2 — Coordinate masking gives the uniform distribution for the wrong seed bit",
+  "statement": "Coordinate masking gives the uniform distribution for the wrong seed bit."
+}

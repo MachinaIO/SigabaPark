@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.bounded_native_privacy_hybrid",
+  "title": "Bounded native privacy hybrid",
+  "statement": "The native signed hybrid identity incurs explicit two-sided additive error from bounded stopped dispatch."
+}

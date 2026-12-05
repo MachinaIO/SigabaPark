@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.EncodedPRFPadGame.machine_transfer",
+  "title": "Clocked PRF reduction for next-block padding (Theorem 6.10)",
+  "statement": "A single explicit reduction has identical real and ideal output laws for every oracle machine. It handles oversized queries and aligned or empty inputs and includes a uniform bound on its cost."
+}

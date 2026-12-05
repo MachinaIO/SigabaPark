@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPMargin.fractional_width_bound", "proof_type": "prove", "explanation": "The failure of canonical two-block decoding is at most 32 times the inverse of two to the high width divided by the fixed margin parameter and rounded down."}

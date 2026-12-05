@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorLocal.local_port",
+  "title": "Verification Selector Local local port",
+  "statement": "The compiled initialization and finalization ports preserve the journal and produce the specified candidate."
+}

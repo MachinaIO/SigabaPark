@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAExchange.key_exchange",
+  "proof_type": "prove",
+  "explanation": "Instantiate the RSA primality and inversion programs, derive one-wayness by sampler domination, and apply the compiled trapdoor key-exchange reduction."
+}

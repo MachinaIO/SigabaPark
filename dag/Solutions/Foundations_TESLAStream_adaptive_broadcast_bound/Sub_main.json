@@ -1,0 +1,1 @@
+{"theorem": "Foundations.TESLAStream.adaptive_broadcast_bound", "proof_type": "prove", "explanation": "A full adaptive hash-chain broadcast experiment and an additive bound over all target slots, including the simulated pre-disclosure history."}

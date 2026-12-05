@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedDecDispatch","title":"Dispatching a decryption reply or external request","description":"The tape program rejects the saved challenge, selects the matching-prefix symmetric decryption request and carries the locally computed answer for all other queries.","tags":["foundations","cramer-shoup","reductions"]}

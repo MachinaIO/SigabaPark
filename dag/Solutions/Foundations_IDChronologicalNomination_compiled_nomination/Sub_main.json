@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDChronologicalNomination.compiled_nomination",
+  "proof_type": "prove",
+  "explanation": "The scanner first selects a winning slot in bank order, then identifies the first matching challenge in arrival order. Both passes re-enter a single transition machine and are bounded for arbitrary serialized inputs."
+}

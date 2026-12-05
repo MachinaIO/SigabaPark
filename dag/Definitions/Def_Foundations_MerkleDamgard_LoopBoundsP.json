@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleDamgard_LoopBoundsP", "title": "Uniform implementation and two-chain loop costs", "description": "The public parameters enter polynomially and the base compression cost has degree ten for both loops.", "tags": ["foundations", "hash", "cost"]}

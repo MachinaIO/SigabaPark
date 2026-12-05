@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCSharpSmooth",
+  "title": "Prefix-free CBC smoothness with the half-square collision term",
+  "description": "Prefix-free CBC smoothness with the half-square collision term.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

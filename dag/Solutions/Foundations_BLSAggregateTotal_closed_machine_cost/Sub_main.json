@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSAggregateTotal.closed_machine_cost",
+  "proof_type": "prove",
+  "explanation": "A single pair of polynomial constants bounds clock and description cost of the closed reduction using the forger, group arithmetic, transfer and recognizers, sampling bounds and tape capacities."
+}

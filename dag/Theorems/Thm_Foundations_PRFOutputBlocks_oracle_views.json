@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PRFOutputBlocks.oracle_views",
+  "title": "PRF-to-PRG reduction: exact oracle-view identities",
+  "statement": "Boneh-Shoup Theorem 4.8. Query t fixed distinct inputs, concatenate outputs, and run the given decision machine on the PRG challenge. The full output laws agree in both experiments, giving zero advantage loss in this oracle-program model."
+}

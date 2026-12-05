@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ScryptROMOrbit.restricted_counterexample", "proof_type": "prove", "explanation": "For every n≥64, the public query h(0) alone evaluates Figure 18.6 at zero and difficulty n with probability at least 1/(8(n+1)²) over the random function and uses exactly n bits of cumulative memory."}

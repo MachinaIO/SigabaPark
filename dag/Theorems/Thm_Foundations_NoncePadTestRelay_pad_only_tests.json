@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadTestRelay.pad_only_tests",
+  "title": "Nonce Pad Test Relay pad only tests",
+  "statement": "One explicit machine samples its hash key once and answers all adaptive tag tests using only the external pad oracle."
+}

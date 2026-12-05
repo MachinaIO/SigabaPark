@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTableSecurity.bounded_average_bound",
+  "title": "Random-table ciphertext integrity",
+  "statement": "The actual terminal MAC acceptance probability is bounded by the IV birthday term, one MAC signing experiment per clock and a concrete fresh-pad forgery budget."
+}

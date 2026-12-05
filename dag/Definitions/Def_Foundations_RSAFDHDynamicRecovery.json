@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHDynamicRecovery",
+  "title": "RSAFDHDynamicRecovery",
+  "description": "The same checked gcd-dispatch machine recovers the RSA challenge from a positive marked blinder and a valid candidate for arbitrary residue challenges, including nonunits.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

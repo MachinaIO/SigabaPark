@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncodedPRFPrefixGame.machine_security",
+  "proof_type": "prove",
+  "explanation": "Any injective, valid prefix-free encoding given by a clean tape program converts native prefix-free bit security into ordinary PRF security up to the explicit uniform cost factor."
+}

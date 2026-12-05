@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_masked_seven_channel_step",
+  "title": "Seven-channel OnlineTTP left-right client",
+  "statement": "One seven-channel PMF handler uses a single external left-right encryption port and an erased local roster and journal. Its transition law matches each projected hybrid step with a correctly assigned challenge key and unambiguous registered credentials."
+}

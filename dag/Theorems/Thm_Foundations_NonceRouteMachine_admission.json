@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceRouteMachine.admission",
+  "title": "Costed nonce admission for both reduction interfaces",
+  "statement": "The machine accepts exactly well-framed queries with admitted field lengths and an unused nonce when the history has room. Its combined time and description cost has an explicit quadratic bound."
+}

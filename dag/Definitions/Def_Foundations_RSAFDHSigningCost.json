@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHSigningCost",
+  "title": "RSAFDHSigningCost",
+  "description": "A uniform polynomial for both complete fixed-key RSA signing calls.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

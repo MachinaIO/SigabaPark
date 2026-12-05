@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCSharpAdaptive.half_square",
+  "proof_type": "prove",
+  "explanation": "The statistical gap for an adaptive prefix-free CBC decision program on q queries of at most \u2113 blocks is at most q\u00b2\u2113\u00b2/(2\u00b72\u207f)."
+}

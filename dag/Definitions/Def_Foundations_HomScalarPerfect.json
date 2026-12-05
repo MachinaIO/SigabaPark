@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarPerfect",
+  "title": "Perfect Sigma security of the compiled homomorphism protocol",
+  "description": "Boneh\u2013Shoup, Theorem 19.12. The group sampler has the uniform law. The extractor computes the scalar coefficients from the challenges and the group order. All three properties concern the same implementation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

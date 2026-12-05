@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.security",
+  "proof_type": "prove",
+  "explanation": "Freeze the standard permutation, compare good adaptive transcript atoms by counting path components, bound the three rotated chain events and heavy secret-key queries, then optimize the real query threshold."
+}

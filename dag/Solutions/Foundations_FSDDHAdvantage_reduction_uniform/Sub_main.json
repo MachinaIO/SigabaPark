@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSDDHAdvantage.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Both tests read raw DDH triples. Their summed distinguishing advantages bound the left-or-right challenge advantage for the supplied native message stage and continuation. At equal advantage the hybrid doubles the probability gap."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrClosedProbe.concurrent_inversion",
+  "title": "OR inversion after native concurrent probing",
+  "statement": "Exact special HVZK of the component protocol suffices for hiding in the concurrent native probing experiment. The displayed inversion bound applies to a typed final impersonation strategy."
+}

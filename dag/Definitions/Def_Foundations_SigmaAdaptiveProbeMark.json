@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveProbeMark",
+  "title": "The native request-count probe computes the stopping predicate for every tested prefix",
+  "description": "The native request-count probe computes the stopping predicate for every tested prefix.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

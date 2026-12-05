@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionGateMachine.protectedConfidentiality",
+  "title": "The compiled AE confidentiality adversary suppresses protected requests before selection and preserves the AE challenger transcript for either challenge bit",
+  "statement": "The compiled AE confidentiality adversary suppresses protected requests before selection and preserves the AE challenger transcript for either challenge bit."
+}

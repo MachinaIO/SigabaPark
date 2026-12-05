@@ -1,0 +1,1 @@
+{"name": "Foundations.HybridROMDomainMachine.recognizer_cost", "title": "Cost of domain-aware image recognition", "statement": "Combining the domain decider and public evaluator has a uniform polynomial machine cost."}

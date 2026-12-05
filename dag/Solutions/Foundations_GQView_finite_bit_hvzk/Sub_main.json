@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQView.finite_bit_hvzk",
+  "proof_type": "prove",
+  "explanation": "Finite-bit statistical special honest-verifier zero knowledge of the compiled GQ conversation."
+}

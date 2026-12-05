@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GrayAddressCollision.mask_collision_bound",
+  "proof_type": "prove",
+  "explanation": "The Gray coefficients at positions below 2^n are injective. For any finite set of indexed block inputs, the probability of a masked-address collision is bounded by choose(card,2)/2^n."
+}

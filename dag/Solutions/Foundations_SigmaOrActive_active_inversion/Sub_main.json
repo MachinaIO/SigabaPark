@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrActive.active_inversion",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.22. For any witness-independent probe the constructed OR identification inverter succeeds on an external one-way challenge with probability at least half the rewinding bound."
+}

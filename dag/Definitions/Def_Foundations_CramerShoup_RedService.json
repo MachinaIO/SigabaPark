@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedService","title":"Serving bounded views and final witnesses","description":"A uniform tape machine handles the public view, collision output and discard channels while preserving the private packet on every bounded state.","tags":["foundations","cramer-shoup","reductions"]}

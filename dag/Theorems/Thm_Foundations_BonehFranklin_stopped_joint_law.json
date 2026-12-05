@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.stopped_joint_law",
+  "title": "Stopped joint law",
+  "statement": "Completing the indexed simulation recovers the joint native output, game state and hash history."
+}

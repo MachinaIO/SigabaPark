@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSForgery","title":"BLS chosen-message experiment and transcript marking","description":"An adaptive two-port clocked adversary with shared group-valued hash and signing oracles, concrete pairing verification and the marked-forgery probability bound.","tags":["foundations","pairing","signature","random-oracle"]}

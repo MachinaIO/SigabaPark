@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCMachineHybrid",
+  "title": "ECBC with a clocked outer block-function distinguisher (Theorem 6.6)",
+  "description": "ECBC with a clocked outer block-function distinguisher (Theorem 6.6).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

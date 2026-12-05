@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPrivateTerminal.joined_private_search",
+  "title": "Search and open the private transcript",
+  "statement": "The same tape program preserves the attempted payload while retrieving the oldest row and recovering the MAC candidate."
+}

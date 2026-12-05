@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaGeneratedExperiment",
+  "title": "Repeated identification in the standard one-way key generation game",
+  "description": "The same generated keys are used for impersonation and inversion. The public parameters and key are delivered according to Attack Game 19.2.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

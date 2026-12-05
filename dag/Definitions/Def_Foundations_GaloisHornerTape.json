@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisHornerTape",
+  "title": "Compiled Horner iteration on full GHASH blocks",
+  "description": "Compiled Horner iteration on full GHASH blocks.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

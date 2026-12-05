@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedTerminal","title":"Yao terminal verification from an installed snapshot","description":"Proves that the closed terminal computation evaluates the exact authenticity event from its retained secret and host reply.","tags":["foundations","garbling","reductions"]}

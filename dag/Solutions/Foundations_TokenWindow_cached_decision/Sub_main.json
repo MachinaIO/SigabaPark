@@ -1,0 +1,1 @@
+{"theorem": "Foundations.TokenWindow.cached_decision", "proof_type": "prove", "explanation": "Compile two bounded scans. A hit in the first rejects immediately and a hit in the second accepts. A tag bit distinguishes padding even when the proposed token is the all-zero word."}

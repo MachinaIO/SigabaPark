@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.bounded_native_privacy_hybrid",
+  "proof_type": "prove",
+  "explanation": "The native signed hybrid identity incurs explicit two-sided additive error from bounded stopped dispatch."
+}

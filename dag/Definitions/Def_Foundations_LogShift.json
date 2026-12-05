@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_LogShift",
+  "title": "Fair-bit error in discrete-log random self-reduction",
+  "description": "Verifies the exponent returned by a machine, subtracts a random shift on success, and proves the exact ideal law and its finite fair-bit statistical error for every fixed target.",
+  "tags": [
+    "foundations",
+    "discrete-log",
+    "probability"
+  ]
+}

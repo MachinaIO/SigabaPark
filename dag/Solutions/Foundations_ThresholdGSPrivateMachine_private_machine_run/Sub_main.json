@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSPrivateMachine.private_machine_run", "proof_type": "prove", "explanation": "A single two-channel tape initializes the private relay and drives all adaptive adversary queries."}

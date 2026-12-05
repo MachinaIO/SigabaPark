@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AccumulatorSignedPower",
+  "title": "Signed accumulator extraction machine",
+  "description": "A serial composition of an explicit Euclidean inverse machine with a modular exponentiation machine. The exponent sign selects the original witness or its inverse.",
+  "tags": [
+    "foundations",
+    "accumulator",
+    "machines"
+  ]
+}

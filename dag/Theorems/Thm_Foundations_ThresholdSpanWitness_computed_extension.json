@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanWitness.computed_extension",
+  "title": "Computed extension",
+  "statement": "Row elimination on the coalition matrix computes a hidden direction, giving a secret-preserving shear for every unqualified coalition."
+}

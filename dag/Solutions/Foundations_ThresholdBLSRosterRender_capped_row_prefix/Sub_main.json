@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRosterRender.capped_row_prefix", "proof_type": "prove", "explanation": "Serialize exactly the live prefix of a padded row array at runtime-selected owner boundaries."}

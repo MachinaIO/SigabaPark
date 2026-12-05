@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSVectors.public_commitments", "proof_type": "prove", "explanation": "The compiled public row machine produces the full vector of twist commitments."}

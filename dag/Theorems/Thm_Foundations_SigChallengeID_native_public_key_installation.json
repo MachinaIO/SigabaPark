@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.native_public_key_installation",
+  "title": "Native public key installation",
+  "statement": "Signature setup, bounded accepting submissions, and the actual public verification kernel."
+}

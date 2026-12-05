@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalSign.runtimeSignature",
+  "proof_type": "prove",
+  "explanation": "Given the encoded generated trapdoor and message, the compiled native signer returns the interval RSA root of the shared oracle digest and preserves the joint oracle state."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSStackTape.saved_packet_call", "proof_type": "prove", "explanation": "A compiled call preserves the other packet fields through a randomized computation."}

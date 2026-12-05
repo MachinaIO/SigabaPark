@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.counted_cache_index",
+  "proof_type": "prove",
+  "explanation": "A bounded tape reads the cache table and tests the reserved fresh lookup index."
+}

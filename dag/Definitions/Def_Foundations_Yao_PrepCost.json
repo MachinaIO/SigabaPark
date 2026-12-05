@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepCost","title":"Uniform cost of the complete successful-query Yao reduction","description":"Certifies the complete queue compiler in a single polynomial in public parameters and adversary time and combines it with the one-shot host and forwarding compiler to obtain ReductionLaw.","tags":["foundations","garbling","cost","reduction"]}

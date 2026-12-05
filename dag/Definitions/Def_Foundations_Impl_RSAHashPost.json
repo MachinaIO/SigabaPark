@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashPost",
+  "title": "Compiled recovery on all binary RSA hash collisions",
+  "description": "The gcd of the public modulus and the first message base selects either the unit-group reduction or recovery from runtime prime factors.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

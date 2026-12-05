@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ANSIRawMachine.native_evaluation",
+  "proof_type": "prove",
+  "explanation": "For two keyed block evaluators, the compiled native machine computes padded ECBC and frames the truncated result."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSPrivateHash",
+  "title": "VESSPrivate Hash",
+  "description": "Scheme hash requests update the dealer log while preserving the public log and shared cache.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

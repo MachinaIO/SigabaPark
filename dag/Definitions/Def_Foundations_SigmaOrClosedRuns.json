@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedRuns",
+  "title": "Physical OR commitment, response and simulation laws",
+  "description": "Execution laws for both choices of honest OR witness on the native ABI.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

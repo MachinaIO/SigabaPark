@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.verification_oracle_forwarding",
+  "title": "Exact weak-active MAC verification port",
+  "statement": "For any authentic signing history and correctly sized challenge, the key-independent forwarding program reproduces the ID decision and updates the real MAC verification oracle flag only for an accepted fresh pair."
+}

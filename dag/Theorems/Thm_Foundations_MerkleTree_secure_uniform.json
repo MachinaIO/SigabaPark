@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleTree.secure_uniform", "title": "Uniform MerkleTree security reduction", "statement": "The implementation cost and collision reduction loss satisfy absolute polynomial bounds in the public sizes. The collision reduction retains sixteenth-power dependence on the compression implementation cost."}

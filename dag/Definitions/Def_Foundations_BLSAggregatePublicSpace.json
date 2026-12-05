@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePublicSpace",
+  "title": "Public aggregate dictionary growth",
+  "description": "Bounds aggregate dictionary growth by the number of private queries, including two accesses per adaptive public oracle request.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

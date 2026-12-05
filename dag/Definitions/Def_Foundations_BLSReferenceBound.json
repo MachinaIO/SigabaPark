@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSReferenceBound","title":"BLS reference co-CDH success bound with the book's loss","description":"Proves the exact 2.72(Q+1) inequality for every clocked BLS forger and a reference solver with ideal internal sampling, using table translation and clean-transcript extraction.","tags":["foundations","pairing","signature","security-reduction"]}

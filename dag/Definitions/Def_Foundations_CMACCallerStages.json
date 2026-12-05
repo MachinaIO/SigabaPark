@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACCallerStages",
+  "title": "Route the caller's CMAC key through zero-block encryption and final-block encoding",
+  "description": "Route the caller's CMAC key through zero-block encryption and final-block encoding.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DualFinalMask.conflict_probability",
+  "proof_type": "prove",
+  "explanation": "Independent masks for full and padded last blocks bound every distinct pair\u2019s prefix-conflict probability by the inverse alphabet size."
+}

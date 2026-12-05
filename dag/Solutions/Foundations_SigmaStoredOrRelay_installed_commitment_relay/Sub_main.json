@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaStoredOrRelay.installed_commitment_relay",
+  "proof_type": "prove",
+  "explanation": "The installed three-channel relay tags the finish request with its saved commitment and preserves the replies of the original source."
+}

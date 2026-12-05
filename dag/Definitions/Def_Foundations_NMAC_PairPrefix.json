@@ -1,0 +1,1 @@
+{"name":"Foundations_NMAC_PairPrefix","title":"No bounded prefix decides the NMAC pair comparison","description":"For every cutoff there are two deterministic answer laws with the same truncated response to every query, whose NMAC pair comparison has opposite outputs on a two-entry table.","tags":["foundations","nmac","reduction","oracle"]}

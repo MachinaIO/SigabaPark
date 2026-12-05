@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSOracleTape.flat_oracle_execution", "proof_type": "prove", "explanation": "A single inlined GS adversary machine transforms ordinary encryption and decryption into threshold reply vectors on adaptive schedules."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCChallenge",
+  "title": "Fixed-key CBC response machine for the nonce masking experiment",
+  "description": "Fixed-key CBC response machine for the nonce masking experiment.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

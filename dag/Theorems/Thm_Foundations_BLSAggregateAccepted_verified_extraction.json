@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateAccepted.verified_extraction",
+  "title": "Public extraction from verified BLS aggregates",
+  "statement": "For either aggregate scheme, accepted proof words, a verified aggregate signature, a selected honest entry and a list shorter than q suffice for the public correction and extraction computation to return the co-CDH answer."
+}

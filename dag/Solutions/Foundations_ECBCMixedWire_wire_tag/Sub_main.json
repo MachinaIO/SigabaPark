@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCMixedWire.wire_tag",
+  "proof_type": "prove",
+  "explanation": "The packaged tag equals the truncated two-table construction simultaneously on all source words of length at most nL."
+}

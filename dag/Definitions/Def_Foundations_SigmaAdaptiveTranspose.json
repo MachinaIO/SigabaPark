@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveTranspose",
+  "title": "Transpose the normalized prefix results into stopping decisions",
+  "description": "Transpose the normalized prefix results into stopping decisions.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

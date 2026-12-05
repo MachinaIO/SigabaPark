@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPChallengeReadHit.guarded_seed_read", "proof_type": "prove", "explanation": "Retaining the right-mask binding, removing the challenge seed binding changes any adaptive continuation only up to its chance of reading that address."}

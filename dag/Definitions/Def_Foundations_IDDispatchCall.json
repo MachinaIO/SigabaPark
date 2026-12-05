@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDispatchCall",
+  "title": "Verifier dispatcher and external port",
+  "description": "Execute the four-channel decision machine and its conditional external port on shared tapes with a stateful host.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

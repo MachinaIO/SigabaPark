@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceCounterTape",
+  "title": "Whole-block nonce counter mode using the supplied PRF evaluator",
+  "description": "Whole-block nonce counter mode using the supplied PRF evaluator.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

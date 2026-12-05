@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedForwardMachine", "title": "The adaptive base-signing oracle machine for salted signatures", "description": "The raw forwarding machine realizes the joint salted request and reply process.", "tags": ["foundations", "cryptography", "signatures"]}

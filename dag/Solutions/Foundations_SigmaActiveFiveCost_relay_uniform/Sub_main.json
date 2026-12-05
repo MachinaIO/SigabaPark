@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveFiveCost.relay_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform description and clock cost of the five-channel compiler from an empty session bank."
+}

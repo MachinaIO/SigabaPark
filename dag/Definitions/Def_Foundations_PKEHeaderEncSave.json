@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderEncSave",
+  "title": "Recording forwarded encryption replies",
+  "description": "Save a forwarded encryption answer in both replay indices and return the whole ciphertext, even when the answer is empty.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

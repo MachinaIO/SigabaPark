@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDOptionalPort.optional_cost",
+  "title": "Uniform external-call resources",
+  "statement": "Polynomial time and state count for the conditional verifier port."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AssociatedEtMScore",
+  "title": "Compare the nonce-EtM and nonce-MAC win checks",
+  "description": "Bound the success probability of each canonical ciphertext candidate by the success probability of the corresponding nonce-MAC forgery, including replayed candidates.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelInnerTag.canonical_tag",
+  "title": "Parallel Inner Tag canonical tag",
+  "statement": "On every canonical bounded message the inner-oracle adapter returns the entire PMAC tag."
+}

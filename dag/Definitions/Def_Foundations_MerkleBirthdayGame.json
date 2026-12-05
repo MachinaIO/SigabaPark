@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleBirthdayGame", "title": "Stateless Merkle forgery with its birthday loss", "description": "Fresh-message forgery for stateless Merkle signatures is bounded by the concrete PRF gap, Qd times indexed-signature forgery, and the birthday term.", "tags": ["foundations", "cryptography", "signatures"]}

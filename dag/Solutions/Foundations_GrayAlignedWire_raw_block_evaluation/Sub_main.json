@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GrayAlignedWire.raw_block_evaluation",
+  "proof_type": "prove",
+  "explanation": "The raw-bit PMAC evaluator agrees with the aligned security game at every legal number of complete prefix blocks."
+}

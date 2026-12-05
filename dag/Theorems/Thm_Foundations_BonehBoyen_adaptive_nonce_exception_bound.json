@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_nonce_exception_bound",
+  "title": "Adaptive nonce exception bound",
+  "statement": "The total probability of guessing a previously unread nonce after adaptive signing is at most the reciprocal field order."
+}

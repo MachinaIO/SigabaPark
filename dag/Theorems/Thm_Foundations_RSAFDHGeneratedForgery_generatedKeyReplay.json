@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHGeneratedForgery.generatedKeyReplay",
+  "title": "For fixed RSA parameters the generated-key ROM forgery indicator is the independent average of the bounded RSA inversion replay over complementary addresses, keys, native coins and FDH hash cells",
+  "statement": "For fixed RSA parameters the generated-key ROM forgery indicator is the independent average of the bounded RSA inversion replay over complementary addresses, keys, native coins and FDH hash cells."
+}

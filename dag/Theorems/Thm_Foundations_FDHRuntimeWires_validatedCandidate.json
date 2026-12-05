@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHRuntimeWires.validatedCandidate",
+  "title": "The native candidate parser returns the exact forgery component on every bounded bitstring, including malformed tuples",
+  "statement": "The native candidate parser returns the exact forgery component on every bounded bitstring, including malformed tuples."
+}

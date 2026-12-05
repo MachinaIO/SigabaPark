@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.physical_slot_retirement",
+  "title": "Refinement of both game slot lists",
+  "statement": "Relates allocation and retirement to the optional continuations in the actual prover and verifier lists."
+}

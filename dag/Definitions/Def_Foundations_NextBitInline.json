@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NextBitInline",
+  "title": "NextBitInline",
+  "description": "Bounded-clock simulation of the adaptive predictor oracle.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

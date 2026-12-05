@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisMaskForgery.ideal_forgery",
+  "proof_type": "prove",
+  "explanation": "Defer the independent hash key until after the transcript. A fresh mask gives a one-point uniform probability. On reuse, the observed tag gives a GHASH difference equation, bounded by the polynomial root count."
+}

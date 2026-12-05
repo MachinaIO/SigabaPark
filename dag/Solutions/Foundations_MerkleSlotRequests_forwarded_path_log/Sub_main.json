@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSlotRequests.forwarded_path_log", "proof_type": "prove", "explanation": "An exact log of the index-message pairs sent to the external signer on a simulated signing path."}

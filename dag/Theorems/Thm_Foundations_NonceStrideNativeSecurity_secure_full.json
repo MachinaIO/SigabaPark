@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceStrideNativeSecurity.secure_full",
+  "title": "Uniform general-stride nonce CTR security",
+  "statement": "Boneh\u2013Shoup Theorem 5.6 for legal plaintexts up to the pad length, including a partial final block."
+}

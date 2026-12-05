@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleDamgard_SecurityCostP","title":"Uniform cost of the complete Merkle–Damgård collision finder","description":"Factors the wrapper and deterministic post-processing costs to obtain one public polynomial times the sixteenth power of base cost and linear adversary cost.","tags":["foundations","hash","security"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaGuess",
+  "title": "Embedding the external verifier",
+  "description": "A single-verifier strategy commits before the external challenge, simulates all other challenges, and aborts on a wrong guess.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

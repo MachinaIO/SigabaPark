@@ -1,0 +1,1 @@
+{"name": "Foundations.FactorGap.mean_bound", "title": "Close-factor arithmetic (Boneh-Shoup Lemma 16.4)", "statement": "For ordered nonnegative real factors with gap below twice the fourth root of their product, the arithmetic mean exceeds the square root of the product by less than one half."}

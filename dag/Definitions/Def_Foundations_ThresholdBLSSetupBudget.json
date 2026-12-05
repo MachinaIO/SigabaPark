@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSetupBudget", "title": "Bound the whole masked setup and public G2 roster batch in field widths and matrix dimensions.", "description": "Dimension and field-width bounds for the sampled setup matrix and G2 roster.", "tags": ["threshold", "signatures", "pairings"]}

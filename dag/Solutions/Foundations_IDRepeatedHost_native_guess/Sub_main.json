@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRepeatedHost.native_guess",
+  "proof_type": "prove",
+  "explanation": "Uniform verifier guessing in the complete concurrent machine experiment."
+}

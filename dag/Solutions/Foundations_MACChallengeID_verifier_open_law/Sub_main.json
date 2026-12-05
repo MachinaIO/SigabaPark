@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.verifier_open_law",
+  "proof_type": "prove",
+  "explanation": "For every reachable or arbitrary state and commitment, an enabled verifier-open operation returns an indexed fresh uniform challenge and records exactly that challenge and the impersonation flag. Disabled requests preserve state."
+}

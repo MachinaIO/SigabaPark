@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdOracleProjection","title":"Adaptive transcript projection when the embedded key is corrupted","description":"Equality of projected one-step kernels implies equality of the entire surviving transcript for a probabilistic oracle computation. The simulator may answer differently on an absorbing aborted branch.","tags":["threshold","oracle","security"]}

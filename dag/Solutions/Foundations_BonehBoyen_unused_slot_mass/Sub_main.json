@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.unused_slot_mass",
+  "proof_type": "prove",
+  "explanation": "Unused independent scheduling slots avoid an output-dependent tag with exact conditional probability."
+}

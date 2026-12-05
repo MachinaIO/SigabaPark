@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDOptionalQuery",
+  "title": "Sig Challenge IDOptional Query",
+  "description": "Compile a bounded conditional query with deterministic preprocessing and postprocessing.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

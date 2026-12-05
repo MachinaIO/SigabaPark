@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagReplayTerminal",
+  "title": "Total machine for replay-aware MAC extraction",
+  "description": "The physical tape machine handles malformed input, replay, invalid payload sizes, absent IVs, unselected rows, and a matching row with a full pad.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

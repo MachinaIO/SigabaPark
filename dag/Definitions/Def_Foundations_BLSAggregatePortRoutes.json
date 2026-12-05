@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePortRoutes",
+  "title": "Aggregate BLS public-port tape routing",
+  "description": "Packet tapes preserve the forger input, challenge, quota and shared cache while admitting or rejecting requests; signing consumes a token only on the admitted path.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

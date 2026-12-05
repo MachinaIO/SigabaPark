@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignSetup", "title": "Encrypt-then-sign confidentiality after averaging setup", "description": "The mixed encrypt-then-sign confidentiality advantage costs one CCA advantage and the advantage of one privately randomized strong-signature forger.", "tags": ["foundations", "cryptography", "signatures"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleScheduledGame", "title": "Merkle signing with a bounded schedule of nonce paths", "description": "Ordinary fresh-message forgery with a distinct bounded leaf schedule reduces to the PRF distinguisher and the indexed-signature forger.", "tags": ["foundations", "cryptography", "signatures"]}

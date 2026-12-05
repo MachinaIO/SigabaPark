@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedGame.rejection_bound",
+  "proof_type": "prove",
+  "explanation": "Project away the hidden flag to recover the real game, then couple the two games up to the first successful fresh decryption and use the triangle inequality."
+}

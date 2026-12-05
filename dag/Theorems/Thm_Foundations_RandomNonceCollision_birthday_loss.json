@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomNonceCollision.birthday_loss",
+  "title": "Birthday loss for random-nonce derived keys",
+  "statement": "Theorem 5.2 statistical hybrid. Even the joint law of all nonces and derived keys is within choose(Q,2)/2^v of the independent-key law. Any randomized acceptance test obeys the same bound."
+}

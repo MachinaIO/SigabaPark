@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignStopTape", "title": "Public stopping test for the tight signcryption hop on tape", "description": "The public stopping predicate runs two bounded tape history scans and native signature verification", "tags": ["foundations", "cryptography", "signatures"]}

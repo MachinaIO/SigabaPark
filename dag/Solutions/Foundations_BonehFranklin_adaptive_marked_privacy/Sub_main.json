@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.adaptive_marked_privacy",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehFranklin.Adaptive.adaptive law."
+}

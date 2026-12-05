@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyQueryTape.validate",
+  "proof_type": "prove",
+  "explanation": "Adaptive left-or-right query validation on tape."
+}

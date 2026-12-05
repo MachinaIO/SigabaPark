@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AttributePairingCipher.attribute_decryption",
+  "proof_type": "prove",
+  "explanation": "Apply the verified AttributePairingCipher.correct law to the parameters of the statement."
+}

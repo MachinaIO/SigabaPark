@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderLogMachine",
+  "title": "Authenticated-header replay and log update programs",
+  "description": "The replay classifier implements the exact-pair and ciphertext-only checks of the header decryption oracle and runs in uniformly bounded polynomial time on bounded logs.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

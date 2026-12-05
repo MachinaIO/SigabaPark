@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAUnitRescue.recover_nonunit",
+  "title": "Compiled RSA recovery from a nonunit image and its gcd",
+  "statement": "Given the canonical ciphertext, modulus, gcd and unit flag, the recovery machine outputs the canonical preimage on every nonunit, including zero."
+}

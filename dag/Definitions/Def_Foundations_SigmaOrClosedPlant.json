@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedPlant",
+  "title": "External-key planting for active OR identification",
+  "description": "Plant an externally supplied public key on either side of OR identification. Only the other key is generated. The probing machine gets a tagged witness and the two public keys in protocol order.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

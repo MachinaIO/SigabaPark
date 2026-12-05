@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenDomainPorts",
+  "title": "Boneh Boyen Domain Ports",
+  "description": "A bounded tape enforces the complete native identity or message length set on an oracle request. The domain membership program has quadratic cost in the unary encoding of the supported lengths.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

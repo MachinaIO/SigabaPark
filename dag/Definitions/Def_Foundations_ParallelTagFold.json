@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelTagFold",
+  "title": "Native XOR accumulator for a whole parallel-MAC response vector",
+  "description": "Native XOR accumulator for a whole parallel-MAC response vector.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

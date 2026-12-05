@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OPRFDialogue.receiver_computational_uniform",
+  "proof_type": "prove",
+  "explanation": "The adaptive malicious receiver view is computationally simulated with a uniform polynomial suffix-test cost, and the simulator makes at most one ideal query per session."
+}

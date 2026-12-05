@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndClosedCost",
+  "title": "Uniform cost of five AND algorithms",
+  "description": "A single polynomial bounds the complete five-machine implementation in the component costs and interface widths.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

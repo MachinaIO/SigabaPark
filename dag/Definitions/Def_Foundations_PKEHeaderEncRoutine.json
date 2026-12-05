@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderEncRoutine",
+  "title": "Authenticated-header encryption forwarding channel",
+  "description": "Encryption channel of the uniform header reduction, including malformed requests, the single-challenge rule, and recording empty host ciphertexts.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

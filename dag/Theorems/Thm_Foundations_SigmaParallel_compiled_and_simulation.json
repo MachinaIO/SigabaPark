@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaParallel.compiled_and_simulation",
+  "title": "Compiled AND simulation",
+  "statement": "For fixed branch inputs containing the shared challenge, the parallel simulation machine incurs the sum of the component errors."
+}

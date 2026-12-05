@@ -1,0 +1,1 @@
+{"theorem": "Foundations.NativeSaltedSignature.native_signer", "proof_type": "prove", "explanation": "A deterministic native TCR-hash tape adapter and its integration into the randomized TCR signer and verifier."}

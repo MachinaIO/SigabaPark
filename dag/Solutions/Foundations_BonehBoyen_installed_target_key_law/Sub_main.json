@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.installed_target_key_law",
+  "proof_type": "prove",
+  "explanation": "The clocked adapter derives its key from the target independently of the public header."
+}

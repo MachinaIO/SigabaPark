@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CurvePoint.complete_addition",
+  "title": "Costed complete affine addition for certified curves",
+  "statement": "The compiled chord-and-tangent machine adds two externally encoded reduced points, covering both identities and all exceptional cases. Its explicit stage bound charges clock and description."
+}

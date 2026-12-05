@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDFixedChallengeRelay",
+  "title": "Fixed-challenge ID simulator",
+  "description": "Compile a public fixed-challenge simulator into the adaptive four-channel identification reduction.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

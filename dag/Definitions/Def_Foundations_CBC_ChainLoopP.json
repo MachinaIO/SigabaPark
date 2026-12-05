@@ -1,0 +1,1 @@
+{"name":"Foundations_CBC_ChainLoopP","title":"CBC chain loop law","description":"A shared chaining invariant proves the encryption and decryption loop laws and handles inactive rounds.","tags":["foundations","cbc","cost"]}

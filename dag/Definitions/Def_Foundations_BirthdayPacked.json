@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayPacked",
+  "title": "Projection and extraction on a packed digest table",
+  "description": "Serialize arbitrary fixed-width hash tables, prove the exact tape projections and verify the encoding of every extracted collision.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

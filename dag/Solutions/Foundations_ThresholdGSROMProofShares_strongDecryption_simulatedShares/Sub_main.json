@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSROMProofShares.strongDecryption_simulatedShares", "proof_type": "prove", "explanation": "In the simulated-proof hybrid of Theorem 22.9, strong decryption and the corrupted shares reconstruct every server statement. The simulated proofs and persistent state agree jointly for every finite server list."}

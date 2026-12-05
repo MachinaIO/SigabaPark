@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ProximityTranscriptSecurity",
+  "title": "Server transcript simulation from a binary PRF using distinct labels",
+  "description": "Server transcript simulation from a binary PRF using distinct labels.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

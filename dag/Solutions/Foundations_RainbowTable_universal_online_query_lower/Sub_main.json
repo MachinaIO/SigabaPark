@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RainbowTable.universal_online_query_lower",
+  "proof_type": "prove",
+  "explanation": "Any universally correct forward-oracle inverter using P preprocessing queries needs at least N-P-1 online queries in the worst case. The row specialization also charges both endpoint words at their serialized width."
+}

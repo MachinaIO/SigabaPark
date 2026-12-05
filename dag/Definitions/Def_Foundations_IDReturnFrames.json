@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDReturnFrames",
+  "title": "Total decoding of continuation output",
+  "description": "The parser consumes two frames and clears any remaining bytes on scratch tape 41. The execution law is total on all clock-bounded output words.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_RowMachine","title":"The two-mask tape-machine kernel for a Yao row","description":"Two framed PRF requests and a token or ciphertext are processed by MachineLoop and a compiled XOR program. The output is the framed xor of both masks and the supplied word.","tags":["foundations","garbling","machines"]}

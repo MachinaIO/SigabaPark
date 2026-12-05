@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisVerifyPacket",
+  "title": "Route a raw GCM verification attempt",
+  "description": "Retain the submitted tag and ciphertext while requesting the mask from the same physical primitive.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

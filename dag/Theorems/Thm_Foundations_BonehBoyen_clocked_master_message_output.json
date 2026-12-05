@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.clocked_master_message_output",
+  "title": "Clocked master message output",
+  "statement": "A single tape program powers the forged message, multiplies the base generator and pairs with the challenge twist to obtain the encoded d-CDH target."
+}

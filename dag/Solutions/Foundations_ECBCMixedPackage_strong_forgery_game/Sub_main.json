@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCMixedPackage.strong_forgery_game",
+  "proof_type": "prove",
+  "explanation": "The actual signer and verifier have the table game law under independent halves of the serialized key."
+}

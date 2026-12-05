@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LamportR.qFetchKit_exists_uniform", "proof_type": "prove", "explanation": "Use the explicit answer-tape simulation and its run and cost bounds."}

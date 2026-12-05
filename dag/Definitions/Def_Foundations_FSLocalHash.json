@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSLocalHash",
+  "title": "Fixed-capacity local hash tape for native soundness replay",
+  "description": "In-domain calls execute the persistent table machine. The caller takes the reply and next table from its serialized output. An overlength input records the submission and returns the empty reply. The capacity is chosen once from the public query budget and ROM parameters.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

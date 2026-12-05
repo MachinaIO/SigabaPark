@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSVectorGame.full_vector_work", "proof_type": "prove", "explanation": "The summed work bound for the full vector of GS share tapes is linear in the server count at fixed public widths and coalition size."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationDenyHandler.native_denial",
+  "title": "Stateful verification denial with a bounded native clock",
+  "statement": "Stateful verification denial with a bounded native clock."
+}

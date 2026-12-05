@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivatePortCost",
+  "title": "Uniform cost of preserving the private verifier bank across a native call",
+  "description": "The budget includes the input capacity, number of verifier slots, parameter word and verifier machine. The polynomial is independent of their values.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

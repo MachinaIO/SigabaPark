@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCMachineHybrid.native_outer_bound",
+  "title": "ECBC with a clocked outer block-function distinguisher (Theorem 6.6)",
+  "statement": "Theorem 6.6 for a clocked word adversary, with a native outer reduction given a serialized keyed CBC encoder."
+}

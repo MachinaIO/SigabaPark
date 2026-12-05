@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFOneMoreClient.dhReceiver_reduction", "title": "One-more DH extraction for the adaptive OPRF receiver", "statement": "The receiver sees the published DH key. For the uniform secret exponent the extracted program has exactly the same win probability, returns only valid challenge indices, and makes at most one external query per receiver request."}

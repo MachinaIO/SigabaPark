@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPSelectedImageTape.accepted_challenge_cost", "title": "Uniform cost of accepted challenge selection and replay bookkeeping", "statement": "One polynomial in the packet bound, security parameter and TDF implementation cost bounds the clock and description length of the native accepted-challenge handler."}

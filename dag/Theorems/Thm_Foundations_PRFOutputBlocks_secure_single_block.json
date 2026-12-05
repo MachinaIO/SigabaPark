@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PRFOutputBlocks.secure_single_block",
+  "title": "Theorem 4.8 for one PRF output block",
+  "statement": "The explicitly compiled one-block generator is secure at s bits under the displayed bit-loss inequality for its single-query machine reduction."
+}

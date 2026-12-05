@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PairingPolynomialFE.polynomial_decryption",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PairingPolynomialFE.polynomial law to the parameters of the statement."
+}

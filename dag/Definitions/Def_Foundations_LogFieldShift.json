@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_LogFieldShift",
+  "title": "Prime-field discrete-log randomization machine",
+  "description": "Sample the fair tape, retain it while the modular multiply-and-power machine runs, and use the generator order to identify the encoded shifted exponent.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}

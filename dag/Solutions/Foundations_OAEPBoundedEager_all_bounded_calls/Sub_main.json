@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPBoundedEager.all_bounded_calls", "proof_type": "prove", "explanation": "One eager table covers all input lengths up to the bound and both visibility flags, even when the adaptive computation can submit invalid queries."}

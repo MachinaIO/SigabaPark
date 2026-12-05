@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSHostBudget.grouped_host_budget", "proof_type": "prove", "explanation": "Bound the whole grouped adaptive signing machine including total row packing, owner framing and both oracle relays."}

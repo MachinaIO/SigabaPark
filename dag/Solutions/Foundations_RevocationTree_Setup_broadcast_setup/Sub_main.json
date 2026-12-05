@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RevocationTree.Setup.broadcast_setup",
+  "proof_type": "prove",
+  "explanation": "Enumerate all nodes without repetition, concatenate independent uniform fixed-width words, and use the tape coin program law. Analyze supported slices by their node indices and substitute the resulting distributions into the broadcast experiment."
+}

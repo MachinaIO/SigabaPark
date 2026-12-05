@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributeDBDHWire",
+  "title": "Decode the certified DBDH instance for selective attribute FE",
+  "description": "Canonical raw challenge decoding and zero-exponent repair use only available public group elements.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

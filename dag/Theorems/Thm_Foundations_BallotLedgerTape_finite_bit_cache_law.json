@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BallotLedgerTape.finite_bit_cache_law",
+  "title": "Persistent tape implementation of the encrypted-ballot challenge cache",
+  "statement": "Persistent tape implementation of the encrypted-ballot challenge cache."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenTicketSigning",
+  "title": "Boneh Boyen Ticket Signing",
+  "description": "Starting with the raw q-SDH ticket, the adaptive client receives exactly the scheduled signing transcript in both embeddings, including exhausted and exceptional requests.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

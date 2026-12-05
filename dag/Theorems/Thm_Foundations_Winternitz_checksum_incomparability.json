@@ -1,0 +1,1 @@
+{"name": "Foundations.Winternitz.checksum_incomparability", "title": "Winternitz checksum incomparability", "statement": "Lemma 14.5 at the book’s radix and digit counts. Distinct fixed-length messages have incomparable encoded digit vectors."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto_Commit",
+  "title": "Okamoto Commit machines",
+  "description": "Explicit first prover tape program, two independent t-bit draws, group representation and framed prover state, with a uniform quartic cost bound.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

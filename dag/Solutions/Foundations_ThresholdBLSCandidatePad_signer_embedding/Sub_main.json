@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSCandidatePad.signer_embedding", "proof_type": "prove", "explanation": "The candidate adapter extends a runtime signer set into the public cap without changing its message or signature."}

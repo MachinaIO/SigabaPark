@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPMaskRisk.challenge_programming", "proof_type": "prove", "explanation": "Couples the whole padded challenge and future observation to two fresh programmed entries with the sum of the two prior-cache collision bounds."}

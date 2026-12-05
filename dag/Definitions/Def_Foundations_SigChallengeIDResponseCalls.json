@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDResponseCalls",
+  "title": "Sig Challenge IDResponse Calls",
+  "description": "Specialize the full response port to the actual signature and MAC signers and their signing journals.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

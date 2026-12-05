@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeRecipients",
+  "title": "Failure of caller-selected fair-exchange recipients",
+  "description": "A third signer submits a valid signature and receives the original escrow when the second party is selected by the caller.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

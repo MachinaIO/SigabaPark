@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateBoot.whole_run",
+  "proof_type": "prove",
+  "explanation": "The marked client reads its public key from the challenger's input. Every local verifier starts with an unused slot and impersonation initially disabled."
+}

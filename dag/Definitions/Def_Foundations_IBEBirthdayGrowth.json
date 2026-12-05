@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEBirthdayGrowth",
+  "title": "Negligibility of the adaptive birthday correction",
+  "description": "Every polynomial query count and super-polynomial identity domain give a birthday error smaller than any inverse polynomial eventually.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

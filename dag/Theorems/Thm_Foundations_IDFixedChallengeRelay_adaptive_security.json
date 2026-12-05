@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDFixedChallengeRelay.adaptive_security",
+  "title": "Adaptive security from fixed-challenge simulation",
+  "statement": "The fixed-challenge public simulator receives the challenge, parameter header and public key. Its per-challenge error is charged once for each possible adaptive transcript query."
+}

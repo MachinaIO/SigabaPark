@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDHostDriver",
+  "title": "Identification host driver",
+  "description": "Installs the external input, executes the clocked adversary with its session channels, and collects the terminal candidate.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

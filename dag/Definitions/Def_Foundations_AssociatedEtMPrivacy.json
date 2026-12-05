@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AssociatedEtMPrivacy",
+  "title": "Route nonce-EtM privacy queries to the underlying cipher",
+  "description": "Authenticate the base left-or-right reply after checking the associated data and nonce restrictions. Prove equality of the complete host transitions for both challenge bits.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

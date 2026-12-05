@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapChosenBound.chosen_message_gap_bound", "proof_type": "prove", "explanation": "A two-stage adaptive single-challenge AD-gap distinguisher reduces to ordinary PKE CCA advantages with an explicit roster sum."}

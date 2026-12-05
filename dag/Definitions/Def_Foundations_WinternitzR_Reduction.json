@@ -1,0 +1,12 @@
+{
+ "name": "Foundations_WinternitzR_Reduction",
+ "title": "Winternitz reduction with the query 1^1 as an explicit machine",
+ "description": "The inverter B of Theorem 14.4 (Winternitz) with the fixed query 1^1 as an explicit machine (fetch, preparation, inlined forger with table handlers, fixed post-processing): ReductionLaw1 and cost <= F cost(g)^6 cost(A) for d >= 1 (reduction_exists_one_pos).",
+ "tags": [
+  "foundations",
+  "signature",
+  "winternitz",
+  "reduction",
+  "machines"
+ ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSigningCost.host_cost",
+  "title": "Public budget for the adaptive signing host",
+  "statement": "The cost of both routing ports and the local encryption program is bounded against the original adversary cost."
+}

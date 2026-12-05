@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_registered_session_and_journal",
+  "proof_type": "prove",
+  "explanation": "Every suspended session and recorded ticket uses a credential from the actual roster in the complete recipient-indexed run."
+}

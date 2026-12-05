@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDReductionCost",
+  "title": "Sig Challenge IDReduction Cost",
+  "description": "Polynomial costs in public input lengths, primitive cost, and attacker cost.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

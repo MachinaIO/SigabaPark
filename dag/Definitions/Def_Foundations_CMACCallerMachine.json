@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACCallerMachine",
+  "title": "CMAC with a serialized caller key and full and partial raw messages",
+  "description": "CMAC with a serialized caller key and full and partial raw messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

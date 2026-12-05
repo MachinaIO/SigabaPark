@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectedArithmetic.sampled_commitments", "proof_type": "prove", "explanation": "Use the same selected matrix for the mask offsets and public G2 commitments."}

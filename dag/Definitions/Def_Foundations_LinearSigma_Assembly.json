@@ -1,0 +1,1 @@
+{"name": "Foundations_LinearSigma_Assembly", "title": "Generic linear Sigma protocol machine laws", "description": "Completeness, extraction, verification on arbitrary words, and simulation are obtained by explicitly composing elementary arithmetic machines. Oversize verification inputs fail before acceptance.", "tags": ["foundations", "sigma protocols"]}

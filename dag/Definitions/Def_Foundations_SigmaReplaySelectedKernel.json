@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplaySelectedKernel",
+  "title": "Exact selected-session retry probability from native recorder executions and one-coordinate replacement",
+  "description": "Exact selected-session retry probability from native recorder executions and one-coordinate replacement.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

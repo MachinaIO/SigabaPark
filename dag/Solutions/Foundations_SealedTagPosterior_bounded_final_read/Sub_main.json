@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPosterior.bounded_final_read",
+  "proof_type": "prove",
+  "explanation": "The posterior law for the final ciphertext reads the recorded row at a used IV and a uniform independent row elsewhere."
+}

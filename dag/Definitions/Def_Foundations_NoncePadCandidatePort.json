@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadCandidatePort",
+  "title": "Nonce-MAC terminal game",
+  "description": "The compiled candidate test followed by the packaged verifier gives the strong-forgery verdict.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

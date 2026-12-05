@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCKeyedRelay.native_security",
+  "title": "ECBC with a compiled zero-IV CBC encoder (native security)",
+  "statement": "The native CBC encoder yields an outer machine reduction with its explicit cost and the sharpened inner CBC and birthday losses."
+}

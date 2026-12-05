@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSNormalizeEnvelope",
+  "title": "VESSNormalize Envelope",
+  "description": "Total bounded decoder of the 2 fields of a salted dealer envelope. Noncanonical frames and trailing bits yield the protocol decoder’s empty fields.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

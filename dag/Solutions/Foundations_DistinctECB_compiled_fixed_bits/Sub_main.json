@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECB.compiled_fixed_bits",
+  "proof_type": "prove",
+  "explanation": "Use the schedule wrapper for each message, equality of the ideal laws, and the PRP security inequality. Square the factor-two triangle inequality and apply the actual machine cost bound."
+}

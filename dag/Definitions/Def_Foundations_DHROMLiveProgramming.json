@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMLiveProgramming",
+  "title": "DHROMLiveProgramming",
+  "description": "The mixed ROM programming gap is bounded by the probability of querying the programmed coordinate even with interleaved stateful decision queries.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

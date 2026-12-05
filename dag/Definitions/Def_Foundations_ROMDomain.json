@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMDomain","title":"Exact domain separation for two ideal random-oracle modes","description":"For any two-channel machine, a distinct one-bit prefix per mode induces independent uniform function coordinates for all fixed-length inputs and arbitrary adaptive calls.","tags":["foundations","random-oracle","domain-separation"]}

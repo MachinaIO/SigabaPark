@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateBank",
+  "title": "Variable-width private verifier registers",
+  "description": "The unused, live and retired encodings distinguish an empty private state from a vacant slot. A table update preserves every other slot.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

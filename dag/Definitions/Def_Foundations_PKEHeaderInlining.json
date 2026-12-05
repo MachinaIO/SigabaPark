@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderInlining",
+  "title": "Ordinary CCA reduction from the four handler execution laws",
+  "description": "The ordinary CCA adversary obtained by inlining the four driver handlers. Its equality with the target experiment requires only the individual routine execution laws, at the stated bounded private stores.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

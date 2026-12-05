@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHRuntimeCache.cacheCost",
+  "proof_type": "prove",
+  "explanation": "A single polynomial bounds runtime memoization in the input, cache, and sampler description and time bounds."
+}

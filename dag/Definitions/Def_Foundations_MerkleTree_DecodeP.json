@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleTree_DecodeP","title":"Polynomial decoder for Merkle collision extraction","description":"A deterministic bounded recognizer and branch assembler replace the first lookup table on arbitrary adversary outputs, with an explicit cost in the public lengths and leaf count.","tags":["foundations","hash","reduction"]}

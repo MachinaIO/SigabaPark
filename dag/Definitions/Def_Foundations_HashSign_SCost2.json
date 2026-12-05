@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_SCost2", "title": "Hash-and-sign: routine bounds of B_S", "description": "States and clocks of the routines of B_S are at most cC Y^2 and cT Y^2 (HfS_bounds); constants of the clock's factor and of the final bound KS.", "tags": ["foundations", "hash-and-sign", "reduction"]}

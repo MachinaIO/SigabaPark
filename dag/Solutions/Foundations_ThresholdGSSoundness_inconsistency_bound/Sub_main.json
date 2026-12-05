@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSSoundness.inconsistency_bound", "proof_type": "prove", "explanation": "The probability of two inconsistent unblamed openings is bounded by the probability that the explicit list scan extracts an accepted proof of a false DH statement."}

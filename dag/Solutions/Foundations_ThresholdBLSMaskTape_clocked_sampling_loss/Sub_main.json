@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSMaskTape.clocked_sampling_loss", "proof_type": "prove", "explanation": "A clocked fair-bit mask sampler retains the explicit bounded-rejection survival factor for any continuation."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalGame.nativeMethodsReplay",
+  "proof_type": "prove",
+  "explanation": "Conditioned on any generated RSA prime pair, the full native ROM forgery game with the compiled signer and verifier equals the adaptive interval replay averaged over complementary hash values, signing-domain hash values and forger coins."
+}

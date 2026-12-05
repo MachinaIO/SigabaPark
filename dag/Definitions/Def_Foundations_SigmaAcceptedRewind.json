@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAcceptedRewind",
+  "title": "SigmaAcceptedRewind",
+  "description": "Accepted-output atom bounds suffice even for adversaries that reject by emitting a fixed malformed transcript.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMComputational.embeddedTranscript",
+  "title": "One computational-HVZK challenge supplies one programmed Fiat–Shamir proof",
+  "statement": "A single real or simulated response of the stable chvzkOracle gives the corresponding programmed proof and table update by identical postprocessing. This is the embedded-query equality needed for the multi-query computational hybrid in Section 20.4.2."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSetupTape.public_setup", "proof_type": "prove", "explanation": "The compiled setup samples private offsets and computes the corresponding public roster from the challenge key."}

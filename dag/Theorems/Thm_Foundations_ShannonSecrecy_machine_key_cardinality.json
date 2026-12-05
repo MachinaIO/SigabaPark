@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShannonSecrecy.machine_key_cardinality",
+  "title": "Shannon’s bound for the randomized machine primitive (Theorem 2.5)",
+  "statement": "(p : Cipher.Params) (I : Impl Cipher.sig)\n    (hc : Cipher.Correct p I) (hs : Cipher.PerfectlySecure p I) (S : Finset (List Bool))\n    (valid : ∀ m ∈ S, Cipher.IsMsg p m) : S.card ≤ 2 ^ p.keyLen"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSHonestSeed",
+  "title": "VESSHonest Seed",
+  "description": "A bounded-coin honest dealer samples an initial transcript on the native zero-challenge tape, hashes its commitment and salt, and updates that same transcript with the private witness. The statistical loss is independent of cache occupancy, even when an address is repeated.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

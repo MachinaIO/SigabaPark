@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IndependentVoteTape.majority_bound",
+  "title": "Independent linear-approximation votes at a fixed key",
+  "statement": "Boneh\u2013Shoup Lemma 4.3. Uniform independent plaintext observations satisfy the printed exponential error bound for the clocked majority decision. Its input is the sequence of Boolean parity observations."
+}

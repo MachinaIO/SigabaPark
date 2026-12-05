@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaIndexedClock",
+  "title": "Uniform polynomial cost of identifying each session in the adaptive replay queue",
+  "description": "Uniform polynomial cost of identifying each session in the adaptive replay queue.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

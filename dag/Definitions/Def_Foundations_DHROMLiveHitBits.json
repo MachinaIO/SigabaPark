@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMLiveHitBits",
+  "title": "DHROMLiveHitBits",
+  "description": "Interactive DH bounds adaptive ROM secret hits with explicit query loss and a uniform polynomial time and description bound for the whole compiled inverter.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

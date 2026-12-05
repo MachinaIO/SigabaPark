@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTPublicationTape",
+  "title": "Tape preparation of adaptive transfer publication",
+  "description": "Boneh–Shoup §11.6.4, pp. 456–457. Given a flat table of fixed-width item keys, prepare independent AE calls and a suffix of disclosed item keys. The program embeds only the public database and its ordered item indices.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

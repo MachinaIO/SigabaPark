@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSTotalProver.all_capacity_dealer_precision",
+  "proof_type": "prove",
+  "explanation": "The packed, bounded-precision prover has the stated statistical error on both sides of the public capacity test, including exact empty proof and unchanged store when the hash request is oversized."
+}

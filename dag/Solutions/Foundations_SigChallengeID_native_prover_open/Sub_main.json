@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_prover_open",
+  "proof_type": "prove",
+  "explanation": "Preserves the verifier journal and all header fields across successful and denied prover opening."
+}

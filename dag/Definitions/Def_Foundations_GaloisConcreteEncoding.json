@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisConcreteEncoding",
+  "title": "Galois Concrete Encoding",
+  "description": "Identify first-bit constant-coefficient decoding, big-endian byte blocks and the encoded length trailer with the field representation.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrSessionWriteCost.write_uniform",
+  "proof_type": "prove",
+  "explanation": "Both packed OR private-session update machines have a uniform polynomial bound."
+}

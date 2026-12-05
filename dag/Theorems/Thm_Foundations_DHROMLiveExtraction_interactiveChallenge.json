@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMLiveExtraction.interactiveChallenge",
+  "title": "The compiled interactive-DH inverter runs the supplied adaptive client and postprocesses its actual ROM log in the runtime DH challenge game",
+  "statement": "The compiled interactive-DH inverter runs the supplied adaptive client and postprocesses its actual ROM log in the runtime DH challenge game."
+}

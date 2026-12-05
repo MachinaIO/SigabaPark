@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHVerificationCall",
+  "title": "Bounded native verification with one private hash call",
+  "description": "The one-port native verifier passes the bounded digest and request prefix to the compiled public check.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}

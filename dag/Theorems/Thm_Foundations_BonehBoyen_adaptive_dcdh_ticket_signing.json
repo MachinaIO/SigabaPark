@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.adaptive_dcdh_ticket_signing",
+  "title": "Adaptive dcdh ticket signing",
+  "statement": "Public twist comparison and clocked quotient evaluation on the native d-CDH ticket preserve the adaptive polynomial signing transcript through the final verifier."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CommittedPrecisionBound","title":"Adaptive circuit simulation with approximate terminal arithmetic","description":"Allows the inner simulator and adaptive terminal test to use the native modular approximations, charging L additional draws per DDH evaluation.","tags":["foundations","sigma-protocol","machines"]}

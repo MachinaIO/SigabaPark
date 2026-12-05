@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveBatchCost",
+  "title": "Uniform polynomial clock for the whole adaptive batch frontend and bounded retry queue",
+  "description": "Uniform polynomial clock for the whole adaptive batch frontend and bounded retry queue.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

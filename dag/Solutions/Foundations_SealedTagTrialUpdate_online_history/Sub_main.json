@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialUpdate.online_history",
+  "proof_type": "prove",
+  "explanation": "A single bit machine samples the IV and pad, returns the ciphertext, and commits the complete private pad only at the runtime-selected position."
+}

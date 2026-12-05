@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PrefixCBCExpansion",
+  "title": "Prefix-free CBC-MAC oracle reduction",
+  "description": "Expands each message query into at most L base-function queries. The keyed distinguishing advantage is at most the block PRF advantage plus Q^2 L^2 / 2^n.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

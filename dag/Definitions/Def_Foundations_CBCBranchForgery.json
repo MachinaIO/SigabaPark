@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCBranchForgery",
+  "title": "Packaged CBC forgery bound with prefix-freeness on each checking-machine history",
+  "description": "Packaged CBC forgery bound with prefix-freeness on each checking-machine history.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

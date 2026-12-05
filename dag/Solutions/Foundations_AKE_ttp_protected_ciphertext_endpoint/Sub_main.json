@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_protected_ciphertext_endpoint",
+  "proof_type": "prove",
+  "explanation": "Ttp protected ciphertext endpoint using the underlying AKEOnlineHybridIssuer theorem."
+}

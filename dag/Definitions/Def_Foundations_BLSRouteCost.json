@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSRouteCost","title":"Uniform polynomial bounds for the BLS native driver routes","description":"The fixed routing, validation, quota, fetch, state-envelope and terminal stages retain polynomial description length and clocks under adaptive input capacities.","tags":["foundations","signature","machine"]}

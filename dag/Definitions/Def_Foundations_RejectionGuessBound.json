@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionGuessBound",
+  "title": "Adaptive CI query-selection bound",
+  "description": "Induct on a decryption-only query budget and bound the rejection flag by the sum of the success probabilities of stopped ciphertext-integrity oracle programs. Encryption requests and internal random coins are uncharged.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

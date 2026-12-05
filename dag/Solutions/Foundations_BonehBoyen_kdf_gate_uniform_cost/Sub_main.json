@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.kdf_gate_uniform_cost",
+  "proof_type": "prove",
+  "explanation": "The two-call pairing comparison has uniform polynomial cost including the supplied evaluator."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportVerifyCost",
+  "title": "Uniform polynomial cost for the full native verifier, covering the encoder, malformed input guard and fixed-size verification step",
+  "description": "Uniform polynomial cost for the full native verifier, covering the encoder, malformed input guard and fixed-size verification step.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

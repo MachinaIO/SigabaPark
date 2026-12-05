@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagFinalDecision.fresh_verdict",
+  "proof_type": "prove",
+  "explanation": "Scan the entire public log, test the candidate grammar, unmask the payload and check its tag."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagOpeningGame.bounded_terminal_law",
+  "title": "Exact terminal ciphertext-integrity trial",
+  "statement": "Parse a candidate ciphertext, enforce the replay and width checks, and evaluate the MAC candidate under its actual terminal pad."
+}

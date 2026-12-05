@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ChecksumSupport",
+  "title": "Fixed-width zero-count checksum encoding",
+  "description": "The positions of a v-bit message followed by the set bits of its binary zero count, as in Boneh–Shoup §14.2.1.",
+  "tags": [
+    "foundations",
+    "encoding",
+    "signatures"
+  ]
+}

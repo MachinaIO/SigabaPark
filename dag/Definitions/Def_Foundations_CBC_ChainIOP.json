@@ -1,0 +1,1 @@
+{"name":"Foundations_CBC_ChainIOP","title":"CBC input and output programs","description":"Sample or read the IV, build the initial chain state, and return the accumulated ciphertext or plaintext.","tags":["foundations","cbc","cost"]}

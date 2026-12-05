@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinIndexedCacheTape",
+  "title": "Boneh Franklin Indexed Cache Tape",
+  "description": "The bounded tape updates the runtime indexed cache and returns its encoded answer.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

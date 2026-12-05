@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSSaltedROM.salted_board_proof_simulation",
+  "title": "Salted board proof simulation",
+  "statement": "Salted programming of a common random oracle simulates a dealer proof together with the updated oracle table."
+}

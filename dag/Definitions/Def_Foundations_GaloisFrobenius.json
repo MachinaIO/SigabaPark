@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisFrobenius",
+  "title": "Galois Frobenius",
+  "description": "Implement carryless binary multiplication and reduction by the GHASH polynomial and verify its interpretation in the quotient.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

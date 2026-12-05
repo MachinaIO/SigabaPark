@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMVerifierLaw",
+  "title": "Fiat–Shamir decision bits in the stable ROM proof experiment",
+  "description": "A local verifier output law suffices for equality of false-statement probabilities in the stable ROMNIProof experiment and the final-query transcript experiment.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

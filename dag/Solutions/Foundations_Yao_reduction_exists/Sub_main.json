@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Yao.reduction_exists", "proof_type": "prove", "explanation": "Specialize the uniform reduction bound to the fixed parameter tuple."}

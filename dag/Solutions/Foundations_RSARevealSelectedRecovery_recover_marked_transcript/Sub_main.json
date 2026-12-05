@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealSelectedRecovery.recover_marked_transcript", "proof_type": "prove", "explanation": "Recovering a challenge from the marked output of an RSA reveal client"}

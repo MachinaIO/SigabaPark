@@ -1,0 +1,1 @@
+{"name": "Foundations.LinearSigma.sigmaStat_spec", "title": "Statistical general linear Sigma protocol", "statement": "The five compiled phases achieve completeness, special soundness and statistical special HVZK, with uniformly polynomial total machine cost in the charged arithmetic interface and public sizes."}

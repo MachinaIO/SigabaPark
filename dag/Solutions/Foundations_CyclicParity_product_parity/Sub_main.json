@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CyclicParity.product_parity", "proof_type": "prove", "explanation": "Apply the single-exponent criterion twice. Evenness of the product is unchanged by reducing modulo an even number."}

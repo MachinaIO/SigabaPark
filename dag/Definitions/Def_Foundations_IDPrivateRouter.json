@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateRouter",
+  "title": "Four-channel forwarding decisions with private verifier registers",
+  "description": "The router reads only the phase and the selected public label. Its forwarding decision is independent of every saved local verifier register.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

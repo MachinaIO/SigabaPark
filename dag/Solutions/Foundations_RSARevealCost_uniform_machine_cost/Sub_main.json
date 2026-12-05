@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealCost.uniform_machine_cost", "proof_type": "prove", "explanation": "Uniform polynomial resource bound for recovering an RSA preimage from a nonunit blinder."}

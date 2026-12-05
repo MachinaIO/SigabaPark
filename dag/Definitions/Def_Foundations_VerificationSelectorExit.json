@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectorExit",
+  "title": "Verification Selector Exit capture exit",
+  "description": "The terminal program reads the selected candidate while retaining the serialized journal.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

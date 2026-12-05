@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveFork.concurrent_fork_loss",
+  "title": "Active witness recovery after concurrent probing",
+  "statement": "Theorems 19.22 and 19.23, conditioned on the public key. Starting from the concurrent machine probe output, a two-run extractor recovers a valid witness of a different label with the collision-adjusted rewinding bound."
+}

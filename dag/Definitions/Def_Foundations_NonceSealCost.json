@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealCost",
+  "title": "Explicit compiled nonce AEAD cost accounting",
+  "description": "Explicit compiled nonce AEAD cost accounting.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdCipherBudget.cipher_cost_obstruction", "proof_type": "prove", "explanation": "A correct cipher with exponential padding rules out a universal polynomial-time raw-ciphertext implementation under correctness alone."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoAdaptiveNonce",
+  "title": "Statistical replacement of two finite bitstring nonce draws per adaptive prover session, including private-state updates",
+  "description": "Statistical replacement of two finite bitstring nonce draws per adaptive prover session, including private-state updates.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDCachedMachine",
+  "title": "MACChallenge IDCached Machine",
+  "description": "Compile a complete two-channel adaptive signing and verification adapter with private storage.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

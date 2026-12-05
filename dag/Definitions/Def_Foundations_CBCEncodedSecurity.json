@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCEncodedSecurity",
+  "title": "Native CBC security for an injective prefix-free encoding of a binary message domain",
+  "description": "Native CBC security for an injective prefix-free encoding of a binary message domain.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

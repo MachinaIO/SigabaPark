@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDTranscript",
+  "title": "IDTranscript",
+  "description": "Adaptive replacement of real transcript replies by a public simulator in the machine identification game.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisReservedFetch.shared_cost",
+  "proof_type": "prove",
+  "explanation": "Count the key-fetch input replacement and the merger of the two logical ports into a single physical primitive."
+}

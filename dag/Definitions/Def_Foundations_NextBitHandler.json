@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NextBitHandler",
+  "title": "NextBitHandler",
+  "description": "Unary prefix oracle implemented on five tapes.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

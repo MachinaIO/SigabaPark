@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDirectSlotGame.one_slot",
+  "proof_type": "prove",
+  "explanation": "The embedded machine never obtains a prover transcript. Initialization, return of each ordinary verifier response and the final honest key distribution agree with the unrestricted original direct impersonator."
+}

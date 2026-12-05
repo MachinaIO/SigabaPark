@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdCCAReduction", "title": "Uniform adaptive threshold decryption reduction", "description": "Instantiates one polynomial for all five compiled CCA ports, auxiliary tuples and adversaries, then transfers their exact game laws to the base challenger.", "tags": ["threshold", "decryption", "complexity"]}

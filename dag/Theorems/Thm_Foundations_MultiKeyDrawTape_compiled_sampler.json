@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyDrawTape.compiled_sampler",
+  "title": "Compiled fresh-key challenge sampler",
+  "statement": "Boneh\u2013Shoup 5.1. A single explicit tape program samples an independent key and executes the supplied randomized encryption machine on every admissible runtime payload at the displayed uniform cost."
+}

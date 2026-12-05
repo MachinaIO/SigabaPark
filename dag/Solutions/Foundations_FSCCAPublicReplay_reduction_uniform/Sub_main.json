@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSCCAPublicReplay.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Once the batch request has arrived, all of its entries are fixed, even if its decryption influences later queries. Consequently each saved continuation may be replayed with a dummy batch answer."
+}

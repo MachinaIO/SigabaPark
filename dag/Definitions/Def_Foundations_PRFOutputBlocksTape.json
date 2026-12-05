@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PRFOutputBlocksTape",
+  "title": "Packing and concatenation for a batched PRF generator",
+  "description": "Compiled tape programs prepare every argument from a single seed and concatenate the list of framed replies. Includes run laws and polynomial operation counts.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

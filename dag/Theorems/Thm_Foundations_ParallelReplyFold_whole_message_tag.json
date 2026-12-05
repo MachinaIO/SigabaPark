@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelReplyFold.whole_message_tag",
+  "title": "Parallel Reply Fold whole message tag",
+  "statement": "Fold the response vector returned by the masked inner oracle and run the supplied outer evaluator."
+}

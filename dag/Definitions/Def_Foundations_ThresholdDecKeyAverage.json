@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecKeyAverage","title":"Key averaging for every threshold CCA hybrid","description":"Moves the independent server keys before adaptive corruption setup, preserving the complete joint transcript of every adjacent hybrid including the real game.","tags":["threshold","encryption","security"]}

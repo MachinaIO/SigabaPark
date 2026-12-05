@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisRuntimeStream.primitive_stream",
+  "proof_type": "prove",
+  "explanation": "Compile the hashed or short IV and read the mask and every payload counter from a single word primitive."
+}

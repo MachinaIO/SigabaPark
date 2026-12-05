@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaGeneratedFork.repeated_inversion",
+  "title": "Repeated eavesdropping impersonation implies generated-key inversion",
+  "statement": "Boneh\u2013Shoup, Lemma 19.17. An original four-channel attacker runs with a bank of publicly simulated honest conversations. The final inverter receives the raw public key and samples its own coins. Its advantage squares the average impersonation probability over generated keys."
+}

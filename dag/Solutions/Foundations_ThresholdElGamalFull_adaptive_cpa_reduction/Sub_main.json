@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdElGamalFull.adaptive_cpa_reduction", "proof_type": "prove", "explanation": "One ordinary ElGamal left-right adversary exactly simulates the threshold CPA game for both challenge bits, including all fresh ciphertext and partial-decryption replies."}

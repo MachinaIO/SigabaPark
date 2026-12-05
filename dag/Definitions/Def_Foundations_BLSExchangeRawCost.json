@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchangeRawCost",
+  "title": "Uniform cost of the raw fair-exchange reduction",
+  "description": "Absolute constants bound the cost of all challenge splitting, arithmetic, view formatting, and the extractor, with native arithmetic stage costs charged explicitly.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

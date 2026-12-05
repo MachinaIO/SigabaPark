@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCWireCodec",
+  "title": "The raw positive-block CBC interface, Boneh\u2013Shoup Theorem 6.3, p. 226",
+  "description": "The raw positive-block CBC interface, Boneh\u2013Shoup Theorem 6.3, p. 226.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

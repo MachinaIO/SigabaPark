@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSingleChallenge",
+  "title": "IDSingleChallenge",
+  "description": "For every four-channel attacker, fixed private bits and transcript samples yield a pure client with one commitment-query channel.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

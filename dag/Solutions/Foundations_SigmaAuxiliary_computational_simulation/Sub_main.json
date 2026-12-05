@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAuxiliary.computational_simulation",
+  "proof_type": "prove",
+  "explanation": "Section 20.4.3. In the augmented protocol, every distinguisher on either the honest or simulated transcript induces the same explicit test applied to the real or dummy auxiliary commitment."
+}

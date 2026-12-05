@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDPassiveTape",
+  "title": "GQIDPassiveTape",
+  "description": "The tape sampler interleaves a fresh challenge with the commitment and response produced by fixed-challenge simulation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

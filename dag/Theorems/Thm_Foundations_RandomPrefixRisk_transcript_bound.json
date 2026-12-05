@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomPrefixRisk.transcript_bound",
+  "title": "Prefix conflicts on independent ideal transcripts",
+  "statement": "For any independent distribution of at most Q queries, pairwise randomized prefix conflict probability epsilon implies transcript conflict probability at most choose(Q,2) epsilon."
+}

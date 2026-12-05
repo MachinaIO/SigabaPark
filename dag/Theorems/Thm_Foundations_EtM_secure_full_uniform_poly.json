@@ -1,0 +1,1 @@
+{"name": "Foundations.EtM.secure_full_uniform_poly", "title": "Encrypt-then-MAC with uniformly polynomial implementation and reduction costs", "statement": "Absolute K and D bound the implementation and both reductions in the unary size of the target level and parameters."}

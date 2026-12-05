@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHDynamicRecovery.runtimeRecovery",
+  "title": "The same checked gcd-dispatch machine recovers the RSA challenge from a positive marked blinder and a valid candidate for arbitrary residue challenges, including nonunits",
+  "statement": "The same checked gcd-dispatch machine recovers the RSA challenge from a positive marked blinder and a valid candidate for arbitrary residue challenges, including nonunits."
+}

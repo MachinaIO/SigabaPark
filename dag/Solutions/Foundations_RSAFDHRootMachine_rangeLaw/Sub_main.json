@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHRootMachine.rangeLaw",
+  "proof_type": "prove",
+  "explanation": "RSA-FDH interval conversion and root calculation. A native tape machine computes the book\u2019s one-based RSA hash representative from each ROM word and outputs its modular power for all residues."
+}

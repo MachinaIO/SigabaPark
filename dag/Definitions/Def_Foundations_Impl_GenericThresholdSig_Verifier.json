@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_Verifier", "title": "Verify the submitted threshold signature with the compiled combiner", "description": "Verify the submitted threshold signature with the compiled combiner. Includes end_shape, run_end, reject, valid_sig, run_verifier.", "tags": ["foundations", "threshold", "machine"]}

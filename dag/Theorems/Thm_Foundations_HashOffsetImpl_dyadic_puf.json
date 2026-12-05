@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashOffsetImpl.dyadic_puf",
+  "title": "Concrete DUF to PUF on binary masks (Lemma 7.11)",
+  "statement": "A DUF modulo 2^n yields an epsilon-PUF on ordinary binary keys of length k+n. The compiled deterministic UHF has n-bit canonical outputs and a uniform polynomial cost."
+}

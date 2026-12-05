@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadCandidate.candidate_scan",
+  "proof_type": "prove",
+  "explanation": "A tape program checks terminal triple freshness against the complete signed history."
+}

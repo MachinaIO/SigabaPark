@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_signing_initialization_exception",
+  "title": "Native signing initialization exception",
+  "statement": "Uniformly sampling the unknown exponent makes incorrect initialization have mass at most schedule length over field order."
+}

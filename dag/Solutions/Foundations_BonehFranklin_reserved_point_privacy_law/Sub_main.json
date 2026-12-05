@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.reserved_point_privacy_law",
+  "proof_type": "prove",
+  "explanation": "The native privacy output law is preserved when all private and public hash requests use the same index-programmed cache with a pre-sampled DBDH exponent."
+}

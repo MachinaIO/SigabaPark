@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagHistorySearch.costed_oldest_match",
+  "title": "Costed first-matching IV search on serialized history",
+  "statement": "The explicit bit machine searches the runtime history newest to oldest, returns the earliest matching private row including its pad, and handles duplicate IVs."
+}

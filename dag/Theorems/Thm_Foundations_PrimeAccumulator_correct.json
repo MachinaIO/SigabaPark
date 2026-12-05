@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PrimeAccumulator.correct",
+  "title": "Membership and nonmembership witnesses for the prime accumulator",
+  "statement": "Every member has a one-element membership proof. Every nonmember yields either a hash collision with the set or a valid explicit Bézout nonmembership witness."
+}

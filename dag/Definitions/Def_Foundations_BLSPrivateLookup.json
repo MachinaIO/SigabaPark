@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSPrivateLookup","title":"Fused private BLS table operation","description":"One closed stage draws bounded private coins, reuses an existing mark/mask on a hit and inserts a fresh entry on a miss, retaining the encoded shared table.","tags":["foundations","signature","random-oracle","machine"]}

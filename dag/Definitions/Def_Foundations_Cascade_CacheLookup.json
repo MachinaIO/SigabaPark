@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_CacheLookup","title":"Bounded tape lookup for lazy cascade nodes and children","description":"Encodes the planted marker, keys and child caches, bounds the framed tables, and identifies the two tape lookups with their finite-map operations.","tags":["foundations","cascade","machines"]}

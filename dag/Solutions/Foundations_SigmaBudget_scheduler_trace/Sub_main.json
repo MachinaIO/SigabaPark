@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBudget.scheduler_trace",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.24. The scheduler that decrements the remaining global budget and branches on actual replay acceptance produces the trace used by the simultaneous extraction theorem."
+}

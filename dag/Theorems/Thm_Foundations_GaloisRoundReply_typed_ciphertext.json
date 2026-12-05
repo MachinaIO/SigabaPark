@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisRoundReply.typed_ciphertext",
+  "title": "Produce the typed GCM encryption result on the word machine",
+  "statement": "The second half of the physical transaction emits the ciphertext and truncated tag of the variable-IV GCM game."
+}

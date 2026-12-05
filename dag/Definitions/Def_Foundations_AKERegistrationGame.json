@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKERegistrationGame",
+  "title": "Adversary-clock domain substitution in both complete AKE1 experiments",
+  "description": "Assume explicitly that the CA supports every message length through certBound g A.time. Replacing both registration handlers by ones that sign only messages in the CA domain preserves the entire experiment, even when the adversary adaptively chooses identities and unvalidated public keys.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

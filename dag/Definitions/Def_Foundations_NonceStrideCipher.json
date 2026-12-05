@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceStrideCipher",
+  "title": "General-stride nonce CTR correctness and uniform tape cost",
+  "description": "General-stride nonce CTR correctness and uniform tape cost.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanPackedAffine.packed_inner_product",
+  "title": "Packed inner product",
+  "statement": "The packed tape computes the inner product of two runtime field vectors when supplied a zero accumulator."
+}

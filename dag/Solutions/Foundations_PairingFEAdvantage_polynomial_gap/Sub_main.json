@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PairingFEAdvantage.polynomial_gap",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PairingFEAdvantage.polynomial law to the parameters of the statement."
+}

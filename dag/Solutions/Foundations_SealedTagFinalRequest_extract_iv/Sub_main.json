@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagFinalRequest.extract_iv",
+  "proof_type": "prove",
+  "explanation": "A bounded program prepares the final native pad query and the exact replay-search arguments."
+}

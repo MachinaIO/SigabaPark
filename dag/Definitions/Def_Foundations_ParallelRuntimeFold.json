@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeFold",
+  "title": "Runtime PMAC indexed-block fold",
+  "description": "One bounded loop reads a variable number of binary blocks, running the supplied evaluator and accumulating the XOR while ignoring padded iterations.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

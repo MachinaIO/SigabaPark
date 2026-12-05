@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineTicketSigner",
+  "title": "Native OnlineTTP signing continuation",
+  "description": "A parsed ciphertext, runtime authentication key, peer, two nonces and retained state are routed through the actual MAC machine. Both its law and its total cost are proved.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

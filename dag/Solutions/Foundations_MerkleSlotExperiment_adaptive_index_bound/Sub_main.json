@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSlotExperiment.adaptive_index_bound", "proof_type": "prove", "explanation": "Over the complete joint distribution of the public slot table and the adaptive signing transcript, the planted index reduction loses a factor of Qd."}

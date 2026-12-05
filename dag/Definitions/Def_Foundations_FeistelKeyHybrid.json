@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelKeyHybrid",
+  "title": "Adaptive native single-key reduction for replacing any one keyed Feistel round",
+  "description": "Adaptive native single-key reduction for replacing any one keyed Feistel round.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

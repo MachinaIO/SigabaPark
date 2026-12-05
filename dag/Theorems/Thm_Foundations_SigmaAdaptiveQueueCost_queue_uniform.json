@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveQueueCost.queue_uniform",
+  "title": "One bounded replay driver has uniform cost for all stopping positions",
+  "statement": "One bounded replay driver has uniform cost for all stopping positions."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.raw_qsdh_schedule_rows",
+  "title": "Raw qsdh schedule rows",
+  "statement": "The queue initializer routes the native q-SDH ticket into each programmed row without revealing the hidden scalar."
+}

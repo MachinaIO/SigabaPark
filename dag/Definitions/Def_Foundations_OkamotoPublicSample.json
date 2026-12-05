@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoPublicSample",
+  "title": "The source receives only the sampled public representation and base while the caller retains the private coordinates",
+  "description": "The source receives only the sampled public representation and base while the caller retains the private coordinates.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

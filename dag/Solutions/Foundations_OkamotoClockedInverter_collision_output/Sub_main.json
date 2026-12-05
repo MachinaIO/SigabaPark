@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoClockedInverter.collision_output",
+  "proof_type": "prove",
+  "explanation": "A recovered distinct representation yields the collision quotient on tape."
+}

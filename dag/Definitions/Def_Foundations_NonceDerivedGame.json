@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceDerivedGame",
+  "title": "Real and ideal game laws for the compiled nonce cipher",
+  "description": "Real and ideal game laws for the compiled nonce cipher.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

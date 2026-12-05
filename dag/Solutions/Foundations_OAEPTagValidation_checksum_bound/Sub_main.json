@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPTagValidation.checksum_bound", "proof_type": "prove", "explanation": "Validation-only reads cost one inverse-tag-space factor apiece even when the same hidden coordinate is checked many times."}

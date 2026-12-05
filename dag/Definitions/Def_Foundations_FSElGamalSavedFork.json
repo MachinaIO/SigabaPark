@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSElGamalSavedFork",
+  "title": "Parallel signed ElGamal decryption from native saved continuations",
+  "description": "The retries use the native continuation and a dummy batch-decryption reply. At the saved address the batch parser returns only Schnorr responses accepted under the new challenge. Thus each successful retry supplies a real fork to the previously compiled Schnorr extractor.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

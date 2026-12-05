@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFCacheWrite","title":"Tape updates for a KDF cache and reverse query log","description":"Loop-free tape blocks for prepending a tagged hash entry, recording every query, decrementing the remaining budget and framing the reply and next state.","tags":["foundations","random-oracle","machines"]}

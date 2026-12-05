@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateTerminalBound",
+  "title": "Aggregate extraction success on the final fuel-bounded host state",
+  "description": "Aggregate extraction success on the final fuel-bounded host state.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

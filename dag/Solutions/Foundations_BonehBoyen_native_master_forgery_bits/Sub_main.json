@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_master_forgery_bits",
+  "proof_type": "prove",
+  "explanation": "A parsed forgery disclosing the master scalar gives a bounded d-CDH reduction."
+}

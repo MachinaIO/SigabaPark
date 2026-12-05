@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSQuotaMachine","title":"Closed native signing and hash handlers for BLS","description":"The physical handler validates raw queries, executes the bounded shared table and curve arithmetic and returns the response and updated serialized challenge, quota and cache.","tags":["foundations","signature","machine"]}

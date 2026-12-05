@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPPlusReject","title":"State-preserving checksum rejection for OAEP+ and SAEP+ decryption","description":"In the actual unpadding algorithms rejecting validation at a newly sampled checksum address changes the law by at most one inverse tag-space factor even when future observations see the full table.","tags":["foundations","rom","encryption"]}

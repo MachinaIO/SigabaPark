@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleBalancedCounterexample",
+  "title": "Balanced counterexample to quadratic recovery",
+  "description": "For every uniform constant there are balanced parameters and arbitrarily large block spaces violating the quadratic estimate at two ideal queries.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAHashCollision.root_probability",
+  "proof_type": "prove",
+  "explanation": "The power permutation rules out equal branch indices in a genuine collision. The positive difference lies strictly below the prime exponent, so Shamir’s trick extracts the desired root; monotonicity lifts the implication to probabilities."
+}

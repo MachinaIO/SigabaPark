@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSExtractExtended", "title": "A cap-sized physical extractor returns the victim signature even when the accepted candidate uses a smaller runtime roster.", "description": "A cap-sized physical extractor returns the victim signature even when the accepted candidate uses a smaller runtime roster.", "tags": ["threshold", "signatures", "pairings"]}

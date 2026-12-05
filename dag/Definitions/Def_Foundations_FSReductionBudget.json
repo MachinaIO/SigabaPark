@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSReductionBudget",
+  "title": "Uniform polynomial budget for the implemented one-session tape components",
+  "description": "The sum charges the slot sampler, native checkpoint tape, final verifier port, a full allowance of local cache calls, one programmed challenge, and the final response gate. Constants are independent of the adversary and ROM parameters. The accounting is for these machines and their invocations.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSigningBudget",
+  "title": "Uniform cost of the complete one-use MAC adversary",
+  "description": "A single public cost bounds clocked capture, input fixing, both host channels and terminal parsing for every sampled encryption key and bit.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

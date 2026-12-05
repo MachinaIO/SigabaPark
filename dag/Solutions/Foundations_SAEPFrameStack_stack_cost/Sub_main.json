@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPFrameStack.stack_cost", "proof_type": "prove", "explanation": "The sum of the push and pop machine costs is polynomial in the tape bound."}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributeDBDHReduction",
+  "title": "Key-policy attribute confidentiality under certified DBDH challenge laws",
+  "description": "Exact semantic transformations from raw real and random DBDH words account for setup, fresh independent policy extraction masks, adaptive message choice, and the zero-exponent branch.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

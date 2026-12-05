@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_three_four_hsm_access",
+  "proof_type": "prove",
+  "explanation": "Ake three four hsm access using the underlying AKEHSMDriver theorem."
+}

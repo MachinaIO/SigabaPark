@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCCipher",
+  "title": "Native nonce CBC encryption and decryption machines",
+  "description": "Native nonce CBC encryption and decryption machines.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

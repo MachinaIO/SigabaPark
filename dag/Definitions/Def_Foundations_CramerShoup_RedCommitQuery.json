@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedCommitQuery","title":"Sending the TCR commitment and reading its key","description":"A concrete oracle phase prepares the coordinate pair, performs one external query and restores the saved exponents alongside the returned key.","tags":["foundations","cramer-shoup","reductions"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDResponseCheck",
+  "title": "IDResponseCheck",
+  "description": "The stored commitment and the acceptance decision are computed by the native ID algorithms on an external challenge.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

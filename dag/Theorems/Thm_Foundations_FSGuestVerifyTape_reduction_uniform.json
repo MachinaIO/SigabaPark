@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSGuestVerifyTape.reduction_uniform",
+  "title": "Native deterministic verdict for the ROM signature guest",
+  "statement": "The final signature guest executes the Sigma implementation's actual verifier and tests the entire returned word for the canonical one-field encoding of true. Malformed implementation output has the same verdict as the trusted out1 parser. The machine's clock and description cost are bounded uniformly in the verifier cost."
+}

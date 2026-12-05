@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSOnlineVerifierRun",
+  "title": "Soundness bound for the full dispatched ROM verifier service",
+  "description": "Both ports of the randomized guest machine use the physical cache probes, installations and terminal packet tapes. A single capacity, fixed to the guest clock before execution, bounds both services. The equality preserves the entire joint output and the winning probability with its dyadic position loss.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

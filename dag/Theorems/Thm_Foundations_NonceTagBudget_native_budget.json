@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceTagBudget.native_budget",
+  "title": "Clock and description bounds for the nonce-based Carter\u2013Wegman implementation (native budget)",
+  "statement": "The combined signer and verifier costs are bounded explicitly in terms of parameter lengths and the underlying hash and pad machines."
+}

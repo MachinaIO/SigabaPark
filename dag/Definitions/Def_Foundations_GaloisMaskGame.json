@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GaloisMaskGame",
+  "title": "Adaptive alteration of GHASH inputs under independent nonce masks",
+  "description": "Adaptive alteration of GHASH inputs under independent nonce masks.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

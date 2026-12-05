@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FinalBlockMaskTape.machine_transfer",
+  "proof_type": "prove",
+  "explanation": "The six-tape program preserves the input and all scratch tapes. Its compiled forwarding reduction has an explicit cost and exact reply and state distribution."
+}

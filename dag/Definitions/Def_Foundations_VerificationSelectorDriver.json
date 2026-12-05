@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectorDriver",
+  "title": "Verification Selector Driver selected driver",
+  "description": "The verification-game driver selects a clock slot and returns its captured forgery candidate.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

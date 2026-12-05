@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_EncodedPRF",
+  "title": "Adaptive PRF experiments under input encodings",
+  "description": "A one-call translator reindexes adaptive oracle decision trees. Transcript and ideal-function restriction laws include an explicit injective next-block padding for bounded words.",
+  "tags": [
+    "foundations",
+    "prf",
+    "encoding"
+  ]
+}

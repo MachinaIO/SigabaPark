@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyFixedGame.native_reduction",
+  "title": "Multi-key security with a clocked single-challenge adversary",
+  "statement": "Boneh\u2013Shoup Theorem 5.1. The factor in advantage is the certified query bound Q. The fixed public challenge position gives a native machine with an explicit uniform bound on description and worst-case time."
+}

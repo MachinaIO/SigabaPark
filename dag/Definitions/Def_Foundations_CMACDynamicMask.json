@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACDynamicMask",
+  "title": "Data-dependent CMAC query translation with derived subkeys",
+  "description": "Inputs are the two mask words and the raw message. The length scan selects the final block and the mask without putting either secret in program code.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

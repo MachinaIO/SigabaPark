@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDPassive",
+  "title": "GQIDPassive",
+  "description": "The four-channel eavesdropping attacker reduces to uniform-unit inversion with finite-bit transcript and key sampling errors.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionRetire",
+  "title": "Consume the private Okamoto handle and reject challenges of incorrect width",
+  "description": "Consume the private Okamoto handle and reject challenges of incorrect width.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

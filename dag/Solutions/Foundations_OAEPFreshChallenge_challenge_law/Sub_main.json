@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPFreshChallenge.challenge_law", "proof_type": "prove", "explanation": "For a valid formatted message the honest initial ciphertext marginal is public evaluation on a uniform padded input."}

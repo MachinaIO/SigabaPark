@@ -1,0 +1,1 @@
+{"name":"Foundations_Impl_GenericThresholdSig_SignTape","title":"Single-server threshold signer","description":"Reframe the parameters and invoke the ordinary signature machine, with its exact execution law and a uniform cubic signing cost.","tags":["foundations","threshold","signature","machine"]}

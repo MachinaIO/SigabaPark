@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisRuntimeStream",
+  "title": "Evaluate the GCM counter stream on a runtime IV",
+  "description": "Compile the hashed or short IV and read the mask and every payload counter from a single word primitive.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

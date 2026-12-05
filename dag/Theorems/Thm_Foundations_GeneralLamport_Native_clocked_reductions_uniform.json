@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GeneralLamport.Native.clocked_reductions_uniform",
+  "title": "Clocked native one-time signature reductions with uniform cost",
+  "statement": "A single resource polynomial times the native attacker cost bounds both explicit machines at every planted position. Their native PRF advantage and summed inversion probabilities bound the native forgery probability."
+}

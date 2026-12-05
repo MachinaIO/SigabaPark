@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.singleton_two_query_recovery",
+  "title": "Singleton ideal key space",
+  "statement": "Exact recovery probability with two queries and injective labels in the singleton-key experiment."
+}

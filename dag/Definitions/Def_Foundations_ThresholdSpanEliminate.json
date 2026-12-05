@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanEliminate",
+  "title": "Span Eliminate",
+  "description": "Finite-field row elimination for the reconstruction and extension systems. Each recursive call removes one equation. Eliminating its pivot from all remaining equations leaves that coordinate free for back substitution.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

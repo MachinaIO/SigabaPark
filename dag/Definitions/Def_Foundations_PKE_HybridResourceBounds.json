@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridResourceBounds",
+  "title": "Polynomial bounds for inputs to the PKE handler routines",
+  "description": "Uniform polynomial bounds control the driver clock, framed-state field cap, encryption machine, message-length table and tape-count contribution across all admissible instances.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

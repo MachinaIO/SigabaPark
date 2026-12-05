@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GarblePrep","title":"Compile a full Yao circuit into framed PRF row jobs","description":"An explicit polynomial-size preparation program traverses the serialized gates and emits all four row jobs per gate, retaining the circuit and wire bank as continuation state.","tags":["foundations","garbling","machines"]}

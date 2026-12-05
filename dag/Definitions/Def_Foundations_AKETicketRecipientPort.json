@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketRecipientPort",
+  "title": "OnlineTTP recipient encryption port",
+  "description": "Both directions of a selected recipient use the same left-or-right port, including self-sessions and mixed issuances.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

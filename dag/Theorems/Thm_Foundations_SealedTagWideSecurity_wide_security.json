@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagWideSecurity.wide_security",
+  "title": "Costed PRF security of the adaptive wide-pad port",
+  "statement": "Every native wide-pad observer obtains the bit bound of its single compiled PRF adversary."
+}

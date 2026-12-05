@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPJournalInterpreter.journal_completion", "title": "Shared random oracle completion with an adaptive journal", "statement": "Eager completion preserves the joint law of the output and the final replay journal."}

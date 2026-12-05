@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.honest_correct",
+  "title": "Honest correctness of signature challenge\u2013response identification",
+  "statement": "Every correct signature implementation over n-bit challenges yields concrete identification machines satisfying ID.Correct, with key and response lengths bounded by the primitive clocks."
+}

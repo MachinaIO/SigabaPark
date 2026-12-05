@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaCompose.and_transcripts",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.18. Shared-challenge conjunction preserves completeness, special soundness and special HVZK independently."
+}

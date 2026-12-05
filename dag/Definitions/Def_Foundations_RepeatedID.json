@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RepeatedID",
+  "title": "RepeatedID",
+  "description": "Tight repeated-impersonation reductions with real views and simulated public-key starting states.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

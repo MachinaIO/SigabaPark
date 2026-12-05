@@ -1,0 +1,1 @@
+{"name": "Foundations.CDHMasked.one_reduction", "title": "Single-call CDH reduction for the first masked product", "statement": "Boneh\u2013Shoup Lemma 21.7. One call to a solver for the masked product gives a CDH solver with at least the same success probability on independent uniform group elements."}

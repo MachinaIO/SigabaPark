@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadCandidatePort.candidate_game",
+  "proof_type": "prove",
+  "explanation": "The compiled candidate test followed by the packaged verifier gives the strong-forgery verdict."
+}

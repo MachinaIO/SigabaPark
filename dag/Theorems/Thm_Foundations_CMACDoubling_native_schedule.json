@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACDoubling.native_schedule",
+  "title": "Binary CMAC subkey schedule, Boneh\u2013Shoup Table 6.1 (native schedule)",
+  "statement": "After obtaining the framed encryption of zero, the native scheduler returns its two successive finite-field doublings."
+}

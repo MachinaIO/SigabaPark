@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.initialized_host_cost",
+  "proof_type": "prove",
+  "explanation": "Charging total initialization and the nonempty initial store in the complete host."
+}

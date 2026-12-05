@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAReplies.simulated_unit_responses", "proof_type": "prove", "explanation": "A single tape run produces the six simulated unit responses from the known preimage and one corrupted server key."}

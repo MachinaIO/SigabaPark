@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.framed_kdf_bits",
+  "proof_type": "prove",
+  "explanation": "The explicit KDF ticket adapter transfers indistinguishability bits to fixed-width twist headers and keys."
+}

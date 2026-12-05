@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ConditionalKDF.bits_uniform",
+  "proof_type": "prove",
+  "explanation": "Condition on the public information, apply the batch bound to the actual five-tape matrix evaluator, and average. Square the result and use the numeric budget."
+}

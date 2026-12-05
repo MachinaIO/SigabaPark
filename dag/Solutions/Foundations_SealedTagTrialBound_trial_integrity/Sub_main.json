@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialBound.trial_integrity",
+  "proof_type": "prove",
+  "explanation": "Bound the real ciphertext integrity experiment by its block-function gap, IV birthday term, costed one-signature trials and costed fresh-pad trial."
+}

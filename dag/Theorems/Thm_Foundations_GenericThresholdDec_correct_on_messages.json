@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericThresholdDec.correct_on_messages", "title": "Correctness of generic threshold decryption on its message domain", "statement": "The threshold decryptor is correct when the base encryption is correct and each allowed threshold plaintext reconstructs from every honest qualified subset."}

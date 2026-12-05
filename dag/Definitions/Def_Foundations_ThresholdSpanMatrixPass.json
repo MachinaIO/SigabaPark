@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanMatrixPass",
+  "title": "Span Matrix Pass",
+  "description": "A row-reduction pass takes the packed pivot row and packed matrix. A fixed public pivot column drives runtime operand routing for every matrix entry, including the augmented column when it is part of the matrix.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

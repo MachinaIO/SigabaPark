@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateSample",
+  "title": "Physical mark and mask reads for aggregate BLS",
+  "description": "A native machine reads both adaptive indices in sequence through one updated serialized table, including the coincident-index case.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

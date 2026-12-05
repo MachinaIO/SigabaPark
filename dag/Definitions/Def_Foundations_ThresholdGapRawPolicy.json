@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdGapRawPolicy", "title": "The policy treats an actual encryption as its challenge and every bit-independent raw pivot as a local computation.", "description": "The policy treats an actual encryption as its challenge and every bit-independent raw pivot as a local computation.", "tags": ["foundations", "threshold", "cryptography"]}

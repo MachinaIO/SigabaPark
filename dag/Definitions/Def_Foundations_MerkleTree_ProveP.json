@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleTree_ProveP","title":"Polynomial tape finalizer for Merkle authentication paths","description":"Integer-index selection over leaves and bounded reads from the post-order transcript implement the authentication proof with a polynomial cost certificate.","tags":["foundations","hash","machines"]}

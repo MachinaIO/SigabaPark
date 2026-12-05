@@ -1,0 +1,1 @@
+{"name": "Foundations_ClockOTP", "title": "Time-based one-time passwords", "description": "Thirty-second slots, clock-skew windows, bounded-duration replay history, and an oracle verifier with a cost bound.", "tags": ["foundations", "identification"]}

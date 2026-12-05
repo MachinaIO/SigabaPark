@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProgrammedReconstruction.adaptivePrograms", "proof_type": "prove", "explanation": "Adaptive tape access to both the public simulated hash and accepted decryption requests yields exactly the honest simulated report distribution and final state."}

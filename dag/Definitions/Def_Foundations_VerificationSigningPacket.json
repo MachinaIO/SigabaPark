@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSigningPacket",
+  "title": "Verification Signing Packet journal update",
+  "description": "The native packet program preserves a frozen journal and records the response to an eligible live request.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

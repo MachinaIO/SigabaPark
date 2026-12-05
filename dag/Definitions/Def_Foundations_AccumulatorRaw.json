@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AccumulatorRaw",
+  "title": "A raw-message RSA accumulator opening adapter",
+  "description": "A bounded parser and public hash machine route a raw message and both opening witnesses to the signed root extractor. The modulus is echoed in the opening and checked against the public instance.",
+  "tags": [
+    "foundations",
+    "accumulator",
+    "reduction"
+  ]
+}

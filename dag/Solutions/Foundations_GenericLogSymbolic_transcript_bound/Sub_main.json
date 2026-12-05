@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericLogSymbolic.transcript_bound", "proof_type": "prove", "explanation": "Derive size and degree from the executed oracle, then average the affine collision count over the symbolic transcripts independently of the exponent."}

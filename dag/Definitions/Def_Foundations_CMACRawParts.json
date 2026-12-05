@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACRawParts",
+  "title": "CMAC final-block classification of an arbitrary binary word",
+  "description": "A full terminal block belongs to the first class. The empty word and a short terminal fragment belong to the second. Serializing the resulting parts recovers the input, so the security theorem requires no external message embedding.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

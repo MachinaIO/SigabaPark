@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedChoice",
+  "title": "Length-sensitive dispatch on the witness tag",
+  "description": "Dispatch on the tagged witness in a standard Sigma request. The two branches may have different request lengths, including private-state widths.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

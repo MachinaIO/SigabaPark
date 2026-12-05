@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSMixedWidthProof.bounded_statement_simulation",
+  "proof_type": "prove",
+  "explanation": "Apply the verified law lemma to the specified inputs."
+}

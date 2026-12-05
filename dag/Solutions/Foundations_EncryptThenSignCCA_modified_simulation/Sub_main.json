@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignCCA.modified_simulation", "proof_type": "prove", "explanation": "A PKE CCA simulator has exactly the modified encrypt-then-sign confidentiality distribution."}

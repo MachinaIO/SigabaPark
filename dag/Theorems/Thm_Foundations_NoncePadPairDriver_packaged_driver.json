@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadPairDriver.packaged_driver",
+  "title": "Nonce Pad Pair Driver packaged driver",
+  "statement": "The packaged Carter\u2013Wegman forgery experiment equals the averaged native driver experiment over the pair journal."
+}

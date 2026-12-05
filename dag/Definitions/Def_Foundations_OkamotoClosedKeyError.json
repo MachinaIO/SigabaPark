@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoClosedKeyError",
+  "title": "Statistical cost of two finite-clock scalar draws",
+  "description": "Statistical loss of generating both representation coordinates on tape. The bound remains valid after any randomized test of the whole key packet.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

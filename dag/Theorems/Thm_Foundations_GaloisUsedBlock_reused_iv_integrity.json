@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisUsedBlock.reused_iv_integrity",
+  "title": "Real-block-cipher integrity under a previously encrypted IV",
+  "statement": "For a changed ciphertext or AD under a used IV, the real shortened-tag acceptance probability is bounded by one PRP gap, the primitive and nonce birthday terms, and (M+1)/2^t."
+}

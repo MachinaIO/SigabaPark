@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.deferred_selective_target",
+  "title": "Deferred selective target",
+  "statement": "The random DBDH target plus its setup-dependent correction can be replaced with a fresh uniform target at the selected challenge."
+}

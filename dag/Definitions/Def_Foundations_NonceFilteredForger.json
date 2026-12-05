@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceFilteredForger",
+  "title": "Converting word adversaries to nonce forgers",
+  "description": "Successful native outputs give fresh verified candidates in the typed strong-forgery game.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

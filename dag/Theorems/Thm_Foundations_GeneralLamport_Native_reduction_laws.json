@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GeneralLamport.Native.reduction_laws",
+  "title": "Oracle reductions for the native one-time signature game",
+  "statement": "The PRF oracle simulation realizes the native and ideal forgery worlds. In the ideal world the forgery probability is at most the sum of the explicit single-image inverters’ success probabilities."
+}

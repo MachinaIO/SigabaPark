@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_partner_both_orders",
+  "proof_type": "prove",
+  "explanation": "Online ttp partner both orders using the underlying AKEOnlineClassifier theorem."
+}

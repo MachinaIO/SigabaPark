@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionCPA.reduction_uniform",
+  "title": "Uniform compiled CPA reduction for authenticated rejection",
+  "statement": "For arbitrary interactive machines and both one-time and many-time rejection games, the same explicit CPA machine realizes both experiment bits, and its cost is bounded by the displayed polynomial factor times the original cost. CPA bit security bounds the squared rejection-hybrid advantage with this overhead."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedCanonical",
+  "title": "A bounded recognizer for native signature candidates with a provably rejecting fallback for invalid encodings",
+  "description": "A bounded recognizer for native signature candidates with a provably rejecting fallback for invalid encodings.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

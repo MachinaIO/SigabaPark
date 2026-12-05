@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountDriver.driver_cost", "proof_type": "prove", "explanation": "The driver cost includes the clocked adversary, setup, public fetch and final output submission."}

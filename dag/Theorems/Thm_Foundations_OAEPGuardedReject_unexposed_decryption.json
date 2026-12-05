@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPGuardedReject.unexposed_decryption", "title": "Guarded OAEP rejection at an unexposed right mask", "statement": "A uniformly reconstructed seed either hits an old seed binding or exposes a fresh digest check, with the actual table retained in both games."}

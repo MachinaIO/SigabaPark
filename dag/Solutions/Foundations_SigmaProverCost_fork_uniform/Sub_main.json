@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaProverCost.fork_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds both prover invocations and the finishing machine."
+}

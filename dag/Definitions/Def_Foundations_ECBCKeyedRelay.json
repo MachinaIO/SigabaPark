@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCKeyedRelay",
+  "title": "ECBC with a compiled zero-IV CBC encoder",
+  "description": "The outer oracle is reached by a native reduction. The inner security assumption concerns typed block-oracle programs with the stated query budget.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

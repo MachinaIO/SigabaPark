@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_masked_issuer",
+  "title": "OnlineTTP issuer on a masked recipient roster",
+  "statement": "An issuance query to the genuine ciphertext hybrid agrees, after redaction, with a client that keeps only a zero placeholder for the selected encryption key."
+}

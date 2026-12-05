@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPFrameStack.pop_frame", "title": "Native restoration of a descent frame", "statement": "The bounded tape program returns the top frame and the complete remaining stack on every fitting input."}

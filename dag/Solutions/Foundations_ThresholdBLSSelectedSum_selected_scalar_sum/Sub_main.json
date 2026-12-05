@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectedSum.selected_scalar_sum", "proof_type": "prove", "explanation": "The machine accumulates the run-time selected roster scalars modulo the group order."}

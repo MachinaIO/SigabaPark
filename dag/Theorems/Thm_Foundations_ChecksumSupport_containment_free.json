@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ChecksumSupport.containment_free",
+  "title": "The binary checksum makes distinct messages incomparable",
+  "statement": "Boneh–Shoup Lemma 14.3. For every length v, distinct messages have incomparable encodings on v + floor(log2 v) + 1 positions."
+}

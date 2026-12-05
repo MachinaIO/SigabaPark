@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisPayloadWire",
+  "title": "Identify the bitwise GCM payload with its byte-level encryption",
+  "description": "The serialization treats each counter reply in wire byte order and truncates the final block to the length of the plaintext.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

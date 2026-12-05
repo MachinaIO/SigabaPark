@@ -1,0 +1,1 @@
+{"name": "Foundations.CacheTransition.update_cache", "title": "Costed TOTP replay-cache update", "statement": "Given the verifier decision, compute the exact reference next state from raw time-slot and token records, including expiration on rejection and insertion on acceptance."}

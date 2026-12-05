@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoProbeGame",
+  "title": "OkamotoProbeGame",
+  "description": "Run an actual concurrent probing machine in the group-encoded Okamoto relation and recover the discrete logarithm with tape arithmetic.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

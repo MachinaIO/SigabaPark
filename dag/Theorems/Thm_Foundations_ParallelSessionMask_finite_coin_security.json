@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelSessionMask.finite_coin_security",
+  "title": "PMAC with a binary session mask",
+  "statement": "A single t-bit modular draw adds p/2^t to the PMAC bound for the entire adaptive session."
+}

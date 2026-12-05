@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineRosterInvariant",
+  "title": "Recipient ambiguity in the actual OnlineTTP roster",
+  "description": "After the complete adaptive real- or effective-key experiment the probability that complementary credentials fail to determine registered key pairs is at most choose(T,2) divided by the complementary key space size.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

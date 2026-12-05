@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SlopeLatticeCounting",
+  "title": "SlopeLatticeCounting",
+  "description": "Counts the slopes in each short-vector strip for arbitrary moduli.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

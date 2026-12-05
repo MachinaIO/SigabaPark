@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyLocalTape.local_challenger",
+  "proof_type": "prove",
+  "explanation": "Fresh-key local challenger on arbitrary adaptive queries."
+}

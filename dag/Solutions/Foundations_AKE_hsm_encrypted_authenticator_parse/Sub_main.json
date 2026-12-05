@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.hsm_encrypted_authenticator_parse",
+  "proof_type": "prove",
+  "explanation": "Hsm encrypted authenticator parse using the underlying AKEHSMExchange theorem."
+}

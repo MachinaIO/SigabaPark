@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDRequestPacket",
+  "title": "Sig Challenge IDRequest Packet",
+  "description": "Decode two complete request frames and reject malformed inputs before processing a session.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

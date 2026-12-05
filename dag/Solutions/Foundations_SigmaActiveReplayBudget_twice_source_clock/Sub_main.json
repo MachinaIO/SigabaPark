@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveReplayBudget.twice_source_clock",
+  "proof_type": "prove",
+  "explanation": "A successful snapshot stores a suffix of the very same private tape. Probing and two continuations together consume at most twice the original source clock; this counts transitions of the original adversary."
+}

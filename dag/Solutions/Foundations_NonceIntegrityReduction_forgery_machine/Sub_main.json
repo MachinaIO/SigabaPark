@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceIntegrityReduction.forgery_machine",
+  "proof_type": "prove",
+  "explanation": "Run the adaptive encryption simulator with one signing channel. Apply the serialized forgery conversion at halt or timeout, identify the scored transcript, and commute the independent key samples."
+}

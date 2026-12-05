@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPTwoBlocks.canonical_failure", "proof_type": "prove", "explanation": "The algorithm recovers a canonical representative from its low residue and the low residue after multiplication, except on the bounded exceptional set."}

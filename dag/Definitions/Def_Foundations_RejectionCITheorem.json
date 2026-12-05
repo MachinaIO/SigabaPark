@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCITheorem",
+  "title": "Concrete CCA bound assuming CPA and CI only at the original query budget",
+  "description": "Concrete CCA bound assuming CPA and CI only at the original query budget for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

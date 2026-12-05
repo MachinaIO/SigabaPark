@@ -1,0 +1,6 @@
+{
+  "name": "Foundations_CramerShoup_RedCipherRun",
+  "title": "Adaptive Cramer–Shoup game simulation using the symmetric cipher oracle",
+  "description": "The mapped AE challenge history relates the forwarding oracle and Game 7 through every query of an arbitrary machine. The result is a distributional identity with the local decryption rule as a parameter.",
+  "tags": ["foundations", "cramer-shoup", "reductions"]
+}

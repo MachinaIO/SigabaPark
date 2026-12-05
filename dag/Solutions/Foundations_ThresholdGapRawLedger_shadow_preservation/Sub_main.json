@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawLedger.shadow_preservation", "proof_type": "prove", "explanation": "The shadow ledger continues to cover all exposed target-tag coordinates after each raw action."}

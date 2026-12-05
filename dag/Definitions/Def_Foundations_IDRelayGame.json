@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRelayGame",
+  "title": "IDRelayGame",
+  "description": "Reachable direct verifier states, a lossless reply cap and equality of the relayed experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

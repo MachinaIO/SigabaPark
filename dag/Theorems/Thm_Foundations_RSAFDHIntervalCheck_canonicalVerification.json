@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalCheck.canonicalVerification",
+  "title": "Native verification of canonical RSA interval signatures",
+  "statement": "On bounded canonical fields the compiled verifier accepts exactly a residue below the public modulus whose public power equals the one-based digest."
+}

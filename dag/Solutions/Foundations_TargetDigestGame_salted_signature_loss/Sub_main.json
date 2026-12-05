@@ -1,0 +1,1 @@
+{"theorem": "Foundations.TargetDigestGame.salted_signature_loss", "proof_type": "prove", "explanation": "Adaptive randomized-digest forgery is bounded by a base signature forgery plus Q times the success probability of the two-stage target adversary in the finite experiment."}

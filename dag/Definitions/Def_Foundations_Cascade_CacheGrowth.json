@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_CacheGrowth","title":"Growth of the lazy cascade node and child caches","description":"Proves that new accepted inputs increase the tape lookups' table budget by at most one, across all coin outcomes.","tags":["foundations","cascade","cost"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagIntegrityDriver",
+  "title": "Run the signed counter-mode integrity observer",
+  "description": "Arbitrary encryption traffic and the terminal opening share one external primitive and the same recorded history.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

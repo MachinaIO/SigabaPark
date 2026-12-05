@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPEuclideanDivision","title":"Clocked exact Euclidean division on tapes","description":"The explicit restoring tape loop returns both exact division outputs in bounded-width registers and has a uniform polynomial time bound.","tags":["foundations","rsa","encryption"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RainbowTable.sharp_online_match_count",
+  "title": "Sharp online candidate multiplicity",
+  "statement": "For an actual positive-length precomputed table all m online endpoint queries can match every retained row, even for distinct row starts."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawGuardedLaw.guarded_response",
+  "proof_type": "prove",
+  "explanation": "Respond on the real private slot and retire it even when a wrong-width challenge suppresses the reply."
+}

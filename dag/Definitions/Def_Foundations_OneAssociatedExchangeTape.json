@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedExchangeTape",
+  "title": "Install the associated-data replay word",
+  "description": "Decode the retained ciphertext/AD pair, frame the host signature with the ciphertext, and preserve both the response and exact replay record on their inliner tapes.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

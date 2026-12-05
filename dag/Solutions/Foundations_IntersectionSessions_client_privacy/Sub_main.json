@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionSessions.client_privacy",
+  "proof_type": "prove",
+  "explanation": "Sequential statistical replacements under the shared key accumulate at most u times epsilon. The bounded schedule queries each distinct input once, and a uniform random function gives the ideal tag distribution exactly."
+}

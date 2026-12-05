@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSRosterRender", "title": "Serialize exactly the live prefix of a padded row array at runtime-selected owner boundaries.", "description": "Serialization of the live prefix of a capped vector into the source-selected owner groups.", "tags": ["threshold", "signatures", "pairings"]}

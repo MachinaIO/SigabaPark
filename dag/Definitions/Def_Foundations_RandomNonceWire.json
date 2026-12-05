@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceWire",
+  "title": "Tape formatting and random nonce sampling for derived-key encryption",
+  "description": "Tape formatting and random nonce sampling for derived-key encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

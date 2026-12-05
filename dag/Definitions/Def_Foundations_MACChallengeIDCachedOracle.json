@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDCachedOracle",
+  "title": "MACChallenge IDCached Oracle",
+  "description": "Implement signing and cutoff-aware verification with a private serialized transcript.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

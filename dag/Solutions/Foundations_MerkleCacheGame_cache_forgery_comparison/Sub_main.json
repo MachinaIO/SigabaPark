@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleCacheGame.cache_forgery_comparison", "proof_type": "prove", "explanation": "On coherent unrestricted signing transcripts, successful indexed forgeries transfer to the actual cached signing-host game."}

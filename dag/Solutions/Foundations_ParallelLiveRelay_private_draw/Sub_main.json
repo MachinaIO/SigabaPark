@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelLiveRelay.private_draw",
+  "proof_type": "prove",
+  "explanation": "One native machine samples a private binary multiplier at initialization and preserves it across all masked inner-oracle calls."
+}

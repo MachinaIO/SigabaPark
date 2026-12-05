@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSingleActive",
+  "title": "Adaptive Okamoto probe with a native final impersonation",
+  "description": "Adaptive Okamoto probe with a native final impersonation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

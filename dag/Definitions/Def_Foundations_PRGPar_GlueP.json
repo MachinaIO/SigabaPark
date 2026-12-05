@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGPar_GlueP","title":"Parallel PRG tape programs with a seed queue","description":"Generator states carry the unused seed bits, a skip count and accumulated output. Explicit tape programs implement preparation, one generator step, and generator or adversary finalization.","tags":["foundations","prg","machines"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveSuffix.presampled_suffix",
+  "proof_type": "prove",
+  "explanation": "Every original verifier request has the same observable effect. Once opened, the slot keeps its commitment and sampled challenge through any later request."
+}

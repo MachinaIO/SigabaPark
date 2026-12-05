@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanReverseStack.reverse_stack_solver",
+  "title": "Reverse stack solver",
+  "statement": "Forward elimination followed by reverse pivot substitution returns exactly the recursive solver result, including inconsistent systems."
+}

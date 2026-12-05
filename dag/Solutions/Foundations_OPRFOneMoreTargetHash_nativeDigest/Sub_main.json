@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreTargetHash.nativeDigest", "proof_type": "prove", "explanation": "The actual hash port allocates the ticket and installs the digest and journal jointly."}

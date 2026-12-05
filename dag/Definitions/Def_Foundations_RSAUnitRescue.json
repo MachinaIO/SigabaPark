@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAUnitRescue",
+  "title": "Nonunit RSA inversion with explicit tape operations",
+  "description": "Separates the zero image, computes a proper factor from the Euclidean gcd for other nonunits, and invokes the existing compiled key derivation and modular power machines.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "security-reduction"
+  ]
+}

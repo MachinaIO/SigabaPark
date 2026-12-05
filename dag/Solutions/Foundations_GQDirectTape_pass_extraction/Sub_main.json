@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQDirectTape.pass_extraction",
+  "proof_type": "prove",
+  "explanation": "Two accepting responses to distinct challenges of the same commitment produce an RSA root from the exact pass outputs and the retained public key."
+}

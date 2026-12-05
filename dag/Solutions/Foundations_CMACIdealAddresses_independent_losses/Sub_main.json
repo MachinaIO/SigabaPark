@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACIdealAddresses.independent_losses",
+  "proof_type": "prove",
+  "explanation": "Both residual CMAC probabilities are evaluated solely on an independent raw-message transcript, including a fresh private seed."
+}

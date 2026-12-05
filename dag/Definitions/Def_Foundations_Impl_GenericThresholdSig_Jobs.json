@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_Jobs", "title": "Routing the ordinary signature checks from the threshold combiner's input", "description": "Routing the ordinary signature checks from the threshold combiner's input. Includes rows_shape, rows_count, rows_run, prep_shape, prep_run.", "tags": ["foundations", "threshold", "machine"]}

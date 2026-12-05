@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFDHSenderView.firstSender_privacy", "title": "First DH OPRF malicious sender view", "statement": "For any malicious sender with access to the first random function, the OPRF1 view is within 1/q of an input-independent simulation."}

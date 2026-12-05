@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisHashedIV",
+  "title": "Collision bound for hashed variable-length IVs",
+  "description": "For two distinct fixed non-96-bit byte IVs, bound equality of their derived initial counter blocks by (max(Bx,By)+1)/2^128 under a uniform GHASH key.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

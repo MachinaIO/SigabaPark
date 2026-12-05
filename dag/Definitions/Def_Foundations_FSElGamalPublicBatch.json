@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSElGamalPublicBatch",
+  "title": "Public-only parallel-CCA saved-prefix coupling",
+  "description": "Run to the first legal decryption batch, then retry every eligible public hash from its actual saved continuation. Neither phase calls secret-key decryption. The whole vector of failure indicators has the same law as the experiment capturing the batch in the presence of real decryption.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

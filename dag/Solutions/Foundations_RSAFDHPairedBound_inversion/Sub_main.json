@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHPairedBound.inversion",
+  "proof_type": "prove",
+  "explanation": "In the ideal signing-bit hybrid of randomized RSA-FDH in the ROM, the average honest forgery count is at most twice the public inversion count on the corresponding restricted blinding tables for each unit challenge. The exact reindexing preserves uniform table weights, and the bound is independent of all query counts."
+}

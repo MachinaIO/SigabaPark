@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.random_signer_law",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.RandomSigner.run law."
+}

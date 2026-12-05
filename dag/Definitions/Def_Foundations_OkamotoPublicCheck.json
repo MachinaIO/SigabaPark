@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoPublicCheck",
+  "title": "One native verifier reads the external base and public representation from tape",
+  "description": "One native verifier reads the external base and public representation from tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderEncCall",
+  "title": "Forwarded encryption request serialization",
+  "description": "Stage a valid authenticated-header encryption request for host channel zero, retaining the chosen header on a private tape for the recording phase.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

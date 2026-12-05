@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_fresh_nonce_mass",
+  "proof_type": "prove",
+  "explanation": "An unseen forged coordinate of a uniform function matches the proposed nonce with exact conditional probability one over the field order."
+}

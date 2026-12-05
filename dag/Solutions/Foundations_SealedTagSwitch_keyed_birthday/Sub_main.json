@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagSwitch.keyed_birthday",
+  "proof_type": "prove",
+  "explanation": "For the real MAC signing implementation, bound the gap to independent scheduled pads by the explicit observer distinguishing gap and choose(T,2)/2^v, including a final adaptively chosen IV."
+}

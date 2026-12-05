@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomPrefixRisk.transcript_bound",
+  "proof_type": "prove",
+  "explanation": "For any independent distribution of at most Q queries, pairwise randomized prefix conflict probability epsilon implies transcript conflict probability at most choose(Q,2) epsilon."
+}

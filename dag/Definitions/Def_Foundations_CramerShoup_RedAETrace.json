@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedAETrace", "title": "AE host replay invariant", "description": "Represents the private challenge log from the bounded host ciphertext history and proves preservation of its length invariant.", "tags": ["foundations", "cramer-shoup", "reductions"]}

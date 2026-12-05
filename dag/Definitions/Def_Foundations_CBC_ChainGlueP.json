@@ -1,0 +1,1 @@
+{"name":"Foundations_CBC_ChainGlueP","title":"Polynomial CBC chain round","description":"Prepare the next keyed block call and carry the ciphertext chain and output through a bounded loop.","tags":["foundations","cbc","cost"]}

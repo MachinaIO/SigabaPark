@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACShortSecurity.one_key_security",
+  "proof_type": "prove",
+  "explanation": "Single-key CMAC for arbitrary adaptive short messages including the empty string."
+}

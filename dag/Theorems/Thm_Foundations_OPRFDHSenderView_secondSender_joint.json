@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFDHSenderView.secondSender_joint", "title": "Exact joint sender transcript and unblinded DH value", "statement": "OPRF2 admits an exact simulation of the full sender view and unblinded field coordinate. A wrong reply adds a fresh uniformly random nonzero error to the correct coordinate."}

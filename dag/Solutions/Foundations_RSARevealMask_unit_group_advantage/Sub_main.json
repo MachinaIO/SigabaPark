@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealMask.unit_group_advantage", "proof_type": "prove", "explanation": "Repeated inversion on the unit group reduces to a single challenge with a loss bounded by 2.72 times (Q+1)."}

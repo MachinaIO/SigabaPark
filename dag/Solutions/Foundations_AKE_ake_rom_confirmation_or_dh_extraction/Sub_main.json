@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_rom_confirmation_or_dh_extraction",
+  "proof_type": "prove",
+  "explanation": "Ake rom confirmation or dh extraction using the underlying AKEROMCompletionLoss theorem."
+}

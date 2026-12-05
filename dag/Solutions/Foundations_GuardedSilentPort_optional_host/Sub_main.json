@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedSilentPort.optional_host",
+  "proof_type": "prove",
+  "explanation": "The guarded port skips the host query whenever the encoded next journal is empty."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.reachable_session_storage_invariant",
+  "proof_type": "prove",
+  "explanation": "Checks challenge width and attempt accounting under every session operation, including failed requests."
+}

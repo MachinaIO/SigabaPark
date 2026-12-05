@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaPendingCoupling",
+  "title": "Couple the physical schedule using laws only for occupied jobs",
+  "description": "Couple the physical schedule using laws only for occupied jobs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

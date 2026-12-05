@@ -1,0 +1,1 @@
+{"name":"Foundations_SaltedAdviceAmplification","title":"Multi-challenge removal of offline salt advice","description":"Repeated online trials share one ideal-function table. With at least as many challenges as advice bits, a fixed-advice direct-product bound transfers to the preprocessing game at a factor of two.","tags":["foundations","salting","random-oracle"]}

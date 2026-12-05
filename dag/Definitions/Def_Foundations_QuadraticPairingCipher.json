@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_QuadraticPairingCipher",
+  "title": "Public encryptor and bounded quadratic FE output decoding",
+  "description": "Base curve arithmetic is certified; the twist arithmetic law is explicit. The bounded output decoder recovers the scalar quadratic form.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

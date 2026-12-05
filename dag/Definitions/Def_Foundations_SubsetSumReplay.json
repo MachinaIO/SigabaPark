@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumReplay",
+  "title": "SubsetSumReplay",
+  "description": "Explicit finite-control replay of any bounded observing machine, with identical average law and exact cost.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

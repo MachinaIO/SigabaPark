@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AccumulatorRaw.binding_bits",
+  "proof_type": "prove",
+  "explanation": "Run the hash evaluator on the first frame, parse the remaining witness fields, compile the signed extractor input, and apply the prime-labelled binding reduction."
+}

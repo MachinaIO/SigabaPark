@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceRouteCipher.integrity_request",
+  "proof_type": "prove",
+  "explanation": "Compose bounded frame serializers around the decoded nonce-cipher implementation. Apply its worst-case clock to every supported ciphertext."
+}

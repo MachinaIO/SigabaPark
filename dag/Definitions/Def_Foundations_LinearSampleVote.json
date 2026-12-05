@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_LinearSampleVote",
+  "title": "Masked parity and majority from a raw tape of independent sample pairs",
+  "description": "Masked parity and majority from a raw tape of independent sample pairs.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "security-games"
+  ]
+}

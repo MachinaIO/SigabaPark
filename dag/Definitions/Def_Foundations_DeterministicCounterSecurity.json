@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DeterministicCounterSecurity",
+  "title": "Deterministic counter-mode security with a block-cipher reduction",
+  "description": "Two explicit stream-cipher hybrid adversaries and a fixed-schedule PRF wrapper realize Equation (4.23), including the t^2/2^n error. Also includes a bit-security theorem.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

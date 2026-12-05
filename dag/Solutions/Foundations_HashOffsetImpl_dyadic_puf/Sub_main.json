@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashOffsetImpl.dyadic_puf",
+  "proof_type": "prove",
+  "explanation": "A DUF modulo 2^n yields an epsilon-PUF on ordinary binary keys of length k+n. The compiled deterministic UHF has n-bit canonical outputs and a uniform polynomial cost."
+}

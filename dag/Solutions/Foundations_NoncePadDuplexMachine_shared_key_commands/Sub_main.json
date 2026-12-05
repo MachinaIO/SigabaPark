@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadDuplexMachine.shared_key_commands",
+  "proof_type": "prove",
+  "explanation": "A common pad-only machine for adaptive signing and verification commands under the same sampled hash key."
+}

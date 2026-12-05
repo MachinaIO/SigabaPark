@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCWireSecurity.native_security",
+  "proof_type": "prove",
+  "explanation": "Theorem 6.3 for arbitrary word machines with branch-dependent prefix-free queries, with loss Q\u00b2L\u00b2/(2\u00b72\u207f)."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGProofCost.provision_proof_cost", "proof_type": "prove", "explanation": "The provisioning, dealer planning, proof and verification pipeline has uniform total tape cost in its parameters and supplied machines."}

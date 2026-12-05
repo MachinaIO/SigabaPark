@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCMixedChecker",
+  "title": "Native checker of mixed-length strong forgery",
+  "description": "A single tape relay with a persistent transcript and final tag query computes the strong-forgery result against any table.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

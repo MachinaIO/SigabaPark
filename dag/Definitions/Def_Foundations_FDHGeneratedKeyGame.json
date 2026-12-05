@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHGeneratedKeyGame",
+  "title": "FDHGeneratedKeyGame",
+  "description": "The full ROM forgery game is the table average of the native key generator, adaptive signing and public queries, and verification under the generated key.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

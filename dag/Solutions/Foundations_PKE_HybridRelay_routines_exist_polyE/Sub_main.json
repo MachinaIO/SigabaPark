@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.HybridRelay.routines_exist_polyE",
+  "proof_type": "prove",
+  "explanation": "Use the explicit four-channel forwarding family and its joint resource certificate. Expanding the power of the product of scheme size and adversary cost provides one uniform coefficient and exponents before the instance parameters."
+}

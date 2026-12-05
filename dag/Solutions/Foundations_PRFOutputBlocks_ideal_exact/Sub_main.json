@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PRFOutputBlocks.ideal_exact",
+  "proof_type": "prove",
+  "explanation": "Restrict the uniform random function along the injection of the t public inputs. Flatten the resulting uniform array via the row-major product-index equivalence, preserving the uniform distribution."
+}

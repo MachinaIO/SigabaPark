@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPDyadicBlinders.finite_blinder_recovery", "proof_type": "prove", "explanation": "Replacing both ideal unit samples by full-width words and decoding on the unsigned stack transfers squared prediction success to the RSA instance distribution with factor 256."}

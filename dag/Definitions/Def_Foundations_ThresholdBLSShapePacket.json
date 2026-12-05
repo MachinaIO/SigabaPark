@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSShapePacket", "title": "Look up the cap-sized matrix and owner schedule using the actual source selection.", "description": "Public lookup of the owner schedule and the cap-sized augmented matrix at the dimensions actually emitted by the adversarial first stage.", "tags": ["threshold", "signatures", "pairings"]}

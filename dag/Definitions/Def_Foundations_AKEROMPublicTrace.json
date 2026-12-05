@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMPublicTrace",
+  "title": "Public query extraction for a programmed AKE5 or AKE6 confirmation",
+  "description": "Exposure in the confirmation game implies that the exact target hash input occurs in the public traffic of the clocked machine. The public list is at most its actual clock for an empty initial public log.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.bounded_signed_schedule_row",
+  "title": "Bounded signed schedule row",
+  "statement": "The bounded worker returns the signed quotient and its schedule tag on a framed row."
+}

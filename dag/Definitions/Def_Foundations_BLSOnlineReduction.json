@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSOnlineReduction","title":"Exact online private-table BLS reduction","description":"The forger and final extraction share one on-demand mark/mask oracle. For each fixed co-CDH instance the complete client output distribution equals the eager reference solver.","tags":["foundations","signature","random-oracle","reduction"]}

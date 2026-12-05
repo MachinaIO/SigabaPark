@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionOracle.client_bound",
+  "title": "Costed PRF reduction for private set intersection",
+  "statement": "The distinguishing advantage of the real PSI client and simulator is at most u times the per-session statistical error plus the square root of the reduction overhead times decision-machine cost divided by two to the PRF security level."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_channel_session_program",
+  "proof_type": "prove",
+  "explanation": "Ca channel session program using the underlying AKECAProgram theorem."
+}

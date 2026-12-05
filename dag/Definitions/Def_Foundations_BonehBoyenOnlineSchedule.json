@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenOnlineSchedule",
+  "title": "Online denominator sampling and blinding of public BB schedules",
+  "description": "Pre-sampling translated denominator slots and consuming one per legal signing call gives the full adaptive law of online denominator sampling. On every non-vanishing root schedule, a uniform scalar blind produces the correct uniform signing base exponent.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RevocationTree.broadcast_correct",
+  "proof_type": "prove",
+  "explanation": "Use the exact prefix count to decide whether a receiver finds a wrapped key. Cipher correctness on supported encryptions recovers first the body key and then the original message."
+}

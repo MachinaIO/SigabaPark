@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionNonce",
+  "title": "Sample both nonce coordinates and retain the private response context",
+  "description": "Sample both nonce coordinates and retain the private response context.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.ibe_puncture",
+  "proof_type": "prove",
+  "explanation": "For every off-target identity, shifting the uniform key randomizer is a bijection, gives exactly the simulated key, and cancels the blinding term in decapsulation."
+}

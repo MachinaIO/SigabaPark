@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSelection", "title": "The adversary selects the initial coalition and keeps its auxiliary state.", "description": "The adversary selects the initial coalition and keeps its auxiliary state. The ordinary challenger supplies only its encoded public key.", "tags": ["threshold", "signatures", "pairings"]}

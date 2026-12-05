@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.fresh_finish",
+  "title": "Fresh MAC verification in the weak-active game",
+  "statement": "At an enabled impersonation session a fresh accepted pair induces the MAC forgery test with the public input cutoff."
+}

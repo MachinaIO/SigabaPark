@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenFreshForgery",
+  "title": "Fresh nonce guesses after adaptive signing",
+  "description": "An unseen forged coordinate of a uniform function matches the proposed nonce with exact conditional probability one over the field order.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

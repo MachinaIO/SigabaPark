@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDMarkedClient.original_marked",
+  "title": "Whole original four-channel client with a live marked slot",
+  "statement": "The live machine restores the adversary after every request. Its external state and output have the same joint law as the public marked-slot game."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedScore",
+  "title": "A clocked backend runs the native verifier on the candidate and enforces message freshness against the stored signing state",
+  "description": "A clocked backend runs the native verifier on the candidate and enforces message freshness against the stored signing state.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

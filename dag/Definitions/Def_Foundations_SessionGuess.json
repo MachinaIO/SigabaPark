@@ -1,0 +1,1 @@
+{"name": "Foundations_SessionGuess", "title": "Ideal persistent HOTP verification success", "description": "For arbitrary persistent machine sessions against independent uniform counter tokens, the ideal win probability is at most b divided by 2^m. Only verification calls count against b.", "tags": ["foundations", "identification"]}

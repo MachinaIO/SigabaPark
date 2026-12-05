@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSRecognition","title":"Costed BLS message and public-key recognition","description":"Image recognizers validate arbitrary injective message encodings and encoded G2 subgroup elements. A bounded tape machine validates all fixed-width bit strings with a uniform quadratic cost including code length.","tags":["foundations","signature","pairing","machine"]}

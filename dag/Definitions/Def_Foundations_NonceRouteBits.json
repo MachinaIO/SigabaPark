@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteBits",
+  "title": "Nonce encrypt-then-MAC privacy security in bits",
+  "description": "Average the fixed-key reductions to establish the CPA portion of Theorem 9.4 directly from nonce-cipher indistinguishability.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

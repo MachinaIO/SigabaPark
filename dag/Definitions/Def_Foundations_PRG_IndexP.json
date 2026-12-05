@@ -1,0 +1,1 @@
+{"name":"Foundations_PRG_IndexP","title":"Polynomial dispatch on hybrid-index coin words","description":"Tests the little-endian index against the round numbers and executes one branch or the fallback. Gives a store law and syntax-size bound linear in the number of rounds for a fixed branch and index width.","tags":["foundations","prg","machines"]}

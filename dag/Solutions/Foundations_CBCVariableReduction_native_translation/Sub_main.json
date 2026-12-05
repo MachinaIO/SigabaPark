@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCVariableReduction.native_translation",
+  "proof_type": "prove",
+  "explanation": "Native zero-IV CBC inner PRF adversary for all aligned messages up to a block cap."
+}

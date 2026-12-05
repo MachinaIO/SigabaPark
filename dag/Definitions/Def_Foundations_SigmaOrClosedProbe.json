@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedProbe",
+  "title": "Concurrent hiding and typed inversion with the native OR prover",
+  "description": "On the native OR implementation, a concurrent probe cannot see which of two independently generated valid keys supplied the witness. The probe may start and answer sessions in any order.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMTargetHost",
+  "title": "Adaptive shared ROM after planting a Chapter 21 DH transcript",
+  "description": "The table is split at a fixed transcript after its first honest hash. A separate suffix holds the older table; later fresh entries prepend to a prefix. This preserves the order of entries exactly. Public and private queries to the target return the planted blocks, while every off-target reply is computed independently of their value.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

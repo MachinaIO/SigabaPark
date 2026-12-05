@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionCCAChannels.cross_sender_decryption", "proof_type": "prove", "explanation": "Encrypt-then-sign confidentiality over the ordinary two-channel CCA oracle"}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNativeGame.native_winning_law",
+  "proof_type": "prove",
+  "explanation": "The honest experiment supplies the transcript bank; its maximum serialized size follows from the honest algorithm clocks. An accepting slot exists exactly when the one-channel tape machine returns a nonempty nomination."
+}

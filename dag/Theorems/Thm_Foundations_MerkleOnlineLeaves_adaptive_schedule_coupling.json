@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleOnlineLeaves.adaptive_schedule_coupling", "title": "Adaptive schedule coupling", "statement": "An adaptive signer drawing each leaf online has the same joint transcript as consuming an independent pre-sampled schedule."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateCapacity.session_capacity",
+  "proof_type": "prove",
+  "explanation": "Each live row is charged at the first verifier's clock. The whole request and the continuation packet fit even when all sessions are pending simultaneously."
+}

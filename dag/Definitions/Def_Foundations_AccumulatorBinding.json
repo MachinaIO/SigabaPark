@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AccumulatorBinding",
+  "title": "Strong RSA reduction for prime-labelled accumulator binding",
+  "description": "Defines the conflicting-openings and strong-RSA root search games over the same instance distribution. The signed extraction machine and a carry-along compiler preserve the adversary success probability with an explicit cost multiplier.",
+  "tags": [
+    "foundations",
+    "accumulator",
+    "reduction"
+  ]
+}

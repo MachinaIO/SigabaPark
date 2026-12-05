@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagIdealAssembly.fresh_and_reused",
+  "proof_type": "prove",
+  "explanation": "The online ideal probability is exactly the sum of the MAC trials plus a fresh-pad experiment on a key-independent public transcript, for arbitrary machine outputs and early halting."
+}

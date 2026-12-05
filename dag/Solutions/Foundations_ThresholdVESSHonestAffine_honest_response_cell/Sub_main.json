@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSHonestAffine.honest_response_cell",
+  "proof_type": "prove",
+  "explanation": "For every supported honest strategy, a clocked field machine advances each response coordinate from the zero-challenge transcript using the encrypted bit and witness slope."
+}

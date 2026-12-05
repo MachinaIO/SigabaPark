@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineVerificationSlots",
+  "title": "Seven-channel OnlineTTP per-recipient verification loss",
+  "description": "The full protocol advantage is bounded by both sums of recipient verification wins, both ciphertext hybrid sums and the double-dummy residual advantage.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

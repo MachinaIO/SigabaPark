@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridEncRoutine",
+  "title": "Encryption routine of the single-challenge PKE reduction",
+  "description": "A common-layout forwarding machine composes validation, scheduling, local encryption, single-challenge forwarding and recording. Its joint law holds on all bounded stores.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

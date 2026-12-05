@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashSetupMachine.sample_parameters",
+  "title": "Executable public RSA hash setup",
+  "statement": "The prime-pair generator and the bounded unit sampler output a single framed modulus and unit."
+}

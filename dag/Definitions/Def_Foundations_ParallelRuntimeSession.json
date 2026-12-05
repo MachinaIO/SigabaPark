@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeSession",
+  "title": "Adaptive PMAC with sampled binary mask",
+  "description": "The sampled native mask and message-independent runtime evaluator reproduce the ideal adaptive transcript up to p/2^t for the entire session.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

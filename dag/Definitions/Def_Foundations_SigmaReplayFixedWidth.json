@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayFixedWidth",
+  "title": "Normalize the replay backend output width on all inputs, with uniform clock and description cost",
+  "description": "Normalize the replay backend output width on all inputs, with uniform clock and description cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

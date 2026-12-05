@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFSlotTape","title":"Clocked KDF query slot selector","description":"Explicit tape selection on variable-length encoded query logs and composition with an oracle-free KDF recorder.","tags":["foundations","random-oracle","machines"]}

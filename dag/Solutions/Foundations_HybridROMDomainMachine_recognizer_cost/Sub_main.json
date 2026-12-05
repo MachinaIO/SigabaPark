@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HybridROMDomainMachine.recognizer_cost", "proof_type": "prove", "explanation": "Combining the domain decider and public evaluator has a uniform polynomial machine cost."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigmaTernaryView.no_exact_machine", "proof_type": "prove", "explanation": "The honest public marginal in Example 20.2 at q=3 precludes exact realization by any bounded fair-bit tape machine and decoder."}

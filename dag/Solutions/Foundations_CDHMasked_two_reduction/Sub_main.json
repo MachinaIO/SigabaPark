@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CDHMasked.two_reduction", "proof_type": "prove", "explanation": "Boneh\u2013Shoup Lemma 21.8. One call to a solver for the masked product gives a CDH solver with at least the same success probability on independent uniform group elements."}

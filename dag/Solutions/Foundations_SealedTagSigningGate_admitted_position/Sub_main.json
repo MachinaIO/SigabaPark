@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagSigningGate.admitted_position",
+  "proof_type": "prove",
+  "explanation": "The bit machine scans allowed message lengths and compares the private count. Every other physical request uses a word outside the MAC domain, including when the empty message is admissible."
+}

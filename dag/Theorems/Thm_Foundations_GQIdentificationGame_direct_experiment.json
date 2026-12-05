@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQIdentificationGame.direct_experiment",
+  "title": "Direct experiment",
+  "statement": "The actual ID.exp with finite-bit keys is bounded by the RSA inverter on a uniform challenge, the inverse challenge count and the sampler defect."
+}

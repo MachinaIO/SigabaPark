@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayUnpack",
+  "title": "Decode the evaluated birthday table",
+  "description": "Unframe each batch result, preserving all message and digest bits in the fixed-width layout required for compiled witness extraction.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBQueryBound",
+  "title": "ECB query reduction",
+  "description": "The stateful translation of an arbitrary oracle machine answers malformed and repeated submissions without external calls. Every path makes at most the public capacity in external queries.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

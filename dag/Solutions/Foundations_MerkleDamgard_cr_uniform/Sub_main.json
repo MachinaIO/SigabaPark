@@ -1,0 +1,1 @@
+{"theorem":"Foundations.MerkleDamgard.cr_uniform","proof_type":"prove","explanation":"Both explicit single-chain and two-chain loops have uniform clock and description coefficients. Combining their costs with the verified decoding and truncating wrapper gives the security transfer."}

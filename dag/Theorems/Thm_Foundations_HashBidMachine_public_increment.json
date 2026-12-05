@@ -1,0 +1,1 @@
+{"name": "Foundations.HashBidMachine.public_increment", "title": "Native public increment of a homomorphic bid commitment", "statement": "Section 8.12. The tape program increments the encoded modular bid component and preserves the hash digest. Its uniform polynomial cost depends on modulus width and digest bound, and is independent of the original bid and opening."}

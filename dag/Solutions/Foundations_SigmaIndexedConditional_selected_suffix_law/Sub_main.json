@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIndexedConditional.selected_suffix_law",
+  "proof_type": "prove",
+  "explanation": "Fresh independent suffixes retain the selected session identifier."
+}

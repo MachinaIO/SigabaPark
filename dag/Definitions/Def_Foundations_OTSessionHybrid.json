@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTSessionHybrid",
+  "title": "Computational hybrid for adaptive sessions",
+  "description": "Computational sequential composition on a serialized adaptive party state. Every one-session test contains the actual remaining real sessions followed by the original adversary. The suffix re-enters one copy of the session machine and has polynomial cost uniformly in the number of sessions.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

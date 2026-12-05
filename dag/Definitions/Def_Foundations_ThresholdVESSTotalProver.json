@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSTotalProver",
+  "title": "VESSTotal Prover",
+  "description": "The honest dealer handles both sides of the public hash capacity test. For an oversized request it returns the empty proof and the original state.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

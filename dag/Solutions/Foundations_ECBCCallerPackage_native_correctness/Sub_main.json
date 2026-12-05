@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCCallerPackage.native_correctness",
+  "proof_type": "prove",
+  "explanation": "Packaged two-key ECBC signing, verification and a fixed-message-length forgery bound."
+}

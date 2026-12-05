@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_ticket_journal_experiment",
+  "proof_type": "prove",
+  "explanation": "Adaptive ticket journal experiment using the underlying AKEJournalHost theorem."
+}

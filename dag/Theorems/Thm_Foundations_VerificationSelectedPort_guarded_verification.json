@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectedPort.guarded_verification",
+  "title": "Native verification selector",
+  "statement": "The verification port advances the selection cursor with the signed-pair history under a concrete packet budget."
+}

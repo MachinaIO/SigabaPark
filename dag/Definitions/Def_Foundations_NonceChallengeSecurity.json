@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeSecurity",
+  "title": "Concrete native reductions for nonce-based encryption from a PRF and a cipher",
+  "description": "Concrete native reductions for nonce-based encryption from a PRF and a cipher.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

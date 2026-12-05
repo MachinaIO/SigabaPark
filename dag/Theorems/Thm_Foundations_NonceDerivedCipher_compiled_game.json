@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceDerivedCipher.compiled_game",
+  "title": "Compiled nonce cipher and its fresh-key hybrid",
+  "statement": "Boneh\u2013Shoup 5.5. The concrete nonce cipher is correct, satisfies the displayed uniform tape cost, and realizes both real and independently keyed hybrid laws, retaining the accepted nonce transcript."
+}

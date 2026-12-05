@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRequestRoute",
+  "title": "IDRequestRoute",
+  "description": "A uniform four-channel request dispatcher for public marked-slot and normalized verifier traffic.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

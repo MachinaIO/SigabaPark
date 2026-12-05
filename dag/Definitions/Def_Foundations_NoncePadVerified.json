@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadVerified",
+  "title": "Nonce Pad Verified",
+  "description": "The pad-only verifier returns the packaged Carter\u2013Wegman verification decision on each admitted message, candidate and nonce.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixTransition.route_and_record",
+  "proof_type": "prove",
+  "explanation": "Theorem 6.9 guarded state transition suppresses a closed or conflicting request and frames a clean query with updated history."
+}

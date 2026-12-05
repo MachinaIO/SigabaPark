@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLocalEncrypt","title":"Local encryption on the packed state","description":"Runs the selected-message parser, reads the packed symmetric key, executes the actual AE encryption machine, wraps the answer and updates the sole replay ciphertext, with a uniform cost proof.","tags":["foundations","cramer-shoup","reductions"]}

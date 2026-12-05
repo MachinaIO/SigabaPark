@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNoncePRFGame",
+  "title": "Equality of the real and ideal native PRF experiments",
+  "description": "Equality of the real and ideal native PRF experiments.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

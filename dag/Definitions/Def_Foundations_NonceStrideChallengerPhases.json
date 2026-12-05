@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceStrideChallengerPhases",
+  "title": "Clocked native oracle loop for general-stride nonce counter mode",
+  "description": "Clocked native oracle loop for general-stride nonce counter mode.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

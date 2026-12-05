@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaStoredOrSide.native_side_inversion",
+  "proof_type": "prove",
+  "explanation": "Random-side inversion with the recorded OR commitment."
+}

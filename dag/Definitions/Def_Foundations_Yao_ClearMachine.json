@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_ClearMachine","title":"Compiled clear-wire stream for a successful Yao query","description":"Loads an encoded circuit and selected input, appends constant and input wire values, simulates every NAND gate, and returns the framed wire-value bank under a polynomial cost bound.","tags":["foundations","garbling","reduction","machines"]}

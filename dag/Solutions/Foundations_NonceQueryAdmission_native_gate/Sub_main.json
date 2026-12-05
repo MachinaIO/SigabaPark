@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceQueryAdmission.native_gate",
+  "proof_type": "prove",
+  "explanation": "Uniform nonce-query admission on six tapes."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTProtocolSessions",
+  "title": "Adaptive malicious two-message OPRF sessions",
+  "description": "Compose the actual protocol machines against malicious senders and receivers under per-session joint statistical simulation guarantees. The sender result includes the cost of ciphertext integrity. The receiver simulator logs at most one queried item per execution.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NaorCommitment.binding_uniform",
+  "proof_type": "prove",
+  "explanation": "A successful double opening yields two seeds whose generator outputs XOR to the public mask. Bound the image cardinality by the number of ordered pairs of k-bit strings and use uniform sampling of the mask."
+}

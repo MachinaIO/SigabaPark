@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadTestRelay.native_cost",
+  "title": "Nonce Pad Test Relay native cost",
+  "statement": "The total time and description length of the wrapped machine satisfy the explicit composition of the component compiler bounds."
+}

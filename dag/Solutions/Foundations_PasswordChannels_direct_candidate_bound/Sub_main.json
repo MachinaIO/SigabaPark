@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PasswordChannels.direct_candidate_bound", "proof_type": "prove", "explanation": "Follow the actual oracle program up to the first enabled verifier open. A rejected opener exhausts the only attempt and can never cause acceptance in the continuation."}

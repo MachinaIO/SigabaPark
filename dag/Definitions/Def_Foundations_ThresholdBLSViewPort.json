@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSViewPort", "title": "Private setup stores the two coefficient vectors followed by the adversary's view.", "description": "Private setup stores the two coefficient vectors followed by the adversary's view. The fetch port returns only the third field and clears its work tapes.", "tags": ["threshold", "signatures", "pairings"]}

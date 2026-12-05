@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHNativeInversion.uniformInverter",
+  "proof_type": "prove",
+  "explanation": "Uniform total cost of the compiled TDP inversion reduction."
+}

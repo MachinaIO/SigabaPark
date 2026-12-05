@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGPar_Uniform","title":"Uniform polynomial bounds for parallel PRG composition","description":"Bounds all tape costs and both the generator and the hybrid reduction with absolute polynomial coefficients, including the bounded-index branch selector.","tags":["foundations","prg","complexity"]}

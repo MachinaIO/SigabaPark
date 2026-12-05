@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrActiveKeys.honest_generator",
+  "proof_type": "prove",
+  "explanation": "A uniform side selects the witness for two independent key draws. The proof retains the generated encodings and the saved configuration of the five-channel adversary in the same joint distribution."
+}

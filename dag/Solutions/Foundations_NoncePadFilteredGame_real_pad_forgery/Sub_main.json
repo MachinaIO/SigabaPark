@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadFilteredGame.real_pad_forgery",
+  "proof_type": "prove",
+  "explanation": "For every machine forger, the native one-oracle reduction under a uniformly keyed real pad has exactly the Boolean law of the packaged strong nonce-MAC forgery experiment."
+}

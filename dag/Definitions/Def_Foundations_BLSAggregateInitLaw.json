@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateInitLaw",
+  "title": "Initial aggregate dictionary law",
+  "description": "Identifies the reference sampler and the tape setup oracle with the same lookup semantics.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

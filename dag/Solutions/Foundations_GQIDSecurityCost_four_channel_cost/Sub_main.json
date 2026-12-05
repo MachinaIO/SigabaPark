@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQIDSecurityCost.four_channel_cost",
+  "proof_type": "prove",
+  "explanation": "A single fixed polynomial bounds the entire RSA inverter compiled from an arbitrary four-channel attacker."
+}

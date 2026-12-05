@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationDenyHandler.native_denial",
+  "proof_type": "prove",
+  "explanation": "Stateful verification denial with a bounded native clock."
+}

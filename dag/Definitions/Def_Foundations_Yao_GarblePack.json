@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GarblePack","title":"Machine for serializing the three Yao garbler outputs","description":"Parses the original circuit to route the output decoding pairs from the full wire bank, takes the input-pair prefix, and frames the circuit and tables together with both sets of pairs.","tags":["foundations","garbling","machines"]}

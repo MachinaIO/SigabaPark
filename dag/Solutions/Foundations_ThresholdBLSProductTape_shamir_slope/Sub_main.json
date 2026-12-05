@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSProductTape.shamir_slope", "proof_type": "prove", "explanation": "A single tape evaluates the Shamir masking slope on the supplied coalition bitmap."}

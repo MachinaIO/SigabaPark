@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrials",
+  "title": "First-matching-IV one-signature trials",
+  "description": "On one online ideal-pad transcript, partition the repeated-IV probability exactly over the original machine clock into one-signature MAC trials. Only admitted requests increase the position.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealEncrypt",
+  "title": "Composition of the nonce cipher and MAC signing machines",
+  "description": "Composition of the nonce cipher and MAC signing machines.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

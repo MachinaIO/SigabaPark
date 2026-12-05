@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedTargetRelay", "title": "The planted signing query in the native target-collision game", "description": "The native TCR challenger records exactly the chosen legal query and its salt in an adaptive salted signing experiment.", "tags": ["foundations", "cryptography", "signatures"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSTotalVerifier.arbitrary_proof_verification",
+  "title": "Arbitrary proof verification",
+  "statement": "On arbitrary proof bytes within the packet clock, the verifier produces exactly the public decision and random-oracle state, including for malformed envelopes and oversized requests."
+}

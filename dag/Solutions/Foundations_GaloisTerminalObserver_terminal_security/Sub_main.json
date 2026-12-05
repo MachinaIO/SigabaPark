@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisTerminalObserver.terminal_security",
+  "proof_type": "prove",
+  "explanation": "Compare the probability of accepting the final submitted tag after adaptive encryption in the real and permutation experiments."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAuxiliary",
+  "title": "Auxiliary commitments and computational simulation",
+  "description": "Constructs the augmented prover, verifier, extractor and dummy-auxiliary simulator, with an exact reduction to a test on the auxiliary distribution.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

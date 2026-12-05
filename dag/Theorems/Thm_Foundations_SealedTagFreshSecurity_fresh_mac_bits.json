@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagFreshSecurity.fresh_mac_bits",
+  "title": "One-time MAC bit bound for a fresh independent pad",
+  "statement": "Bound the fresh independent pad branch by a one-time MAC forgery with an explicit uniform bit-cost budget."
+}

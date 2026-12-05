@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ClockOTP.verification_window", "proof_type": "prove", "explanation": "Bound the clipped interval cardinality and induct over a short-circuiting scan. Cache pruning retains the token through every overlapping verification window."}

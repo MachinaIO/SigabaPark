@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.master_signing_forgery_interpolation",
+  "title": "Master signing forgery interpolation",
+  "statement": "The polynomial and function experiments agree jointly on the master coordinate, adaptive signatures and final forgery coordinate."
+}

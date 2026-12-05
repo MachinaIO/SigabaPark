@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisKeyedIntegrity.keyed_integrity",
+  "title": "Real GCM integrity reduction to the keyed block evaluator",
+  "statement": "Instantiate the integrity observer with the fixed-length Foundations PRF evaluator and a uniformly sampled key."
+}

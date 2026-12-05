@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSPairingCalls","title":"Cost of the pairing evaluations in BLS verification","description":"Runs each encoded subgroup pairing through the supplied evaluator, proves the output law, and counts both ordinary verification calls, each aggregate entry, and both calls per checked proof of possession.","tags":["foundations","signature","pairing","cost"]}

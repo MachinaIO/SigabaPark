@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHRuntimeCache.adaptiveCache",
+  "title": "A native RSA cache call returns and remembers the first correlated challenge row, preserving earlier rows and empty timeout entries on repeated queries",
+  "statement": "A native RSA cache call returns and remembers the first correlated challenge row, preserving earlier rows and empty timeout entries on repeated queries."
+}

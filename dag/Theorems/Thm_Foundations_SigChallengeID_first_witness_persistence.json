@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.first_witness_persistence",
+  "title": "First witness persistence",
+  "statement": "Normalize the verifier reply and commit the first accepted challenge and response to the packet."
+}

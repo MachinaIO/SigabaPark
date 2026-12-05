@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HORST.inversion_count", "proof_type": "prove", "explanation": "The number of successful HORS inversion trials with a planted index is the number of successful adaptive signing trials times the challenge-root multiplicity."}

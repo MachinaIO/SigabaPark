@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveFive.relay_execution",
+  "title": "Relay execution",
+  "statement": "Five-channel active identification compiler for two private prover handlers and three direct verifier operations."
+}

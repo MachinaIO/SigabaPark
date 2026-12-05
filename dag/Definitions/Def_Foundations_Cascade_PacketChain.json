@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PacketChain","title":"Serialized packet stage composition","description":"Bounds downstream parsers by the public clock of a previous stage and proves randomized carry-along composition.","tags":["foundations","cascade","machines"]}

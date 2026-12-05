@@ -1,0 +1,1 @@
+{"name": "Foundations.SaltedCommitTape.raw_commitment_routing", "title": "Raw commitment routing", "statement": "A bounded raw tape program routes exactly the chosen legal message to the native TCR challenger and uses an out-of-domain dummy elsewhere."}

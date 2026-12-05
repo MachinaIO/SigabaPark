@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedExchange",
+  "title": "Concrete signature exchange state count and clock",
+  "description": "The native exchange has explicit state and step bounds for the complete local-cipher invocation, host signature transport and replay installation.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

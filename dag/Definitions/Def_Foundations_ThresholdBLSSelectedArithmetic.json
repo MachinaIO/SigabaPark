@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSelectedArithmetic", "title": "Use the same selected matrix for the mask offsets and public G2 commitments.", "description": "Extract the capped kernel and compute the slope and offset tapes for the selected shape using the same matrix supplied on the input tape.", "tags": ["threshold", "signatures", "pairings"]}

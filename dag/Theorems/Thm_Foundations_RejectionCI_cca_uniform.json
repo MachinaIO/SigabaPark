@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionCI.cca_uniform",
+  "title": "Uniform numerical AE to CCA bound",
+  "statement": "Boneh\u2013Shoup Theorem 9.1 for the one-time and many-time experiments. The CCA advantage is bounded in terms of source cost and clock, query budgets, length parameters, encryption time and security bits. Every coefficient is fixed independently of these parameters."
+}

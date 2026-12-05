@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACBaseView.native_to_query_bound",
+  "title": "Single-key complete-block CMAC forgery in terms of the underlying block function",
+  "statement": "Single-key complete-block CMAC forgery in terms of the underlying block function."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceHistoryTape.membership",
+  "title": "Nonce reuse detection on a bounded tape history",
+  "statement": "Theorems 5.5 and 5.6 freshness test with a uniform clock and description bound, including zero-length nonces."
+}

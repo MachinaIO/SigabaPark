@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.ibe_hybrid_bits",
+  "title": "Squared-advantage accounting for both IBE reductions",
+  "statement": "For a three-term hybrid, the squared loss multiplier on the DBDH term is 3 times the square of the original coefficient; those on the KDF and cipher terms are 12 and 3. This accounts for a supplied hybrid inequality and does not construct its adversaries."
+}

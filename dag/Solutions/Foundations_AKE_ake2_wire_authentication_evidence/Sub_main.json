@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake2_wire_authentication_evidence",
+  "proof_type": "prove",
+  "explanation": "Ake2 wire authentication evidence using the underlying AKETwoChecks theorem."
+}

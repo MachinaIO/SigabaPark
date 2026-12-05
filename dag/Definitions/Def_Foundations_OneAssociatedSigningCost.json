@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSigningCost",
+  "title": "Public budget for the adaptive signing host",
+  "description": "The cost of both routing ports and the local encryption program is bounded against the original adversary cost.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

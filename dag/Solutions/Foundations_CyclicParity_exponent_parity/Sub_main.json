@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CyclicParity.exponent_parity", "proof_type": "prove", "explanation": "Use divisibility by the element order, cancel the positive half-order, then connect modular powering to an exact equality test on its framed result."}

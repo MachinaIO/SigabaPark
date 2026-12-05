@@ -1,0 +1,1 @@
+{"name": "Foundations.HORSTFrontier.packed_hash_words", "title": "Packed hash words", "statement": "The exact k log₂(2^d/k) bound on transmitted shared-node hash words for every nonempty selected subset."}

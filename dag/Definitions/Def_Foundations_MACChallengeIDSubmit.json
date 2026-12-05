@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDSubmit",
+  "title": "MACChallenge IDSubmit",
+  "description": "Submit the complete native simulator output on the real MAC verification channel.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

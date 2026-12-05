@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CounterOnline.weak_security", "proof_type": "prove", "explanation": "Induct over the entire private-coin oracle computation to identify the online state with the remaining counter blocks. Use determinism of the actual PRF to identify the keyed stream. Apply the compiled persistent impersonation bound."}

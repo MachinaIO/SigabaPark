@@ -1,0 +1,1 @@
+{"theorem": "Foundations.TokenPrediction.fresh_after_transcripts", "proof_type": "prove", "explanation": "The reduction compiles a prefix splitter and equality checker. The ideal target block is uniform and independent of the prefix, including for predictors with variable-length outputs. The actual stream law uses exactly the binary counters employed by the online prover."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHSignatureImplementation.nativeSigning",
+  "proof_type": "prove",
+  "explanation": "For every admissible message and generated key, signing hashes the parsed message and applies the actual trapdoor permutation inverse."
+}

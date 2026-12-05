@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteWorkspace",
+  "title": "Uniform workspace for nonce reductions",
+  "description": "Reuse the bounded exchange compiler with an explicit affine width and pad its local machines to their maximum tape count.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

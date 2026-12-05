@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDAlgorithms",
+  "title": "GQ identification algorithms",
+  "description": "Explicit bounded unit sampling, commitment and response tape programs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

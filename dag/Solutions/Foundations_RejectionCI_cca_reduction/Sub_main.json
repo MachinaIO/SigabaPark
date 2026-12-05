@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionCI.cca_reduction",
+  "proof_type": "prove",
+  "explanation": "The CPA machine realizes the rejecting hybrid. The CI machine captures a chosen decryption request before host state can change. Maximize over the two branch bits and finite decryption slots and apply the adaptive union bound."
+}

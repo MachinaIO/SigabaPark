@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSInitializedFork.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The concrete coin sampler and simulated signing bank instantiate the banked two-pass controller. Its exact law uses the stable simulated transcript distribution."
+}

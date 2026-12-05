@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleTree_VerifyShape","title":"Total input recognizer for the Merkle verifier","description":"Recognizes admissible verifier inputs with a bounded prefix and a polynomial family of public-position and public-parameter-length patterns.","tags":["foundations","hash","machines"]}

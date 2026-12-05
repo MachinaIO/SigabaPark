@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdElGamalFullCPA","title":"Threshold ElGamal adaptive CPA reduction","description":"Reduces the two typed threshold query channels to the ordinary ElGamal left-right encryption oracle, preserving the output law for each challenge bit under static corruption of threshold minus one servers.","tags":["foundations","threshold","elgamal","cpa","reduction"]}

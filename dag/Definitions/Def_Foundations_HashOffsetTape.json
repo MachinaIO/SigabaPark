@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashOffsetTape",
+  "title": "Dyadic offset mask on tapes",
+  "description": "Bijection between n fair bits and residues modulo 2^n, compiled addition machine, cost and exact output law.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

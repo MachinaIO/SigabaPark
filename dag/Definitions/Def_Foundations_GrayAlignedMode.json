@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayAlignedMode",
+  "title": "Single-key Gray PMAC security for aligned messages",
+  "description": "Single-key Gray PMAC security for aligned messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

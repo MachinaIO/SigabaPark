@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_interior_challenge_slot",
+  "proof_type": "prove",
+  "explanation": "In the presampled game, every call preserves the actual assigned challenge key in the interior slot and the invariant distinguishing spent from unspent registration."
+}

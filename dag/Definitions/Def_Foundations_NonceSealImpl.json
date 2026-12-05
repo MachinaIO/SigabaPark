@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealImpl",
+  "title": "Nonce AEAD parameters and deterministic implementation",
+  "description": "Nonce AEAD parameters and deterministic implementation.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorExit.capture_exit",
+  "title": "Verification Selector Exit capture exit",
+  "statement": "The terminal program reads the selected candidate while retaining the serialized journal."
+}

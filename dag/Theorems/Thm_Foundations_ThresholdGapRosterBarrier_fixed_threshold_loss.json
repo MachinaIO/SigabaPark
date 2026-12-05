@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdGapRosterBarrier.fixed_threshold_loss",
+  "title": "Fixed threshold loss",
+  "statement": "Every raw adversary against a threshold of at most u+1 incurs the stated polynomial roster loss, with no condition on its opening behavior."
+}

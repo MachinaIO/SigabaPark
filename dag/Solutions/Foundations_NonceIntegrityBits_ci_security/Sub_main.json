@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceIntegrityBits.ci_security",
+  "proof_type": "prove",
+  "explanation": "Average the fixed-key real MAC forgery bounds on the support of the uniform independent encryption key. The cost includes nonce admission, encryption, signing exchange, halting at the adversary clock, and conversion of its final output."
+}

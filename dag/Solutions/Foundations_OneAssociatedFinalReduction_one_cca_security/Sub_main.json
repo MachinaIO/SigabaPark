@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedFinalReduction.one_cca_security",
+  "proof_type": "prove",
+  "explanation": "Theorem 9.5. The concrete real CCA advantage is bounded by the square root of the cipher observer cost divided by its security factor and twice the sum of MAC trial costs divided by the MAC security factor."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMProgramming.nizk_uniform",
+  "proof_type": "prove",
+  "explanation": "A machine making at most k proof queries among Q total queries sees real and simulated proof/hash transcripts within k Q δ. The simulator uses no witness. The theorem concerns the oracle kernels over the supplied Sigma machines."
+}

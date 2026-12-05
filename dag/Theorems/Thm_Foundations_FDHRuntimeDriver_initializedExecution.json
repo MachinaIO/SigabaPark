@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHRuntimeDriver.initializedExecution",
+  "title": "The closed TDF driver obtains its public input from the initial challenge store and executes both native adaptive ports, returning the result and final store",
+  "statement": "The closed TDF driver obtains its public input from the initial challenge store and executes both native adaptive ports, returning the result and final store."
+}

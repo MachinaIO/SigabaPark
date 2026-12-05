@@ -1,0 +1,1 @@
+{"name":"Foundations_PRGSeq_SampleP","title":"Fair-coin hybrid sampler for sequential composition","description":"Splits one coin tape into an index, output-block coins and an independent seed. A bounded index dispatch writes the original hybrid initial state on each coin word.","tags":["foundations","prg","machines"]}

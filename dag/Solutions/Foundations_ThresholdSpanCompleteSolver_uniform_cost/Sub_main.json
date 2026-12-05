@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanCompleteSolver.uniform_cost",
+  "proof_type": "prove",
+  "explanation": "Uniform constants bound the total cost of the public packed-matrix solver by a polynomial in the number of equations, number of variables and bit length of the field characteristic."
+}

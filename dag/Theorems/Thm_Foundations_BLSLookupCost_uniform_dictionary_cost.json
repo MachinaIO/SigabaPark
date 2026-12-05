@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSLookupCost.uniform_dictionary_cost",
+  "title": "Uniform machine cost for recognized BLS dictionary access",
+  "statement": "The complete shared dictionary machine has polynomial cost in point and mask widths, table capacity, bounded sampling precision, input packet size and the supplied image recognition cost."
+}

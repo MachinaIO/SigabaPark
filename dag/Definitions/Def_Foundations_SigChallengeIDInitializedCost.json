@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDInitializedCost",
+  "title": "Sig Challenge IDInitialized Cost",
+  "description": "Charging total initialization and the nonempty initial store in the complete host.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

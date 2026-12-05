@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaBookHistoryCredit.all_sessions",
+  "title": "Expected aggregate replay credit is at most twice the session bound",
+  "statement": "Expected aggregate replay credit is at most twice the session bound."
+}

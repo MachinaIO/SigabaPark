@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_terminal_session_id_fresh",
+  "proof_type": "prove",
+  "explanation": "In either terminal experiment, every private record names a closed session, roles agree with the waiting phase, and each new completion has a previously unrecorded session identifier."
+}

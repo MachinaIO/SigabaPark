@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePostLaw",
+  "title": "Aggregate terminal law for accepted raw submissions",
+  "description": "Connects raw vector parsing, shared-table iteration, unary multiplicity conversion and final curve extraction on every accepted raw aggregate output.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

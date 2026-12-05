@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PreimageSigmaProtocol",
+  "title": "PreimageSigmaProtocol",
+  "description": "Typed Sigma protocol instances for homomorphic preimages and Guillou\u2013Quisquater RSA roots.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

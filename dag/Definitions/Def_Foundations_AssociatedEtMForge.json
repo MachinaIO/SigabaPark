@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AssociatedEtMForge",
+  "title": "Compile final nonce-AEAD ciphertexts into nonce-MAC submissions",
+  "description": "Preserve triple freshness across the two replay logs, decode nested canonical tuples, regroup the fields and bound the bit cost of the resulting tape machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

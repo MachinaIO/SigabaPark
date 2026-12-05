@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityReduction",
+  "title": "Full nonce-EtM forgery reduction",
+  "description": "Compile the final candidate conversion, fix the public input and average over independent keys to compare the full AEAD and MAC forgery experiments.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

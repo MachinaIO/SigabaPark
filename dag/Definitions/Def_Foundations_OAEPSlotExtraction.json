@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPSlotExtraction","title":"Uniform native extraction of a tagged ROM query","description":"Simulates the whole single-port client, reads one query from its adaptive public log and extracts the suffix after a public-width prefix, with a polynomial cost uniform in client and oracle.","tags":["foundations","rom","encryption"]}

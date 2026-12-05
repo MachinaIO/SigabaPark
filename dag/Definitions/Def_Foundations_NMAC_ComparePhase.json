@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ComparePhase", "title": "The two host queries of the NMAC collision finder", "description": "Executes two consecutive queries against a single stateful host oracle.", "tags": ["foundations", "prf", "nmac", "machine"]}

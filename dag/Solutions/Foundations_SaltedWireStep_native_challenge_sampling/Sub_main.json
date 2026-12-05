@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedWireStep.native_challenge_sampling", "proof_type": "prove", "explanation": "The raw commitment packet routes one guessed legal query, and the dummy-query transaction preserves the native challenger state on every other slot."}

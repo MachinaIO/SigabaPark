@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHAdaptiveVerification.verificationQueryLoss",
+  "title": "The adaptive two-port FDH machine with its final ROM verifier loses at most its clock plus one under fresh-slot challenge programming",
+  "statement": "The adaptive two-port FDH machine with its final ROM verifier loses at most its clock plus one under fresh-slot challenge programming."
+}

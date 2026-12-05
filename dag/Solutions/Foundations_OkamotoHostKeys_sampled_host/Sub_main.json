@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoHostKeys.sampled_host",
+  "proof_type": "prove",
+  "explanation": "The sampled Okamoto key initializes the hidden public-input port and all five local handlers."
+}

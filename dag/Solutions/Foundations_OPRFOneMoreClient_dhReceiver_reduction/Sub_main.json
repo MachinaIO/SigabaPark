@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreClient.dhReceiver_reduction", "proof_type": "prove", "explanation": "The receiver sees the published DH key. For the uniform secret exponent the extracted program has exactly the same win probability, returns only valid challenge indices, and makes at most one external query per receiver request."}

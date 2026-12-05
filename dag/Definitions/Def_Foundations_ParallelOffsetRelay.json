@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelOffsetRelay",
+  "title": "Native PMAC0 inner-oracle handler for a canonical indexed block",
+  "description": "Native PMAC0 inner-oracle handler for a canonical indexed block.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

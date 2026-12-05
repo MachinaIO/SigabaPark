@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisPayloadWire.ctr_bytes",
+  "proof_type": "prove",
+  "explanation": "The serialization treats each counter reply in wire byte order and truncates the final block to the length of the plaintext."
+}

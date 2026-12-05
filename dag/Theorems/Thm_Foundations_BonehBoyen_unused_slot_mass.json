@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.unused_slot_mass",
+  "title": "Unused slot mass",
+  "statement": "Unused independent scheduling slots avoid an output-dependent tag with exact conditional probability."
+}

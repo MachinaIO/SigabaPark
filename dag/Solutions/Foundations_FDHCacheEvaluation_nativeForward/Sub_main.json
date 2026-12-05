@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHCacheEvaluation.nativeForward",
+  "proof_type": "prove",
+  "explanation": "Lookup selects the cached root on a hit and the sampled root on a miss, then the compiled machine runs the public TDP evaluator with the generated key from its input."
+}

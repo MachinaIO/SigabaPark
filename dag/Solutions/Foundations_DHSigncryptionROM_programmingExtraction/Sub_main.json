@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHSigncryptionROM.programmingExtraction",
+  "proof_type": "prove",
+  "explanation": "For a fixed DH challenge in the random-oracle model, the programming gap is at most the probability of extracting its shared group element from the public log using the receiver-side decision oracle. This applies to the static or ephemeral secret slot with no query-count loss. The displayed machine cost is for deriving the key from the framed coordinate."
+}

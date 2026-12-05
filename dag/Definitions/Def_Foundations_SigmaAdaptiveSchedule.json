@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveSchedule",
+  "title": "Schedule every original private prefix on the compiled prover",
+  "description": "Schedule every original private prefix on the compiled prover.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

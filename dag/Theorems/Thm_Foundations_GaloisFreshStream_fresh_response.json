@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisFreshStream.fresh_response",
+  "title": "Uniform ciphertext and tag at a fresh GCM nonce",
+  "statement": "Prove exact uniformity of the visible response for a fixed nonce row with nonwrapping payload counters, including partial final blocks."
+}

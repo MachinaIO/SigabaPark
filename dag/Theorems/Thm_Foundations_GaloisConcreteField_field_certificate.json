@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisConcreteField.field_certificate",
+  "title": "Irreducibility and size of the GHASH field",
+  "statement": "Prove irreducibility of the binary GHASH pentanomial and construct the field and its 128-bit coordinate bijection."
+}

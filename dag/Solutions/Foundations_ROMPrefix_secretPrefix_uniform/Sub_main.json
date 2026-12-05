@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ROMPrefix.secretPrefix_uniform", "proof_type": "prove", "explanation": "Boneh-Shoup Theorem 8.9. For the fixed six-state evaluator the PRF distinguishing advantage is at most Q/2^keyLen, including repeated adaptive queries. The same implementation achieves keyLen bits of security and has the displayed exact cost."}

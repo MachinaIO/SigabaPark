@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommitForkMachine",
+  "title": "CommitForkMachine",
+  "description": "Branching machine producing two openings from a common first message.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

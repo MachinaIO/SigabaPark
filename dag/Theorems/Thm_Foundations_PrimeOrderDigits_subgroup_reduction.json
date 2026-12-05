@@ -1,0 +1,1 @@
+{"name": "Foundations.PrimeOrderDigits.subgroup_reduction", "title": "Pohlig\u2013Hellman prime-order digits and CRT uniqueness", "statement": "Section 16.1.2. Each p-adic digit is a unique logarithm in an order-p subgroup and extends the known residue from D to Dp. The projected solutions for pairwise coprime factors uniquely determine the exponent below the group order."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NestedCipher.fixed_width_security",
+  "title": "Theorem 2.12 — Computational security for every fixed nesting depth of a width-preserving cipher",
+  "statement": "Computational security for every fixed nesting depth of a width-preserving cipher."
+}

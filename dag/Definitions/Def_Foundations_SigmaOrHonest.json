@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrHonest",
+  "title": "SigmaOrHonest",
+  "description": "A fair-bit honest OR first move supports either witness branch and saves the simulated share and both branch states privately.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

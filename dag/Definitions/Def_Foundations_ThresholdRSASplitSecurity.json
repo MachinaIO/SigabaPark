@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdRSASplitSecurity",
+  "title": "RSASplit Security",
+  "description": "Explicit resource certificate for the same ordinary adversary that witnesses the two-server left/right reduction. The signed mask affects no stage bound. The symmetric body contributes its actual machine cost.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

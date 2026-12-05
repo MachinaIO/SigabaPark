@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedGatedExchange",
+  "title": "Skip the signing port for denied requests",
+  "description": "A refused challenge leaves the external signing state unchanged and returns an empty reply.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

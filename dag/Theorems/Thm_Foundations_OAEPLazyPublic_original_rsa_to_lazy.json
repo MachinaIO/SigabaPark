@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPLazyPublic.original_rsa_to_lazy", "title": "Original RSA-SAEP+ game to one trapdoor-free lazy ROM", "statement": "For actual generated RSA moduli satisfying the security margin, public transcript search simulates decryption with one inverse-checksum-space loss per step."}

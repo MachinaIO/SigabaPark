@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLocalDriver","title":"Seeded DDH and KDF inlined runs","description":"Executes the inlined driver through initialization, view fetch and the adaptive adversary, proving equality of the final output projection with the Cramer–Shoup hybrid experiment.","tags":["foundations","cramer-shoup","reductions"]}

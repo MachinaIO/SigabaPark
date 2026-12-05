@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleTree_DecodeBranch","title":"Merkle collision interpreter input assembly","description":"A polynomial tape branch assembles the queue, public operations and success flag for a matching canonical collision word.","tags":["foundations","hash","reduction"]}

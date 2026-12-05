@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdGuardedForward","title":"Joint law for guarded forwarding","description":"Combines the concrete signing guard with a stateful forwarding routine, preserving the joint host and tape law on both branches.","tags":["threshold","signature","machines"]}

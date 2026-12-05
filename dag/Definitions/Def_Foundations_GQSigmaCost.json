@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQSigmaCost",
+  "title": "GQSigmaCost",
+  "description": "Uniform cost of all five RSA Sigma tape entries.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

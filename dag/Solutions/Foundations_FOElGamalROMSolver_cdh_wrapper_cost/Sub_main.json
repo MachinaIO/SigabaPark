@@ -1,0 +1,1 @@
+{"theorem": "Foundations.FOElGamalROMSolver.cdh_wrapper_cost", "proof_type": "prove", "explanation": "The bit-width-blinded ElGamal CDH wrapper includes the entire independent-oracle simulation and both group operations."}

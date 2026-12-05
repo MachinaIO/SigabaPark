@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IndexedParityLaw",
+  "title": "Compiled parity test laws",
+  "description": "Operational laws connect the parity tape program to XOR on the decoded transcript.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

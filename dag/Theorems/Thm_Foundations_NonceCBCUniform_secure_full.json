@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCBCUniform.secure_full",
+  "title": "Uniform nonce CBC security",
+  "statement": "Concrete source security budgets and a collision inequality imply nonce-based CPA security."
+}

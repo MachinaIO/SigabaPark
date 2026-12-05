@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAPortRouting","title":"Complete CCA query routing on the shared workspace","description":"Branches on phase, canonical query acceptance, journal capacity, associated-data replay and vector validity; reconstructs malformed responses while preserving the full host state.","tags":["threshold","decryption","machines"]}

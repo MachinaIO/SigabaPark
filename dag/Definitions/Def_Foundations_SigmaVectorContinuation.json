@@ -1,0 +1,1 @@
+{"name":"Foundations_SigmaVectorContinuation","title":"Uniform compiled vector sampling with a retained input","description":"A fixed-tape prefix retains its public input, draws all coins and composes with a downstream machine; decoding incurs at most the number of coordinates times the exact modular error bound.","tags":["foundations","sigma-protocol","machines"]}

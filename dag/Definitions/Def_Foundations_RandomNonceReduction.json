@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceReduction",
+  "title": "Concrete advantage reduction for randomized derived-key encryption",
+  "description": "Concrete advantage reduction for randomized derived-key encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

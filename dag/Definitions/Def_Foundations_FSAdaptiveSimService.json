@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSAdaptiveSimService",
+  "title": "Checked non-pivot proof service for the adaptive ROM hybrid",
+  "description": "The local relation checker sees the submitted witness/statement request. The proof procedure receives the whole request and serialized table. For an invalid request, the final tape returns an empty proof and restores the old table regardless of all coins and bytes produced by the procedure. For valid requests its output law is preserved in both local transcript worlds.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

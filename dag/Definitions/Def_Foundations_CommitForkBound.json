@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommitForkBound",
+  "title": "CommitForkBound",
+  "description": "Binding reduction and cost for sender forcing in commitment-based coin flipping.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaParsedReplayCost.parsed_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform clock for the complete response parser and bounded replay driver."
+}

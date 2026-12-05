@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisIVScheduleTape.runtime_initial",
+  "title": "Dispatch the GCM IV schedule on the wire",
+  "statement": "A single program selects the 96-bit path or computes the hashed IV for any nonempty bounded input."
+}

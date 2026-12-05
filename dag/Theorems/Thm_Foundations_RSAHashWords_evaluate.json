@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashWords.evaluate",
+  "title": "RSA compression on fixed-length binary messages",
+  "statement": "A bounded-loader 42-tape machine computes the natural residue of a^e y^b on every message. Its complete clock plus description has a uniform quartic bound."
+}

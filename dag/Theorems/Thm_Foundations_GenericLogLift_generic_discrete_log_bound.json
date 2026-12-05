@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericLogLift.generic_discrete_log_bound", "title": "Generic-group lower bound for discrete logarithms (Boneh\u2013Shoup Theorem 16.3)", "statement": "For any randomized adaptive adversary making at most T group queries after receiving the labels of 1 and the random exponent, success against a uniform injective labeling is at most (choose(3T+2,2)+1)/q."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CTR.secure_loop_uniform", "proof_type": "prove", "explanation": "Compose the keyed counter queue, the re-entrant PRF evaluator and the output machine. Apply the CPA forwarding reduction to the resulting implementation."}

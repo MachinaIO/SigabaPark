@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSReplyPacket", "title": "Normalize a paired ordinary reply to a fixed-size packet for row evaluation.", "description": "Normalize a paired ordinary reply to a fixed-size packet for row evaluation. The view in the private record is skipped, and an empty signing reply sets the rejection flag.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityAdaptive",
+  "title": "Nonce integrity adaptive wrapper",
+  "description": "Inline the signing transaction for an arbitrary one-channel adversary, with an explicit time and description-length budget.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

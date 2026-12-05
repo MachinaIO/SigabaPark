@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHWordDriver.boundedInversion",
+  "proof_type": "prove",
+  "explanation": "In the eager ROM at fixed public parameters and adversary coins, the success probability of adaptive RSA-FDH signing-table forgery is bounded by the public repeated-RSA inverter with factor 2.72(Q+1) and finite-sampling error |I|(3/4)^T."
+}

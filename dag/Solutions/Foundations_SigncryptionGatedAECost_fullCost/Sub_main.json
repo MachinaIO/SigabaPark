@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionGatedAECost.fullCost",
+  "proof_type": "prove",
+  "explanation": "The polynomial for the protected AE adversary charges both compiled wrappers, initial data and descriptions of all local programs."
+}

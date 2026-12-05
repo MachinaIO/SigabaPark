@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSDispatchCost.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The description bound counts every sampled branch and its countdown states. For the verifier-inclusive dyadic cover the resulting factor is polynomial in the guest clock. The bound includes the prefix clock and the complete oracle transition table."
+}

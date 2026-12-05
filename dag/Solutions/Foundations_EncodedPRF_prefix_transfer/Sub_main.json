@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncodedPRF.prefix_transfer",
+  "proof_type": "prove",
+  "explanation": "Forwarding an injective prefix-free encoding preserves the real and ideal laws and query budget. Every translated query is a valid nonempty block sequence, and no two queries are proper prefixes."
+}

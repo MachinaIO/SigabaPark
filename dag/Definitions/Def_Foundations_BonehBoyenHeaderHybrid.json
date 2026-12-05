@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenHeaderHybrid",
+  "title": "Coupling a selective IBE header with the uniform KDF input",
+  "description": "The header reparametrization retains the public shift with coupling error at most one over the field order. The reparametrized pair of public KDF header exponents is uniform on the product field.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

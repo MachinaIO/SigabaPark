@@ -1,0 +1,1 @@
+{"name": "Foundations_CounterTrials", "title": "HOTP bounds across a list of verification attempts", "description": "Exact prefix marginals of the keyed token stream, a sequential list of randomized trial machines, and a sum of concrete bit-machine bounds.", "tags": ["foundations", "identification"]}

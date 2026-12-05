@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPTerminalUnblind","title":"Native terminal unblinding for a wide RSA candidate","description":"A clocked program reduces the recovered numerator modulo the runtime modulus, applies the inverse unit blinder and returns the fixed-width RSA answer or the empty failure word.","tags":["foundations","rsa"]}

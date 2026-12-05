@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPRetainedChallenge.plus_honest_to_hit", "proof_type": "prove", "explanation": "From any adaptive cache, compare honest OAEP+ padding to a message-independent challenge keeping its right-mask binding and charge prior collisions and subsequent seed-mask or checksum reads."}

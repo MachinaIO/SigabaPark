@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaParsedReplay.parsed_queue",
+  "proof_type": "prove",
+  "explanation": "Read nominations and response records from the source and drive the adaptive replay queue."
+}

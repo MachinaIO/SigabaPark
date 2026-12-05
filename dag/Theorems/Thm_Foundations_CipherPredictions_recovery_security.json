@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherPredictions.recovery_security",
+  "title": "Theorem 2.7 — Message recovery against bounded machines under single-challenge semantic security",
+  "statement": "Message recovery against bounded machines under single-challenge semantic security."
+}

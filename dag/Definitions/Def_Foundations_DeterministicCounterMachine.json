@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DeterministicCounterMachine",
+  "title": "A compiled deterministic counter-mode stream cipher",
+  "description": "The generator calls the PRF on successive binary counters. The cipher handles arbitrary message lengths up to the stream length, including a zero-length stream.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

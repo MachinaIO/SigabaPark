@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSHVZKForward.reduction_uniform",
+  "title": "Forwarding the selected adaptive HVZK request to the external challenger",
+  "statement": "The public tape forwards even malformed or invalid requests. The external challenger returns an empty word in those cases. A genuine transcript is always a nonempty triple, which lets the reducer distinguish the two cases without recognizing the witness relation or inverting its encodings."
+}

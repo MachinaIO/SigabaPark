@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAHashAssembly.spec_with_post",
+  "proof_type": "prove",
+  "explanation": "Apply the verified construction lemma with the same parameters and sampling law."
+}

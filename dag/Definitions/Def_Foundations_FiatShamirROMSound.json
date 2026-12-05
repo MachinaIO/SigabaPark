@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMSound",
+  "title": "Fiat–Shamir false-statement challenges in the bounded ROM",
+  "description": "An injectively framed false statement and commitment have at most one accepting challenge under special soundness. The shared lazy table hits a target in at most Q times the per-query probability.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

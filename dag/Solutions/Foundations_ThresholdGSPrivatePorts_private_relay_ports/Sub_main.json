@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSPrivatePorts.private_relay_ports", "proof_type": "prove", "explanation": "Every port of the physical GS relay preserves its hidden setup state and the ordinary host state."}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPExposedDecryption.public_decryption", "title": "Trapdoor-free exposed checksum decryption", "statement": "For OAEP+ and SAEP+, public search agrees with inverse-based decryption at exposed checksum addresses for every ciphertext."}

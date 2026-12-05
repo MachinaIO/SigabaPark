@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCOrderedCount",
+  "title": "Charge each unordered pair of CBC nodes once",
+  "description": "Charge each unordered pair of CBC nodes once.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

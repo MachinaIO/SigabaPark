@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedRow","title":"Compiling one terminal authenticity row","description":"Compares the inactive key, checks candidate length and emits one padded PRF request and its acceptance flags.","tags":["foundations","garbling","reductions"]}

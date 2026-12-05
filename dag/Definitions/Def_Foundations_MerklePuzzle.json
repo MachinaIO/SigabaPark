@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzle",
+  "title": "Merkle puzzle honest protocol",
+  "description": "The public permutation, three encrypted fields and the exhaustive candidate test of Protocol 10.1.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

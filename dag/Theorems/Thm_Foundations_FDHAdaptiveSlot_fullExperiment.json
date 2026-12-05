@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHAdaptiveSlot.fullExperiment",
+  "title": "Sampling the fresh hash answer at an adaptive query slot in the full ROM signing experiment preserves the forgery outcome law",
+  "statement": "Sampling the fresh hash answer at an adaptive query slot in the full ROM signing experiment preserves the forgery outcome law."
+}

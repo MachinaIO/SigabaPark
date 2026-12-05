@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.complete_response_port",
+  "proof_type": "prove",
+  "explanation": "Specialize the full response port to the actual signature and MAC signers and their signing journals."
+}

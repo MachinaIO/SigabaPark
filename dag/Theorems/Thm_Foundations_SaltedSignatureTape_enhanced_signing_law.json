@@ -1,0 +1,1 @@
+{"name": "Foundations.SaltedSignatureTape.enhanced_signing_law", "title": "Enhanced signing law", "statement": "A costed tape signer for randomized TCR and enhanced TCR compression; the salt is sampled privately and carried through the hash and signature calls."}

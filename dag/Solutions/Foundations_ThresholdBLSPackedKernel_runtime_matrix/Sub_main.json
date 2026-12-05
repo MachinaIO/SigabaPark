@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSPackedKernel.runtime_matrix", "proof_type": "prove", "explanation": "The public-size preparation machine replaces unselected equations with zero rows and emits the full rectangular matrix."}

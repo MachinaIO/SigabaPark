@@ -1,0 +1,1 @@
+{"name":"Foundations_Impl_GenericThresholdDecC_ComponentOracle","title":"CCA simulation at the embedded server","description":"Equal-width share challenges are admissible in the ordinary PKE game. An AD-fresh request can reject logged component ciphertexts locally and forward fresh components to the canonical CCA oracle.","tags":["threshold","security","foundations"]}

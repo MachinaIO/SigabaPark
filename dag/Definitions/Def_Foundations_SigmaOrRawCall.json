@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawCall",
+  "title": "Carry a private call and its context across a guarded state update",
+  "description": "Carry a private call and its context across a guarded state update.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

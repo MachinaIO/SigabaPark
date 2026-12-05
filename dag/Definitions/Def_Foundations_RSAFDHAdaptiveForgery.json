@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHAdaptiveForgery",
+  "title": "RSAFDHAdaptiveForgery",
+  "description": "At a fixed generated key, paired ROM table and signing bits the actual randomized RSA-FDH signing and verification game gives the paired honest event for the native adaptive machine.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

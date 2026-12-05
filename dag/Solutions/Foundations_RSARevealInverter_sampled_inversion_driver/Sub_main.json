@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealInverter.sampled_inversion_driver", "proof_type": "prove", "explanation": "Native interactive RSA inverter with timeout, protected table and extraction"}

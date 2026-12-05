@@ -1,0 +1,1 @@
+{"name": "Foundations.SigncryptionCCAChannels.signed_cca_reduction", "title": "Signed cca reduction", "statement": "Encrypt-then-sign confidentiality over the ordinary two-channel CCA oracle"}

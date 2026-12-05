@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPSnapshotSlot.binding_cost", "title": "Uniform native binding extraction cost", "statement": "The cost of recording the adaptive hash execution and selecting a binding is bounded by a common polynomial for indices within the original clock."}

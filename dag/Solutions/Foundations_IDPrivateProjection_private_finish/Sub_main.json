@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateProjection.private_finish",
+  "proof_type": "prove",
+  "explanation": "A slot carries its opaque state after opening, including the empty word. The projection preserves the raw verifier decision and records retirement."
+}

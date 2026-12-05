@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashReduction",
+  "title": "Concrete collision reduction for the binary RSA hash",
+  "description": "Carries a public challenge through a collision finder and accounts for the search inversion loss and the additive sampling defect.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

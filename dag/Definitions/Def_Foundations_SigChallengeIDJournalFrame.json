@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDJournalFrame",
+  "title": "Serialization for the common host packet",
+  "description": "Parses and rebuilds the phase, attempt flag, public key, saved output, verifier journal and prover occupancy.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

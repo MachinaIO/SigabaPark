@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisAdaptiveStream",
+  "title": "Adaptive GCM counter stream observer",
+  "description": "Each adaptive request of the original bit machine is routed through the IV parser, the counter schedule and the primitive word machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

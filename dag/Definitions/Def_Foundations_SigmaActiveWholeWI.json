@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveWholeWI",
+  "title": "Witness independence for the terminal bit of the original active game",
+  "description": "The private key is used only before begin. The saved configuration then resumes with the public verifier, with its original unused source bits.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

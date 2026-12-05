@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSCCAPublicReplay.reduction_uniform",
+  "title": "Secret-key-independent batch answers in parallel-CCA retries",
+  "statement": "Once the batch request has arrived, all of its entries are fixed, even if its decryption influences later queries. Consequently each saved continuation may be replayed with a dummy batch answer."
+}

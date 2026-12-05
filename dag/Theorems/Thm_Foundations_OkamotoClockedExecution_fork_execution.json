@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoClockedExecution.fork_execution",
+  "title": "The whole machine samples one key, forks the actual attacker, and processes the extracted representation",
+  "statement": "The whole machine samples one key, forks the actual attacker, and processes the extracted representation."
+}

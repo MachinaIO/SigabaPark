@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPChallengeCoupling.challenge_programming", "proof_type": "prove", "explanation": "From any initial state, programming both raw answers changes the subsequent observation law by at most the old table length divided by the seed space."}

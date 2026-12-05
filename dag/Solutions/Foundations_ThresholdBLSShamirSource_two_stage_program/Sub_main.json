@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirSource.two_stage_program", "proof_type": "prove", "explanation": "For every first-stage machine and signing quota, the ordinary oracle program reproduces the source game. The source aborts with a losing transcript if d \u2265 n or n \u2265 q. The book\u2019s Shamir parameters always satisfy d < n < q."}

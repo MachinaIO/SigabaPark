@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.session_ciphertext_collision_cost",
+  "proof_type": "prove",
+  "explanation": "Session ciphertext collision cost using the underlying AKECipherCollision theorem."
+}

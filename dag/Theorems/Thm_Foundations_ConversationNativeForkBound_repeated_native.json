@@ -1,0 +1,1 @@
+{"name": "Foundations.ConversationNativeForkBound.repeated_native", "title": "Computational repeated impersonation with a native extractor", "statement": "The bound uses a public-key tape extractor running the two challenge vectors, simulated histories and actual single-conversation tape testers."}

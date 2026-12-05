@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaParsedReplay.parsed_queue",
+  "title": "Read nominations and response records from the source and drive the adaptive replay queue",
+  "statement": "Read nominations and response records from the source and drive the adaptive replay queue."
+}

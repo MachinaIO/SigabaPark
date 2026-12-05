@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DeterministicCounter.compiled_cipher",
+  "title": "Compiled deterministic counter-mode stream cipher",
+  "statement": "Cost and correctness for encryption and decryption, with exact real ciphertext and uniform ideal ciphertext laws for every supported message length."
+}

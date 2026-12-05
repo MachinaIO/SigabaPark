@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceUniform",
+  "title": "Uniform concrete chosen-plaintext security of randomized derived-key encryption",
+  "description": "Uniform concrete chosen-plaintext security of randomized derived-key encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

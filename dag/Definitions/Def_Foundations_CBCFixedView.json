@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCFixedView",
+  "title": "Coin fixing the native PRF experiment on exactly serialized binary inputs",
+  "description": "Coin fixing the native PRF experiment on exactly serialized binary inputs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GaloisDomains",
+  "title": "Distinct domains for GCM hash, tag and payload masks",
+  "description": "For any injective schedule of 96-bit nonces and bounded variable payload lengths, the hash key and all tag and payload masks from a random function are exactly jointly uniform.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "counter-mode"
+  ]
+}

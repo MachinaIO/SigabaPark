@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BlockTupleTape",
+  "title": "Serialize equal-width raw blocks for a Foundations prefix-free PRF call",
+  "description": "Serialize equal-width raw blocks for a Foundations prefix-free PRF call.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoProbeGame.active_probe_inversion",
+  "title": "Active probe inversion",
+  "statement": "In the Okamoto active identification experiment, the actual concurrent probing machine and arithmetic collision machine achieve the rewind and distinct-witness factors."
+}

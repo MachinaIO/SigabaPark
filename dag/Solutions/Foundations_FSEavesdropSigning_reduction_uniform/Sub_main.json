@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSEavesdropSigning.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Using only unpredictable commitments, replacing signing by an independently sampled honest identification conversation costs at most the number of signing queries times the total query bound times the maximum commitment probability."
+}

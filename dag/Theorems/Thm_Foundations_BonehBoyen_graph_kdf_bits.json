@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.graph_kdf_bits",
+  "title": "Graph kdf bits",
+  "statement": "Native KDF security on a fixed-slope header graph bounds the graph ticket distinguishing gap."
+}

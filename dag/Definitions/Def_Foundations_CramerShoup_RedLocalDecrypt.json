@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLocalDecrypt","title":"Complete local decryption channel","description":"Runs real or line-restricted decryption and symmetric decryption from the packed state, selects the reply including replay rejection, and proves its uniform machine bound.","tags":["foundations","cramer-shoup","reductions"]}

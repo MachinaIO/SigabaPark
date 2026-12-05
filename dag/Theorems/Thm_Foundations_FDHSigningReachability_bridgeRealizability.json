@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHSigningReachability.bridgeRealizability",
+  "title": "Realizability of the FDH game bridge",
+  "statement": "For every native ROM signature implementation, a nonempty admissible message domain is incompatible with the unrestricted signing and inverse assumptions of the generated-key FDH bridge."
+}

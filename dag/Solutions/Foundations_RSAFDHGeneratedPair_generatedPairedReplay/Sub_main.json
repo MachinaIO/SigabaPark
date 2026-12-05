@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHGeneratedPair.generatedPairedReplay",
+  "proof_type": "prove",
+  "explanation": "The generated-key randomized RSA-FDH ROM game equals the bounded paired honest game averaged over the genuine full table, supported keys and native coins, with signing bits dependent on the key and message."
+}

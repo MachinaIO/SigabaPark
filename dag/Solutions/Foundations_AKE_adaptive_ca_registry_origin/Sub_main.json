@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_ca_registry_origin",
+  "proof_type": "prove",
+  "explanation": "Adaptive ca registry origin using the underlying AKERegistryGame theorem."
+}

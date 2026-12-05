@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACCombinedRates",
+  "title": "Acceptance rates for the single-key complete-block CMAC experiment",
+  "description": "Acceptance rates for the single-key complete-block CMAC experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

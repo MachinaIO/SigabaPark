@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawOpening",
+  "title": "Run a native commitment on the raw open port and preserve the phase and capacity rules",
+  "description": "Run a native commitment on the raw open port and preserve the phase and capacity rules.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

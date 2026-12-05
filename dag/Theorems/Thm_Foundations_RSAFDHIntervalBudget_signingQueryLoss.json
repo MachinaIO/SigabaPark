@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalBudget.signingQueryLoss",
+  "title": "Signing-query loss in ordinary RSA-FDH replay",
+  "statement": "At each fixed RSA key and coin tape, adaptive interval FDH replay incurs the factor 2.72 times one plus the signing-query budget and an explicit finite-rejection error. Public hash queries consume none of this budget."
+}

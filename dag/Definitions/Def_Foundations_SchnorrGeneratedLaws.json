@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SchnorrGeneratedLaws",
+  "title": "Schnorr verification and simulation over the honest generator",
+  "description": "Every supported key has a decoded group statement, the prescribed verifier, a publicly sampled conversation of bounded width, and the stated sampling error.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

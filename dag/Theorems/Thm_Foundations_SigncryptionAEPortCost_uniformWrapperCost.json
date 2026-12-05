@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionAEPortCost.uniformWrapperCost",
+  "title": "For each fixed AE channel interface a single polynomial bounds every selected-pair ROM hybrid wrapper, including all local transition machines, its private store and the client description",
+  "statement": "For each fixed AE channel interface a single polynomial bounds every selected-pair ROM hybrid wrapper, including all local transition machines, its private store and the client description."
+}

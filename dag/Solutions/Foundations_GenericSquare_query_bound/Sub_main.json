@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericSquare.query_bound", "proof_type": "prove", "explanation": "Instantiate the generic product-walk theorem and transfer deterministic evaluation into the existing randomized-label experiment for each fixed embedding."}

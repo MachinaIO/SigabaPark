@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACMultiblockWire",
+  "title": "CMACMultiblock Wire implemented security",
+  "description": "The bit-string tag algorithm on full blocks reduces to a base test with at most 1+bQ calls and additive loss (Q+1)^2 b^2 / (2\u00b72^n).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

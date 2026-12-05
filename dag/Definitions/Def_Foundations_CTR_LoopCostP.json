@@ -1,0 +1,1 @@
+{"name":"Foundations_CTR_LoopCostP","title":"Uniform cost of the loop-based CTR cipher","description":"The preprocessing, re-entrant evaluation and final XOR have a polynomial parameter factor and fixed sixth degree in PRF cost.","tags":["foundations","counter-mode","cost"]}

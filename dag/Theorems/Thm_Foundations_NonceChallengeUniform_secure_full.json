@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceChallengeUniform.secure_full",
+  "title": "Uniform nonce-based chosen-plaintext security of derived-key encryption",
+  "statement": "Theorem 5.5 for every native adversary, including zero clocks, with explicit sufficient inequalities on the two input security bit levels."
+}

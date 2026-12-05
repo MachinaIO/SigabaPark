@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctDigestSampler",
+  "title": "Exact cost and block law of the fair-coin sampler in the birthday experiment on bit strings",
+  "description": "Exact cost and block law of the fair-coin sampler in the birthday experiment on bit strings. Boneh\u2013Shoup Lemma 8.2, p. 294.",
+  "tags": [
+    "foundations",
+    "collision-resistance",
+    "probability"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaVariableCost.variable_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform time and description bound of the variable-width passive relay."
+}

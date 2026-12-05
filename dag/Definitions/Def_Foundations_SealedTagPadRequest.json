@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagPadRequest",
+  "title": "Sample the real counter IV after admission",
+  "description": "The online request sends a fresh IV to the pad oracle and saves its original message, private log and admission decision across the call.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

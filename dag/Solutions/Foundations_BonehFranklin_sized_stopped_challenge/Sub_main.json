@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.sized_stopped_challenge",
+  "proof_type": "prove",
+  "explanation": "The bounded challenge port preserves the programmed response on a serialized cache."
+}

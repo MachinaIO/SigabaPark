@@ -1,0 +1,1 @@
+{"name": "Foundations.SlotEnumeration.generate_window", "title": "Costed generation of every TOTP candidate slot", "statement": "Starting from the runtime slot, emit the whole clipped window on tape with a fixed public allocation and a uniform cost polynomial in width and skew."}

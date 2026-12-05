@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CramerShoup.keyGen_exists", "proof_type": "prove", "explanation": "The explicit keyGenM draws the hash key and seven independent exponents, computes the four public group elements on tapes, and emits the framed key pair. run_keyGenM establishes its law and cost_keyGenM gives the uniform degree-52 bound."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderFetch",
+  "title": "Public-view fetching routine for authenticated headers",
+  "description": "The public-view channel parses the saved public key and frames the target parameters together with it while preserving the entire private log.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

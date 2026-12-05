@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSProverRoutes",
+  "title": "Fixed tape routing for authentic Fiat\u2013Shamir commitments and responses",
+  "description": "Fixed tape routing for authentic Fiat\u2013Shamir commitments and responses.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveJournal.realJournal",
+  "proof_type": "prove",
+  "explanation": "At a fixed ROM table the genuine native signing and verification game scores exactly the reversed, canonically encoded journal of the adaptive reveal strategy."
+}

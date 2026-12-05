@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorFamily.native_family",
+  "title": "Verification Selector Family native family",
+  "statement": "One signing-oracle machine realizes the four stateful selector operations."
+}

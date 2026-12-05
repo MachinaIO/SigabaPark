@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixHost.encoded_request",
+  "proof_type": "prove",
+  "explanation": "The native host invokes the encoded request or the supplied dummy word and retains the updated guard journal."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSFlatInstall", "title": "From a valid output of the original selector install the exact flat view and private scalar record.", "description": "At the original selector output, complete the Shamir installation by converting the grouped public view to the flat interface before the adversary starts.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMChaumPedersen",
+  "title": "Chaum–Pedersen commitment entropy and ROM challenge machine",
+  "description": "Explicit bounds on the point mass of a dyadic commitment, framed challenge length and exact cost of a deterministic hash machine.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

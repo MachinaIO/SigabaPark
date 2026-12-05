@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSResponseTape",
+  "title": "VESSResponse Tape",
+  "description": "Deterministic matrix tape for recomputing every Fiat–Shamir scalar slot from a returned challenge and the response words of the dealer proof.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

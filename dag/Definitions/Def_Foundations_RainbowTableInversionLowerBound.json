@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RainbowTableInversionLowerBound",
+  "title": "Necessary online query cost for uniform inversion",
+  "description": "Any universally correct forward-oracle inverter using P preprocessing queries needs at least N-P-1 online queries in the worst case. The row specialization also charges both endpoint words at their serialized width.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

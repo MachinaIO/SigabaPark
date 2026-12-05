@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SchnorrGeneratedDL",
+  "title": "Compiled repeated Schnorr reduction on generated keys",
+  "description": "The inverter is run on the actual uniform discrete-log problem. The bounded exponent sampler costs q/2^t per transcript and at most the factor 1+q/2^t on the generated public-key distribution.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

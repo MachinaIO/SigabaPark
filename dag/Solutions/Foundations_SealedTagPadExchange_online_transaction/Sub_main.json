@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadExchange.online_transaction",
+  "proof_type": "prove",
+  "explanation": "A fresh nonce is sent to the external pad host and the exact returned pad is used to sign and mask the runtime message, with a retained replay journal."
+}

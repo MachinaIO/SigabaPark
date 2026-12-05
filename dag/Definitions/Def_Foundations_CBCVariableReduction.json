@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCVariableReduction",
+  "title": "Native zero-IV CBC inner PRF adversary for all aligned messages up to a block cap",
+  "description": "Native zero-IV CBC inner PRF adversary for all aligned messages up to a block cap.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

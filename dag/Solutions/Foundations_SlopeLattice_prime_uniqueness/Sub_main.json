@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SlopeLattice.prime_uniqueness",
+  "proof_type": "prove",
+  "explanation": "At most sixteen times the squared integer radius many prime-modulus slopes can violate uniqueness (Lemma 3.7)."
+}

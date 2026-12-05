@@ -1,0 +1,1 @@
+{"name": "Foundations.ClockToken.timed_issue", "title": "Time-based OTP issuance on a bit machine", "statement": "For timestamps and the fixed divisor representable at the input width, the token machine implements the standard PRF at the exact thirty-second slot. Its polynomial bit cost includes division, PRF evaluation and encoding."}

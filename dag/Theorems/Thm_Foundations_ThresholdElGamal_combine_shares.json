@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdElGamal.combine_shares",
+  "title": "ThresholdElGamal recombination",
+  "statement": "Boneh–Shoup §22.3.2. Interpolation in the exponent reconstructs the ElGamal shared group element for every subset of distinct evaluation nodes larger than the polynomial degree."
+}

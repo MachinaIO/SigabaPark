@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateROM.certified_verification",
+  "title": "Correctness and uniqueness of both BLS aggregate verification equations",
+  "statement": "For every certified pairing, an aggregate passes the target-product verification equation exactly when it encodes the sum of the key and hash exponent products modulo the prime group order."
+}

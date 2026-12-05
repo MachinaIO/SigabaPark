@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCEncodedInputs",
+  "title": "Variable-length wire serialization and adaptive prefix-free CBC smoothing",
+  "description": "Variable-length wire serialization and adaptive prefix-free CBC smoothing.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

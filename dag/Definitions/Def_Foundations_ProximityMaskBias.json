@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ProximityMaskBias",
+  "title": "Binary proximity masks",
+  "description": "Modulo sampling error for a fresh pair of field masks and its propagation to joint party views.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

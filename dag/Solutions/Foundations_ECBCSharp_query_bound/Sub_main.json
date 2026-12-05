@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCSharp.query_bound",
+  "proof_type": "prove",
+  "explanation": "For independent inner and outer keys, ECBC has the outer distinguishing gap plus the bounded inner gap, sharp CBC loss, and birthday loss."
+}

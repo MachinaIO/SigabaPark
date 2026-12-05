@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SchnorrGeneratedDL.repeated_discrete_log",
+  "title": "Compiled repeated Schnorr reduction on generated keys",
+  "statement": "The inverter is run on the actual uniform discrete-log problem. The bounded exponent sampler costs q/2^t per transcript and at most the factor 1+q/2^t on the generated public-key distribution."
+}

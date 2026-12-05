@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedPublicCost",
+  "title": "Uniform bounds for OR verification and simulation",
+  "description": "A common polynomial for parsing, both verifier calls, XOR and rejection.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

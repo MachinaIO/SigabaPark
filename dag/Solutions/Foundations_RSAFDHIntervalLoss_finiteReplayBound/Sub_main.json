@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalLoss.finiteReplayBound",
+  "proof_type": "prove",
+  "explanation": "The full native ROM forgery probability is bounded by 2.72 times one plus the signing-query budget times the prime-averaged finite single-challenge replay and interval-retry defect, plus the independent native key-generation defect."
+}

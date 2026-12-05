@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMLiveHit.adaptiveQueryLoss",
+  "title": "For an adaptive ROM client with live DH decision access, one native index extractor incurs the client clock factor even when identity fields depend on the whole run",
+  "statement": "For an adaptive ROM client with live DH decision access, one native index extractor incurs the client clock factor even when identity fields depend on the whole run."
+}

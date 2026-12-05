@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverPrecision.jointError", "proof_type": "prove", "explanation": "Two residue-rounding losses bound the distance of every finite observation of the physical OPRF2 session."}

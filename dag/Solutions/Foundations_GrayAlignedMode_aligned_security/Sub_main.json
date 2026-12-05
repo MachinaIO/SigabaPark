@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GrayAlignedMode.aligned_security",
+  "proof_type": "prove",
+  "explanation": "For an inverse-field final coefficient beyond the prefix indices, adaptive PMAC on complete blocks has one base-PRF advantage, at most one plus Q(L+1) primitive queries, and an explicit birthday term."
+}

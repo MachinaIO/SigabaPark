@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCMixedPackage.strong_forgery_game",
+  "title": "Mixed-length strong-forgery game",
+  "statement": "The actual signer and verifier have the table game law under independent halves of the serialized key."
+}

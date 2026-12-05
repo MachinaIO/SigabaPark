@@ -1,0 +1,1 @@
+{"name": "Foundations_PermutationDomains", "title": "Adaptive split and coalesced permutation oracles", "description": "Eager uniform permutation families with forward and inverse queries, a query cap and a cross-label domain/range collision event.", "tags": ["foundations", "ideal-cipher", "oracle"]}

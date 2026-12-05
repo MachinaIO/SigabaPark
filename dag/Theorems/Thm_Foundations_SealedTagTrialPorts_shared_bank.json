@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialPorts.shared_bank",
+  "title": "Compile encryption and terminal extraction on one tape bank",
+  "statement": "The two native handlers share their private journal and preserve the joint law of the result and external oracle state."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHSelectiveBits",
+  "title": "FDHSelectiveBits",
+  "description": "A verifying canonical forgery at the planted message and selected public key in the ROM satisfies the TDF one-way bit bound with a uniform native inverter cost and zero additional probability loss.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

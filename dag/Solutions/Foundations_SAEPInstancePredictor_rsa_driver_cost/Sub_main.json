@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPInstancePredictor.rsa_driver_cost", "proof_type": "prove", "explanation": "The complete machine from the RSA challenge input through both blinded predictions has one fixed-polynomial cost bound."}

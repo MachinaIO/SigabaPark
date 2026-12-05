@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedOutput",
+  "title": "A bounded transcript processor extracts the selected word of every valid signature at a freshly exposed coordinate",
+  "description": "A bounded transcript processor extracts the selected word of every valid signature at a freshly exposed coordinate.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

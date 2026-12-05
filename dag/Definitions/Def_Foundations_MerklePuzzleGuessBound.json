@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleGuessBound",
+  "title": "Unexposed guesses over adaptive ideal-cipher views",
+  "description": "Averages the posterior bound for a fresh secret guess over all attainable ideal-cipher transcripts.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

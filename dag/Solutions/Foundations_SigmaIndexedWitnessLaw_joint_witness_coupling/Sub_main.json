@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIndexedWitnessLaw.joint_witness_coupling",
+  "proof_type": "prove",
+  "explanation": "Transfer selected local witness laws to the joint distribution of pending jobs."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookSnapshot",
+  "title": "Both continuations resume the same stopped source configuration",
+  "description": "Both continuations resume the same stopped source configuration.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

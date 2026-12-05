@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawLive",
+  "title": "Reject every malformed response request while preserving the private state",
+  "description": "Reject every malformed response request while preserving the private state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSClosedSingle.machine_security",
+  "proof_type": "prove",
+  "explanation": "Apply the compiled challenger law with the finite precision budget."
+}

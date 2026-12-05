@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashOffsetPUF",
+  "title": "Exact PUF game on binary masks",
+  "description": "Proves exact reindexing of every raw word predictor, including malformed messages and tags, and well-formedness of every digest.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

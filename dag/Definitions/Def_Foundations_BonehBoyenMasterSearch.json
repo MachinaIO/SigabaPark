@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenMasterSearch",
+  "title": "Boneh Boyen Master Search",
+  "description": "The native d-CDH assumption bounds successful master scalar search with explicit packet and evaluation cost.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

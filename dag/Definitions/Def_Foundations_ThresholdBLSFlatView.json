@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSFlatView", "title": "Preserve private signing data while converting singleton-row groups into the flat Shamir view.", "description": "Translate the grouped singleton-row serialization into the Shamir source view while preserving the private signing tapes and the original selector state.", "tags": ["threshold", "signatures", "pairings"]}

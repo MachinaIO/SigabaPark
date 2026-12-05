@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMTerminalReader",
+  "title": "DHROMTerminalReader",
+  "description": "The compiled terminal decoder reads the complete public ROM log and preserves the cache.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

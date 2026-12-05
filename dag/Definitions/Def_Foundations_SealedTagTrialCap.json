@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialCap",
+  "title": "Cap the admitted encryption count in software",
+  "description": "When the private count reaches the simulation quota the selector returns the invalid dummy and retains both histories.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

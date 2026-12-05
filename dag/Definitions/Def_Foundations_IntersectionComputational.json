@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IntersectionComputational",
+  "title": "Computational PSI privacy for the honest client",
+  "description": "Fix the key and condition on all other independent sessions. The one-session reduction inserts its transcript into the bounded auxiliary words. The compiled oracle machine handles the distinct tag schedule, observer and supplied simulated-view implementation.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}

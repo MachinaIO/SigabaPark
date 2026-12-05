@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignIntegrity.post_selection_simulation", "proof_type": "prove", "explanation": "Projection of the sender signature log yields exactly the encrypt-then-sign ciphertext integrity transcript after identity selection."}

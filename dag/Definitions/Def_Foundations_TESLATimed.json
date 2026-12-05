@@ -1,0 +1,1 @@
+{"name": "Foundations_TESLATimed", "title": "Timed TESLA spoofing and key substitution", "description": "A two-phase attack on a chosen broadcast slot, reduced to MAC forgery with successor-key leakage and second-preimage key substitution.", "tags": ["foundations", "cryptography", "signatures"]}

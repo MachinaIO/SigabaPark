@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMAdaptiveIdentityHit",
+  "title": "DHROMAdaptiveIdentityHit",
+  "description": "Under receiver-interactive or two-sided interactive DH, a public ROM query containing the DH secret at the specified tuple position incurs the native client clock factor with uniform machine cost, for arbitrary identity fields.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

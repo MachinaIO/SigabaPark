@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_Machine", "title": "The four machines of the generic threshold decryption implementation", "description": "The four machines of the generic threshold decryption implementation. Includes setup_law, encryption_law, tuple_bound, decryption_law.", "tags": ["foundations", "threshold", "machine"]}

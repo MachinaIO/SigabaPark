@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSStrongWordClock.clockedFixedGame", "proof_type": "prove", "explanation": "The three physical GS ports preserve the synchronized challenger transcript and the explicit wrapper halts within its charged clock."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenAdaptiveForgery",
+  "title": "Pointwise adaptive signing loss with a query cap",
+  "description": "Averaging over adaptive public queries and the final verifier costs at most one sampler factor per answered signing query.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPSnapshotMachine.cache_law", "title": "Native single-run cache snapshot", "statement": "The oracle-free machine produces the exact encoded cache of a single adaptive run, including the actual replies."}

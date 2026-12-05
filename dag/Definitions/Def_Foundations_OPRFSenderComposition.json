@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OPRFSenderComposition",
+  "title": "Adaptive computational correct-or-random composition",
+  "description": "Computational replacement of the joint multiround sender view and receiver key, followed by authenticated decryption. Random keys are independent conditional on the sender view and can be replaced by rejection at the ciphertext-integrity cost.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

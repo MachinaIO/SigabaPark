@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSMarkedTape",
+  "title": "Native clocked marking of the selected Fiat–Shamir query",
+  "description": "The tape marks the transition immediately before the chosen external call. It retains the transition's private coin, all tapes, and the channel buffers. Each source instruction takes two transitions. Ordinary calls and the selected call receive their actual replies without changing the source distribution.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

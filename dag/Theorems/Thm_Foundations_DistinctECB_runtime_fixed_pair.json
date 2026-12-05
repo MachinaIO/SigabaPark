@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECB.runtime_fixed_pair",
+  "title": "Runtime ECB on two fixed distinct-block messages",
+  "statement": "A single compiled ECB cipher is correct on every message of the supported length. For a fixed pair of internally distinct block sequences its acceptance gap reduces with factor two to the explicit block cipher distinguisher."
+}

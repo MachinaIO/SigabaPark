@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCPrimitiveForgery",
+  "title": "Strong forgery of the actual padded and truncated two-key ECBC package",
+  "description": "Strong forgery of the actual padded and truncated two-key ECBC package.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQUnitCheck",
+  "title": "GQUnitCheck",
+  "description": "Canonical GQ unit membership by range comparison and Euclidean gcd on public inputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverArithmetic.phases_uniform", "proof_type": "prove", "explanation": "The sum of both phases’ clock and description costs is bounded by one polynomial in the common limb width."}

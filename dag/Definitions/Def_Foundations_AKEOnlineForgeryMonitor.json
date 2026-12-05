@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineForgeryMonitor",
+  "title": "OnlineTTP verification monitor for accepted fresh tickets",
+  "description": "The enlarged seven-channel monitor preserves the full delivery experiment and distinguishes a successful MAC verification from an out-of-domain accepted ticket.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

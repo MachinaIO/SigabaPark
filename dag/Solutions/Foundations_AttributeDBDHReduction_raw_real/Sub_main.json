@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AttributeDBDHReduction.raw_real",
+  "proof_type": "prove",
+  "explanation": "Apply the verified AttributeDBDHReduction.real_law law to the parameters of the statement."
+}

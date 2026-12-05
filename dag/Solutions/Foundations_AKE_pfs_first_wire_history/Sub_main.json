@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.pfs_first_wire_history",
+  "proof_type": "prove",
+  "explanation": "Pfs first wire history using the underlying AKETwoWireHistory theorem."
+}

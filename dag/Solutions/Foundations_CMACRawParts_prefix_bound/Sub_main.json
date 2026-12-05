@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACRawParts.prefix_bound",
+  "proof_type": "prove",
+  "explanation": "Randomized prefix encoding of bounded raw CMAC inputs with two independent final masks has loss at most the largest guarded gap plus choose(Q,2)/2\u207f."
+}

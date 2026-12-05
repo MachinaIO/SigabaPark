@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAccountTrace.trace_uniform", "proof_type": "prove", "explanation": "The deterministic public trace machine has a uniform quadratic cost in the packet width."}

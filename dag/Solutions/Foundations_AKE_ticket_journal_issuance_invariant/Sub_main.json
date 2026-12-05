@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ticket_journal_issuance_invariant",
+  "proof_type": "prove",
+  "explanation": "Ticket journal issuance invariant using the underlying AKETicketJournal theorem."
+}

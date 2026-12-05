@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateDriverProof",
+  "title": "Closed aggregate BLS co-CDH challenger bound",
+  "description": "Relates native execution of the forger to adaptive aggregate extraction on the co-CDH input distribution.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

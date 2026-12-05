@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawFields",
+  "title": "Convert a nested prover result and private context to the open dispatcher input",
+  "description": "Convert a nested prover result and private context to the open dispatcher input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

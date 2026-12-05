@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChallengeLayers","title":"Programmed encryption layers for the three CCA experiments","description":"Gives the public-image and RSA challenge kernels, proves their local joint-state distance, and verifies the table-growth certificate consumed by the adaptive CCA theorem.","tags":["foundations","rom","encryption"]}

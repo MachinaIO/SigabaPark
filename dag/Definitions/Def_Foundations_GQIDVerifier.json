@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDVerifier",
+  "title": "GQIDVerifier",
+  "description": "The two GQ verifier tape entry points handle arbitrary commitment and response lengths.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

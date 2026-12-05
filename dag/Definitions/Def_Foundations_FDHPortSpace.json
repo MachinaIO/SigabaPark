@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHPortSpace",
+  "title": "Polynomial space of the TDP inversion store",
+  "description": "The encoded private store is bounded using the client-clock cache capacity, the digest width and the permitted query lengths.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}

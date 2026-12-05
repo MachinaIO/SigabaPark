@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecisionPort","title":"Compiled CCA output decision","description":"The forwarding machine accepts exactly the singleton true output from an active private session, preserving its state and the external oracle history.","tags":["threshold","decryption","machines"]}

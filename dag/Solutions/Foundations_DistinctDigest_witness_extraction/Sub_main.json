@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctDigest.witness_extraction",
+  "proof_type": "prove",
+  "explanation": "Prove the counted head search and recursive tail search sound and complete. Transfer the sample machine\u2019s collision probability to the returned pair."
+}

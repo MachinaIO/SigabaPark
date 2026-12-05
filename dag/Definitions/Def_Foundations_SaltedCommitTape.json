@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedCommitTape", "title": "Raw commitment routing for the salted TCR adversary", "description": "A bounded raw tape program routes exactly the chosen legal message to the native TCR challenger and uses an out-of-domain dummy elsewhere.", "tags": ["foundations", "cryptography", "signatures"]}

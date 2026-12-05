@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaStoredOrPorts.direct_port_commitment",
+  "proof_type": "prove",
+  "explanation": "All three direct channels preserve the recorded commitment between the verifier opening and response."
+}

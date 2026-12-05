@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderProgramCost",
+  "title": "Header relay program instruction counts",
+  "description": "Instruction counts for both CCA forwarding channels, including all admission patterns and both replay scans.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMLiveHit",
+  "title": "DHROMLiveHit",
+  "description": "For an adaptive ROM client with live DH decision access, one native index extractor incurs the client clock factor even when identity fields depend on the whole run.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDHostWitness.witness_uniform",
+  "title": "Cost of the complete witness inverter",
+  "statement": "Uniform compilation and exact witness extraction on every successful named fork."
+}

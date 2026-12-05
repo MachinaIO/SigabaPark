@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSPhysicalShares.physicalShareVector", "proof_type": "prove", "explanation": "A clocked ordinary decryption reconstructs each share, processes every report on the same proof store and preserves the store upon rejection."}

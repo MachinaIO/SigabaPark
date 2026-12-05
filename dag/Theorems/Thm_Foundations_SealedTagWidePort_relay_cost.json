@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagWidePort.relay_cost",
+  "title": "Cost of every adaptive wide-pad query",
+  "statement": "Count both the preparation relay and all block calls using the compiled clocks and description sizes."
+}

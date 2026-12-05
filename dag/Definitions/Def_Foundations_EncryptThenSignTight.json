@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignTight", "title": "The single-forger encrypt-then-sign confidentiality bound", "description": "The unhalved encrypt-then-sign confidentiality advantage is bounded by one PKE advantage plus one private-bit strong-signature forgery probability.", "tags": ["foundations", "cryptography", "signatures"]}

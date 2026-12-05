@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectedPort.verification_cost",
+  "title": "Verification selector cost",
+  "statement": "The selector has an explicit instruction-count clock and finite control bound."
+}

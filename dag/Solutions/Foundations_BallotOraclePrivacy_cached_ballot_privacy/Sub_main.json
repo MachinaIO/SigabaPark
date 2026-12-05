@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotOraclePrivacy.cached_ballot_privacy",
+  "proof_type": "prove",
+  "explanation": "Apply the verified privacy lemma to the specified inputs."
+}

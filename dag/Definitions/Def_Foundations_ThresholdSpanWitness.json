@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanWitness",
+  "title": "Span Witness",
+  "description": "Compute the reconstruction coefficients of a qualified set and the secret-preserving extension direction of an unqualified set by row elimination over the given dense coefficient matrix.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

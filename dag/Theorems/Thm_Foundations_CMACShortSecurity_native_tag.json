@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACShortSecurity.native_tag",
+  "title": "Single-key CMAC for arbitrary adaptive short messages including the empty string",
+  "statement": "Single-key CMAC for arbitrary adaptive short messages including the empty string."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HandlerSeed","title":"Yao residual kernel calling convention and fair-coin adapter","description":"Samples the hybrid seed after receiving the query and state with cached host replies, exposes the deterministic kernel contract and derives its exact one-shot law.","tags":["foundations","garbling","reduction"]}

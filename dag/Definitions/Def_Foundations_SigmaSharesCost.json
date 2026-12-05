@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSharesCost",
+  "title": "Uniform cost of AND and OR machines",
+  "description": "The cost of both routed verifiers and the fair-bit OR simulator is polynomial in the bit widths and branch machine costs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

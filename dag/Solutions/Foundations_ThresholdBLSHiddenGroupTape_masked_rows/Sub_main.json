@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSHiddenGroupTape.masked_rows", "proof_type": "prove", "explanation": "Consume fixed-width row frames and emit the correct empty share for every hidden row."}

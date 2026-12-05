@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_PostP", "title": "Merkle collision extractor with polynomial tape glue", "description": "Combines the exact collision decoder, stack interpreter and bounded last-difference machine to prove the bounded post-processing law.", "tags": ["foundations", "hash", "reduction"]}

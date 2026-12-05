@@ -1,0 +1,1 @@
+{"name":"Foundations_RSAHybridPermutation","title":"RSA image membership and canonical padding guard","description":"For valid RSA parameters public exponentiation permutes all canonical residues, so the image oracle answers yes there and re-encryption does not change canonical decryption.","tags":["foundations","rom","encryption"]}

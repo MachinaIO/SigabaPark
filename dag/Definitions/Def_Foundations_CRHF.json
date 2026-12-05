@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_CRHF",
+  "title": "Collision resistance (Def 8.1, system-parameter form of Sec 8.1.1) and target collision resistance (Def 8.7) after Boneh-Shoup",
+  "description": "Primitives Foundations.CRHash p (algorithms P() -> Lambda randomized, H(Lambda,m) deterministic; well-definedness into {0,1}^digestLen and collision resistance with lambda bits, Attack Game 8.1, adversary given Lambda) and Foundations.TCRHash p (keyed H(k,m), k uniform in {0,1}^keyLen; well-definedness and target collision resistance with lambda bits, Attack Game 8.5). Messages are the words with length in msgLens. Cost: worst-case time plus description length of the algorithms.",
+  "tags": [
+    "primitive",
+    "foundations",
+    "hash-function",
+    "collision-resistance"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridDecRoutine",
+  "title": "Decryption routine of the single-challenge PKE reduction",
+  "description": "The routine rejects queries at capacity and repeated challenge ciphertexts, forwards allowed ciphertexts to the decryption oracle, and cleans its work tapes.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

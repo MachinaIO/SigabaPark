@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedSound",
+  "title": "Special soundness on arbitrary OR transcripts",
+  "description": "Special soundness for the native OR verifier and extractor on arbitrary commitments and responses. A change of the disclosed share selects the left extractor, and an unchanged share selects the right extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

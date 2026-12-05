@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionTags.error_count",
+  "proof_type": "prove",
+  "explanation": "Every incorrect output contains a false positive and hence has a colliding pair from (A minus B) times B. Bound the number of bad keys by summing the collision counts."
+}

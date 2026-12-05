@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFBoundedHost","title":"Bounded state for the closed KDF recorder","description":"Proves saturation is unreachable on the clocked distinguisher and gives bounds on the size and elements of its ideal hash cache and complete submission history.","tags":["foundations","random-oracle","machines"]}

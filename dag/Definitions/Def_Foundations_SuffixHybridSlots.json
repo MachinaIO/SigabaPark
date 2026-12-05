@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SuffixHybridSlots",
+  "title": "Query positions in a fixed suffix probe",
+  "description": "Query positions in a fixed suffix probe.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

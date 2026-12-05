@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdFeldmanTape.verification_uniform", "proof_type": "prove", "explanation": "The Feldman recipient verifier computes both sides and checks equality on tapes, with an explicit polynomial cost, and accepts an honestly committed polynomial exactly at its correct share."}

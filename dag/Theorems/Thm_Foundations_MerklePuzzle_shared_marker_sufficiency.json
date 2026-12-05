@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.shared_marker_sufficiency",
+  "title": "One ideal-cipher column determines all marker candidate sets",
+  "statement": "Any two ciphers agreeing on the marker column give identical key candidate sets simultaneously at every public puzzle slot."
+}

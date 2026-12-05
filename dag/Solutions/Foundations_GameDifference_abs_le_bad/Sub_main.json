@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GameDifference.abs_le_bad",
+  "proof_type": "prove",
+  "explanation": "In each direction the first event on the support lies inside the union of the second event and bad. Apply subadditivity and combine the inequalities."
+}

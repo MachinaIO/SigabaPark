@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHSignatureImplementation.nativeSigning",
+  "title": "Native generic FDH signing on reachable ROM tables",
+  "statement": "For every admissible message and generated key, signing hashes the parsed message and applies the actual trapdoor permutation inverse."
+}

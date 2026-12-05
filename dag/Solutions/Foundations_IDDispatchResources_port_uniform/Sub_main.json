@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDispatchResources.port_uniform",
+  "proof_type": "prove",
+  "explanation": "Both forwarding modes share a polynomial bound on the clock, finite control and ternary tape alphabet factor of the composed external-call phase."
+}

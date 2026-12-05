@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSSharedStrong.corruptViewTransfer", "proof_type": "prove", "explanation": "The zero-sharing strong reduction and honest-sharing hybrid agree on the decision, blacklist and programmable state."}

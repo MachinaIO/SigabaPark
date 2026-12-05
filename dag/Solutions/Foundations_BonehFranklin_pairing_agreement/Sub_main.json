@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.pairing_agreement",
+  "proof_type": "prove",
+  "explanation": "The same encoded pairing material is obtained by the sender and the extracted key on every canonical hash exponent, under bilinearity and the source scalar-action and target-periodicity laws."
+}

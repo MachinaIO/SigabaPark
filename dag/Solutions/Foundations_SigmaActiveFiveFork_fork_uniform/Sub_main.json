@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveFiveFork.fork_uniform",
+  "proof_type": "prove",
+  "explanation": "Oracle-free replay of the five-channel attacker after compiling the local handlers, including the two native continuations from the same marked configuration."
+}

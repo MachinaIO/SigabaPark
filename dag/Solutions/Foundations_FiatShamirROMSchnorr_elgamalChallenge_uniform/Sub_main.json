@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMSchnorr.elgamalChallenge_uniform",
+  "proof_type": "prove",
+  "explanation": "Given a shared table of length L, simulating the Schnorr proof for the challenge costs at most L times the explicit nonce atom bound plus the finite-coin transcript error. The label binds the public key and both ciphertext components. This proves the challenge-programming hybrid of Theorem 19.25."
+}

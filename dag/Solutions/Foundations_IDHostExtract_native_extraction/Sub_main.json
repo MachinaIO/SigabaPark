@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDHostExtract.native_extraction",
+  "proof_type": "prove",
+  "explanation": "A single closed tape machine for both replays and the extraction postprocessor, with an ordinary public input."
+}

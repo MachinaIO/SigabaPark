@@ -1,0 +1,1 @@
+{"name":"Foundations_CTR_PadOutput","title":"Counter-mode pad output machines","description":"Bounded programs read the auxiliary data and concatenate evaluated pad blocks before applying XOR.","tags":["foundations","counter-mode","cost"]}

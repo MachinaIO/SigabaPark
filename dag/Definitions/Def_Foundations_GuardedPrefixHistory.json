@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixHistory",
+  "title": "Compare an encoded request against the entire guarded-prefix history",
+  "description": "Compare an encoded request against the entire guarded-prefix history.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

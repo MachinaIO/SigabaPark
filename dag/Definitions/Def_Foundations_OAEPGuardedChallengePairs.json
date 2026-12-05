@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPGuardedChallengePairs","title":"Guarded OAEP replay elimination for paired hash addresses","description":"An issued seed and right mask from the same challenge cannot decrypt an eligible ciphertext; classifies all surviving public and cross-challenge pairs.","tags":["foundations","rom","encryption"]}

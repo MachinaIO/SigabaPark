@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACRawBridge.word_agreement",
+  "title": "Word-level CMAC encoding agrees with the guarded prefix game (word agreement)",
+  "statement": "On every binary word, the native final-block mask encoding agrees with flattening the typed encoding."
+}

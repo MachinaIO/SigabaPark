@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShamirBoundary.root_machine",
+  "title": "Shamir’s trick on a single clocked machine",
+  "statement": "Boneh–Shoup Theorem 10.6. One machine per pair of public widths returns the canonical binary representation of an e-th root of y for every positive modulus and all coprime signed exponents satisfying the power relation, with a uniform explicit polynomial cost."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_FreshMachine", "title": "A tape machine for one fresh-oracle call of the NMAC simulation", "description": "A closed randomized machine validates raw queries, looks up cached answers and samples on a fresh valid query. Includes its transition law and size bound.", "tags": ["foundations", "prf", "nmac", "machine"]}

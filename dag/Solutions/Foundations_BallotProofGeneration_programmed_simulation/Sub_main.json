@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotProofGeneration.programmed_simulation",
+  "proof_type": "prove",
+  "explanation": "Apply the verified fresh_law lemma to the specified inputs."
+}

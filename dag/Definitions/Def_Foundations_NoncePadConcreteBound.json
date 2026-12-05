@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadConcreteBound",
+  "title": "Native nonce-based Carter\u2013Wegman bound (Theorem 7.10)",
+  "description": "The actual one-channel pad reduction bounds the full packaged strong forgery probability by its native PRF advantage plus the maximum of the DUF error and one over the tag-space size.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

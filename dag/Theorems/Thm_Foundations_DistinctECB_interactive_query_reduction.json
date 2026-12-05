@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECB.interactive_query_reduction",
+  "title": "Interactive ECB reduction with at most L block queries",
+  "statement": "Every valid encoded pair is admitted, and the explicit stateful translation of any one-shot SS adversary makes at most L block queries. One of its two branches distinguishes the real cipher from a random permutation with at least half the original gap."
+}

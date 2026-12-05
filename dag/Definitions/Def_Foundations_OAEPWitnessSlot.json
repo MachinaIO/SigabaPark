@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPWitnessSlot", "title": "Joint TDF preimage and adaptive challenge-slot transcript", "description": "Defer the joint TDF preimage and image at an accepted slot while preserving the preimage as a proof observation.", "tags": ["foundations", "random-oracle-model"]}

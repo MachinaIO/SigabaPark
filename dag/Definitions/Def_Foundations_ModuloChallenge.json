@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ModuloChallenge",
+  "title": "ModuloChallenge",
+  "description": "Framed challenge conversion, explicit modular multiplier and statistical bias transfer.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

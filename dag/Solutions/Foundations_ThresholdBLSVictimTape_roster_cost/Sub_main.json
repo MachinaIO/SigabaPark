@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSVictimTape.roster_cost", "proof_type": "prove", "explanation": "Runtime roster overwrite has polynomial tape time and description cost."}

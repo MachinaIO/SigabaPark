@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HybridROMCache.lookup_uniform", "proof_type": "prove", "explanation": "The bounded dictionary lives on tape and its first-match lookup costs a uniform quartic in both ROM widths and query capacity."}

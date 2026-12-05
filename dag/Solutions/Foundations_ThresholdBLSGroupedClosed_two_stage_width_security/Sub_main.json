@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupedClosed.two_stage_width_security", "proof_type": "prove", "explanation": "Theorem 22.17 gives one ordinary BLS forger with a uniform width-polynomial budget for the original two-stage grouped span adversary."}

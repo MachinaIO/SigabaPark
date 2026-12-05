@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.hybridReductions_exist_polyE",
+  "title": "The 1CCA adversaries B_j of Theorem 12.1 exist as machines of polynomial cost with polynomial adversary cost",
+  "statement": "Uniform constants K, d, e bound each single-challenge hybrid adversary by K times the scheme size to power d times the adversary cost to power e, with exact adjacent-hybrid output laws."
+}

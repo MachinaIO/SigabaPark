@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawLedger.reserved_opening_port", "proof_type": "prove", "explanation": "A typed opening under the reserved associated-data budget simulates every admitted raw operation while tracking its public ledger."}

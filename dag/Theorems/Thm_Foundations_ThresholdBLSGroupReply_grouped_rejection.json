@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdBLSGroupReply.grouped_rejection", "title": "Rejection returns an empty response even when the public roster has no rows.", "statement": "Rejection returns an empty response even when the public roster has no rows."}

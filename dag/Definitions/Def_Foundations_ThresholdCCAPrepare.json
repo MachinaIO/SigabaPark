@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAPrepare","title":"Compiled single-sampling CCA challenge preparation","description":"Draws the sharing once and uses that same word for the target LR messages, the hybrid local ciphertext batch and the retained transaction continuation.","tags":["threshold","decryption","machines"]}

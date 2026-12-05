@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedGame.rejection_bound",
+  "title": "One-challenge EtM with associated data and rejection-game advantage",
+  "statement": "The two-sided one-challenge CCA advantage is bounded by the rejecting-game advantage and the probabilities of a successful fresh decryption in the two rejecting games, each with coefficient one. Replay testing includes associated data."
+}

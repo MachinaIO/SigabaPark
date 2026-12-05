@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDDecisionPacket",
+  "title": "Sig Challenge IDDecision Packet",
+  "description": "Normalize the verifier reply and commit the first accepted challenge and response to the packet.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

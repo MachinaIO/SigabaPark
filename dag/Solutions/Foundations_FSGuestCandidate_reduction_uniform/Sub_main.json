@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSGuestCandidate.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The guest emits a message or statement paired with a two-field proof. The tape checks the complete byte string after nested decoding. It returns three framed fields on success and an empty word on every malformed input, including suffixes. The same parser serves fixed-coin signature replay and online soundness."
+}

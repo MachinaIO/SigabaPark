@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDSecurityCost",
+  "title": "GQIDSecurityCost",
+  "description": "Uniform cost for the entire four-channel attacker-to-inverter compilation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

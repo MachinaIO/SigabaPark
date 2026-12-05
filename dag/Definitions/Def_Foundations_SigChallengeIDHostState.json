@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostState",
+  "title": "Sig Challenge IDHost State",
+  "description": "The eight-port host state and its remaining-clock invariant.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

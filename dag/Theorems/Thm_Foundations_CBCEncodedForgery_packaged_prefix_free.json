@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCEncodedForgery.packaged_prefix_free",
+  "title": "Strong forgery of packaged, prefix-free encoded CBC-MAC against the underlying block PRF",
+  "statement": "Strong forgery of packaged, prefix-free encoded CBC-MAC against the underlying block PRF."
+}

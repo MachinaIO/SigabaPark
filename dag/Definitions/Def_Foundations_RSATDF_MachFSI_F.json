@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_MachFSI_F", "title": "RSA machine F: x^e mod n", "description": "An explicit deterministic tape machine computing the RSA trapdoor function F(pk, x) = x^e mod n on encoded inputs, with a polynomial bound on time plus description length.", "tags": ["foundations", "rsa", "machines"]}

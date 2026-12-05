@@ -1,0 +1,1 @@
+{"name": "Foundations.ConversationDirectMachine.direct_impersonator_native", "title": "Native direct impersonator from an eavesdropper", "statement": "The public-key machine simulates the history before the verifier challenge and then runs the supplied response machine."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHMachineGame.nativeInversion",
+  "title": "Ordinary RSA-FDH security in the fixed-key eager ROM",
+  "statement": "Ordinary RSA-FDH security in the fixed-key eager ROM. For each fixed coin tape of the word-machine forger the finite RSA inversion experiment has factor 2.72 times the clock plus one and additive finite sampling error."
+}

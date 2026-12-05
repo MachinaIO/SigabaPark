@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGateTape",
+  "title": "SigncryptionGateTape",
+  "description": "The compiled gate updates its protected admission bit from the actual selection reply and restores the native query and reply tapes.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

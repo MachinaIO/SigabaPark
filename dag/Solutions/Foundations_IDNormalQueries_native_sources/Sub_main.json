@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNormalQueries.native_sources",
+  "proof_type": "prove",
+  "explanation": "Every native four-channel run is simulated with independent transcript draws and one challenge per newly opened slot."
+}

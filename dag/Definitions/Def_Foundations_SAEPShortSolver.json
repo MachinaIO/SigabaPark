@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPShortSolver","title":"Euclidean short-solution decoder","description":"A reflected modular progression searches for a short affine solution within one Euclidean step per modulus bit, returning a witness or certifying its absence.","tags":["foundations","rsa","encryption"]}

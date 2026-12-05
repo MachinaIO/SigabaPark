@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashStages",
+  "title": "Costed composition for RSA collision recovery",
+  "description": "Builds the two conditional branches on explicit register layouts. A randomized inactive branch is marginalized and arbitrary output lengths are covered by the competing machine clocks.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

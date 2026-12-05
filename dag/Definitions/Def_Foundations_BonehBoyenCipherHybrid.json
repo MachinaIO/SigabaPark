@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenCipherHybrid",
+  "title": "Adaptive cipher-oracle interpreter for the IBE challenge",
+  "description": "The one-channel cipher interpreter preserves the full state of an adaptive three-channel client.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

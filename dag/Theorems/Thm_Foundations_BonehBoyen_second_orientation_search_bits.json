@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.second_orientation_search_bits",
+  "title": "Second orientation search bits",
+  "statement": "Bounded normalization of a fresh second-orientation forgery gives a q-SDH search bound."
+}

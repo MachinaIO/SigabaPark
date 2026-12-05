@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaStoredOrTransfer.tagged_pair_extraction",
+  "proof_type": "prove",
+  "explanation": "Two accepting runs on distinct challenges feed the tag-aware native extractor."
+}

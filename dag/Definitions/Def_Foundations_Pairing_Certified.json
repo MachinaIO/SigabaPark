@@ -1,0 +1,1 @@
+{"name":"Foundations_Pairing_Certified","title":"Bilinearity-gated pairing assumptions","description":"Six restricted pairing assumptions accept only parameters carrying both the arithmetic checks and the subgroup pairing law. A decidable finite test and an admission-by-proof constructor implement the gate.","tags":["assumption","pairing","foundations"]}

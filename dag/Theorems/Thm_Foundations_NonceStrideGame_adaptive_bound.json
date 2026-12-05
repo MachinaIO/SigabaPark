@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceStrideGame.adaptive_bound",
+  "title": "Adaptive nonce CTR reduction for arbitrary stride and final block length",
+  "statement": "Theorem 5.6 game bound for the native implementation. The PRF oracle program uses at most L queries per adversary step and loses a factor of two in advantage."
+}

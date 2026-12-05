@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GrayAlignedWire.raw_block_evaluation",
+  "title": "Raw-bit representation of arbitrary aligned PMAC messages",
+  "statement": "The raw-bit PMAC evaluator agrees with the aligned security game at every legal number of complete prefix blocks."
+}

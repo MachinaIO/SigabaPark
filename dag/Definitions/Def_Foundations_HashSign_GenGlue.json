@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_GenGlue", "title": "Hash-and-sign: glue programs of G'", "description": "Tape-program glue stages for the hash-and-sign key generation: prepare the inputs of P and G, and parse G's output as a pair (as decodeTuple 2) to output ((Λ, pk), (Λ, sk)).", "tags": ["construction", "foundations", "signature", "hash", "machines"]}

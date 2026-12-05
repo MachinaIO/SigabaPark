@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOnlineCanonical.valid_encryption",
+  "proof_type": "prove",
+  "explanation": "Every canonical request encrypts correctly with long or short IVs, partial blocks and truncated tags."
+}

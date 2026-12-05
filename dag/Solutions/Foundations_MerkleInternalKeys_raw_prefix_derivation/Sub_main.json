@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleInternalKeys.raw_prefix_derivation", "proof_type": "prove", "explanation": "Raw key derivation at every internal node of one Merkle signing path"}

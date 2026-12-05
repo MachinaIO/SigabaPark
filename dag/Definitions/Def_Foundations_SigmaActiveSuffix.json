@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveSuffix",
+  "title": "Sampling the impersonation challenge before the suffix",
+  "description": "Every original verifier request has the same observable effect. Once opened, the slot keeps its commitment and sampled challenge through any later request.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

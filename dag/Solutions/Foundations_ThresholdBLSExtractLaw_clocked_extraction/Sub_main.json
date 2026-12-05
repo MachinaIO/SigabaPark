@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSExtractLaw.clocked_extraction", "proof_type": "prove", "explanation": "A clocked machine converts an accepted accountable forgery into the victim signature using only the other keys."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CTR_PadInput","title":"CTR encryption and decryption input preparation","description":"Explicitly sample or decode the IV and prepare the loop state with a bounded PRF call queue.","tags":["foundations","counter-mode","cost"]}

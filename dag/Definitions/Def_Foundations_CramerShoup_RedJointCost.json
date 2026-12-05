@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedJointCost","title":"Joint state, tape and clock bounds for reduction routines","description":"Both local and external-query routines have quadratic resource bounds in the component budget. The four-channel inliner and driver preserve a linear dependence on the adversary cost.","tags":["foundations","cramer-shoup","reductions"]}

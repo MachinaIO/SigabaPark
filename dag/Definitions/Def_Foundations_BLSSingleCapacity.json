@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSSingleCapacity","title":"BLS signing and dictionary state size invariant","description":"Each admitted external call spends one unit of fuel and adds at most one private entry. The certified invariant bounds all serialized states and reply lengths.","tags":["foundations","signature","machine"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayLoop",
+  "title": "SigmaReplayLoop",
+  "description": "One global replay clock over the entire queue, with an exact law for state-dependent randomized replay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.SignThenEncryptForgery.integrity_advantage", "title": "Integrity advantage", "statement": "An ordinary signature forger in the dummy game and the ciphertext-integrity bound averaged over setup and identity-selection state."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PKE.HeaderReplay.compiled_uniform",
+  "proof_type": "prove",
+  "explanation": "The replay classifier implements the exact-pair and ciphertext-only checks of the header decryption oracle and runs in uniformly bounded polynomial time on bounded logs."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSerializedFork.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The controller's output contains the named index and both accepted Fiat–Shamir transcripts, including the commitment, challenge and response used by the Sigma extractor. Equality is with the fork of the stable signature replay."
+}

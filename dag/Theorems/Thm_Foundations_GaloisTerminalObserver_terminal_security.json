@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisTerminalObserver.terminal_security",
+  "title": "Physical PRP cost of the terminal GCM tag trial",
+  "statement": "Compare the probability of accepting the final submitted tag after adaptive encryption in the real and permutation experiments."
+}

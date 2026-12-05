@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrFork.fork_uniform",
+  "proof_type": "prove",
+  "explanation": "A single polynomial bounds the OR extractor dispatcher for arbitrary component machines."
+}

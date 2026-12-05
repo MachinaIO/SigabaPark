@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelCacheCapacity.bounded_lazy_game",
+  "title": "Message-count cap for the native PMAC outer cache",
+  "statement": "The actual capped cache transition needs just Q slots for a Q-message PMAC program and is exactly distributed as one eager outer function."
+}

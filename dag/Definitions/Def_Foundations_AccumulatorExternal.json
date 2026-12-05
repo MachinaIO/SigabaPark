@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AccumulatorExternal",
+  "title": "Binding adapter for external accumulator openings",
+  "description": "Keeps the challenge modulus while the forger runs, then reconstructs the internal routing format from a commitment, message and two witnesses. The public hash machine evaluates the original message.",
+  "tags": [
+    "foundations",
+    "accumulator",
+    "reduction"
+  ]
+}

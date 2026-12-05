@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaRelayInstances",
+  "title": "Common Sigma simulator interface",
+  "description": "The RSA and homomorphism simulators satisfy the generic canonical packet and width laws.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

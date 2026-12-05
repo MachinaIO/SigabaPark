@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_available_partner_invariant",
+  "title": "OnlineTTP public partner availability under interleaving",
+  "statement": "Each outstanding public address identifies a previous fresh and unlinked compatible record. Updating on a new session preserves the invariant, including repeated issuer indices."
+}

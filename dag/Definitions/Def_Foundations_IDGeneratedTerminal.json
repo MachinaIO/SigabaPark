@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedTerminal",
+  "title": "Register readout after public generation of the initial transcript bank",
+  "description": "One machine receives the public game input, keeps the resulting state during all adversarial calls, and returns the final registers after halt or timeout.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

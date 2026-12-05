@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CounterCheck.online_verify", "proof_type": "prove", "explanation": "Prepare the guessed token and old state, run the prover on the state with a carry tape, unframe the result and compare. Select the correct private state in the final branch."}

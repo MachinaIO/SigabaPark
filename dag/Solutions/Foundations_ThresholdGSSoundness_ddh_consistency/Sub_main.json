@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSSoundness.ddh_consistency", "proof_type": "prove", "explanation": "With exact DDH validation the probability that any adversarial trial produces inconsistent unblamed openings is zero."}

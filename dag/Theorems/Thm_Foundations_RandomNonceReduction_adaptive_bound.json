@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RandomNonceReduction.adaptive_bound",
+  "title": "CPA security of randomized derived-key encryption",
+  "statement": "Theorem 5.2 interactive bound for the compiled cipher against adaptive native adversaries, with explicit PRF and single-challenge programs and finite birthday term."
+}

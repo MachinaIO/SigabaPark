@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportExpand",
+  "title": "A bounded re-entrant PRF evaluator expands a single secret seed into its ordered table of fixed-width words",
+  "description": "A bounded re-entrant PRF evaluator expands a single secret seed into its ordered table of fixed-width words.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

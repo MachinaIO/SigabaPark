@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.certified_sg_verifier_extraction",
+  "proof_type": "prove",
+  "explanation": "A native accepting subgroup forgery at a fresh nonce yields the d-CDH target."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdDec.impl_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the independent key generator, share-and-encrypt loop, associated-data checking server and tagged reconstruction machine. Apply their distributional laws and common polynomial cost bound."}

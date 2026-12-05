@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MACChallengeIDVerificationPort",
+  "title": "MAC verification-query forwarding",
+  "description": "Logs are honored for repeats, the key-independent guard enforces the public cutoff, and an admitted fresh pair updates the actual MAC verification-oracle win flag.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

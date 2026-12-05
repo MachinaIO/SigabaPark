@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeSenderOutput",
+  "title": "Subset-cover sender output framing",
+  "description": "Associates public cover labels with the wrapped keys and emits the framed header and encrypted body.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_BoundedSecurity", "title": "Uniform NMAC security from bounded-answer reductions", "description": "Derives the original security parameters using the bounded collision law and the ordinary cascade reduction.", "tags": ["foundations", "nmac", "reduction"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionOracle.client_bound",
+  "proof_type": "prove",
+  "explanation": "Compile the distinct identifier schedule into the standard PRF oracle machine. Charge the supplied session simulator and encoding machine, identify both output laws, and apply PRF security and the session hybrid."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_KeyedMachineCompose",
+  "title": "Concrete clock-and-description loss for hash-then-PRF",
+  "description": "Each fixed hash key gives a deterministic forwarding program. Coin fixing the original machine bounds the independent ideal transcript by its clock; the key average charges one uniform bound for the base PRF.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

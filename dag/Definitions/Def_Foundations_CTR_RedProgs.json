@@ -1,0 +1,1 @@
+{"name": "Foundations_CTR_RedProgs", "title": "Randomized counter mode: reduction tape programs", "description": "Tape programs of the PRF-adversary handler routines of the counter-mode reduction (parsing, block counters, XOR).", "tags": ["implementation", "foundations", "symmetric-encryption"]}

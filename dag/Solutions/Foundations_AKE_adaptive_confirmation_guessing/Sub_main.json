@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_confirmation_guessing",
+  "proof_type": "prove",
+  "explanation": "Adaptive confirmation guessing using the underlying AKEConfirmation theorem."
+}

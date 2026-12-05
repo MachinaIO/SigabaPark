@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumUnits",
+  "title": "SubsetSumUnits",
+  "description": "Inversion for moduli coprime to every nonzero guess difference.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

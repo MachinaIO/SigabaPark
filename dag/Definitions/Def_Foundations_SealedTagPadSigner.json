@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagPadSigner",
+  "title": "Seal an external pad with real local MAC evaluation",
+  "description": "Charge and evaluate the MAC on the actual message, mask the message and signature, and return the exact ciphertext and replay record.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

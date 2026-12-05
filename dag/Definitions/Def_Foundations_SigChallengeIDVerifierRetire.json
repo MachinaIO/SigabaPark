@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDVerifierRetire",
+  "title": "Serialized verifier retirement",
+  "description": "Scans the fixed-width challenge rows and closes the selected verifier continuation.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

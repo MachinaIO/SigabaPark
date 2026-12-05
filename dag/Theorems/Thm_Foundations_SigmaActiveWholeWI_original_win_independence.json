@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveWholeWI.original_win_independence",
+  "title": "Witness independence for the terminal bit of the original active game",
+  "statement": "The private key is used only before begin. The saved configuration then resumes with the public verifier, with its original unused source bits."
+}

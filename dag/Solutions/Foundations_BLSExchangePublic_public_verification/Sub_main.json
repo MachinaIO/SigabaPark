@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSExchangePublic.public_verification",
+  "proof_type": "prove",
+  "explanation": "Apply the verified BLSExchangePublic.accepted law to the parameters of the statement."
+}

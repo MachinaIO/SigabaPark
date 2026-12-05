@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAExchange",
+  "title": "RSA trapdoor key exchange",
+  "description": "Composes the bounded RSA sampler and inversion machines with the three key-exchange machines. Includes transcript law, agreement, setup cost, protocol cost and reconstruction security.",
+  "tags": [
+    "foundations",
+    "key-exchange",
+    "rsa"
+  ]
+}

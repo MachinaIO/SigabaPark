@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDResponseJournal",
+  "title": "Signing journal projection",
+  "description": "Relates the primitive signing log to the identification response and preserves it on unrelated channels.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

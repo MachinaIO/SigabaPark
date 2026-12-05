@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.list_decoder_machine",
+  "proof_type": "prove",
+  "explanation": "Uniform candidate reconstruction and verification machine with runtime weights and explicit cost (Section 3.7.2)."
+}

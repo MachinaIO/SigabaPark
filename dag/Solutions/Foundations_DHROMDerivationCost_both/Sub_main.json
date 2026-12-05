@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMDerivationCost.both",
+  "proof_type": "prove",
+  "explanation": "Uniform cost of static and forward-secure ROM derivation machines. The fixed polynomial covers arithmetic, every framing and register operation, the final oracle submission and both machine descriptions."
+}

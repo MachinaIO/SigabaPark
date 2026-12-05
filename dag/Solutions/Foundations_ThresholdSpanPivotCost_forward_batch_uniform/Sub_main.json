@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPivotCost.forward_batch_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform constants bound the clock and machine description of the prepared pivot batch by a polynomial in field width, packet length, and the number of cells."
+}

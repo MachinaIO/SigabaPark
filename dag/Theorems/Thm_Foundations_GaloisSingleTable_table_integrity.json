@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisSingleTable.table_integrity",
+  "title": "Adaptive GCM forgery bound for one random block primitive",
+  "statement": "Realize the adaptive GCM integrity experiment from a single uniform 128-bit primitive table and bound forgery success."
+}

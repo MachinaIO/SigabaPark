@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateEvolution",
+  "title": "Preservation of private verifier widths",
+  "description": "Every local opening samples both outputs from the first verifier. Retiring a session only erases a saved word, irrespective of the second verifier's verdict.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

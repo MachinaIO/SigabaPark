@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaConstraints",
+  "title": "SigmaConstraints",
+  "description": "Equivalent ciphertext, bit, polynomial, circuit and range relations in prime-field exponent coordinates.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

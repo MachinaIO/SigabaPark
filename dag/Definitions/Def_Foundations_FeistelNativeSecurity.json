@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelNativeSecurity",
+  "title": "Concrete native Luby\u2013Rackoff bound and sufficient uniform bit levels",
+  "description": "Concrete native Luby\u2013Rackoff bound and sufficient uniform bit levels.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

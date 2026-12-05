@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrClosed.protocol_uniform",
+  "title": "Native OR composition with a uniformly bounded implementation",
+  "statement": "The five native algorithms implement a Sigma protocol on the disjoint union of witnesses and paired statements, with arbitrary-transcript special soundness and exact special HVZK."
+}

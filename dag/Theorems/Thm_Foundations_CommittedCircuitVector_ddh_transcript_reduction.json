@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CommittedCircuitVector.ddh_transcript_reduction",
+  "title": "Committed multiplication gates under vector DDH",
+  "statement": "Section 20.4.3. The honest and simulated committed-circuit transcripts induce exactly the real and random vector-DDH distinguishing experiments with an explicit test."
+}

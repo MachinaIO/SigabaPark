@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ShannonSecrecy",
+  "title": "Characterizations of perfect secrecy and the Shannon lower bound",
+  "description": "Finite key fibers, ciphertext event tests, independence under message priors and a cardinality bound for correct Shannon ciphers including the bounded machine model.",
+  "tags": [
+    "foundations",
+    "perfect-secrecy"
+  ]
+}

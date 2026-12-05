@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSBatchTraceExecution",
+  "title": "Coupled signed ElGamal batch decryption on an ordered ROM trace",
+  "description": "Both decryptors process the same submitted words and share every verifier lookup, including repeated points. After the trace is sampled, decryption can be performed on its vector of challenges without further oracle calls. For covered in-domain accepted ciphertexts the actual retained records suffice; the only remaining disagreement is a fresh acceptance with loss m/2^ell.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

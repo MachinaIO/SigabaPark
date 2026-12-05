@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIndexedClock.indexed_retry_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial cost of identifying each session in the adaptive replay queue."
+}

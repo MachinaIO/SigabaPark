@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagHybrid.ideal_transcript",
+  "title": "Exact adaptive tag-replacement hybrid in Theorem 9.3",
+  "statement": "In the ideal-pad experiment, replacing all unselected tags by zeroes preserves the entire joint distribution of the machine output, ciphertext transcript and selected tag, with zero bit-cost overhead on the adversary."
+}

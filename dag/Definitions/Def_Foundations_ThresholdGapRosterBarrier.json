@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdGapRosterBarrier",
+  "title": "Gap Roster Barrier",
+  "description": "Fixed thresholds give a bound for every raw adversary. The exact full-threshold count also rules out a uniform polynomial upper bound for the number of branches of this particular roster enumeration.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

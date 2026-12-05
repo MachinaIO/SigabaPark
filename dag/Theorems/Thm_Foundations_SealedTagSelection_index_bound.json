@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagSelection.index_bound",
+  "title": "The fixed-index guessing loss in equation (9.15)",
+  "statement": "For any adaptive transcript law the nonreplay forgery score assigned to the first matching IV among Q encryption records is bounded by Q times a single fixed-index score."
+}

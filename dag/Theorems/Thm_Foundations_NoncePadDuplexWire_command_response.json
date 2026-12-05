@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadDuplexWire.command_response",
+  "title": "Nonce Pad Duplex Wire command response",
+  "statement": "A single wire format selects tag generation or verification while forwarding the same nonce and message to the pad backend."
+}

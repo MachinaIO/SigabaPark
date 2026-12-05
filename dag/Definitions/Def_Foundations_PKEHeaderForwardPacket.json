@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderForwardPacket",
+  "title": "Ordinary CCA encryption packet for a fixed header",
+  "description": "Build the two source challenger message fields from a valid three-field header query and retain the header across a forwarded call.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

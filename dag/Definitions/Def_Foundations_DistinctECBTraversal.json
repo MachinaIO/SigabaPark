@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBTraversal",
+  "title": "Clocked traversal of a whole-block ECB message",
+  "description": "Clocked traversal of a whole-block ECB message.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

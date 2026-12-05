@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHAdaptiveAddresses",
+  "title": "RSAFDHAdaptiveAddresses",
+  "description": "Each public ROM answer in ordinary RSA-FDH is exactly the signing slice or its independent complementary coordinate, including overlength inputs.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

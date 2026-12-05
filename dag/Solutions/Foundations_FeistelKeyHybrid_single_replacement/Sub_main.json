@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelKeyHybrid.single_replacement",
+  "proof_type": "prove",
+  "explanation": "At any designated position a single ordinary PRF challenger compares a keyed round and a random round. The other two rounds use independently sampled keys fixed by averaging."
+}

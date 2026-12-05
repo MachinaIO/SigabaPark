@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.layer_distribution",
+  "title": "Independent layer labels for conditioned triple encryption",
+  "statement": "For a fixed standard permutation, independent random labels on three layers induce the same permutation triple distribution as two independent permutations and a third chosen to complete their product."
+}

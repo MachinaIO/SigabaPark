@@ -1,0 +1,1 @@
+{"name": "Foundations.PRGPar.parallel_secure_uniform", "title": "Uniform parallel PRG composition", "statement": "One absolute polynomial in the public lengths bounds both generator cost and hybrid reduction overhead, with sixth-power dependence on the base generator cost."}

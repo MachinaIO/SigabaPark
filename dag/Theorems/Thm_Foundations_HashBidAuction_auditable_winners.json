@@ -1,0 +1,1 @@
+{"name": "Foundations.HashBidAuction.auditable_winners", "title": "Winners of the hash-commitment auction", "statement": "Section 8.12. On a fixed posted board the public tally discards absent and invalid openings. A bidder/bid pair appears among the winners exactly if it was validly opened and is at least as large as every valid opening."}

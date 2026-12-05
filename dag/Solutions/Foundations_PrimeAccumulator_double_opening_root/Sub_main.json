@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PrimeAccumulator.double_opening_root",
+  "proof_type": "prove",
+  "explanation": "Raise the candidate to p and substitute the two verification equations."
+}

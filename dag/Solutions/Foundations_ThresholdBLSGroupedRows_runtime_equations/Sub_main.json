@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupedRows.runtime_equations", "proof_type": "prove", "explanation": "The selected owner bitmap produces the ordered equations for all and only the owners selected at runtime."}

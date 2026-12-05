@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RainbowTable.sharp_online_match_count",
+  "proof_type": "prove",
+  "explanation": "For an actual positive-length precomputed table all m online endpoint queries can match every retained row, even for distinct row starts."
+}

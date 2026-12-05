@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.physical_slot_retirement",
+  "proof_type": "prove",
+  "explanation": "Relates allocation and retirement to the optional continuations in the actual prover and verifier lists."
+}

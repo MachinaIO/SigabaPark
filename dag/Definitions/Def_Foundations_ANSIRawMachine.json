@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ANSIRawMachine",
+  "title": "Padded and truncated ECBC on raw words, Boneh\u2013Shoup \u00a76.9",
+  "description": "Both keyed block evaluators are supplied at the native block interface. The 10-star encoding always appends its marker, including on aligned inputs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

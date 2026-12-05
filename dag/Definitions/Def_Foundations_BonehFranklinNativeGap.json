@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinNativeGap",
+  "title": "Boneh Franklin Native Gap",
+  "description": "The native adaptive privacy probability splits exactly into the uniform-key cipher endpoint and two clock-scaled signed gaps.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

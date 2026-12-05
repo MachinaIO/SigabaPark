@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPRetainedChallenge.guarded_honest_to_hit", "proof_type": "prove", "explanation": "From any adaptive cache, compare the honest guarded OAEP pad to a message-independent challenge keeping its right-mask binding and charge prior collisions and subsequent seed-mask reads."}

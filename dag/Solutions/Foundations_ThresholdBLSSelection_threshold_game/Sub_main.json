@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelection.threshold_game", "proof_type": "prove", "explanation": "Threshold BLS preserves the ordinary forgery game for a probabilistically selected unauthorized coalition."}

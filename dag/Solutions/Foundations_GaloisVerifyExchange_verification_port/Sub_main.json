@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisVerifyExchange.verification_port",
+  "proof_type": "prove",
+  "explanation": "One native primitive transaction computes and compares the submitted authentication tag."
+}

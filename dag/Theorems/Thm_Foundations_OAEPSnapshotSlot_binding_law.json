@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPSnapshotSlot.binding_law", "title": "Native indexed single-run hash binding", "statement": "The extractor produces the indexed tagged address and raw reply from the same client run, with the empty default outside the table."}

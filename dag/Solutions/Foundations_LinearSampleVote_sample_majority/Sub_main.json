@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.LinearSampleVote.sample_majority",
+  "proof_type": "prove",
+  "explanation": "Lemma 4.3. A single tape machine scans both public masks on every raw pair and decides the majority with ties going to false. Its success probability is at least one minus exp of negative t epsilon squared over two."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignaturePorts","title":"Assembled one-channel signature forwarding family","description":"Uses one padded workspace for all four driver operations, with exact initialization, setup, authorized or rejected signing and truncated final-submission laws.","tags":["threshold","signature","machines"]}

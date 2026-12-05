@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQProverCost",
+  "title": "Uniform RSA inversion cost",
+  "description": "Uniform RSA inversion cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

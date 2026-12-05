@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialDriver.trial_cost",
+  "title": "Full physical MAC trial cost",
+  "statement": "Bound both handlers, shared tapes, clocked capture, real signing port and terminal extraction with a public cost independent of the MAC key."
+}

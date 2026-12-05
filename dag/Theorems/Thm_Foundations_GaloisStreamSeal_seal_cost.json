@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisStreamSeal.seal_cost",
+  "title": "Uniform cost of the runtime GCM sealing machine",
+  "statement": "Charge the mask split, payload XOR, framed continuation, real GHASH and prefix truncation."
+}

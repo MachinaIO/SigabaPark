@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_verifier_open",
+  "proof_type": "prove",
+  "explanation": "Both active-game variants have their actual verifier-open law on the full serialized state, including permission checks and uniform challenges."
+}

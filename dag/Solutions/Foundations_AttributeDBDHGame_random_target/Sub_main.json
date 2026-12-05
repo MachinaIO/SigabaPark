@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AttributeDBDHGame.random_target",
+  "proof_type": "prove",
+  "explanation": "Apply the verified AttributeDBDHGame.ideal_game law to the parameters of the statement."
+}

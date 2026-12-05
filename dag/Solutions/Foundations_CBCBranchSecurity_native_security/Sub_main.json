@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCBranchSecurity.native_security",
+  "proof_type": "prove",
+  "explanation": "Native block PRF reduction for pathwise prefix-free CBC (Theorem 6.3)."
+}

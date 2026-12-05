@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateFoldMachine.adaptive_rows_law",
+  "title": "Aggregate BLS adaptive row fold",
+  "statement": "The bounded tape loop consumes aligned rows and realizes the adaptive reference distribution on the shared dictionary, curve correction and count."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceCounterGame",
+  "title": "Adaptive ideal nonce-counter game",
+  "description": "Random-function evaluations at disjoint nonce counter ranges induce independent pad rows. Shows exact equality of left and right experiments with length checks, fresh nonce tracking and arbitrary adaptive queries.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

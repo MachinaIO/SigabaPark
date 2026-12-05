@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrGood",
+  "title": "Special soundness for two tagged OR responses",
+  "description": "Distinct accepting challenges with a common stored public prefix yield a valid witness in the support of every run of the concrete extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

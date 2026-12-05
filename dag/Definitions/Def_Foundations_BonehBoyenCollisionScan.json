@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenCollisionScan",
+  "title": "Boneh Boyen Collision Scan",
+  "description": "One fixed journal position recovers any colliding signature among Q entries with at most linear loss in Q and explicit clock cost.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

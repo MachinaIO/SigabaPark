@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.closed_signing_trace",
+  "title": "Closed signing trace",
+  "statement": "The closed machine loads the runtime public and signing key words and emits the raw forgery and chronological journal of the adaptive native client."
+}

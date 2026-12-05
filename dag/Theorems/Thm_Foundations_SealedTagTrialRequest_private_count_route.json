@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialRequest.private_count_route",
+  "title": "Route a raw encryption request at the private admission count",
+  "statement": "The request machine sends the selected message or an invalid dummy and retains the admission decision and prequery histories for postprocessing."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HORSTFrontierFinder.compact_collision_extraction", "proof_type": "prove", "explanation": "A recursive compact frontier proof extractor returns colliding pairs at the first inconsistent parent."}

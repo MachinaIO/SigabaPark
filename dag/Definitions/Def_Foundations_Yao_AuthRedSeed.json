@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedSeed","title":"Compact joint sampling for Yao authenticity","description":"The existing polynomial seed and cached gate replies reproduce the joint law of the adversary view and the honest keys retained for the final authenticity test, including across adaptive queries.","tags":["foundations","garbling","reductions"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHNativeCost",
+  "title": "FDHNativeCost",
+  "description": "Uniform transition-table and running-time bounds for the FDH wrapper.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

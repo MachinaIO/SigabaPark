@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSGuestCandidate.reduction_uniform",
+  "title": "Total native candidate parser for the ROM guest and online verifier",
+  "statement": "The guest emits a message or statement paired with a two-field proof. The tape checks the complete byte string after nested decoding. It returns three framed fields on success and an empty word on every malformed input, including suffixes. The same parser serves fixed-coin signature replay and online soundness."
+}

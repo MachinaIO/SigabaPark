@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateTransition",
+  "title": "Fresh and retired local verifier slots",
+  "description": "The local request includes a slot index, the private bank and the raw verifier request. Finishing requires a canonical zero handle and a live entry.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

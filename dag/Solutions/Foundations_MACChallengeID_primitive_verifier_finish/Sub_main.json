@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.primitive_verifier_finish",
+  "proof_type": "prove",
+  "explanation": "Applies the session verification cutoff, records the first successful impersonation and accounts for the MAC verification-oracle win bit."
+}

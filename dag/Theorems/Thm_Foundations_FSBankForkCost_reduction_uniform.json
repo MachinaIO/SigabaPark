@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSBankForkCost.reduction_uniform",
+  "title": "Uniform cost of the signing-bank and fork-controller tape in the ROM",
+  "statement": "The constants absorb serialization of the whole sampled signing bank, fresh private coins, both challenge vectors and both copies of the guest program. The cost of the supplied simulator and replay guest is explicit."
+}

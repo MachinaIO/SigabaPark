@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_RedOuter","title":"The first nest hybrid key sampler","description":"Fetches the inner key from the top oracle and samples the outer key by evaluating the bottom compression machine on the IV and a uniform block.","tags":["foundations","hmac","machines","reduction"]}

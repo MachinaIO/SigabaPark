@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMParallelCCA.batchHop_uniform",
+  "title": "One batch replacement in the parallel 1CCA ROM game",
+  "statement": "A public-key-only batch simulator within joint error ε of real batch decryption changes the entire parallel 1CCA experiment by at most ε for either challenge bit. A second batch is rejected."
+}

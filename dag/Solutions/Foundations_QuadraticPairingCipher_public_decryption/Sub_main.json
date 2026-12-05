@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.QuadraticPairingCipher.public_decryption",
+  "proof_type": "prove",
+  "explanation": "Apply the verified QuadraticPairingCipher.decoded law to the parameters of the statement."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketJournal",
+  "title": "Replacing decryption of issued OnlineTTP tickets by a private journal",
+  "description": "Each genuine TTP issuance records the sampled key under both authenticated ticket tuples and the recipient's long-term credentials. Repeated tuples and coincident roles are allowed. Correctness implies every successful journal lookup returns precisely the key that the genuine recipient would obtain.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

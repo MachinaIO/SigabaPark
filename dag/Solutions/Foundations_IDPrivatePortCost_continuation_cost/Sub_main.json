@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivatePortCost.continuation_cost",
+  "proof_type": "prove",
+  "explanation": "The budget includes the input capacity, number of verifier slots, parameter word and verifier machine. The polynomial is independent of their values."
+}

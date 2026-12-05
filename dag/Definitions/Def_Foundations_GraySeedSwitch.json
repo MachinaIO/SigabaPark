@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GraySeedSwitch",
+  "title": "Adaptive switching for the hidden Gray-mask seed",
+  "description": "Adaptive switching for the hidden Gray-mask seed.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

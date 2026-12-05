@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShannonSecrecy.prior_independence",
+  "proof_type": "prove",
+  "explanation": "Perfect secrecy and independent ciphertexts (Theorem 2.4)."
+}

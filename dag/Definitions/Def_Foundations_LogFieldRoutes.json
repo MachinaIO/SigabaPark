@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_LogFieldRoutes",
+  "title": "Tape routing for the discrete-log solver",
+  "description": "Bounds and output laws for preserving the challenge, preparing the verifier and the scalar correction, and returning the empty failure word on rejection.",
+  "tags": [
+    "foundations",
+    "discrete-logarithm"
+  ]
+}

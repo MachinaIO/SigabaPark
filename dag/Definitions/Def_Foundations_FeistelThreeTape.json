@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FeistelThreeTape",
+  "title": "Three-round Feistel block cipher with inverse and cost",
+  "description": "Three-round Feistel block cipher with inverse and cost.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

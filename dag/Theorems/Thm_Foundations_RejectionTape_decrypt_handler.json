@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionTape.decrypt_handler",
+  "title": "Compiled rejection handler for fresh and replayed decryption requests",
+  "statement": "The six-tape decryption handler realizes the replay-dependent reply against every host while preserving the log and host state, with explicit time and state bounds."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveRowWriter.native_row",
+  "proof_type": "prove",
+  "explanation": "Encode the earliest reached stopping position as a fixed-width row with the original saved record."
+}

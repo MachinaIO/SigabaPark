@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_EvalRequest","title":"Point-and-permute evaluator row request construction","description":"The routed tokens select a table row by their head bits. A deterministic polynomial-cost tape program strips those bits and constructs both PRF requests at the gate-number and row domain-separated points.","tags":["foundations","garbling","machines"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorState.journal_capacity",
+  "title": "Verification Selector State journal capacity",
+  "statement": "Remaining selection slots bound the maximum serialized history growth."
+}

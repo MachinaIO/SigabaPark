@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPHitHardness", "title": "Asymptotic hardness of OAEP transcript hits", "description": "Partial and full one-way security imply negligible transcript-hit probability for polynomial native clients through explicit clocked extractors.", "tags": ["foundations", "rom", "encryption"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedCommitTape.raw_commitment_routing", "proof_type": "prove", "explanation": "A bounded raw tape program routes exactly the chosen legal message to the native TCR challenger and uses an out-of-domain dummy elsewhere."}

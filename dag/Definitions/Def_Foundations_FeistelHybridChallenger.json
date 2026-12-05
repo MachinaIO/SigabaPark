@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelHybridChallenger",
+  "title": "Adaptive three-channel Feistel challenger",
+  "description": "Adaptive three-channel Feistel challenger.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

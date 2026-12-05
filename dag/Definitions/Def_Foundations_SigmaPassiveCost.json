@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaPassiveCost",
+  "title": "SigmaPassiveCost",
+  "description": "Uniform cost of the complete four-to-three-channel simulated Sigma transcript relay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

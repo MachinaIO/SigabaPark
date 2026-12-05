@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ChaumPedersen.spec_of_laws",
+  "title": "ChaumPedersen spec of laws",
+  "statement": "Completeness, extraction and statistical special HVZK under the five implementation laws, with exact implementation cost and no assumption premises."
+}

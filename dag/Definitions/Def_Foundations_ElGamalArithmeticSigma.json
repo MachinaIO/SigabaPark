@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ElGamalArithmeticSigma",
+  "title": "Sigma proofs for encrypted arithmetic",
+  "description": "Specialize the finite gate protocol to encrypted Diffie\u2013Hellman triples, idempotent bits and arbitrary public polynomials, with language equivalences.",
+  "tags": [
+    "foundations",
+    "zero-knowledge"
+  ]
+}

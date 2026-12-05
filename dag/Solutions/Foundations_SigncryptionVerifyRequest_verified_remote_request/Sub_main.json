@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionVerifyRequest.verified_remote_request", "proof_type": "prove", "explanation": "Signature-checked forwarding of a cross-sender decryption request"}

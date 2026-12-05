@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSProofNamespace.externalGame", "proof_type": "prove", "explanation": "Domain-separated encryption and validation leave arbitrary share-proof oracle programming local to the reducer, with zero external synchronization loss."}

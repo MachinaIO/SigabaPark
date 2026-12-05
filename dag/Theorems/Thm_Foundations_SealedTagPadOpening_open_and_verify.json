@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadOpening.open_and_verify",
+  "title": "Verify the actual MAC under the externally supplied counter pad",
+  "statement": "A physical terminal machine unmasks the payload, splits the tag, checks message admission and runs the component MAC verifier."
+}

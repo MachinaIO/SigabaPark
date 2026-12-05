@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBHybrid",
+  "title": "Interactive ECB permutation hybrid",
+  "description": "Relates the compiled real cipher to the real block-function hybrid and proves equality of the ideal branches for arbitrary interactive adversaries.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

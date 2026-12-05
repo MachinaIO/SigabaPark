@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteExchange",
+  "title": "One-channel transaction with sampled reply processing",
+  "description": "Prove the compiled machine-external-oracle-machine transaction law with an admission-specific request and sampled reply processing.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

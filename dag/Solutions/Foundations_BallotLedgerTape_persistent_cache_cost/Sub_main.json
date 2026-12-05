@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotLedgerTape.persistent_cache_cost",
+  "proof_type": "prove",
+  "explanation": "Apply the verified tape lemma to the specified inputs."
+}

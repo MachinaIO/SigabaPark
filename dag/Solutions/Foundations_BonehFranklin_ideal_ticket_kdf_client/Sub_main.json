@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.ideal_ticket_kdf_client",
+  "proof_type": "prove",
+  "explanation": "The ideal DBDH stopped game exactly equals the real header-key hybrid with its full adaptive postchallenge client."
+}

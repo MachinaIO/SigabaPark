@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDCheckedRegisters",
+  "title": "Native verifier fields in the register bank",
+  "description": "The public verification key lives in the saved state. A malformed request selects an unused row. The dummy challenge for an unused row has the same width as every real challenge supplied to the native verifier.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAUnitLift.lossless_reduction",
+  "title": "Lossless concrete reduction for unstructured RSA inversion",
+  "statement": "For every admissible RSA parameter with a nonempty prime-pair distribution, every unit inverter gives a full-residue inverter with at least its success probability. The explicit numeric bound on its clock and description gives a concrete bound under k-bit RSA hardness."
+}

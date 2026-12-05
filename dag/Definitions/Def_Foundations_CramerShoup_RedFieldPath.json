@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedFieldPath","title":"Tape projections for the packed reductions","description":"A bounded tape program follows a fixed sequence of frame projections, preserves every other register and clears its scan workspace.","tags":["foundations","cramer-shoup","reductions"]}

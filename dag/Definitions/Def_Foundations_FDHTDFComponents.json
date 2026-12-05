@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHTDFComponents",
+  "title": "TDF and shared-ROM components of full-domain hash",
+  "description": "Signing and verification as calls to the actual trapdoor permutation machines and the shared ROM derivation machine.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle"
+  ]
+}

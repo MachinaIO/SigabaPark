@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherPredictions.roulette",
+  "proof_type": "prove",
+  "explanation": "Every wager against independent encrypted dummy data wins with probability eighteen over thirty-seven (Theorem 2.9)."
+}

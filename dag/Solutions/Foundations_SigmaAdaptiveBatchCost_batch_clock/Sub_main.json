@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveBatchCost.batch_clock",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial clock for the whole adaptive batch frontend and bounded retry queue."
+}

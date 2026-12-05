@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacyInline.adaptive_cipher_host",
+  "proof_type": "prove",
+  "explanation": "The physical one-channel cipher observer simulates admission, local signing, replay checking and the original clock against any bounded neutral host."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_CIFinal", "title": "B_mac as an explicit machine with the reduction law", "description": "sruns_ciMain, law_ciMain (the emulated challenger EtM.ciEmu with E(k_e, .)), machCI A = fwdMachine Hf (Fetch.fetch A) [] Q L and ciReductionLaw_machCI: EtM.CIReductionLaw holds.", "tags": ["reduction", "foundations", "authenticated-encryption", "turing-machines"]}

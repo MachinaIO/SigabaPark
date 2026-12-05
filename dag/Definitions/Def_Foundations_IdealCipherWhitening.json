@@ -1,0 +1,1 @@
+{"name": "Foundations_IdealCipherWhitening", "title": "Key whitening with a public ideal cipher", "description": "EX is modeled by conjugating one secret-key permutation with input/output translations. Independent full permutation families, two correlated pads, and separate bidirectional query budgets are explicit.", "tags": ["foundations", "block-cipher", "ideal-cipher"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.uniform_partner_step",
+  "proof_type": "prove",
+  "explanation": "Uniform partner step using the underlying AKEUniformPartner theorem."
+}

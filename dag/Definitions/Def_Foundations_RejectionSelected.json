@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionSelected",
+  "title": "CI selected-message query on six tapes",
+  "description": "Read either plaintext of a canonical left-or-right pair, query the CI host and record the reply. Bound the compiled clock and state count.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

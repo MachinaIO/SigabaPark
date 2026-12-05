@@ -1,0 +1,1 @@
+{"name": "Foundations.HybridROMNative.simulator_cost", "title": "Uniform cost of output-preserving native ROM simulation", "statement": "The closed simulator handles the entire adaptive client and has polynomial cost in both oracle bounds and client cost."}

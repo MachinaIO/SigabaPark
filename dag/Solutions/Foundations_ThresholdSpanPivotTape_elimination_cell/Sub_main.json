@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPivotTape.elimination_cell",
+  "proof_type": "prove",
+  "explanation": "The clocked four-instruction modular program computes each column of a row update for a nonzero pivot."
+}

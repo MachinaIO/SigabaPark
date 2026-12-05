@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionAEAdversary.confidentialityExperiment",
+  "title": "The selected-pair six-port ROM hybrid reproduces the AE confidentiality experiment with a single or reusable challenge, preserving the issued-ciphertext log",
+  "statement": "The selected-pair six-port ROM hybrid reproduces the AE confidentiality experiment with a single or reusable challenge, preserving the issued-ciphertext log."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSExchangeSimulation.unchecked_escrow_failure",
+  "proof_type": "prove",
+  "explanation": "Apply the verified BLSExchangeSimulation.unchecked law to the parameters of the statement."
+}

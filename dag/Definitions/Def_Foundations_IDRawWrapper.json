@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRawWrapper",
+  "title": "A total whole-run wrapper for runtime initialization",
+  "description": "The raw state consists entirely of words. The cost of the postprocessors bounds any output or next state, even on an input outside the protocol language.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

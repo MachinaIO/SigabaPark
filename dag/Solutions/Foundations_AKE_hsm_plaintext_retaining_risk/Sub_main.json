@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.hsm_plaintext_retaining_risk",
+  "proof_type": "prove",
+  "explanation": "Hsm plaintext retaining risk using the underlying AKEHSMInstruction theorem."
+}

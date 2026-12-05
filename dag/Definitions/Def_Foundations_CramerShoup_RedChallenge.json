@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedChallenge","title":"Hashing and authenticating the DDH challenge on tape","description":"The polynomial-cost machine computes the authentication tag and KDF input while preserving the public key, private state and challenge coordinates. The tag law holds for all exponents.","tags":["foundations","cramer-shoup","reductions"]}

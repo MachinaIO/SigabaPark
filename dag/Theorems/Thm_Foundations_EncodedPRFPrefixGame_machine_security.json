@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.EncodedPRFPrefixGame.machine_security",
+  "title": "Concrete prefix-free encoding reduction (Theorem 6.8)",
+  "statement": "Any injective, valid prefix-free encoding given by a clean tape program converts native prefix-free bit security into ordinary PRF security up to the explicit uniform cost factor."
+}

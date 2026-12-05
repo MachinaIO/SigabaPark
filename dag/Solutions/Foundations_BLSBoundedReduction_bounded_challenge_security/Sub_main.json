@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSBoundedReduction.bounded_challenge_security",
+  "proof_type": "prove",
+  "explanation": "For bounded mark and mask samples, the BLS forgery probability scaled by the survival factor is at most 2.72(Q+1) times online co-CDH acceptance."
+}

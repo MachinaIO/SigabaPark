@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedSignatureTape", "title": "Tape signers for ordinary and enhanced target-collision compression", "description": "A costed tape signer for randomized TCR and enhanced TCR compression; the salt is sampled privately and carried through the hash and signature calls.", "tags": ["foundations", "cryptography", "signatures"]}

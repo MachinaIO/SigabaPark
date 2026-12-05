@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplaySelectedQueue.extractor_uniform",
+  "title": "Extractor uniform",
+  "statement": "Clocked native multi-session replay using fixed-width recorder and extractor interfaces, with a uniform total machine cost and cutoff bound for arbitrarily correlated selections."
+}

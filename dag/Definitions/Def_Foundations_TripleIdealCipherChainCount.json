@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherChainCount",
+  "title": "Counting adaptive three-chain transcripts in a uniform permutation family",
+  "description": "Counting adaptive three-chain transcripts in a uniform permutation family.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

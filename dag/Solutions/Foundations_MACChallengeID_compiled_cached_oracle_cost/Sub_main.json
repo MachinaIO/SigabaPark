@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.compiled_cached_oracle_cost",
+  "proof_type": "prove",
+  "explanation": "Bound the cost of the entire compiled MAC adapter by its input-machine cost, clock, signing clock and cutoff."
+}

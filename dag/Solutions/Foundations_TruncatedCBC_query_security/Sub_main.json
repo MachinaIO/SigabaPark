@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TruncatedCBC.query_security",
+  "proof_type": "prove",
+  "explanation": "Injective input padding and restriction to the first w output bits preserve the adaptive ECBC PRF bound, including w=0."
+}

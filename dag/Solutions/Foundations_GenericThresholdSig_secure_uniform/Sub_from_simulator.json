@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdSig.secure_uniform", "proof_type": "prove", "explanation": "Proof sketch reducing the end-to-end bound to the open uniform simulator-existence theorem. The transfer preserves its common coefficient and degree."}

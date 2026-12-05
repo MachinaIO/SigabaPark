@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericThresholdDecC.correct", "proof_type": "prove", "explanation": "Canonicalization preserves honest tagged messages, so threshold reconstruction returns the shared plaintext."}

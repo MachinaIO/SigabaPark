@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePost",
+  "title": "Aggregate terminal extraction from the raw submitted output",
+  "description": "Connects raw vector parsing, shared-table iteration, unary multiplicity conversion and final curve extraction on every accepted raw aggregate output.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

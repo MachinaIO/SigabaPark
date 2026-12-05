@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDirectBridge.physical_coupling",
+  "proof_type": "prove",
+  "explanation": "The actual direct-game adversary and stopped tape machine have a joint prefix distribution dominating every successful serialized response."
+}

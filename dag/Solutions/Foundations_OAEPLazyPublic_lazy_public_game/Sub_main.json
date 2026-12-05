@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPLazyPublic.lazy_public_game", "proof_type": "prove", "explanation": "The original-public comparison can be interpreted directly against one lazy ROM with the exposed query log and ciphertext replay list."}

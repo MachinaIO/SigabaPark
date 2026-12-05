@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.local_journal_insertion",
+  "title": "Local journal insertion",
+  "statement": "Realize insertion and membership as forwarding routines on the serialized MAC host journal."
+}

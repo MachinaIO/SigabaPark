@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSPostTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The explicit tape program decodes a nested conversation and returns the proof, framed hash address, and programmed challenge with a uniform quadratic cost bound."
+}

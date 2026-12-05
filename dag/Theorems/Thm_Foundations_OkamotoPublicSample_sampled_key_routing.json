@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoPublicSample.sampled_key_routing",
+  "title": "The source receives only the sampled public representation and base while the caller retains the private coordinates",
+  "statement": "The source receives only the sampled public representation and base while the caller retains the private coordinates."
+}

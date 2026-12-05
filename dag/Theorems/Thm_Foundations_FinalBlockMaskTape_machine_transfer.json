@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FinalBlockMaskTape.machine_transfer",
+  "title": "Compiled final-block mask forwarding",
+  "statement": "The six-tape program preserves the input and all scratch tapes. Its compiled forwarding reduction has an explicit cost and exact reply and state distribution."
+}

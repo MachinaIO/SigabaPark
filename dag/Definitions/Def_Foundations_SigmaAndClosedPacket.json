@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndClosedPacket",
+  "title": "Checked five-algorithm AND implementation",
+  "description": "The verifier validates exact nesting, branch widths and header before applying both source machines. A uniform polynomial bounds the entire checked implementation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

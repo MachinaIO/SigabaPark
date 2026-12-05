@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ShamirRoutes",
+  "title": "Bounded tape routing for Shamir extraction",
+  "description": "Five deterministic routing machines pass runtime operands among modular inverse, product, exact division, and two signed powers. Each routing cost is quadratic in the combined widths.",
+  "tags": [
+    "foundations",
+    "number-theory",
+    "machine"
+  ]
+}

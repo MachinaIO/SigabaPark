@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeTag.whole_message",
+  "title": "Runtime PMAC whole-message machine",
+  "statement": "A message-independent tape machine reads occupied indexed field elements, computes the masked addresses and tag, and handles empty and full payloads."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOneDelivery",
+  "title": "AKE1 faithful delivery through the concurrent session handler",
+  "description": "The responder's key is sampled inside the actual handler. Every reply in support finishes the intended responder, and delivering the transmitted word to the waiting initiator terminates with the same key and the reciprocal ID.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

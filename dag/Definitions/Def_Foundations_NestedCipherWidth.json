@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NestedCipherWidth",
+  "title": "NestedCipherWidth",
+  "description": "Fixed-width encryption discharges the computational nested-encryption legality condition at every inner depth.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

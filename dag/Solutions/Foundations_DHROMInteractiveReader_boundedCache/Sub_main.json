@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMInteractiveReader.boundedCache",
+  "proof_type": "prove",
+  "explanation": "The native mixed-port ROM implementation preserves the joint law of arbitrary stateful decision replies and terminal log reads."
+}

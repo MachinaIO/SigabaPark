@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrHonest.first_move",
+  "proof_type": "prove",
+  "explanation": "A fair-bit honest OR first move supports either witness branch and saves the simulated share and both branch states privately."
+}

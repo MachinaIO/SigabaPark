@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BLSReference.reference_challenger_bound",
+  "proof_type": "prove",
+  "explanation": "For every finite encoded message space and two-port machine forger, the BLS forgery probability is at most 2.72(Q+1) times the success of the reference solver with exact internal sampling on the certified co-CDH instance distribution."
+}

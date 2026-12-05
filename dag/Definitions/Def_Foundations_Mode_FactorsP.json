@@ -1,0 +1,1 @@
+{"name": "Foundations_Mode_FactorsP", "title": "Uniform CBC and CTR forwarding coefficients", "description": "Bounds the state count and clock of the IV sampler, parser and repeated block handlers and the original named reduction factors.", "tags": ["foundations", "cipher", "cost"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OfflineSignatureTape.offline_machine_cost", "title": "Offline machine cost", "statement": "A concrete bounded tape program generates a fresh one-time signing pair and certifies its public key, with exact token law and uniform resource bound."}

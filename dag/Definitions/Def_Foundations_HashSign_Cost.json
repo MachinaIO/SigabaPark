@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_Cost", "title": "Hash-and-sign machines: cost", "description": "The cost of the hash-and-sign machines is at most K (cost S + cost H)^16; proves Foundations.HashSign.impl_exists_poly.", "tags": ["construction", "foundations", "signature", "hash", "machines"]}

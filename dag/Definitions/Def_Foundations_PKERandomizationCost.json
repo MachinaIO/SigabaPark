@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKERandomizationCost",
+  "title": "Uniform cost of the deterministic public encryption attack",
+  "description": "The §11.3.1 attacker's full transition table and worst-case clock have a uniform polynomial bound in the implementation and transcript lengths. With the lengths fixed, a claimed security level exceeding this budget is impossible.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisReservedSecurity",
+  "title": "Real GCM privacy with all nonempty IVs",
+  "description": "Adaptive distinguishing advantage is bounded by a real PRP gap, a switching loss and mixed-IV domain loss. The 96-bit zero IV is admitted.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSTerminalMachine","title":"Complete native terminal extractor for single BLS","description":"The machine handles every bounded raw forged output, rejects invalid tuple and message encodings, reads the shared private table and exactly realizes the reference terminal distribution.","tags":["foundations","signature","machine"]}

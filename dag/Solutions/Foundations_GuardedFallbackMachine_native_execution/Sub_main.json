@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedFallbackMachine.native_execution",
+  "proof_type": "prove",
+  "explanation": "A single one-oracle machine guards an arbitrary caller, including its terminal fallback verdict."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTrialUpdate.history_cost",
+  "title": "Cost of the sampled trial update",
+  "statement": "The bound includes independent sampling, runtime selection of the retained data and the update to both serialized histories."
+}

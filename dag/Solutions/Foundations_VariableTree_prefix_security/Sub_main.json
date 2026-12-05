@@ -1,0 +1,1 @@
+{"theorem": "Foundations.VariableTree.prefix_security", "proof_type": "prove", "explanation": "Prove one-step security for the explicit tape edge by the uniform GGM reduction. Apply the uniform prefix-free cascade theorem with one-bit blocks and identify its fold with G-star."}

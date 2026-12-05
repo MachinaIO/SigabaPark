@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanDynamicPass",
+  "title": "Dynamic Pass",
+  "description": "One physical arithmetic batch for a matrix whose pivot column is discovered at runtime. A zero coefficient row is assigned denominator one and multiplier zero, and therefore copies every augmented entry.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "linear algebra"
+  ]
+}

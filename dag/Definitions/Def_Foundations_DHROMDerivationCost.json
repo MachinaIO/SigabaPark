@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMDerivationCost",
+  "title": "DHROMDerivationCost",
+  "description": "Uniform description-inclusive polynomial for the complete DH derivation calls.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

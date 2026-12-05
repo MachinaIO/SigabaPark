@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePostCost",
+  "title": "Uniform cost of native aggregate terminal extraction",
+  "description": "Composes bounded parsing, subgroup and message recognizers, shared table sampling, curve correction, count recovery and final routing.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

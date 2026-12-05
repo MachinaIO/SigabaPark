@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteCipher",
+  "title": "Local integrity cipher machine",
+  "description": "Run the independent encryption key and form the one-channel signing request and continuation for admitted queries.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

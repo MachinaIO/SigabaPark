@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCOracleTagLaw",
+  "title": "The CBC oracle routine queries exactly the chained inputs of the tag computation",
+  "description": "The CBC oracle routine queries exactly the chained inputs of the tag computation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

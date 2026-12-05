@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSSelectedInstall", "title": "Install a source-selected kernel, sampled mask and grouped view in one clocked machine.", "description": "A single installer runs the adversary's original selector, solves its chosen system, samples a capped mask, and commits to and discloses the selected roster.", "tags": ["threshold", "signatures", "pairings"]}
