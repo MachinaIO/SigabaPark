@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.LOHE.completeness",
-  "title": "Exact completeness of q-ary GapSVP lattice LOHE witness encryption",
-  "statement": "If w lies in the dual lattice Lambda_q^perp(H) with l1Norm w <= tauY and every noise entry satisfies |E_{i,l}| <= B_e, then for every column l, loheLinearEval w (loheEnc H Z E) l equals the integer inner product sum_i w_i E_{i,l} modulo q and its absolute value is at most tauY * B_e."
-}

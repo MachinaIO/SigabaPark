@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.NPAtlas.mq_linearization_false_witness",
-  "title": "Linearization of MQ admits a false witness on an unsatisfiable ZMod 3 instance",
-  "statement": "There exists a 2x2 matrix X over ZMod 3 satisfying X 0 0 = 1 and quadEval !![1, 0; 0, 1] X = 0, while no vector x : Fin 2 -> ZMod 3 satisfies the corresponding rank-1 quadratic constraints x_0^2 = 1 and x_0^2 + x_1^2 = 0."
-}

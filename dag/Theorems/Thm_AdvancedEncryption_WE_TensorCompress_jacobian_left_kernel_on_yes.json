@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.TensorCompress.jacobian_left_kernel_on_yes",
-  "title": "Jacobian left-kernel collapse on MinRank-1 YES instances across the entire dominance regime",
-  "statement": "If sum_j w_j M_j = u v^T, then for all (A, B) and tangent directions (dA, dB), the adjugate-trace pairing tr(adj(Z) * dZ) vanishes identically, proving that w tensor adj(Z)^T always lies in the left kernel of the Jacobian of Phi_M(A, B) = (A M_j B)."
-}

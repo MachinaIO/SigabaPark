@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.TensorCompress.jacobian_left_kernel_on_yes",
-  "proof_type": "prove",
-  "explanation": "Factor each bilinear compressed sum entrywise as (P u)_i * (v^T Q)_k, split the differential sum, unfold adj2Trace, and close by ring."
-}

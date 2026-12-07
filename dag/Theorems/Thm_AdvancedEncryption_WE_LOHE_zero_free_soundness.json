@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.LOHE.zero_free_soundness",
-  "title": "Zero-Free LOHE extraction dichotomy on q-ary GapSVP NO instances",
-  "statement": "On any NO instance IsGapSVPNo H tauN of q-ary GapSVP, every nonzero integer linear test vector w either has l1Norm w strictly greater than tauN or fails dual-lattice membership (there exists j such that sum_i w_i H_{i,j} != 0 mod q)."
-}

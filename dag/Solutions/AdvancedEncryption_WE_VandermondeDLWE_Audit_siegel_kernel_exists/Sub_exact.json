@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.VandermondeDLWE.Audit.siegel_kernel_exists", "proof_type": "prove", "explanation": "Applies Fintype.exists_ne_map_eq_of_card_lt to the linear map x |-> M*x shifted by N*S*K from (Fin N -> Fin (K + 1)) into (Fin m -> Fin (2*N*S*K + 1)), and takes v = x_1 - x_2."}

@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.RefutationHybrid.hybrid_telescoping",
-  "title": "Refutation-indexed hybrid telescoping bound",
-  "statement": "For any sequence of T + 1 real numbers p indexed by Fin (T + 1) whose adjacent steps differ by at most ε, the total distance between the initial hybrid p 0 and the final hybrid p T is at most T * ε."
-}

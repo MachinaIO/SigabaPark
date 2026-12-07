@@ -1,1 +1,0 @@
-{"name": "AdvancedEncryption.WE.ShortMinRank.bit_decomp_break", "title": "Exact linear annihilation break of naive radix-2 bit-decomposition gadget encryption", "statement": "If an encryptor publishes Y_k = 2^k (M_r * Z) + E_k over ZMod q for k = 0, 1, then Y_1 - 2 * Y_0 = E_1 - 2 * E_0 on every instance (YES and NO alike), completely annihilating the signal M_r * Z."}

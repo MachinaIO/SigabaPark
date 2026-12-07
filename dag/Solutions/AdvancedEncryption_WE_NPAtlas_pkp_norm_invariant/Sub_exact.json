@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.NPAtlas.pkp_norm_invariant",
-  "proof_type": "prove",
-  "explanation": "Unfold l1NormInt and permuteVec and apply Equiv.sum_comp to the bijection pi on Fin N."
-}

@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.EncryptorVerifier.randomized_folding_preserves_yes",
-  "proof_type": "prove",
-  "explanation": "Substitute v = 0 and simplify the matrix-vector product coordinatewise."
-}

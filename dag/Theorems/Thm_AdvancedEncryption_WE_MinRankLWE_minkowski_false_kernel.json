@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.MinRankLWE.minkowski_false_kernel",
-  "title": "Minkowski pigeonhole existence of short left-kernel vectors over ZMod q",
-  "statement": "For any q > 0, matrix C of size L by d1 over ZMod q, and integer bound K with q^d1 < (K + 1)^L, there exists a nonzero integer vector a in [-K, K]^L such that a^T C = 0 modulo q."
-}

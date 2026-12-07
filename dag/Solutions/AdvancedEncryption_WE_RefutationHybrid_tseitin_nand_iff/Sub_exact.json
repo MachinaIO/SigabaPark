@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.RefutationHybrid.tseitin_nand_iff",
-  "proof_type": "prove",
-  "explanation": "The Boolean truth-table equivalence is discharged by exhaustive case split over a, b, z. For tseitinGateClauses, unfolding evalCNF, evalClause, and evalLit reduces satisfaction to the three disjunctive constraints on σ ia, σ ib, σ iz, which are checked over all eight Boolean combinations."
-}

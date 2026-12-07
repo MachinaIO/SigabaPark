@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.HGSW_LOHE.hgsw_large_coeff_cancel",
-  "title": "Exact large-coefficient cancellation and modulus-independent noise bound for HGSW LOHE",
-  "statement": "For any modulus q, dimension N, secret length m, gadget length L, noise bound Be, matrices A_i, secret s, errors e_{i,k} with |e_{i,k}| <= Be, values x_i, coefficients w_i with bit decompositions bits_i satisfying |bits_{i,k}| <= 1 and sum_k bits_{i,k} * 2^k = w_i (mod q), if sum_i w_i * x_i = 0 (mod q), then (1) sum_i hgswScalarEval(bits_i, hgswEnc(A_i, s, e_i, x_i)) equals the masked sum sum_{i,k} bits_{i,k} * (A_i s)_k plus the evaluated integer noise modulo q, and (2) the evaluated integer noise has absolute value at most N * L * Be, independent of q."
-}

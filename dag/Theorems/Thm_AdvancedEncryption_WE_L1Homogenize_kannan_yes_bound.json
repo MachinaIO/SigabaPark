@@ -1,1 +1,0 @@
-{"name": "AdvancedEncryption.WE.L1Homogenize.kannan_yes_bound", "title": "YES-instance upper bound for Kannan homogenization in the L1 norm", "statement": "For any m, n, w, r : Nat, B : Matrix (Fin m) (Fin n) Int, t : Fin m -> Int, and z : Fin n -> Int, if l1Norm (fun i => (B.mulVec z) i - t i) <= r, then kannanEval B t w z 1 <= r + w."}

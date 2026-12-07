@@ -1,5 +1,0 @@
-{
-  "theorem": "OpenProblems.HighSparkGapSVP.yes_witness_exceeds_spark",
-  "proof_type": "prove",
-  "explanation": "Case split on whether w is nonzero modulo q. If some coordinate (w i : ZMod q) is nonzero, apply hasSparkGt to obtain k < hammingWeightModQ (w mod q) and bound hammingWeightModQ <= l1Norm w since every nonzero modular coordinate has (w i).natAbs >= 1. Otherwise every coordinate is divisible by q; picking a nonzero integer coordinate w i0 gives q <= (w i0).natAbs <= l1Norm w, so k < q <= l1Norm w."
-}

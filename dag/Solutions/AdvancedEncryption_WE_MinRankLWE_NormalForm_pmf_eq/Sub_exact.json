@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.MinRankLWE.NormalForm.pmf_eq", "proof_type": "prove", "explanation": "Commute the independent draws of uniform Z (or X) and error pair E = (E_X, E_Y), then reindex the uniform sum on the right-hand side by the translation equivalence Z ↦ Z + E_X and apply Matrix.mul_add and add_sub_cancel_right."}

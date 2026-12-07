@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.GapMDCLWE.minkowski_dual_bound",
-  "title": "Pigeonhole existence of a short nonzero dual codeword",
-  "statement": "For any matrix H : Matrix (Fin N) (Fin m) (ZMod q) with q > 0 and any K : Nat satisfying q^m < (K + 1)^N, there exists a nonzero dual codeword w : Fin N -> Int with |w_i| <= K for all i and w^T H = 0 (mod q)."
-}

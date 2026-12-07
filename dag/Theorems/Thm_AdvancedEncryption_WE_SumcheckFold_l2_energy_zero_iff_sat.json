@@ -1,1 +1,0 @@
-{"name": "AdvancedEncryption.WE.SumcheckFold.l2_energy_zero_iff_sat", "title": "Exact integer l2-energy characterizes NAND Circuit-SAT with unit gap", "statement": "For any n-input, s-gate (0 < s) NAND circuit phi, the integer l2-energy is always nonnegative and attains zero on some integer trace w if and only if phi is satisfiable."}

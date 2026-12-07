@@ -1,1 +1,0 @@
-{"name": "AdvancedEncryption.WE.SumcheckFold.univariate_fold_soundness", "title": "Univariate random-linear folding soundness over finite fields", "statement": "For any nonzero constraint vector c of length M over a finite field F, at most M - 1 challenges r in F satisfy foldedEval c r = 0."}

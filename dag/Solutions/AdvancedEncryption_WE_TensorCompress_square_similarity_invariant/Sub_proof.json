@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.TensorCompress.square_similarity_invariant",
-  "proof_type": "prove",
-  "explanation": "Reassociate matrix products and cancel B * Binv = 1, M2 * M2inv = 1, and A * Ainv = 1."
-}

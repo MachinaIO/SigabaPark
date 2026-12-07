@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.NPAtlas.pkp_norm_invariant",
-  "title": "Exact l1-norm invariance of Permuted Kernel Problem witnesses",
-  "statement": "For any permutation pi of Fin N and any integer vector v : Fin N -> Z, permuting the coordinates of v preserves its integer l1 norm: l1NormInt (permuteVec pi v) = l1NormInt v."
-}

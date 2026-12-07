@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.PraxisPQ.deg2_noisy_product_expansion", "proof_type": "prove", "explanation": "Unfold noisyDeg2Eval and deg2NoiseTerm and apply commutative ring algebra (ring) over ZMod q; for the u * v = 0 specialization, rewrite u * v = 0 into the expanded identity and simplify with ring."}

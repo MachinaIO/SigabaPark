@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.RefutationHybrid.resolution_sound",
-  "proof_type": "prove",
-  "explanation": "Structural induction on ResDerivable: axiom clauses are satisfied by hypothesis, and for a resolution step on variable v we split on the Boolean value of σ v to retain a satisfied literal from either c1 or c2 in the resolvent. Unsatisfiability from the empty clause follows immediately since no literal belongs to []."
-}

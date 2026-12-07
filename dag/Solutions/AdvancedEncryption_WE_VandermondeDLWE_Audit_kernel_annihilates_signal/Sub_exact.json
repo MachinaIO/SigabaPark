@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.VandermondeDLWE.Audit.kernel_annihilates_signal", "proof_type": "prove", "explanation": "Splits the linear functional into signal and noise sums, exchanges the finite summations over (j, l) and (a, u) to factor out the integer right-kernel sum sum_{j,l} B j u l * v j l = 0, and casts the remaining noise inner product to ZMod p.q."}

@@ -1,5 +1,0 @@
-{
-  "name": "OpenProblems.HighSparkGapSVP.exists_high_spark_reduction",
-  "title": "Existence of a polynomial-size high-spark 3-SAT to q-ary L1-GapSVP reduction",
-  "statement": "For all numVars > 0 and numClauses, there exist prime q, dimensions 0 < m with 2 * m <= N <= 64 * (numVars + numClauses + 1)^2, circuit size S <= 64 * (numVars + numClauses + 1)^4, thresholds 0 < τY with τN >= 2 * τY, spark bound k < q with 2 * k >= m, and a reduction red from ThreeCNF to ZMod q matrices computed by an arithmetic circuit of size S that satisfies isHighSparkReduction τY τN k red."
-}

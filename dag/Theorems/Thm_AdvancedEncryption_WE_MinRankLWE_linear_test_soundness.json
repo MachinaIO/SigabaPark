@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.MinRankLWE.linear_test_soundness",
-  "title": "Linear-test annihilation under independent secret rows implies exact MinRank vector identity",
-  "statement": "If the d1 rows of the secret matrix S are ZMod q-linearly independent and a linear test (a, w) annihilates the secret-side signal combination across all k coordinates, then (sum_j a_j M_j) r = w modulo q."
-}

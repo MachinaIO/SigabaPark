@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.MinRankLWE.honest_cancellation",
-  "proof_type": "prove",
-  "explanation": "Swap the sums over j and i, then over j and b, apply the rank-one witness identity sum_j a_j M_j = u v^T and c = sum_b v_b r_b to show the S*A signal terms match identically and cancel, leaving only the linear noise combination."
-}

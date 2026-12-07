@@ -1,5 +1,0 @@
-{
-  "name": "OpenProblems.SDBarrier.tv_separates_yes_no",
-  "title": "An SD reduction separates YES and NO distributions in total variation distance",
-  "statement": "For any finite sample space Omega and statistical-distance reduction isSDReduction L D U eps, if L x and not L y, then 1 - 2 * eps <= tvDist (D x) (D y)."
-}

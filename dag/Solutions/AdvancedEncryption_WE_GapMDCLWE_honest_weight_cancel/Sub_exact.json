@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.GapMDCLWE.honest_weight_cancel",
-  "proof_type": "prove",
-  "explanation": "Swap sums using the dual codeword condition w^T H = 0 (mod q) to cancel the H Z term, then restrict the integer sum to the support of w and apply the triangle inequality."
-}
