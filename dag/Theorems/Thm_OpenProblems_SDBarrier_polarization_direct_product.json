@@ -1,5 +1,0 @@
-{
-  "name": "OpenProblems.SDBarrier.polarization_direct_product",
-  "title": "Sahai-Vadhan direct-product polarization lower bound via Bhattacharyya fidelity",
-  "statement": "For any finite probability distributions p and q on a finite sample space Omega and any natural number k, the total variation distance of their k-fold independent product distributions satisfies 1 - (sqrt(1 - tvDist(p, q)^2))^k <= tvDist(prodDist k p, prodDist k q)."
-}

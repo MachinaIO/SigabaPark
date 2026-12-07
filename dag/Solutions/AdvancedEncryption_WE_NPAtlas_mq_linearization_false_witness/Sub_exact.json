@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.NPAtlas.mq_linearization_false_witness",
-  "proof_type": "prove",
-  "explanation": "Exhibit the rank-2 matrix X = !![1, 0; 0, 2] over ZMod 3, verify X 0 0 = 1 and quadEval !![1, 0; 0, 1] X = 0 by decidability, and refute any rank-1 solution by exhaustive case analysis over ZMod 3 x ZMod 3."
-}

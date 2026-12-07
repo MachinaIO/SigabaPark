@@ -1,5 +1,0 @@
-{
-  "theorem": "OpenProblems.SDBarrier.smoothing_forces_szk_gap",
-  "proof_type": "prove",
-  "explanation": "Clear denominators in sqrt(N) / tauN <= sigma via div_le_iff₀ using 0 < tauN to get sqrt(N) <= sigma * tauN, then deduce sigma * tauN < tauN / tauY via lt_div_iff₀ and nlinarith from tauY * sigma < 1 and 0 < tauN, and conclude by transitivity."
-}

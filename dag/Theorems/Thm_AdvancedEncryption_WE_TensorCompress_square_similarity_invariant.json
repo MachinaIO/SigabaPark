@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.TensorCompress.square_similarity_invariant",
-  "title": "Square matrix-code equivalence preserves similarity class of M1 * M2^-1",
-  "statement": "Under the square matrix-code equivalence action (M1, M2) -> (A M1 B, A M2 B) with invertible A, B, M2, the right-quotient (A M1 B) * (A M2 B)^-1 is conjugate to M1 * M2^-1 via A, preserving its characteristic polynomial and spectrum."
-}

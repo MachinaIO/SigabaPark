@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.EncryptorVerifier.randomized_folding_preserves_yes",
-  "title": "Randomized constraint folding preserves YES instances",
-  "statement": "Over any commutative semiring K, if the constraint residual vector v is zero, then foldedEval R v = 0 for every k × m challenge matrix R."
-}

@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.LOHE.zero_free_soundness",
-  "proof_type": "prove",
-  "explanation": "Case split on InDualLattice H w: if w lies in the dual lattice then IsGapSVPNo gives tauN < l1Norm w; otherwise Classical.not_forall yields a column index j where sum_i w_i H_{i,j} != 0 in ZMod q."
-}

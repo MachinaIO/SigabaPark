@@ -1,5 +1,0 @@
-{
-  "theorem": "OpenProblems.SDBarrier.tv_separates_yes_no",
-  "proof_type": "prove",
-  "explanation": "Apply the pointwise triangle inequality abs_sub_le to |D x ω - U ω| <= |D x ω - D y ω| + |D y ω - U ω|, sum over Finset.univ via Finset.sum_le_sum and Finset.sum_add_distrib, scale by 1/2 to obtain tvDist (D x) U <= tvDist (D x) (D y) + tvDist (D y) U, and combine with the YES lower bound 1 - ε <= tvDist (D x) U and NO upper bound tvDist (D y) U <= ε by linarith."
-}

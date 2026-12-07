@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.HGSW_LOHE.linear_zerotest_collapse",
-  "title": "Linear zero-test collapse for HGSW ciphertexts",
-  "statement": "For any modulus q, secret dimension m, gadget length L, matrix A, secret s, errors e and ezt, plaintext x, and linear zero-test hint U satisfying U k = (A.mulVec s) k + (ezt k : ZMod q) for all k : Fin L, subtracting U from the HGSW ciphertext hgswEnc A s e x yields hgswEnc A s e x k - U k = x * gadgetVec q L k + ((e k - ezt k : Z) : ZMod q) for every k : Fin L, stripping the uniform LWE mask from every individual ciphertext."
-}

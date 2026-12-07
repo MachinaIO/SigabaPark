@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.Assumptions.VandermondeDLWE.realLawAt_one_eq_decomposed", "proof_type": "prove", "explanation": "Unfolding realLawAt and DecomposedLWE.realLaw and rewriting 1 ^ i.val = 1 and 1 * x = x shows the two PMFs are identical."}

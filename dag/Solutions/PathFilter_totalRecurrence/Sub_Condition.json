@@ -1,5 +1,0 @@
-{
-  "theorem": "PathFilter.totalRecurrence",
-  "proof_type": "prove",
-  "explanation": "Partition masks by their first bit. With a present first edge the second edge is arbitrary and the pivot contributes a factor of two. Pull the common scalar through the mask sum."
-}

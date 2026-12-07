@@ -1,1 +1,0 @@
-{"name": "AdvancedEncryption.WE.DNFThreshold.dnf_unsat_no_term_accepts", "title": "Unsatisfied DNF formula has no accepting term", "statement": "For any n : N, DNF formula phi : DNF n, and Boolean assignment x : Fin n -> Bool, if evalDNF phi x = false, then every term t in phi satisfies evalTerm t x = false."}

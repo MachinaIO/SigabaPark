@@ -1,5 +1,0 @@
-{
-  "name": "PathFilter.totalRecurrence",
-  "title": "Exact partition recurrence for fair binary path edges",
-  "statement": "The sum of the path pivot weight over the masks of n+2 edges is the sum at n+1 edges plus four times the sum at n edges."
-}

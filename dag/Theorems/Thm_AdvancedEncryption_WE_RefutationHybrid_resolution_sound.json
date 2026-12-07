@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.RefutationHybrid.resolution_sound",
-  "title": "Soundness of length-indexed Resolution derivations and refutations",
-  "statement": "If a clause c is derivable from a CNF formula F in t Resolution steps, then every assignment satisfying F also satisfies c; in particular, if the empty clause is derivable from F in t steps, then F is unsatisfiable."
-}

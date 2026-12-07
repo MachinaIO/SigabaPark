@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.RandBoundary.smoothing_gap_barrier",
-  "title": "Simultaneous YES-decoding and NO-smoothing forces GapSVP gap above sqrt(N)",
-  "statement": "For any natural number N and real numbers tauY, tauN, sigma, if smoothingFeasible N tauY tauN sigma holds (0 < tauY, 0 < tauN, 0 < sigma, tauY * sigma < 1, and sqrt(N) / tauN <= sigma), then sqrt(N) < tauN / tauY."
-}

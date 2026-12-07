@@ -1,5 +1,0 @@
-{
-  "name": "OpenProblems.StructuredLWEProof.fiber_equidistribution_mod_q",
-  "title": "All fibers of a nonzero linear functional over a prime field ZMod q have equal cardinality",
-  "statement": "For any prime q (Fact (Nat.Prime q)), dimension m : ℕ, and nonzero row vector v : Fin m → ZMod q (isNonzeroRow v), every pair of target residues y1 y2 : ZMod q has the same number of preimages z : Fin m → ZMod q satisfying linearMapEval v z = y."
-}

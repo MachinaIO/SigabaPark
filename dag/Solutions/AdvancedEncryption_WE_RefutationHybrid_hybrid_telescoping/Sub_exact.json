@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.RefutationHybrid.hybrid_telescoping",
-  "proof_type": "prove",
-  "explanation": "Induction on T using the prefix restriction q j = p j.castSucc and the triangle inequality abs_sub_le to telescope the T + 1 adjacent hybrid bounds into a total bound of (T : ℝ) * ε."
-}

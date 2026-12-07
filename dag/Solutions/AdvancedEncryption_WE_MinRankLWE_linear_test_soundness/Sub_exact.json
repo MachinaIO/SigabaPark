@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.MinRankLWE.linear_test_soundness",
-  "proof_type": "prove",
-  "explanation": "Reindex the vanishing signal combination as a ZMod q-linear combination of the rows of S with coefficients (sum_j a_j (M_j r)_i) - w_i, then apply Fintype.linearIndependent_iff to conclude each coefficient is zero."
-}

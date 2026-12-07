@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.BPCopyTrace.registeredDiagonal",
-  "proof_type": "prove",
-  "explanation": "Project each agreeing local row to one registered evaluation step. The honest rows supply the reverse implication."
-}

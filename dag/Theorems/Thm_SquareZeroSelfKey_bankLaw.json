@@ -1,5 +1,0 @@
-{
-  "name": "SquareZeroSelfKey.bankLaw",
-  "title": "Conditional real row counts and the ideal bank permutation",
-  "statement": "Square-zero Taylor translation preserves every joint native real row fiber. The ideal bank map is a permutation. The source lift gives the asserted phase and concrete noise bounds; the unit-column decoder has exactly half of its inputs in its zero fiber."
-}

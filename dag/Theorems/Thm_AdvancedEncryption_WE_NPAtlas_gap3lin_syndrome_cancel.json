@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.NPAtlas.gap3lin_syndrome_cancel",
-  "title": "Exact parity-check syndrome cancellation for Gap-3LIN_q witness encryption",
-  "statement": "If HA is a parity-check matrix for A over ZMod q (HA * A = 0), then multiplying the Gap-3LIN_q ciphertext alpha * (A * x + eYes) + A * s + eEnc on the left by HA cancels both A * x and A * s, yielding alpha * (HA * eYes) + HA * eEnc."
-}

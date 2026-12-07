@@ -1,5 +1,0 @@
-{
-  "theorem": "SquareZeroSelfKey.bankLaw",
-  "proof_type": "prove",
-  "explanation": "Taylor expansion with square-zero remainder and reversible header translations identify each real fiber. Reversing the affine map independently per row permutes the ideal bank. Ring identities give the lift, and the decoder half-turn exchanges its two fibers."
-}

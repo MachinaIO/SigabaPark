@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.JacobianEscapes.group_algebra_hom_bilinear", "proof_type": "prove", "explanation": "Unfolds twoSidedAction and applies algebra-homomorphism multiplicativity, additivity over finite sums, scalar-multiplication equivariance, and matrix algebra distributivity/scalar commutativity."}

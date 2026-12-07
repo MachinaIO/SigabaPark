@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.TensorCompress.rect_yes_det_zero",
-  "proof_type": "prove",
-  "explanation": "Pull A and B out of the linear combination, factor A * (u v^T) * B entrywise as (A u)_i * (v^T B)_j, and expand the 2x2 determinant to zero by ring."
-}

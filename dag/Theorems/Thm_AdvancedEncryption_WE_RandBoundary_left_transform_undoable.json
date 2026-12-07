@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.RandBoundary.left_transform_undoable",
-  "title": "Publicly invertible left-transform randomization is algebraically undoable",
-  "statement": "For any matrices L, Linv, H, Hrand, Z, E over ZMod q, if Linv * L = 1 and Hrand = L * H (isLeftTransform L Linv H Hrand), then Linv * lweSample Hrand Z E = lweSample H Z (Linv * E)."
-}

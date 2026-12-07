@@ -1,1 +1,0 @@
-{"theorem": "AdvancedEncryption.WE.IsingCut.nand_iff_three_nae", "proof_type": "prove", "explanation": "Exhaustive 16-case Boolean verification of the upper bound 6 and exact equivalence between attaining 6 cut edges across the three NAE triangles and the gauge-normalized NAND relation."}

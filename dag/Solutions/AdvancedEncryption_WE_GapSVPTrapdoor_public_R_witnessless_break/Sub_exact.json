@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.GapSVPTrapdoor.public_R_witnessless_break",
-  "proof_type": "prove",
-  "explanation": "Substitute C1_plain = S0 * A + E_small, distribute R and GinvU with Matrix.add_mul, reassociate to apply hAR and hGU, and cancel S0 * U with abel."
-}

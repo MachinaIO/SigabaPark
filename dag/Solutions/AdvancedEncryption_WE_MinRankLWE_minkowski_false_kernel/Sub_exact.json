@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.MinRankLWE.minkowski_false_kernel",
-  "proof_type": "prove",
-  "explanation": "Apply Fintype.exists_ne_map_eq_of_card_lt to the linear map x -> x^T C from (Fin L -> Fin (K + 1)) to (Fin d1 -> ZMod q); the difference a = x - y of two colliding inputs is nonzero, has entries in [-K, K], and lies in the left kernel of C mod q."
-}

@@ -1,1 +1,0 @@
-{"name": "AdvancedEncryption.WE.NTRU_LOHE.ntru_zerotest_honest_cancel", "title": "Exact honest zero-test cancellation in Zero-Free NTRU-LOHE", "statement": "Over any commutative ring R, if f * fInv = 1 and sum_{i} w_i * x_i = 0, then applying the zero-test key p_zt = h * f to the linear evaluation sum_{i} w_i * ((g_i + z * x_i) * fInv) equals h * sum_{i} w_i * g_i."}

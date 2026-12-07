@@ -1,5 +1,0 @@
-{
-  "theorem": "AdvancedEncryption.WE.GapSVPTrapdoor.honest_cancel",
-  "proof_type": "prove",
-  "explanation": "Distribute V^T, R, and GinvU across ct1, reassociate using Matrix.mul_assoc to apply hVS, hAR, hGU, and Matrix.transpose_mul, then cancel S0 * U by abel."
-}

@@ -1,5 +1,0 @@
-{
-  "name": "AdvancedEncryption.WE.BPCopyTrace.roundedNonclosure",
-  "title": "Two rounded local seed coordinates do not always collapse into one",
-  "statement": "At the finite control moduli 45, 15, 5, the composed scalar step with coefficient 4 fails to equal every single scalar step with an arbitrary constant mask, even on inputs 0,1,2."
-}
