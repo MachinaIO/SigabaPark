@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_signature_prf_game",
+  "proof_type": "prove",
+  "explanation": "The native strong forgery experiment uses the installed PRF signing client."
+}

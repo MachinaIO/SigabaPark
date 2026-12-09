@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.native_privacy_hybrid_identity",
+  "proof_type": "prove",
+  "explanation": "The native adaptive privacy probability splits exactly into the uniform-key cipher endpoint and two clock-scaled signed gaps."
+}

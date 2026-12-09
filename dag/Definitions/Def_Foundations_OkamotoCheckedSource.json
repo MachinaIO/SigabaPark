@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoCheckedSource",
+  "title": "Check the public-only source transcript with the external-base verifier",
+  "description": "Check the public-only source transcript with the external-base verifier.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_ImplementationP", "title": "Explicit Merkle tree implementation", "description": "Combines parameter rewriting, the post-order hash, positional path extraction and the bounded verifier into an ADS satisfying the Merkle specification.", "tags": ["foundations", "merkle-tree"]}

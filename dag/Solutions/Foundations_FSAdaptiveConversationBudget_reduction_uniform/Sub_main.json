@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSAdaptiveConversationBudget.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The whole local proof request includes the checker, transcript generator, the saved statement, the simulator table, and the resume/rollback gates. The clock of the assembled proof procedure bounds its untrusted raw output."
+}

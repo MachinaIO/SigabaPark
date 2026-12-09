@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HomSigmaProtocol.native_sigma",
+  "proof_type": "prove",
+  "explanation": "Completeness, special soundness and special HVZK of the five-entry homomorphism compiler."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSGroupedSolve", "title": "Grouped threshold BLS kernel machine", "description": "Run the public packed elimination machine on a runtime owner bitmap and charge its declared stage budget.", "tags": ["threshold", "signatures", "pairings"]}

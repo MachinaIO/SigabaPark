@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltCollisionTranscript.honest_transcript", "proof_type": "prove", "explanation": "The raw signing simulator preserves the honest transcript and target challenger state"}

@@ -1,0 +1,15 @@
+import Definitions.Def_Foundations_VerificationSelectorState
+
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 2000
+open Foundations
+open SigabaNeo Cslib Turing VerificationReplay VerificationCapture
+open VerificationDenyTape (history pair)
+open VerificationSigningPacket (dest reply next)
+open VerificationSigningGate (allowed mark)
+open Foundations.VerificationSelectorState
+
+theorem solution {T L N : ℕ} {s : State} (h : Inv T L N s) :
+    s.2.length≤N ∧ (∀ z∈s.2,(pair z).length<B T L) ∧
+    (wire s.1).length≤C T L N ∧ (history s.2).length≤C T L N ∧ (enc s).length≤D T L N := by
+  exact Foundations.VerificationSelectorState.room h

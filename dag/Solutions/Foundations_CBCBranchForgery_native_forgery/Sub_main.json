@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCBranchForgery.native_forgery",
+  "proof_type": "prove",
+  "explanation": "Packaged CBC forgery bound with prefix-freeness on each checking-machine history."
+}

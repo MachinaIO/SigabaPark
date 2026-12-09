@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelInnerDraw.session_sampling",
+  "proof_type": "prove",
+  "explanation": "Drawing one mask before the complete adaptive execution incurs statistical loss at most p/2^t compared with a uniform residue."
+}

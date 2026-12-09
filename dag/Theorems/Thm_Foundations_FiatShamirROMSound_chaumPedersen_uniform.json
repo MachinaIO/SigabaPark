@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMSound.chaumPedersen_uniform",
+  "title": "ROM soundness of non-interactive Chaum–Pedersen transcripts",
+  "statement": "Instantiates the false-statement game with the explicit Chaum–Pedersen machines and their uniform quartic Sigma cost. The ROM transcript experiment charges the final verifier lookup."
+}

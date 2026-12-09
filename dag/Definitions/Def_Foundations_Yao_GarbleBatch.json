@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GarbleBatch","title":"Batched shared PRF calls and reconstruction of Yao tables","description":"Runs the four prepared row jobs per gate using a shared two-query PRF machine. Its continuation receives the four masked rows per gate and reconstructs the exact honest garbled tables.","tags":["foundations","garbling","machines"]}

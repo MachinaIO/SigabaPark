@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaPublicSampler",
+  "title": "Cost of sampling one honest-verifier conversation from the public key",
+  "description": "This is the sampler installed before the original impersonator starts. The bound permits a variable-length or malformed simulator output.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

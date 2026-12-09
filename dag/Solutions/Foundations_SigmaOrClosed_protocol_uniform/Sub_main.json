@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrClosed.protocol_uniform",
+  "proof_type": "prove",
+  "explanation": "The five native algorithms implement a Sigma protocol on the disjoint union of witnesses and paired statements, with arbitrary-transcript special soundness and exact special HVZK."
+}

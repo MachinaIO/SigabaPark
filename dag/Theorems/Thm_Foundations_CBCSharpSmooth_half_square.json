@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCSharpSmooth.half_square",
+  "title": "Prefix-free CBC smoothness with the half-square collision term (half square)",
+  "statement": "For q prefix-free queries of length at most \u2113, random-function CBC is smooth with additive loss q\u00b2\u2113\u00b2/(2\u00b72\u207f)."
+}

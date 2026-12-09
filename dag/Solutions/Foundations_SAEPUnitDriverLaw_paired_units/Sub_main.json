@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPUnitDriverLaw.paired_units", "proof_type": "prove", "explanation": "For every generated prime pair and every output word, the ideal transcript mass is bounded by 256 times the real native driver mass."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSHashVerifier",
+  "title": "VESSHash Verifier",
+  "description": "The public salted verifier on a clocked tape, with an explicit shared random-oracle cache, updated logs and a canonical fixed-width proof packet.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

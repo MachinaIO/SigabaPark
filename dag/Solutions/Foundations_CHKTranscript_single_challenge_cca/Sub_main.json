@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CHKTranscript.single_challenge_cca", "proof_type": "prove", "explanation": "The single-challenge game hop in Theorem 15.8. The selective simulation never extracts its target identity, and every change in the guessing result yields an explicit valid tag on a fresh ciphertext/signature pair under the one-time key."}

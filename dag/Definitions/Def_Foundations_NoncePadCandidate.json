@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadCandidate",
+  "title": "Nonce-MAC candidate scan",
+  "description": "A tape program checks terminal triple freshness against the complete signed history.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

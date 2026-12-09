@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BatchKDF.public_seed",
+  "proof_type": "prove",
+  "explanation": "Replace one evaluation at a time. The one-sample leftover hash lemma applies to a test that retains the public seed and generates the other independent samples."
+}

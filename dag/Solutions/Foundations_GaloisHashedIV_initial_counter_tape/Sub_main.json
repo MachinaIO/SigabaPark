@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisHashedIV.initial_counter_tape",
+  "proof_type": "prove",
+  "explanation": "With a zero mask and empty associated-data field, the compiled tag machine emits the serialized GHASH of a padded non-96-bit IV and its big-endian byte count."
+}

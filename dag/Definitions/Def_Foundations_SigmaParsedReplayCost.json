@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaParsedReplayCost",
+  "title": "Uniform clock for the complete response parser and bounded replay driver",
+  "description": "Uniform clock for the complete response parser and bounded replay driver.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

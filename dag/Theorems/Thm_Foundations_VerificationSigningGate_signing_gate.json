@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSigningGate.signing_gate",
+  "title": "Verification Signing Gate signing gate",
+  "statement": "The gate checks the signing request length and the captured or live selector state."
+}

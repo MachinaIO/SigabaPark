@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQSample.bounded_unit_error",
+  "proof_type": "prove",
+  "explanation": "Bounded fair-bit rejection sampling of units modulo a public RSA modulus."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedWitnessRoute","title":"Routing TCR witness requests and results","description":"Packet programs carry the request through padding, group the candidate, target digest and previous witness for the TCR computation, and place the result for installation.","tags":["foundations","cramer-shoup","reductions"]}

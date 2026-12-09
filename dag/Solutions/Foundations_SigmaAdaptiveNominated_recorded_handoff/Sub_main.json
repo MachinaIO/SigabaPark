@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveNominated.recorded_handoff",
+  "proof_type": "prove",
+  "explanation": "Read the nomination bitmap from the original source execution and feed the adaptive prefix sweep and extraction queue."
+}

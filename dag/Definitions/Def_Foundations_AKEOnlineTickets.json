@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineTickets",
+  "title": "OnlineTTP tickets and the shared-key agreement law",
+  "description": "Boneh\u2013Shoup, Fig. 21.17, pp. 914\u2013916. Independent encryptions and MACs protect a single sampled session key for the two registered recipients.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleCacheGame", "title": "Comparison of the cached and unrestricted indexed-signature games", "description": "On coherent unrestricted signing transcripts, successful indexed forgeries transfer to the actual cached signing-host game.", "tags": ["foundations", "cryptography", "signatures"]}

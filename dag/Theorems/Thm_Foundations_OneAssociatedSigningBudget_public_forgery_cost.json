@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSigningBudget.public_forgery_cost",
+  "title": "Uniform cost of the complete one-use MAC adversary",
+  "statement": "A single public cost bounds clocked capture, input fixing, both host channels and terminal parsing for every sampled encryption key and bit."
+}

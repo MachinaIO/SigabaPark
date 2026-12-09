@@ -1,0 +1,1 @@
+{"name": "Foundations.GeneralLamport.empty_native_security_ceiling", "title": "Constant-cost native forgery for an empty signature support", "statement": "A single native zero-query adversary wins with probability one whenever the empty message has a deterministic empty signature. This bounds the achievable security of every such implementation by the fixed cost of the printer."}

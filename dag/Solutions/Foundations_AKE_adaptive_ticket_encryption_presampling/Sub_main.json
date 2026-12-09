@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_ticket_encryption_presampling",
+  "proof_type": "prove",
+  "explanation": "Adaptive ticket encryption presampling using the underlying AKETicketSchedule theorem."
+}

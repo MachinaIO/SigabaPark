@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisSingleTable",
+  "title": "Galois Single Table",
+  "description": "Realize the adaptive GCM integrity experiment from a single uniform 128-bit primitive table and bound forgery success.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

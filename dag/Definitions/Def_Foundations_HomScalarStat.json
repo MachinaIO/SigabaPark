@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarStat",
+  "title": "HomScalarStat",
+  "description": "Statistical homomorphism protocol security with computed extraction coefficients.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

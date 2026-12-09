@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPFrameStack.pop_frame", "proof_type": "prove", "explanation": "The bounded tape program returns the top frame and the complete remaining stack on every fitting input."}

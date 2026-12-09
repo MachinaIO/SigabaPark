@@ -1,0 +1,1 @@
+{"theorem": "Foundations.XorTarget.target_from_second_preimage", "proof_type": "prove", "explanation": "Boneh\u2013Shoup Theorem 8.12 for independent, arbitrarily randomized target selection. The compiled keyed evaluator computes H(x XOR k); the explicit finder preserves the success law, with uniform polynomial costs."}

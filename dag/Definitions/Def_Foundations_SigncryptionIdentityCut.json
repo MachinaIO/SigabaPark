@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionIdentityCut",
+  "title": "SigncryptionIdentityCut",
+  "description": "The complete stopped identity-selection history and its continuation are independent of the two challenger key pairs in the chosen-identity ROM game.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

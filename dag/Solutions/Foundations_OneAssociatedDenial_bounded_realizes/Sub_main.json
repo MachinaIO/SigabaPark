@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedDenial.bounded_realizes",
+  "proof_type": "prove",
+  "explanation": "The bounded forwarding routine handles malformed requests, forbidden associated-data lengths and ciphertext replay. All other decryption queries return the canonical rejection bit."
+}

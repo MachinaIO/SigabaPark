@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomMapOrbit.half_collision",
+  "proof_type": "prove",
+  "explanation": "Apply the verified half lemma to the specified inputs."
+}

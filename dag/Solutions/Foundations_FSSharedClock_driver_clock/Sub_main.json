@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSharedClock.driver_clock",
+  "proof_type": "prove",
+  "explanation": "Apply the verified bound lemma to the specified inputs."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_CombineTape", "title": "Threshold signature combiner with explicit blame output", "description": "Threshold signature combiner with explicit blame output. Includes checker_run, pre_shape, pre_run, post_shape, post_run.", "tags": ["foundations", "threshold", "machine"]}

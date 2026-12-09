@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFForward",
+  "title": "Single-query tape forwarding",
+  "description": "Compiles a six-tape input encoder into an oracle-machine reduction and proves its joint law with external oracle state.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

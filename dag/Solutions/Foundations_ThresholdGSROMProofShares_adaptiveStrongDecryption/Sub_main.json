@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSROMProofShares.adaptiveStrongDecryption", "proof_type": "prove", "explanation": "Every adaptive two-port tape machine has the same output law under interpolated strong decryption and actual shares, with the proof simulator sharing state with the public hash port."}

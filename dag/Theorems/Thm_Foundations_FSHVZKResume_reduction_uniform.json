@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSHVZKResume.reduction_uniform",
+  "title": "Concrete adaptive HVZK transcript resume tape in the ROM",
+  "statement": "The verifier response is normalized using the total triple decoder. The selected branch emits the proof and prepends the programmed entry to the persistent table. An ordinary call restores its saved reply and table, for every challenger output."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ElGamalBitChecks","title":"Tape verifier and extractor of the encrypted-bit disjunction","description":"Checks both branch equations independently and selects the correct branch difference quotient for witness extraction.","tags":["foundations","sigma-protocol","machines"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiReplyCollision",
+  "title": "Tape comparison of multiple oracle replies",
+  "description": "A compiled tape program accepts if two entries of a fixed-width reply transcript agree.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

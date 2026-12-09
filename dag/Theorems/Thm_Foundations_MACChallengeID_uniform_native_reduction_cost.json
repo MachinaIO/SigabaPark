@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.uniform_native_reduction_cost",
+  "title": "Uniform native reduction cost",
+  "statement": "Polynomial costs in public input lengths, primitive cost, and attacker cost."
+}

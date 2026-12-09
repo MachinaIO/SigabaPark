@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRuntimeWrapper",
+  "title": "One public-input attacker compiled before the key is generated",
+  "description": "A private startup request submits the input to a randomized initializer. The original attacker then resumes on that very input. The raw interpreter remains total on every word and the startup request never calls the host.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

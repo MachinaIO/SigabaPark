@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GaloisMaskForgery",
+  "title": "Fresh and reused nonce forgery in the ideal mask model",
+  "description": "Evaluate a fresh nonce against an independent uniform mask and a previously used nonce against its recorded mask, allowing the adversary to choose after seeing the transcript.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

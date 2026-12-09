@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake2_role_signature_domain_separation",
+  "proof_type": "prove",
+  "explanation": "Ake2 role signature domain separation using the underlying AKETwoChecks theorem."
+}

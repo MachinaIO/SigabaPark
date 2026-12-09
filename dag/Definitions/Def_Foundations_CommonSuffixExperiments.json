@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommonSuffixExperiments",
+  "title": "Prefix-free tester experiments",
+  "description": "Exact real and ideal laws of the compiled collision tester.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

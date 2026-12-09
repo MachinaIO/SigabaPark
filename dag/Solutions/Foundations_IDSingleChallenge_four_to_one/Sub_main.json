@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSingleChallenge.four_to_one",
+  "proof_type": "prove",
+  "explanation": "For every four-channel attacker, fixed private bits and transcript samples yield a pure client with one commitment-query channel."
+}

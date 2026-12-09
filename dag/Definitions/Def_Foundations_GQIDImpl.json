@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDImpl",
+  "title": "GQ identification implementation",
+  "description": "All five identification algorithms and direct impersonation security under RSA inversion.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

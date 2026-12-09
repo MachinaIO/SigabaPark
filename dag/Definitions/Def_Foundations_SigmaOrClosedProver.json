@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedProver",
+  "title": "Native OR prover with tagged witnesses",
+  "description": "The OR prover accepts the native Sigma ABI on both witness branches. The saved state retains the simulated challenge and the two local outputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

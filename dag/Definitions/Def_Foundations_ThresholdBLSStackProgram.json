@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSStackProgram", "title": "Execute a sequence of saved-field operations and project the requested output.", "description": "A fixed sequence of saved-field calls, with run and cost composition independent of the dimensions selected at runtime.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHSelectiveSuccess.oneWayAdvantage",
+  "title": "In the ROM the probability of a canonical target forgery returning the sampled root for the selected public key is at most the native inverter advantage in the TDF one-way game",
+  "statement": "In the ROM the probability of a canonical target forgery returning the sampled root for the selected public key is at most the native inverter advantage in the TDF one-way game."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_ForwardPhases","title":"Reusing one closed machine across a forwarded cascade host query","description":"A two-pass routine runs a closed preparation machine, obtains the bounded host reply, and re-enters the same machine with its continuation and the original external query.","tags":["foundations","cascade","machines"]}

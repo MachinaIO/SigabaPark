@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposeMachineView",
+  "title": "Coin fixing at a typed function oracle",
+  "description": "An arbitrary clocked machine interacting through a codec induces fixed private-coin trees with at most its clock many valid queries.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

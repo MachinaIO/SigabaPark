@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMTerminalReader.nativeRead",
+  "proof_type": "prove",
+  "explanation": "The compiled terminal decoder reads the complete public ROM log and preserves the cache."
+}

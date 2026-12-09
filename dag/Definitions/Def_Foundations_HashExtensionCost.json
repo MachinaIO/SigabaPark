@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashExtensionCost",
+  "title": "Uniform cost of the two-query equality machine",
+  "description": "Concrete cost polynomial in the maximum request and response lengths, with a constant-size two-call driver.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

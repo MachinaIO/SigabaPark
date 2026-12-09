@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCEncodedMAC",
+  "title": "Native CBC-MAC signer and verifier for a supplied prefix-free tape encoder",
+  "description": "Native CBC-MAC signer and verifier for a supplied prefix-free tape encoder.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

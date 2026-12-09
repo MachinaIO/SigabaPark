@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMInteractiveLog",
+  "title": "DHROMInteractiveLog",
+  "description": "Recording public ROM addresses in an interactive DH client preserves its full joint output and the state of every live decision oracle.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

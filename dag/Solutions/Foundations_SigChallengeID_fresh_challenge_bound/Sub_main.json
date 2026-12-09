@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.fresh_challenge_bound",
+  "proof_type": "prove",
+  "explanation": "The chance that a fresh verifier challenge occurs in a history-dependent set of at most Q prior messages is at most Q divided by 2^n. The bound holds for arbitrary randomized histories, public keys and commitments."
+}

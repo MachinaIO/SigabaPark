@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceStrideNativeSecurity.native_reduction",
+  "proof_type": "prove",
+  "explanation": "The adaptive tape reduction gives the factor two of Boneh\u2013Shoup equation (5.32) with a uniform cost bound."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACSeedIndependent",
+  "title": "Unrestricted single-key CMAC smoothing",
+  "description": "For arbitrary adaptive raw messages the full-tag CMAC ideal-block-function advantage is at most the CBC term plus twelve times the number of distinct query pairs divided by the block-space cardinality.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

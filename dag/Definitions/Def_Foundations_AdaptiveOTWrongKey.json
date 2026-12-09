@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AdaptiveOTWrongKey",
+  "title": "Ciphertext integrity for a substituted uniform OPRF key",
+  "description": "Section 11.6.4's malicious-sender random-key branch. For each ciphertext chosen independently of the replacement key, the zero-query integrity forger writes that ciphertext. Its exact machine cost gives the concrete failure bound, uniform in the key length and ciphertext contents.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

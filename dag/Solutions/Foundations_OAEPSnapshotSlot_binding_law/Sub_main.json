@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPSnapshotSlot.binding_law", "proof_type": "prove", "explanation": "The extractor produces the indexed tagged address and raw reply from the same client run, with the empty default outside the table."}

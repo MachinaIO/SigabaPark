@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFPrefixSecurity",
+  "title": "Ordinary adaptive PRF game under a prefix-free encoding",
+  "description": "Relates the original message cache to the native prefix-free oracle cache, including malformed and repeated requests, to transfer concrete bit security.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

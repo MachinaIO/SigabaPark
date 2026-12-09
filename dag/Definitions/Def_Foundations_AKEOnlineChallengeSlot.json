@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineChallengeSlot",
+  "title": "Persistence of the hidden OnlineTTP challenge slot",
+  "description": "In the presampled game, every call preserves the actual assigned challenge key in the interior slot and the invariant distinguishing spent from unspent registration.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

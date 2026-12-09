@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoClosedKey",
+  "title": "Native Okamoto key generation on external DLog inputs",
+  "description": "A representation key generator for an external discrete-log challenge. The group word for the second base arrives on the input tape. The same machine handles every logarithm in the subgroup.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashIndexedXor.query_bound",
+  "proof_type": "prove",
+  "explanation": "The explicit decision tree uses at most twice the block bound. An ideal random function gives collision probability exactly 1/|Y|, so the real probability is at most the distinguishing advantage plus 1/|Y|."
+}

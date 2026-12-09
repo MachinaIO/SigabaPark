@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQProverInverter.impersonation_inversion",
+  "proof_type": "prove",
+  "explanation": "Two independent challenges on the saved first move of a GQ prover yield an RSA root."
+}

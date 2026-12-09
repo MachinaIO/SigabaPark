@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPGuardedCacheReply.public_cache_reply", "proof_type": "prove", "explanation": "Guarded decryption can return the public forward-search answer computed from the pre-query cache, while its private hash updates are retained for later calls."}

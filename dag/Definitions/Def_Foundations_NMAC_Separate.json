@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_Separate", "title": "Computing the separating NMAC block on tape", "description": "Tape programs find the separating block from the common message positions, append it to both messages, and return the two framed queries with a cost bound.", "tags": ["foundations", "prf", "nmac", "machine"]}

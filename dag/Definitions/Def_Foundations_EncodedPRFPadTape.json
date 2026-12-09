@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFPadTape",
+  "title": "Block padding tape encoder",
+  "description": "Explicit deterministic 10-star padding program and uniform time plus description bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

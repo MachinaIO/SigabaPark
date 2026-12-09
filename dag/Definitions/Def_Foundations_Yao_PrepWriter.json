@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepWriter","title":"Bounded nested-frame tape writer for the Yao queue","description":"Constructs a fixed-tape serializer from constants, tape slices, tests, concatenations and nested frames with execution and polynomial operation certificates.","tags":["foundations","garbling","machines"]}

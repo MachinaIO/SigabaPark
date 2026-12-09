@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisLengths.xor_bound",
+  "title": "GHASH XOR-difference bound with the two 64-bit input lengths",
+  "statement": "For distinct associated-data and ciphertext byte strings, the chance of any prescribed XOR difference under a uniform field key is at most (one plus the larger padded body block count) divided by 2^128."
+}

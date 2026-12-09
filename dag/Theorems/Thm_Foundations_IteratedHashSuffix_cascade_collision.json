@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IteratedHashSuffix.cascade_collision",
+  "title": "Multi-query cascade collision bound for Corollary 7.5",
+  "statement": "The cascade instantiated on one extra block gives a sharp birthday term plus the square-root security-bit cost of a common-suffix tester, for arbitrary independent batches."
+}

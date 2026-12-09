@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHPlantedCost.uniformInverterCost",
+  "proof_type": "prove",
+  "explanation": "A single polynomial bounds the complete native selective-target FDH inverter, including the planted ROM cache, target processors, TDF evaluator and candidate extraction."
+}

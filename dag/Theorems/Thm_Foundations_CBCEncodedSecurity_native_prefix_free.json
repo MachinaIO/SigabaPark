@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCEncodedSecurity.native_prefix_free",
+  "title": "Native CBC security for an injective prefix-free encoding of a binary message domain",
+  "statement": "Native CBC security for an injective prefix-free encoding of a binary message domain."
+}

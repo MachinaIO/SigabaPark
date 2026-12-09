@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagFinalPad.terminal_birthday",
+  "proof_type": "prove",
+  "explanation": "Analyze adaptively selected final IVs by separating used coordinates from untouched table coordinates, with a concrete birthday bound."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionXYMachine.wrapperCost",
+  "title": "Explicit polynomial cost for a compiled chosen-identity wrapper in the ROM",
+  "statement": "Explicit polynomial cost for a compiled chosen-identity wrapper in the ROM. Both roles, malformed frames, the protected pair, and arbitrary peer keys are covered by the same bound."
+}

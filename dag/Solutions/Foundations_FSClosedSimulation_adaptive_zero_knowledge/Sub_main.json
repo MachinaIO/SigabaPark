@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSClosedSimulation.adaptive_zero_knowledge",
+  "proof_type": "prove",
+  "explanation": "Apply the verified security lemma to the specified inputs."
+}

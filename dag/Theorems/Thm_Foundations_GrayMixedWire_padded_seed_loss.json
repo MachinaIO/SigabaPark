@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GrayMixedWire.padded_seed_loss",
+  "title": "Mixed-length one-key PMAC seed overlap on raw words (6.11)",
+  "statement": "For every adaptive Q-query raw-message tree the probability that a padded-final checksum hits the seed address in the shared random-function experiment is at most [choose((floor(T/n)+1)Q+1,2)+choose(Q+1,2)]/2^n under the stated public Gray coefficient condition."
+}

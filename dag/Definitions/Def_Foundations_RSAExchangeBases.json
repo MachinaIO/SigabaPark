@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RSAExchangeBases",
+  "title": "Bounded public primality witnesses for RSA key exchange",
+  "description": "Reusable named proofs for the Miller–Rabin half-liar estimate and finite counting argument supplying the compiled RSA key generator.",
+  "tags": [
+    "foundations",
+    "number-theory"
+  ]
+}

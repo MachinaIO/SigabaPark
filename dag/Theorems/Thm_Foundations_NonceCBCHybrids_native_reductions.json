@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCBCHybrids.native_reductions",
+  "title": "Adaptive native security reductions for nonce CBC",
+  "statement": "Two tape challengers bound nonce CBC distinguishing advantage by PRF and block cipher advantages and an explicit collision term."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCMixedGuess",
+  "title": "Fresh tags on a bounded word domain",
+  "description": "A clocked word adversary against a uniform mixed-length table forges with probability at most 2 to the minus tag width.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

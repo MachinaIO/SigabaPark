@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHSignatureCorrect.perfectCorrectness",
+  "proof_type": "prove",
+  "explanation": "For every generated key pair and every admissible message, every supported native signing result verifies under the same shared ROM."
+}

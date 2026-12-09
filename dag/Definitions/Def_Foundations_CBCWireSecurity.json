@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCWireSecurity",
+  "title": "CBC is a PRF for adaptive prefix-free adversaries (Boneh\u2013Shoup Theorem 6.3, p. 226)",
+  "description": "CBC is a PRF for adaptive prefix-free adversaries (Boneh\u2013Shoup Theorem 6.3, p. 226).",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

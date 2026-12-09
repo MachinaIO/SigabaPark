@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CommonSuffixMixture.multi_machine_bound",
+  "title": "Multi-query collision bound for arbitrary independent batches",
+  "statement": "A finite maximum of concrete tester costs controls the collision probability of every independent distribution of up to Q distinct admissible inputs."
+}

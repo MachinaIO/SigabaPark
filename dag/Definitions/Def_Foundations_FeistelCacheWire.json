@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelCacheWire",
+  "title": "Round-tag framing and canonical normalization for the bounded lazy table",
+  "description": "Round-tag framing and canonical normalization for the bounded lazy table.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

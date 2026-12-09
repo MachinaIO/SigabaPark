@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACSeedTranscript.raw_message_switch",
+  "proof_type": "prove",
+  "explanation": "Arbitrary mixed-length CMAC is compared with a truly random table on raw messages. The two residual events are prefix conflicts and collisions in the normalized encoding."
+}

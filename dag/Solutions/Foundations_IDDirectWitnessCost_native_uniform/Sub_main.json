@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDirectWitnessCost.native_uniform",
+  "proof_type": "prove",
+  "explanation": "The physical rewind inverter has uniform polynomial cost including both the adversary and the witness extractor."
+}

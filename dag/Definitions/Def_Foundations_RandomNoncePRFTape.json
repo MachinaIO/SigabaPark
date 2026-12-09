@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNoncePRFTape",
+  "title": "Native one-step randomized PRF exchange for chosen plaintexts",
+  "description": "Native one-step randomized PRF exchange for chosen plaintexts.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.logged_forgery_bound",
+  "title": "Whole-run forgery bound with actual answered signing history",
+  "statement": "The adaptive ID win probability is bounded by the probability of recovering a candidate which wins the primitive forgery check against the complete journal of valid prover calls, plus replay loss."
+}

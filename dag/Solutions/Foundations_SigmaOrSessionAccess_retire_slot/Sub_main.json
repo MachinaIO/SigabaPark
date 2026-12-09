@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrSessionAccess.retire_slot",
+  "proof_type": "prove",
+  "explanation": "Read and retire a dynamically selected private OR state."
+}

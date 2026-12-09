@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_BoundedLaw", "title": "Fixed-length oracle law for the NMAC collision reduction", "description": "The corrected reduction law restricts fresh answers on valid queries to the PRF output length. Both the real-cascade identity and the ideal collision bound are proved under this condition.", "tags": ["foundations", "nmac", "reduction"]}

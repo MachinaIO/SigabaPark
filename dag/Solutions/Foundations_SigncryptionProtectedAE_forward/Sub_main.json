@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionProtectedAE.forward",
+  "proof_type": "prove",
+  "explanation": "After ROM key replacement the six-tape routine forwards a protected encryption or decryption request, retains the complete answer and restores the private continuation. Its time and state bounds are uniform in the AE implementation and request bounds."
+}

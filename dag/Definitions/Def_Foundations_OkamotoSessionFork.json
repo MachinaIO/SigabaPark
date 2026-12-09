@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionFork",
+  "title": "Concrete Okamoto source encoding and runtime verifier predicate",
+  "description": "Concrete Okamoto source encoding and runtime verifier predicate.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

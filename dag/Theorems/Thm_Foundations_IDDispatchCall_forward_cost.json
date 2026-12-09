@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDDispatchCall.forward_cost",
+  "title": "Resources of the routing and forwarding phases",
+  "statement": "The joint resource bound includes the dispatch machine, the snapshot bound and the host answer limit."
+}

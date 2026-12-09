@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashCarry.format_challenge",
+  "title": "Formatting public RSA challenges for a collision finder",
+  "statement": "A deterministic five-tape transducer emits the framed collision-finder input and retains the public key for root recovery."
+}

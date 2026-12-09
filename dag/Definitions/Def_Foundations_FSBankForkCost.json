@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSBankForkCost",
+  "title": "Uniform cost of the signing-bank and fork-controller tape in the ROM",
+  "description": "The constants absorb serialization of the whole sampled signing bank, fresh private coins, both challenge vectors and both copies of the guest program. The cost of the supplied simulator and replay guest is explicit.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMSound.chaumPedersen_uniform",
+  "proof_type": "prove",
+  "explanation": "Instantiates the false-statement game with the explicit Chaum–Pedersen machines and their uniform quartic Sigma cost. The ROM transcript experiment charges the final verifier lookup."
+}

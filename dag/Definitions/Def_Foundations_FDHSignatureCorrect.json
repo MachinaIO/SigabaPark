@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHSignatureCorrect",
+  "title": "Perfect correctness of native random-oracle full-domain hash",
+  "description": "For every generated key pair and every admissible message, every supported native signing result verifies under the same shared ROM.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "implementation"
+  ]
+}

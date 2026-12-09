@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrRoute",
+  "title": "Recover a native witness from two replies carrying the original public header and commitment",
+  "description": "Recover a native witness from two replies carrying the original public header and commitment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

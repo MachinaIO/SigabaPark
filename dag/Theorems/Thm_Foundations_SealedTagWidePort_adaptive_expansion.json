@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagWidePort.adaptive_expansion",
+  "title": "Expand adaptive pad requests into primitive calls",
+  "statement": "A single bit machine expands each runtime IV into indexed PRF requests while preserving the adaptive outer computation."
+}

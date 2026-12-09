@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHSaltMachine",
+  "title": "RSAFDHSaltMachine",
+  "description": "PRF-selected coordinate, retained bit and adaptive signing relay for randomized RSA-FDH.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

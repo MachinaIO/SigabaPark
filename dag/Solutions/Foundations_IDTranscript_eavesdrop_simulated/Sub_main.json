@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDTranscript.eavesdrop_simulated",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.3. A public-key transcript simulator replaces the adaptive transcript channel in the identification game and preserves the complete game output."
+}

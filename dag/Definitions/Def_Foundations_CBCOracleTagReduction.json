@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCOracleTagReduction",
+  "title": "Native zero-IV CBC inner PRF adversary on fixed-block-count messages",
+  "description": "Native zero-IV CBC inner PRF adversary on fixed-block-count messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

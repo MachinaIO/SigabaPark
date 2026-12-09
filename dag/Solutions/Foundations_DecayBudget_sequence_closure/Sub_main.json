@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DecayBudget.sequence_closure",
+  "proof_type": "prove",
+  "explanation": "Closure of negligible and polynomially bounded sequences in all four cases (Fact 2.6)."
+}

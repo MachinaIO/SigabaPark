@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelMaskDraw",
+  "title": "PMAC mask sampling machine",
+  "description": "A bounded native tape program draws the session residue and its continuation agrees exactly with finite-bit sampling.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

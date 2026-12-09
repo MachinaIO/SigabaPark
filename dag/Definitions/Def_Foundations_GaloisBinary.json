@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisBinary",
+  "title": "Coefficient arithmetic for the GHASH binary polynomial",
+  "description": "Coefficient arithmetic for the GHASH binary polynomial.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

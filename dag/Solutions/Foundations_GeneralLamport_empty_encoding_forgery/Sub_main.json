@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GeneralLamport.empty_encoding_forgery", "proof_type": "prove", "explanation": "A containment-free encoding can have an empty codeword on a singleton domain. Its forgery succeeds for every secret table and every verification function with zero signature queries."}

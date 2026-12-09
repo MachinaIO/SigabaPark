@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelInnerTag.inner_distinguisher",
+  "title": "Parallel Inner Tag inner distinguisher",
+  "statement": "Each fixed-mask machine implements every adaptive PMAC reply through the inner block oracle followed by a private outer evaluator."
+}

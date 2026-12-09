@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisJournalPort",
+  "title": "Route a logged online GCM query",
+  "description": "The primitive response and the private journal advance jointly on each bounded call.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

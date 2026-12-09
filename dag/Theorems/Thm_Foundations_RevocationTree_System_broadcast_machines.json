@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RevocationTree.System.broadcast_machines",
+  "title": "Complete subset-cover broadcast machines and concrete runtime",
+  "statement": "Boneh-Shoup v0.6 Section 5.6, construction (5.35), pp. 205-207. The actual setup, provisioning, sender and device machines have the stated uniform costs. The sender realizes the full ciphertext law on the wire. The receiver recovers an authorized message or returns the revocation marker with probability one."
+}

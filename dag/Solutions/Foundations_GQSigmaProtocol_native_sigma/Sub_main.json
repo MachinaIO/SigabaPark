@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQSigmaProtocol.native_sigma",
+  "proof_type": "prove",
+  "explanation": "Native RSA special statistical honest-verifier zero knowledge from finite-bit sampling."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHUnblind.challengeRoot",
+  "title": "The native RSA-FDH unblinder returns a root of the original challenge from the masked forgery for every unit blinder and arbitrary RSA public exponent",
+  "statement": "The native RSA-FDH unblinder returns a root of the original challenge from the masked forgery for every unit blinder and arbitrary RSA public exponent."
+}

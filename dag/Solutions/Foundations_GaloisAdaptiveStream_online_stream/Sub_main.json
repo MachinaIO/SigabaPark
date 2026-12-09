@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisAdaptiveStream.online_stream",
+  "proof_type": "prove",
+  "explanation": "Each adaptive request of the original bit machine is routed through the IV parser, the counter schedule and the primitive word machine."
+}

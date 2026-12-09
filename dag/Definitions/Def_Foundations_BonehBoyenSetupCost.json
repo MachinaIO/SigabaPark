@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSetupCost",
+  "title": "Boneh Boyen Setup Cost",
+  "description": "A uniform polynomial charges native ticket parsing, the power accumulator and the pairing evaluator.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

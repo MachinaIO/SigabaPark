@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposeMachineSwitch",
+  "title": "Ideal hash-then-PRF hybrid on native machines",
+  "description": "Every clocked machine gains at most choose(A.time,2) epsilon when an independent ideal function is replaced with an ideal function applied after a hidden epsilon-universal hash.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

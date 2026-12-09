@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFDHSenderTape.sender_response", "title": "DH OPRF sender exponentiation machine law", "statement": "On canonical subgroup encodings the concrete sender tape outputs the encoding of the incoming element raised to its key, for every key below the subgroup order."}

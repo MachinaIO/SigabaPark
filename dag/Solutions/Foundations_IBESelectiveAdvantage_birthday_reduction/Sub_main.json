@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBESelectiveAdvantage.birthday_reduction",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBESelectiveAdvantage.advantage law to the parameters of the statement."
+}

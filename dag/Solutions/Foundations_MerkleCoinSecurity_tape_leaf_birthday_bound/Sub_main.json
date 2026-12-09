@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleCoinSecurity.tape_leaf_birthday_bound", "proof_type": "prove", "explanation": "Stateless Merkle security with bounded fair-coin tape leaf draws"}

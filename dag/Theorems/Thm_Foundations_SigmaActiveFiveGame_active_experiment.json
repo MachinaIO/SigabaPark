@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveFiveGame.active_experiment",
+  "title": "Active experiment",
+  "statement": "Exact projection between the five-channel oracle and the original active ID game, retaining all malformed-query and spent-session behavior."
+}

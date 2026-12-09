@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPImageSampler","title":"Native TDF image challenge for OAEP paddings","description":"A uniformly costed tape machine samples and evaluates under the runtime public key and emits only the independent image, realizing both fresh challenge marginals.","tags":["foundations","rom","encryption"]}

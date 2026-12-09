@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaParsedWitness.witness_probability",
+  "proof_type": "prove",
+  "explanation": "Charge a saved continuation by the probability of returning a valid encoded witness."
+}

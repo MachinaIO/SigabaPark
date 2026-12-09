@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveRemainder",
+  "title": "Bounded scalar remainder machine",
+  "description": "Selects the remainder register of the existing tape-level restoring division routine and bounds its clock and description independently of the dividend and divisor.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

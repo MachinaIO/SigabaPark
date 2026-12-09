@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPCacheSolver","title":"Native recovery from same-run challenge hits","description":"The actual ROM execution and its two-slot cache extractor give a uniform native solver with quadratic query-index loss.","tags":["foundations","rom","encryption"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderAdmission",
+  "title": "Canonical query recognition for header encryption",
+  "description": "§12.7. Recognize canonical associated-data encryption and decryption queries on tapes before forwarding. The recognizer rejects truncated fields, trailing fields, incorrect header widths and inadmissible message lengths.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

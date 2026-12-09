@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveOnline.online_handoff",
+  "proof_type": "prove",
+  "explanation": "The native source-prefix sweep produces the stopping positions and drives the bounded extraction queue."
+}

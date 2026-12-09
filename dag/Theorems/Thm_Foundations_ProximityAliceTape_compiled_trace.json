@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityAliceTape.compiled_trace",
+  "title": "Native local comparison trace for Alice",
+  "statement": "The certified machine computes both retained field masks, the outgoing masked input, server reply, and decoded comparison for every round. The last field equals zero exactly when Alice accepts."
+}

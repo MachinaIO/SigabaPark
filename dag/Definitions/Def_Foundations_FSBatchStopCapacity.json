@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSBatchStopCapacity",
+  "title": "Native guest clock bounds the first legal ROM parallel-CCA batch",
+  "description": "At every supported stop the whole ciphertext list fits within the guest clock, all saved prefix frames fit in the retry vector, and the submitted batch is disjoint from the challenge list. These bounds hold before any retry sampling.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

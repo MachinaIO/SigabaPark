@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceTagBudget",
+  "title": "Clock and description bounds for the nonce-based Carter\u2013Wegman implementation",
+  "description": "Clock and description bounds for the nonce-based Carter\u2013Wegman implementation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

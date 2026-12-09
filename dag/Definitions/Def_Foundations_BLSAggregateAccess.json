@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateAccess",
+  "title": "Aggregate forger input fetch and initial query fuel",
+  "description": "Keeps the sampled setup table in the physical fuel envelope and returns the installed forger input without a public lookup.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

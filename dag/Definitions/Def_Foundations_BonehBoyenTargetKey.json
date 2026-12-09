@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenTargetKey",
+  "title": "Boneh Boyen Target Key",
+  "description": "The clocked adapter derives its key from the target independently of the public header. Product-domain security for header-independent derivation bounds graph distinguishing without an order-of-group loss.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

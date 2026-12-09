@@ -1,0 +1,1 @@
+{"name": "Foundations.FOElGamalInversion.cdh_inverter_cost", "title": "Cost of the blinded FO ElGamal inverter", "statement": "A fixed-width scalar sampler, packing and subtraction implement the CDH reduction with a uniform polynomial bound."}

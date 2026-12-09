@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaRetryView",
+  "title": "Recover the exact raw prover output and chronological query log while retaining the fresh challenges and the marked retry row",
+  "description": "Recover the exact raw prover output and chronological query log while retaining the fresh challenges and the marked retry row.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

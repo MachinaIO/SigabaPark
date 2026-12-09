@@ -1,0 +1,1 @@
+{"name": "Foundations.HashBid.compatible_commitment", "title": "Weakly homomorphic commitment and auction bid update", "statement": "Section 8.12. Proves binding by an explicit nonce collision, hiding from two compatibility distinguishers, and the public increment that opens with the original nonce and strictly increases every nonmaximal bid."}

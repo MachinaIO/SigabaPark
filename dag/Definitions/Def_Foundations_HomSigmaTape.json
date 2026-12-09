@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomSigmaTape",
+  "title": "HomSigmaTape",
+  "description": "Explicit homomorphism Sigma tape compiler from encoded arithmetic and sampling machines.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

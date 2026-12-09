@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateUnmask","title":"Curve-machine extraction from a corrected BLS aggregate","description":"Two scalar-machine calls remove the encoded correction point and apply the inverse of a nonzero marked multiplicity to obtain the co-CDH output.","tags":["foundations","signature","pairing","machine"]}

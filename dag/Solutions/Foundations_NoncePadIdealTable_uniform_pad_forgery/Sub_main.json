@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadIdealTable.uniform_pad_forgery",
+  "proof_type": "prove",
+  "explanation": "The native ideal PRF experiment is exactly the filtered forgery game with a uniform nonce-indexed residue function."
+}

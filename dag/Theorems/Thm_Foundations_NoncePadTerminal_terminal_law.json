@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadTerminal.terminal_law",
+  "title": "Terminal replay detection and tag comparison for nonce-pad forgery",
+  "statement": "For arbitrary final words the native replay scan and nonce-pad comparison agree with packaged nonce-MAC forgery verification."
+}

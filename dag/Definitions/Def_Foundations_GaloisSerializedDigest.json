@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisSerializedDigest",
+  "title": "Compiled GHASH on variable-length byte strings",
+  "description": "The tape machine hashes both padded byte strings and their length trailer to the exact concrete polynomial field digest with a uniform quadratic bit-cost bound.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

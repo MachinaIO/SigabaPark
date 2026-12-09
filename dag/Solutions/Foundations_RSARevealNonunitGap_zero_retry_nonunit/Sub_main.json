@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealNonunitGap.zero_retry_nonunit", "proof_type": "prove", "explanation": "The nonunit branch precedes the retry sampler in the semantic RSA game"}

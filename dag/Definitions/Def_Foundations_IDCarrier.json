@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDCarrier",
+  "title": "Common tape block for a finite family",
+  "description": "The carrier is selected by an explicit linear scan of available machines. Its cost is charged to the sum of the supplied machine costs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSGOracle",
+  "title": "Adaptive SG signing wrapper for the native PRF port",
+  "description": "The private signing journal and all adversarial outputs are preserved under the stateful PRF interpreter.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

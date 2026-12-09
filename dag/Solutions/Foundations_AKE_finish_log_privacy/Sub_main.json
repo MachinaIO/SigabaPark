@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.finish_log_privacy",
+  "proof_type": "prove",
+  "explanation": "Finish log privacy using the underlying AKEOneSessions theorem."
+}

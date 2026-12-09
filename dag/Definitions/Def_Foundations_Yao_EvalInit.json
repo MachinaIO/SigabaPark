@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_EvalInit","title":"Primitive input loader for the Yao evaluator","description":"Unframes the garbled circuit, recovers the remaining gate and output lists, and lays out a polynomial-size public schedule of little-endian gate indices alongside the initial wire bank.","tags":["foundations","garbling","machines"]}

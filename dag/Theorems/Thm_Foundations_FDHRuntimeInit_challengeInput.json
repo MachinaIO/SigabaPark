@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHRuntimeInit.challengeInput",
+  "title": "The native initializer builds the forger input, runtime image, pivot countdown and empty private cache from the actual one-wayness challenge",
+  "statement": "The native initializer builds the forger input, runtime image, pivot countdown and empty private cache from the actual one-wayness challenge."
+}

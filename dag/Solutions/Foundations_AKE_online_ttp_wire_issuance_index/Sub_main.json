@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_wire_issuance_index",
+  "proof_type": "prove",
+  "explanation": "Online ttp wire issuance index using the underlying AKEOnlinePublicIssuer theorem."
+}

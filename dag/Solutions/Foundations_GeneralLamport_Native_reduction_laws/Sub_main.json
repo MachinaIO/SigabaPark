@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GeneralLamport.Native.reduction_laws",
+  "proof_type": "prove",
+  "explanation": "The PRF oracle simulation realizes the native and ideal forgery worlds. In the ideal world the forgery probability is at most the sum of the explicit single-image inverters’ success probabilities."
+}

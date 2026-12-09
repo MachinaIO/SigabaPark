@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AttributeDBDHReduction.raw_random",
+  "proof_type": "prove",
+  "explanation": "Apply the verified AttributeDBDHReduction.random_law law to the parameters of the statement."
+}

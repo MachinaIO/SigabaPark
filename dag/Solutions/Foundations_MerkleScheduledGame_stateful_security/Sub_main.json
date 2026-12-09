@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleScheduledGame.stateful_security", "proof_type": "prove", "explanation": "Ordinary fresh-message forgery with a distinct bounded leaf schedule reduces to the PRF distinguisher and the indexed-signature forger."}

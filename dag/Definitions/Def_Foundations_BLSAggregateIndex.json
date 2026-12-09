@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateIndex",
+  "title": "Native shared dictionary indices for aggregate BLS",
+  "description": "All three adaptive index forms are encoded injectively and serviced by one explicit bounded lookup machine.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

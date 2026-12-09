@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPImageSampler.plus_marginal", "proof_type": "prove", "explanation": "The native sampler reproduces the ciphertext marginal of a valid OAEP+ challenge from an empty table."}

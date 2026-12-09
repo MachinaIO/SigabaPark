@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecCipherBatch","title":"Compiled CCA hybrid local ciphertext batch","description":"Carries the public key and associated data through adaptive share masking, creates the base encryption jobs, and samples all components with the key-averaged hybrid law.","tags":["threshold","decryption","machines"]}

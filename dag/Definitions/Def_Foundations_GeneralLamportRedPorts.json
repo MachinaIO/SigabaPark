@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedPorts",
+  "title": "Native oracle machines for the ordered PRF-query schedule and the one-way challenge-fetch schedule",
+  "description": "Native oracle machines for the ordered PRF-query schedule and the one-way challenge-fetch schedule.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

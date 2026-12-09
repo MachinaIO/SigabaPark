@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PacketMachine","title":"Closed two-phase cascade packet machine","description":"Combines preparation and resumption through an explicit tape selector that distinguishes empty or four-field persistent states from the two-field host reply.","tags":["foundations","cascade","machines"]}

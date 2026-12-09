@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedPrefixSession.adaptive_game",
+  "title": "Adaptive guarded-prefix games with native history detection and routing",
+  "statement": "Both guarded games preserve the full transcript with repeated or empty words and suppress the first conflicting host query."
+}

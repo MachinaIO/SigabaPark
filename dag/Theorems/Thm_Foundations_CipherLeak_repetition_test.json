@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CipherLeak.repetition_test",
+  "title": "Example 2.6 — An explicit machine detects repeated symbols in substitution ciphertexts",
+  "statement": "An explicit machine detects repeated symbols in substitution ciphertexts."
+}

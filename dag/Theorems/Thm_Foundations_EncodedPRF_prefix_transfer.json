@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.EncodedPRF.prefix_transfer",
+  "title": "Deterministic prefix-free PRF encoding (Theorem 6.8), oracle-query model",
+  "statement": "Forwarding an injective prefix-free encoding preserves the real and ideal laws and query budget. Every translated query is a valid nonempty block sequence, and no two queries are proper prefixes."
+}

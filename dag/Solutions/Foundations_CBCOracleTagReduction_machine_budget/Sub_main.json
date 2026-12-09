@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCOracleTagReduction.machine_budget",
+  "proof_type": "prove",
+  "explanation": "Native zero-IV CBC inner PRF adversary on fixed-block-count messages."
+}

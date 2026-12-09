@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionProtectedAE.security",
+  "title": "Integrity and confidentiality of the protected signcryption channels",
+  "statement": "In the protected-channel subgame after ROM key replacement, AE integrity and either multi-challenge or single-challenge AE confidentiality transfer with zero bit loss and identical adversary cost."
+}

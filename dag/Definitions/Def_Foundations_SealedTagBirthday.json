@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagBirthday",
+  "title": "Sealed Tag Birthday",
+  "description": "Compare the sealed-tag table transcript and independent-pad transcript under a clock-bounded machine and arbitrary terminal test.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

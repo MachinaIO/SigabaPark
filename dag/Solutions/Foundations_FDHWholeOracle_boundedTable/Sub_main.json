@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHWholeOracle.boundedTable",
+  "proof_type": "prove",
+  "explanation": "The complete finite table has the same output distribution as mixed public and private lazy ROM calls over arbitrary bounded bit strings."
+}

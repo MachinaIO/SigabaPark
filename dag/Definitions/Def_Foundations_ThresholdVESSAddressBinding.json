@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSAddressBinding",
+  "title": "VESSAddress Binding",
+  "description": "The salted commitment address binds the entire adaptively chosen dealer board.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigncryptionCCAChannels.signed_lr_challenge", "proof_type": "prove", "explanation": "Encrypt-then-sign confidentiality over the ordinary two-channel CCA oracle"}

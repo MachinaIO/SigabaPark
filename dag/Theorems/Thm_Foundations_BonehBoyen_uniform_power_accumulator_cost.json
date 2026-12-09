@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.uniform_power_accumulator_cost",
+  "title": "Uniform power accumulator cost",
+  "statement": "A uniform polynomial bounds the accumulator in source arithmetic costs and public widths."
+}

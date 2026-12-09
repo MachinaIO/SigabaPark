@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSSavedRows.reduction_uniform",
+  "title": "Joint replay rows from one native random-oracle history",
+  "statement": "A fresh public hash obtains an independent challenge and installs it in the saved state. For an absent, cached, or otherwise ineligible slot the coupling pads the challenge and records no response. No conditioning on acceptance is needed."
+}

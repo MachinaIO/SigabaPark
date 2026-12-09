@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleIndexCache.index_query_bound", "proof_type": "prove", "explanation": "A stateful deterministic-signature cache with a distinct-index query bound and exact replay on compatible traces."}

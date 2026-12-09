@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardHandler", "title": "The keyed forwarding routine for the outer PRF hop", "description": "Constructs the physical keyed routine and proves the outer adversary reduction law against every deterministic host.", "tags": ["foundations", "prf", "nmac", "machine"]}

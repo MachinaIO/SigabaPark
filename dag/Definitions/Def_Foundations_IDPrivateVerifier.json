@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateVerifier",
+  "title": "Native verifier calls with an unrestricted private state",
+  "description": "One execution of the first verifier supplies both the public challenge and the private register. The second verifier consumes the same register verbatim. Malformed native output uses the identification interface's decoding rule.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

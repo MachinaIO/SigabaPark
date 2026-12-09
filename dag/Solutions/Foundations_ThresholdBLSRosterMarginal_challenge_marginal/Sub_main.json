@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRosterMarginal.challenge_marginal", "proof_type": "prove", "explanation": "Replacing the selected victim by the independent challenge preserves the uniform marginal on the chosen roster."}

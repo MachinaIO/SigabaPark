@@ -1,0 +1,1 @@
+{"name":"Foundations_FOElGamalROMSolver","title":"Native CDH wrapper for an independent-ROM ElGamal inverter","description":"Composes scalar blinding, a costed native local ROM, and group operations while retaining the fixed-width sampling error.","tags":["foundations","rom","machines"]}

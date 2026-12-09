@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleStatelessSecurity.ordinary_stateless_bound", "proof_type": "prove", "explanation": "The standard stateless signature oracle has the birthday bound for every structurally query-bounded adaptive caller."}

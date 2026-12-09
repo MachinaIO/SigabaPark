@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomNonceReduction.adaptive_bound",
+  "proof_type": "prove",
+  "explanation": "CPA security of randomized derived-key encryption."
+}

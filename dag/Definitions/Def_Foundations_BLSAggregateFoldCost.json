@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateFoldCost",
+  "title": "Resource bound for the complete adaptive extraction loop",
+  "description": "Combines row bounds, state capacity and the fixed repeated-machine cost.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

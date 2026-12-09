@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdReplaceMachine","title":"Overwriting the ordinary CCA reply","description":"A bounded tape machine overwrites the embedded server ciphertext in a framed vector while preserving all other fields, with a polynomial cost bound.","tags":["threshold","decryption","machines"]}

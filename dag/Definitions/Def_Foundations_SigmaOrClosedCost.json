@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedCost",
+  "title": "Total cost of the five local OR stages",
+  "description": "Different component machines and widths may be used for each local stage. One polynomial bounds the sum of their costs for both witness choices.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

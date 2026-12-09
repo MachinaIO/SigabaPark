@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawIndex",
+  "title": "Construct the next private handle and preserved state from an unprepared open request",
+  "description": "Construct the next private handle and preserved state from an unprepared open request.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

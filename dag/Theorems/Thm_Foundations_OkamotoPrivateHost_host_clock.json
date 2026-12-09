@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoPrivateHost.host_clock",
+  "title": "Uniform polynomial clock of all six ports including the hidden public-input fetch",
+  "statement": "Uniform polynomial clock of all six ports including the hidden public-input fetch."
+}

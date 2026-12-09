@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelCachePorts",
+  "title": "Shared state for random, external, and keyed Feistel round ports",
+  "description": "Shared state for random, external, and keyed Feistel round ports.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.NativeSaltedSignature.native_signer", "title": "Native signer", "statement": "A deterministic native TCR-hash tape adapter and its integration into the randomized TCR signer and verifier."}

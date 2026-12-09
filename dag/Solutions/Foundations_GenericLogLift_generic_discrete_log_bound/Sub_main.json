@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericLogLift.generic_discrete_log_bound", "proof_type": "prove", "explanation": "Reduce arbitrary finite labels to a uniform permutation, evaluate the adaptive simulation up to a polynomial collision and average the transcript bound over independent adversary coins."}

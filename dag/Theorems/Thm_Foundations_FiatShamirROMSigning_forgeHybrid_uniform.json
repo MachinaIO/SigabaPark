@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMSigning.forgeHybrid_uniform",
+  "title": "Fiat–Shamir signing-oracle replacement in the stable ROM forgery game",
+  "statement": "The full ROMSignature.forgeExp is statistically close to the public-key-only simulated signer game, including the actual final verification. Each of k signing calls incurs at most Q times the maximum commitment point mass plus its transcript error. This is the signing-programming step of the unforgeability reduction."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedNativeSecurity.native_signature_security", "proof_type": "prove", "explanation": "The native hash evaluator instantiates the randomized signature bound under well-defined hashing and the base payload length condition."}

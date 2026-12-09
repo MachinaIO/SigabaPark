@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.weak_active_identification",
+  "title": "Weak active identification",
+  "statement": "Concrete security of MAC and signature challenge-response identification."
+}

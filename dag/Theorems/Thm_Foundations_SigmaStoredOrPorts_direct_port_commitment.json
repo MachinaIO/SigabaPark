@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaStoredOrPorts.direct_port_commitment",
+  "title": "All three direct channels preserve the recorded commitment between the verifier opening and response",
+  "statement": "All three direct channels preserve the recorded commitment between the verifier opening and response."
+}

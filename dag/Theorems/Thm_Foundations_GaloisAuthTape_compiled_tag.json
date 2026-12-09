@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisAuthTape.compiled_tag",
+  "title": "Full GCM tag on tapes from both primitive answers",
+  "statement": "The tag machine preserves the nonce mask while hashing the byte inputs, then emits the exact 128 transmitted bits for the field sum with a uniform quadratic cost."
+}

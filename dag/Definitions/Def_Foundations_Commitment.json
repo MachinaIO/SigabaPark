@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Commitment",
+  "title": "Commitment schemes: correctness, hiding and binding (Sec 8.12, Def 8.8) after Boneh-Shoup",
+  "description": "Primitive Foundations.Commitment p with algorithms P() -> Lambda (system parameter, randomized), C(Lambda,m) -> (c,o) randomized, V(Lambda,m,c,o) -> accept deterministic. Propositions: correctness with probability 1, hiding with lambda bits (distinguishing game, adversary sends m0,m1 and gets c), binding with lambda bits (adversary outputs c,m1,o1,m2,o2). Messages are the words with length in msgLens. Cost: time(P)+time(C)+time(V) plus description lengths.",
+  "tags": [
+    "primitive",
+    "foundations",
+    "commitment"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSMarking","title":"Exact BLS transcript marking probability","description":"Independent marks on an arbitrary finite domain yield the precise clean-transcript probability, with the 2.72 times (Q+1) numerical bound for the BLS reduction.","tags":["foundations","signature","random-oracle"]}

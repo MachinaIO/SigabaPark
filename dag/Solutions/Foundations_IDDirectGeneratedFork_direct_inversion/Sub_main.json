@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDirectGeneratedFork.direct_inversion",
+  "proof_type": "prove",
+  "explanation": "Boneh\u2013Shoup, Theorem 19.14. Only special soundness and the public verifier's laws are used. The original generator supplies the public key in both games. No witness or honest transcript is supplied to the inverter."
+}

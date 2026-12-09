@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoClockedFork.sampled_call",
+  "title": "The native wrapper forks on a single sampled key and preserves its secret for collision arithmetic",
+  "statement": "The native wrapper forks on a single sampled key and preserves its secret for collision arithmetic."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACRawBridge.word_agreement",
+  "proof_type": "prove",
+  "explanation": "On every binary word, the native final-block mask encoding agrees with flattening the typed encoding."
+}

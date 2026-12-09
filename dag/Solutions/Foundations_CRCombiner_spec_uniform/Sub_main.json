@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CRCombiner.spec_uniform",
+  "proof_type": "prove",
+  "explanation": "Use the parameter-rewriting tape machine followed by the given adversary. A collision of equal-width concatenated digests projects to a collision on either side. Apply that component’s security and the explicit composition factor, and add setup and hashing costs."
+}

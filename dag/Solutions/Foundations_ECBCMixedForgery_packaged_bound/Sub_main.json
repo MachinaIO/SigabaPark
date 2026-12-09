@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCMixedForgery.packaged_bound",
+  "proof_type": "prove",
+  "explanation": "For any native forger on all lengths up to nL the bound separates both primitive advantages, the sharp CBC collision bound, the final-block birthday term and the truncated-tag guess."
+}

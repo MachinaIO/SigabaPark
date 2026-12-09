@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACCallerCorrect.native_correctness",
+  "title": "Packaged CMAC verification and complete-block forgery with the single-key tag table",
+  "statement": "Packaged CMAC verification and complete-block forgery with the single-key tag table."
+}

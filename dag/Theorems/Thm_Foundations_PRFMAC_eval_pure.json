@@ -1,0 +1,1 @@
+{"name": "Foundations.PRFMAC.eval_pure", "title": "F(k, x) is a point mass (the PRF's algorithm is deterministic)", "statement": "For every PRF implementation f (whose algorithm F is deterministic, as its signature takes no randomness), all parameters, every key k and every input x, the law of F(k, x) (PRF.eval) is a point mass PMF.pure y."}

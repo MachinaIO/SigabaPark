@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AssociatedEtMForge.submission",
+  "title": "Costed nonce-EtM forgery submission and exact replay equivalence",
+  "statement": "The compiled machine returns the nonce-MAC candidate with the ciphertext and associated data authenticated together. Freshness of the original triple is equivalent to freshness in the MAC history, even for repeated nonces."
+}

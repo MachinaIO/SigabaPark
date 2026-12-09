@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.fresh_finish",
+  "proof_type": "prove",
+  "explanation": "At an enabled impersonation session a fresh accepted pair induces the MAC forgery test with the public input cutoff."
+}

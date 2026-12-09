@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceCipher",
+  "title": "Randomized encryption and decryption under PRF-derived keys",
+  "description": "Randomized encryption and decryption under PRF-derived keys.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

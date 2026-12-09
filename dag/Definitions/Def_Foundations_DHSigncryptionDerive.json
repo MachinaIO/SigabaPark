@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_DHSigncryptionDerive",
+  "title": "DH signcryption derivation components",
+  "description": "Static and ephemeral DH computations followed by framed ROM key derivation, using compiled machines with a uniform bound on the sum of their costs.",
+  "tags": [
+    "foundations",
+    "signcryption",
+    "random-oracle",
+    "Diffie-Hellman"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHAdaptiveSlot",
+  "title": "FDHAdaptiveSlot",
+  "description": "Sampling the fresh hash answer at an adaptive query slot in the full ROM signing experiment preserves the forgery outcome law.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotDDHPrivacy",
+  "title": "Two explicit DDH tests for the privacy of an augmented ElGamal ballot",
+  "description": "Two explicit DDH tests for the privacy of an augmented ElGamal ballot.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

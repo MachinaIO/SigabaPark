@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GarblePlan","title":"Prepare four PRF row jobs from one serialized Yao gate","description":"Splits the honest label bank at the current gate, routes the input labels from the initialized prefix, parses the output pair and emits row jobs in physical order. The fallback for forward references is preserved.","tags":["foundations","garbling","machines"]}

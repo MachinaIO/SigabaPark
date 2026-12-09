@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PolynomialDBDHCipher.decryption",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PolynomialDBDHCipher.decrypts law to the parameters of the statement."
+}

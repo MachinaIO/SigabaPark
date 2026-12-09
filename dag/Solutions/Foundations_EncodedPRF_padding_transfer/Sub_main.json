@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncodedPRF.padding_transfer",
+  "proof_type": "prove",
+  "explanation": "For 10-star padding to the next block, an adaptive bit-string distinguisher and its block-input reduction have identical real and ideal laws and issue exactly the same number of oracle queries."
+}

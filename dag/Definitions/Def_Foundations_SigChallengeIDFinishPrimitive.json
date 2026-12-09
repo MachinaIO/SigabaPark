@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDFinishPrimitive",
+  "title": "Primitive-backed verifier completion",
+  "description": "Applies the session verification cutoff, records the first successful impersonation and accounts for the MAC verification-oracle win bit.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedExchange.handler_cost",
+  "title": "Concrete signature exchange state count and clock",
+  "statement": "The native exchange has explicit state and step bounds for the complete local-cipher invocation, host signature transport and replay installation."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionComputational.client_privacy",
+  "title": "Computational PSI privacy for the honest client",
+  "statement": "Under fixed-key single-session computational security, the client distinguishing advantage is bounded by the sum of u explicit OPRF terms and one PRF term. Each term includes the corresponding observer-machine cost."
+}

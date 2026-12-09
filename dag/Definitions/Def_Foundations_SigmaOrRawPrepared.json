@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawPrepared",
+  "title": "Parse and assemble the raw response port state",
+  "description": "Parse and assemble the raw response port state.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

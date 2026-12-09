@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.local_journal_resources",
+  "title": "Local journal resources",
+  "statement": "Bound the serialized session and signing journal and the two compiled journal operations."
+}

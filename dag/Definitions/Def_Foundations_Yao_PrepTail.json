@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepTail","title":"Successful Yao queue continuation payload","description":"Appends the circuit and the canonically nested list of active input tokens by scanning the input-wire prefix of the record bank.","tags":["foundations","garbling","machines"]}

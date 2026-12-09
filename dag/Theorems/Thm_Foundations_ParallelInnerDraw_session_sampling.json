@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelInnerDraw.session_sampling",
+  "title": "Parallel Inner Draw session sampling",
+  "statement": "Drawing one mask before the complete adaptive execution incurs statistical loss at most p/2^t compared with a uniform residue."
+}

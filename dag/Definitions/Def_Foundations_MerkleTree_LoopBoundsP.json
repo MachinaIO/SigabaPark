@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_LoopBoundsP", "title": "Uniform Merkle stack interpreter cost", "description": "Explicit program size and clock certificates bound the interpreter uniformly for polynomial state bounds and public instruction counts.", "tags": ["foundations", "hash", "cost"]}

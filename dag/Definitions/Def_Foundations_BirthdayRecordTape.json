@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayRecordTape",
+  "title": "Fixed-width birthday record comparison",
+  "description": "Read two sampled message and digest records on nine tapes, and serialize distinct messages with equal digests.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

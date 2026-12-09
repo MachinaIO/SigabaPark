@@ -1,0 +1,1 @@
+{"name": "Foundations_OPRFDHNonceTape", "title": "Finite-clock packed OPRF2 nonce sampling", "description": "A bounded modular-reduction tape program produces packed OPRF2 nonces with statistical error at most q(q−1)/2^t, including after arbitrary sender response and unblinding; its cost includes description and clock.", "tags": ["foundations", "random-oracle"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlindedPredictions.paired_predictor_cost", "proof_type": "prove", "explanation": "Routing, both modular exponentiations, both predictor calls and retaining the variable-length answers have a single uniform polynomial bound."}

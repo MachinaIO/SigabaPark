@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_qsdh_ticket_signing",
+  "proof_type": "prove",
+  "explanation": "Starting with the raw q-SDH ticket, the adaptive client receives exactly the scheduled signing transcript in both embeddings, including exhausted and exceptional requests."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisBlockQueries.operation_queries",
+  "proof_type": "prove",
+  "explanation": "Compile the bounded GCM encrypt and decrypt interfaces to a block-evaluation oracle program and count its calls."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashUnitMachine.costed_sampling",
+  "title": "Machine cost of sampling an RSA unit",
+  "statement": "The clock and description of the fixed-tape unit sampler are bounded simultaneously in the public word width and trial count."
+}

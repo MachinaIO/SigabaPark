@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadNative.prf_bit_bound",
+  "proof_type": "prove",
+  "explanation": "Use the real PRF bit-security bound directly for the fully assembled adaptive signed encryption transcript observable by the source machine."
+}

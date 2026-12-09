@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveCheck",
+  "title": "Checked recovery of elliptic-curve logarithms",
+  "description": "Compares the proposed scalar against the order, recomputes the public point, checks the complete encoding, and emits the corrected scalar or the empty failure word.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_Impl_RSAHashWires",
+  "title": "Polynomial-size fixed wire routing",
+  "description": "Compiles word slicing, tuple framing and register selection to a nine-tape bit router bounded in input capacity and wiring length.",
+  "tags": [
+    "rsa",
+    "tape-machines"
+  ]
+}

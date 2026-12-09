@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisConcreteEncoding.serialized_coordinates",
+  "proof_type": "prove",
+  "explanation": "Identify first-bit constant-coefficient decoding, big-endian byte blocks and the encoded length trailer with the field representation."
+}

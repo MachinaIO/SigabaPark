@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDispatchCall.native_forward",
+  "proof_type": "prove",
+  "explanation": "Execute the four-channel decision machine and its conditional external port on shared tapes with a stateful host."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.PermutationDomains.separation", "title": "Domain separation lemma (Theorem 4.15)", "statement": "For finite private coins and arbitrary adaptive bidirectional queries up to q, the distinguishing advantage between coalesced and split permutation families is bounded by the split probability of a cross-domain collision."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportNativeExtract",
+  "title": "The coordinate of a newly exposed preimage is recovered from the rank of its position in a valid signature",
+  "description": "The coordinate of a newly exposed preimage is recovered from the rank of its position in a valid signature.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

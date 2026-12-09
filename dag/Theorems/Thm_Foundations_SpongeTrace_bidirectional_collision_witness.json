@@ -1,0 +1,1 @@
+{"name": "Foundations.SpongeTrace.bidirectional_collision_witness", "title": "Sponge collision witnesses for forward and inverse queries", "statement": "The structural step of Theorem 8.6. A collision covered by the permutation transcript forces a forward projection collision, a repeated capacity among fresh answers, or a zero capacity."}

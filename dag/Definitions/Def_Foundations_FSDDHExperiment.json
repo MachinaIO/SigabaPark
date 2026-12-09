@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSDDHExperiment",
+  "title": "Real and ideal DDH experiments for the compiled ElGamal challenge driver",
+  "description": "The same pair of native stages obtains the messages and resumes the test in both worlds. A truly random third group element erases the choice of message from the complete continuation law.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSessionBounds",
+  "title": "Bounds on every candidate from a resumed native attacker",
+  "description": "Every candidate supported after a saved fresh query also occurs in the original experiment. Parsing bounds its response and commitment by the native clock. The saved challenge, the verifier lookup and the validity flag have public bounds even for malformed output and overlength verifier queries.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

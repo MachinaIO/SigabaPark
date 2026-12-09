@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelMaskPrime",
+  "title": "Prime-field offset schedule of PMAC0",
+  "description": "The masked inner oracle on at most QL indexed block queries is statistically within choose(QL,2)/p of independent indexed replies.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

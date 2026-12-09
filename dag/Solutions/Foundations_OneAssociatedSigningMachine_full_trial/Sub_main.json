@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSigningMachine.full_trial",
+  "proof_type": "prove",
+  "explanation": "Clocked capture, replay denial, request routing, input binding and total candidate parsing produce the original stopped experiment."
+}

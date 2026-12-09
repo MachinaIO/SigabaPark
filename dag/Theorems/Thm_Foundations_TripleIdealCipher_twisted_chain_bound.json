@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.twisted_chain_bound",
+  "title": "Adaptive three-chain bounds with transformed intermediate values",
+  "statement": "For any two fixed transforms of intermediate block values, the probability of an observed three-key chain in the interleaved ideal transcript is at most 153 max(k/n, log₂ n) q²/k³ + 1/k."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrPorts",
+  "title": "All three direct channels preserve the recorded commitment between the verifier opening and response",
+  "description": "All three direct channels preserve the recorded commitment between the verifier opening and response.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

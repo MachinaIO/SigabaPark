@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteGrammar",
+  "title": "Canonical nonce query encoding",
+  "description": "Recognize the exact public message, associated-data and nonce lengths for privacy and integrity queries.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

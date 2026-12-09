@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyChallenge",
+  "title": "Independently keyed left-right challenges",
+  "description": "Ciphertext sampling runs the supplied encryption tape machine on a fresh uniform key. A one-shot factoring lemma relates independent and pre-sampled keys.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

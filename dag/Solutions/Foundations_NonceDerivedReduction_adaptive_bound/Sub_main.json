@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceDerivedReduction.adaptive_bound",
+  "proof_type": "prove",
+  "explanation": "Nonce-based encryption under derived keys."
+}

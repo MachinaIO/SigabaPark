@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveSweep",
+  "title": "Execute the entire native prefix schedule in one bounded machine",
+  "description": "Execute the entire native prefix schedule in one bounded machine.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACSymbolicPrefix",
+  "title": "Symbolic CMAC address separation",
+  "description": "A prefix between symbolic normalized data addresses implies equality of the two original block-class messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

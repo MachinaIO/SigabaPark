@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CounterOTP.adaptive_bound", "proof_type": "prove", "explanation": "Decompose the uniform random function into its first value and an independent tail, account for all guesses at that counter, and simulate each counter with one oracle query."}

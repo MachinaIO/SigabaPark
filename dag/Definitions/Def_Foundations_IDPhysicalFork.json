@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPhysicalFork",
+  "title": "IDPhysicalFork",
+  "description": "Tight named-verifier security by running the same closed pass machine twice on spliced banks.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

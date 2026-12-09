@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_EvalMachine","title":"Primitive Yao evaluator with a re-entrant gate loop","description":"From the primitive input tag, garbled circuit and encoded tokens, an explicit deterministic machine computes evalFn on all honestly generated circuits and inputs, including circuits with forward references or zero gates.","tags":["foundations","garbling","machines"]}

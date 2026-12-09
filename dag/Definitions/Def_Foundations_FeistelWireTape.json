@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FeistelWireTape",
+  "title": "Tape adapters for three-key Feistel encryption and decryption",
+  "description": "Tape adapters for three-key Feistel encryption and decryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

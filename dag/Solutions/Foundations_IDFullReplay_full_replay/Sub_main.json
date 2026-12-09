@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDFullReplay.full_replay",
+  "proof_type": "prove",
+  "explanation": "Presampling transcripts and saved private bits preserves the complete four-channel native experiment."
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Foundations_WinternitzR_Sim",
+ "title": "Winternitz reduction: the chain table and the joint oracle",
+ "description": "The simulation state of the Winternitz reduction (Theorem 14.4): the table of all chain values f^(l)(base_i) with chain a restarted from the challenge y, the public key and simulated signature read off it (pkT_eq, simAnsT_eq), and the joint oracle of the inner fetch and the one-time signing challenger.",
+ "tags": [
+  "foundations",
+  "signature",
+  "winternitz",
+  "reduction"
+ ]
+}

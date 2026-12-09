@@ -1,0 +1,1 @@
+{"name": "Foundations_TapeRelay", "title": "Oracle relay with tape-based query history", "description": "Defines the relay transition function, bit router, clock, and tape configurations.", "tags": ["machines", "foundations", "reduction"]}

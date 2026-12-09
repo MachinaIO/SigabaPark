@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedPublic",
+  "title": "Guarded verifier and XOR simulator circuits",
+  "description": "Native OR verification with strict nested framing. The right verifier receives the XOR of the global challenge and the disclosed left share.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

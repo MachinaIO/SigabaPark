@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_CompareCost", "title": "Uniform cost of the NMAC two-query collision finder", "description": "Bounds the cost of composing the pair preparation and comparison machines.", "tags": ["foundations", "prf", "nmac", "machine"]}

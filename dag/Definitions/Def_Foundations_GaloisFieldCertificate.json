@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisFieldCertificate",
+  "title": "Galois Field Certificate",
+  "description": "Check the 128 Frobenius squarings and a unit inverse certificate for the degree-64 exclusion in the GHASH quotient.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

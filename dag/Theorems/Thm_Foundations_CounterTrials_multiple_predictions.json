@@ -1,0 +1,1 @@
+{"name": "Foundations.CounterTrials.multiple_predictions", "title": "Multiple concrete predictions on a shared HOTP stream", "statement": "For a finite schedule of guesses, success is at most the sum of the individual fresh-token bounds. Every reduction uses the standard PRF oracle and has an explicit bit cost. Prior values and repeated guesses refer to the same stream."}

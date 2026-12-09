@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayClosedQueue",
+  "title": "Uniform clock for the bounded queue with a native replay trial",
+  "description": "The global bounded replay queue uses the native challenge splicer on each trial. A fixed-width backend suffices even on malformed jobs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

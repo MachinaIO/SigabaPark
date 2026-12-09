@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.sized_native_lookup_ports",
+  "title": "Sized native lookup ports",
+  "statement": "The stopped hash and extraction responses on a DBDH ticket have explicit uniform storage capacities depending on the query and table limits."
+}

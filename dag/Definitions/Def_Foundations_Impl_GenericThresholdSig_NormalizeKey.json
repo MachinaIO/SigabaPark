@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_NormalizeKey", "title": "Canonical output of an arbitrary two-output key generator", "description": "Canonical output of an arbitrary two-output key generator. Includes read_wire, lf, cf, finish, run_prog, run_machine, cost_machine.", "tags": ["foundations", "threshold", "machine"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisSingleTable.table_integrity",
+  "proof_type": "prove",
+  "explanation": "Realize the adaptive GCM integrity experiment from a single uniform 128-bit primitive table and bound forgery success."
+}

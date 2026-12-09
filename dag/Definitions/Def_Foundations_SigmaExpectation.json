@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaExpectation",
+  "title": "SigmaExpectation",
+  "description": "Event statistical distance implies closeness for arbitrary bounded continuation scores.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

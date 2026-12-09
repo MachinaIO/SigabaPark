@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_CompareEmit", "title": "Comparing two host replies and emitting the collision bit", "description": "Compares two bounded replies on tape and emits the decision bit.", "tags": ["foundations", "prf", "nmac", "machine"]}

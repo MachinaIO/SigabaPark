@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFInputTape","title":"Bounded challenge preparation for KDF leakage","description":"A randomized tape program prepares the KDF distinguisher input with a uniform cost independent of the leakage length, preserving the exact public-log law by clock locality.","tags":["foundations","random-oracle","machines"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedPrivacyReply.sign_and_store",
+  "title": "Sign the external ciphertext and save the replay row",
+  "statement": "The local signer binds the external ciphertext to the associated data and retains the exact wire word for replay checking."
+}

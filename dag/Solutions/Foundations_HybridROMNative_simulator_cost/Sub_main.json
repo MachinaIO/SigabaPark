@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HybridROMNative.simulator_cost", "proof_type": "prove", "explanation": "The closed simulator handles the entire adaptive client and has polynomial cost in both oracle bounds and client cost."}

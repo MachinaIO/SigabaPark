@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.adaptive_stopped_mask_loss",
+  "proof_type": "prove",
+  "explanation": "Bounded private residue draws retain a quantified fraction of every terminal output and state in the adaptive three-port simulation."
+}

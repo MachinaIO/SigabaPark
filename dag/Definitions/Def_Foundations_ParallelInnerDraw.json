@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelInnerDraw",
+  "title": "Parallel Inner Draw",
+  "description": "One binary draw per adaptive PMAC execution with a fully compiled inner-oracle continuation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

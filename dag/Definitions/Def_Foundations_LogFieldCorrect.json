@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_LogFieldCorrect",
+  "title": "Compiled discrete-log verification and scalar correction",
+  "description": "The Schnorr verifier at zero challenge checks whether an arbitrary solver output is the unique canonical scalar. A separately costed response machine subtracts the saved T-bit shift modulo the group order.",
+  "tags": [
+    "foundations",
+    "discrete-logarithm"
+  ]
+}

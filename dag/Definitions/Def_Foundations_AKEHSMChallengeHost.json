@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMChallengeHost",
+  "title": "Erasing the HSM prequery monitor for a clocked Chapter 21 scheduler",
+  "description": "The uninstrumented interface issues a fresh encryption on each encryption action. An HSM signing request and ordinary application traffic call the underlying reply kernel directly. The adversary observes exactly the same answers with and without the prequery monitor.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

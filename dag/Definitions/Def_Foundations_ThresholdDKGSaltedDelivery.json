@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdDKGSaltedDelivery",
+  "title": "DKGSalted Delivery",
+  "description": "The proof and encryption hybrids for the distributed DKG release. Honest provers retain the per-dealer witnesses and share the public oracle; simulated provers receive only the public boards and keys.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

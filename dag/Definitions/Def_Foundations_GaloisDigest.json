@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GaloisDigest",
+  "title": "GHASH polynomial and difference bound",
+  "description": "Implement equation (9.18) as polynomial evaluation from the zero state, prove its Horner formula and count the exceptional field keys.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "hashing"
+  ]
+}

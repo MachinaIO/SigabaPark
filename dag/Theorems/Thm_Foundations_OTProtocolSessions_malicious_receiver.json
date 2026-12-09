@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OTProtocolSessions.malicious_receiver",
+  "title": "Adaptive two-message OPRF composition against the receiver",
+  "statement": "A single-session statistical simulation by a one-query receiver simulator extends to adaptive sessions and the total number of extracted queries is bounded by the session count."
+}

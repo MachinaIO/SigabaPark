@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSessionSpace.space_invariant",
+  "proof_type": "prove",
+  "explanation": "One slot can open only once. A reused slot therefore cannot grow the chronological log, even if the adversary continues to send requests."
+}

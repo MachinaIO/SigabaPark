@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashComposeMachineSwitch.ideal_machine_bound",
+  "proof_type": "prove",
+  "explanation": "Every clocked machine gains at most choose(A.time,2) epsilon when an independent ideal function is replaced with an ideal function applied after a hidden epsilon-universal hash."
+}

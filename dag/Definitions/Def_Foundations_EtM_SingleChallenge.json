@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_SingleChallenge", "title": "One-use chosen-challenge reduction", "description": "The compiled forwarding adversary transfers the result of a one-query strategy to the one-use semantic-security game.", "tags": ["foundations", "authenticated encryption"]}

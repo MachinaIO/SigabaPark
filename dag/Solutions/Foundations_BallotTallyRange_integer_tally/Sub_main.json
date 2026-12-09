@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotTallyRange.integer_tally",
+  "proof_type": "prove",
+  "explanation": "Apply the verified count_votes lemma to the specified inputs."
+}

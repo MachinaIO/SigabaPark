@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSharedSpace.joint_space_bound",
+  "proof_type": "prove",
+  "explanation": "Apply the verified growth lemma to the specified inputs."
+}

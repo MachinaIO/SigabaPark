@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapPKEPort.ordinary_decryption", "proof_type": "prove", "explanation": "An ordinary CCA decryption port simulates adaptive partial decryptions for a guessed roster."}

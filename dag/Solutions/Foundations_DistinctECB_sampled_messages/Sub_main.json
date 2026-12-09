@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECB.sampled_messages",
+  "proof_type": "prove",
+  "explanation": "Apply the fixed-pair reduction and the assumed block cipher bit bound conditionally on each first-stage outcome, then average over the common first-stage law."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_ChaumPedersen_Commit",
+  "title": "Chaum–Pedersen first prover machine",
+  "description": "The statement parser and two exponentiations driven by a common sampled scalar, with the framed output and uniform clock and description length bound.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashAuthGame",
+  "title": "One-time strong unforgeability from prediction universality",
+  "description": "A single valid query, transcript freshness, arbitrary malformed outputs and a concrete epsilon bound for any machine.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

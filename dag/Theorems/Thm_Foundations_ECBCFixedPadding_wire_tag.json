@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCFixedPadding.wire_tag",
+  "title": "Identifying padded and truncated native ECBC with a two-function table",
+  "statement": "Native padded and truncated ECBC tags implement the independently keyed two-function table."
+}

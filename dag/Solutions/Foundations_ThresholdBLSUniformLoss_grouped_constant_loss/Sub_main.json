@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSUniformLoss.grouped_constant_loss", "proof_type": "prove", "explanation": "With dimension cap plus one sampling rounds the complete span-program forger loses at most a factor of two."}

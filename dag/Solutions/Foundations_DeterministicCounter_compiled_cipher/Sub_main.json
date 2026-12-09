@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DeterministicCounter.compiled_cipher",
+  "proof_type": "prove",
+  "explanation": "Instantiate the stream cipher with the compiled generator at successive binary counters, then apply the ideal-function pad law."
+}

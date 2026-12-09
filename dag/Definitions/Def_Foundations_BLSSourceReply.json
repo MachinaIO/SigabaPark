@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSSourceReply","title":"Curve-machine hash and signing replies on programmed BLS entries","description":"A closed source-curve stage uses the encoded mask and public co-CDH points. It produces challenge-programmed hash replies, honest unmarked signatures and empty replies for marked signing queries.","tags":["foundations","signature","pairing","machine"]}

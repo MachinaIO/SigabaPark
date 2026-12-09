@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPGuardedCacheGame", "title": "Adaptive guarded OAEP decryption with preexisting mask bindings", "description": "Compares honest guarded decryption with rejecting when either unmasking address was absent before the request, retaining lazy table updates.", "tags": ["foundations", "random-oracle-model"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.independent_header",
+  "proof_type": "prove",
+  "explanation": "The reparametrized pair of public KDF header exponents is uniform on the product field."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSTaggedDH.tagged_dh_bound", "proof_type": "prove", "explanation": "Adaptive GS threshold advantage is bounded by the advantages of two explicit distinguishers for tagged decisional DH given a balanced KDF and perfectly private fresh-key payload."}

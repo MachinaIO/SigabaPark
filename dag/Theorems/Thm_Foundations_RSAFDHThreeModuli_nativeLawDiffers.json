@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHThreeModuli.nativeLawDiffers",
+  "title": "A five-bit RSA modulus law unattainable by any clocked fair-bit generator",
+  "statement": "With five-bit primes and exponent three, the ideal RSA law gives each of the three distinct moduli probability one third. No decoding of any fixed-clock fair-bit machine produces that law."
+}

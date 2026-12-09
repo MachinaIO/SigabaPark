@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDBankCommit.commit_slot",
+  "proof_type": "prove",
+  "explanation": "Install the reply and new state at the requested slot in the physical verifier bank."
+}

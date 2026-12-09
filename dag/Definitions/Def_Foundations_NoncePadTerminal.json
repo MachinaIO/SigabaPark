@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadTerminal",
+  "title": "Terminal replay detection and tag comparison for nonce-pad forgery",
+  "description": "Terminal replay detection and tag comparison for nonce-pad forgery.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

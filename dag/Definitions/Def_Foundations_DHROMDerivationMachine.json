@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMDerivationMachine",
+  "title": "DHROMDerivationMachine",
+  "description": "Complete static and two-power ephemeral DH coordinate and KDF machines.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

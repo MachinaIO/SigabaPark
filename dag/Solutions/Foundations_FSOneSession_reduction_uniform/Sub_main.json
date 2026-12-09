@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOneSession.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Guess the external-call index before the attack. At a fresh hash at that slot send the framed statement and commitment before receiving a challenge. Install the verifier's reply, resume the actual adversary, and return its response only if it names that point and challenge. Language membership is tested by the game's winning predicate. The prover uses only word equality and the bounded ROM."
+}

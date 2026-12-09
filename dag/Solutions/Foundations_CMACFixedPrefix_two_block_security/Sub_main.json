@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACFixedPrefix.two_block_security",
+  "proof_type": "prove",
+  "explanation": "For any fixed first block including zero, an adaptive choice of second blocks costs at most Q+2 primitive calls and ideal smoothing loss 2Q/2^n."
+}

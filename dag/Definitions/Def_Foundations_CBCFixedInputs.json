@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCFixedInputs",
+  "title": "Embed exact-length binary inputs into equal-length, prefix-free CBC queries",
+  "description": "Embed exact-length binary inputs into equal-length, prefix-free CBC queries.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

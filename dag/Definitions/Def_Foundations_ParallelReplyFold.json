@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelReplyFold",
+  "title": "Parallel Reply Fold",
+  "description": "Fold the response vector returned by the masked inner oracle and run the supplied outer evaluator.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

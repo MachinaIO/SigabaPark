@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PRFOutputBlocks.secure_full",
+  "title": "Theorem 4.8: PRG from a PRF",
+  "statement": "A well-formed PRF at distinct scheduled inputs yields a costed generator. Both acceptance probabilities equal those of its explicit PRF adversary, with the stated concrete bit-security loss."
+}

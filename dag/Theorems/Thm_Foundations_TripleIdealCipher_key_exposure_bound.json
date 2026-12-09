@@ -1,0 +1,1 @@
+{"name": "Foundations.TripleIdealCipher.key_exposure_bound", "title": "Three-key EEE security up to simultaneous key exposure", "statement": "For any randomized bidirectional adversary making at most q queries, the distinguishing advantage is bounded by (q/k)^3+3/k, where k is the number of keys."}

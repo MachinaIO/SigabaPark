@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.master_message_target",
+  "title": "Master message target",
+  "statement": "A disclosed master exponent as the forged message yields the same d-CDH target directly."
+}

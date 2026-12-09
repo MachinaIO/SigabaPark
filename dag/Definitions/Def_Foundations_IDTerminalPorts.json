@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDTerminalPorts",
+  "title": "Tape readout of the terminal session registers",
+  "description": "The final handler has no external call. It reads the bank and chronology from the same saved tape word used by all four ordinary handlers.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

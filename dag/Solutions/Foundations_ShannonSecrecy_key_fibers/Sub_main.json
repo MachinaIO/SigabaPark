@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShannonSecrecy.key_fibers",
+  "proof_type": "prove",
+  "explanation": "Equal key counts characterize perfect secrecy (Theorem 2.1)."
+}

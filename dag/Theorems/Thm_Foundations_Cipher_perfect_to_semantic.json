@@ -1,0 +1,1 @@
+{"name": "Foundations.Cipher.perfect_to_semantic", "title": "Perfect secrecy implies semantic security for every cipher machine", "statement": "Boneh\u2013Shoup Example 2.9. Both experiments give exactly the same output and final state for the original adversary at its original cost, for every parameter record and cipher implementation."}

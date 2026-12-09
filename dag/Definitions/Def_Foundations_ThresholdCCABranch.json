@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCABranch","title":"Costed branching between stateful forwarding engines","description":"Combines local guard evaluation and either of two hosted calls on the common workspace, preserving the full joint output and private host state and bounding both clocks and control states.","tags":["threshold","decryption","machines"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSPivotExchange.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The prepare stage emits the request and saved fields. The same resume machine consumes the actual external challenger's answer in both worlds, including invalid requests. The joint output retains the consumed bit as well as the physical proof and programmed table."
+}

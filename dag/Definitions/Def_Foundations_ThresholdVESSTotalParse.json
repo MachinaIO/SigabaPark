@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSTotalParse",
+  "title": "VESSTotal Parse",
+  "description": "Nested total decoding into the verifier packet while retaining the original proof, modular board and shared oracle state.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

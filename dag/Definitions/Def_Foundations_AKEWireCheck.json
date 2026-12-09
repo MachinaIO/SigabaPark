@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEWireCheck",
+  "title": "Canonical wire parsing and a machine-based CA check",
+  "description": "The extractor parses bounded packets with a recursive frame decoder, rejects noncanonical encodings and only then runs the CA's public verification machine. The resulting mark has the same law as testing for a fresh verified payload.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

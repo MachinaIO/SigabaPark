@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_MachSpecs", "title": "Specifications of the RSA trapdoor machines", "description": "Existence statements, with polynomial time and description length, for the four machines G, F, I, Samp of the RSA trapdoor function: their exact output laws on well-formed inputs and the robustness of I on every word.", "tags": ["foundations", "rsa", "machines"]}

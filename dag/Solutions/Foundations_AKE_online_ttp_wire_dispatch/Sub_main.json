@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_wire_dispatch",
+  "proof_type": "prove",
+  "explanation": "Online ttp wire dispatch using the underlying AKEOnlineDriver theorem."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CommittedCompiledTest","title":"Adaptive committed-circuit tape reduction from arithmetic","description":"A single native DDH test per gate uses supplied deterministic group arithmetic, the adaptive first stage, two finite-precision pad samplers and the adversary. Includes the complete sampling loss.","tags":["foundations","sigma-protocol","machines"]}

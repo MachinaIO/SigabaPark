@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPPairSelection.two_slot_recovery", "title": "Two-slot extraction from a recorded transcript", "statement": "A fixed pair of public query indices recovers any represented target with at most a quadratic query loss by running the snapshot recorder once."}

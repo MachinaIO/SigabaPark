@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPHonestChecks.fixed_mask_game", "proof_type": "prove", "explanation": "With the other mask functions fixed the full three-port game changes by at most one inverse checksum space per clock step."}

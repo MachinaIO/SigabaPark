@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECB.runtime_fixed_pair",
+  "proof_type": "prove",
+  "explanation": "Combine the two pipeline cost estimates, runtime inverse law and encryption distribution identity with the fixed-pair reduction."
+}

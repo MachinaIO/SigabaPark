@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashBridge.fair_tape",
+  "title": "Exact fair-coin law of the RSA hash sampler",
+  "statement": "Realizes the joint public parameter law as a deterministic scan of a single tape of independent fair bits with an explicit length."
+}

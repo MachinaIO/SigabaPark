@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSKernelLayout", "title": "Fixed-shape grouped solver installation", "description": "Connect runtime owner-mask preparation to a packed solver with a public row count and explicit decoded output.", "tags": ["threshold", "signatures", "pairings"]}

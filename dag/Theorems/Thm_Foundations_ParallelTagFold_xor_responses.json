@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelTagFold.xor_responses",
+  "title": "Native XOR accumulator for a whole parallel-MAC response vector",
+  "statement": "A native clocked machine XORs the entire vector of PRF replies and returns a full binary block."
+}

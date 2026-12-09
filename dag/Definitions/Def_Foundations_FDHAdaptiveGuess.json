@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHAdaptiveGuess",
+  "title": "FDHAdaptiveGuess",
+  "description": "A fixed adversarial request position can be used to plant the image of a uniform FDH root, preserving exactly the score on fresh public and subsequently unsigned ROM requests.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

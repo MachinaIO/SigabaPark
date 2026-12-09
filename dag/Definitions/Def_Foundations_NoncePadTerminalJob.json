@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadTerminalJob",
+  "title": "Packaged nonce verifier request",
+  "description": "A native program serializes a verifier request exactly when the raw candidate is fresh.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

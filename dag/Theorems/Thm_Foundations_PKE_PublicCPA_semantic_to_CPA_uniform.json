@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.PublicCPA.semantic_to_CPA_uniform",
+  "title": "Semantic security implies adaptive CPA security with a uniform loss",
+  "statement": "Semantic security implies adaptive CPA security with a uniform loss."
+}

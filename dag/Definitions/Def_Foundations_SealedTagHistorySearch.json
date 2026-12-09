@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagHistorySearch",
+  "title": "Costed first-matching IV search on serialized history",
+  "description": "The explicit bit machine searches the runtime history newest to oldest, returns the earliest matching private row including its pad, and handles duplicate IVs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

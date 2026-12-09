@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.full_recovery_bound",
+  "proof_type": "prove",
+  "explanation": "Bounds the complete success probability by Q/(|K|+1-Q) plus the public-plaintext collision and residual guessing terms. Includes a random shuffle, random slot, abort outcomes, all queried plaintexts, and independent observer coins."
+}

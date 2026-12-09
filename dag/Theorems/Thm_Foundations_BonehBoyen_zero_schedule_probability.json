@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.zero_schedule_probability",
+  "title": "Zero schedule probability",
+  "statement": "For any fixed root schedule, an independently uniform exponent zeros the commitment with probability at most the schedule length divided by the field order."
+}

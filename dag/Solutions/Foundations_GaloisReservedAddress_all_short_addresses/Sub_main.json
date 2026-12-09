@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisReservedAddress.all_short_addresses",
+  "proof_type": "prove",
+  "explanation": "Every short-IV mask and nonwrapping payload address avoids the zero block, including the all-zero nonce."
+}

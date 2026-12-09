@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverMachineCost.uniform", "proof_type": "prove", "explanation": "One polynomial in the local tape costs and public bounds covers all three physical receiver calls and their clocks."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaMultiExtract.bounded_extraction",
+  "title": "Simultaneous extraction under a global budget",
+  "statement": "Theorem 19.24. The extractor uses a trace of at most K replays, every output is valid, and the probability of missing any selected accepting position is at most \u03b8."
+}

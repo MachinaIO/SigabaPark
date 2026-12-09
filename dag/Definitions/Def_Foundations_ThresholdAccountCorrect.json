@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdAccountCorrect", "title": "Public tracing recovers exactly the signer set on all honest coins of the independent-key threshold implementation.", "description": "Public tracing recovers exactly the signer set on all honest coins of the independent-key threshold implementation.", "tags": ["foundations", "threshold", "cryptography"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelLiveOffset",
+  "title": "Parallel Live Offset",
+  "description": "Evaluate the masked inner address with the binary multiplier supplied on the input tape.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

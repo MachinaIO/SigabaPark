@@ -1,0 +1,1 @@
+{"name": "Foundations_Yao_SecurityC", "title": "Polynomial reduction bounds for the corrected Yao machine laws", "description": "Derives obliviousness and authenticity of LawsC implementations under their respective polynomial-cost PRF reductions, including the statistical forgery term.", "tags": ["foundations", "garbling", "security"]}

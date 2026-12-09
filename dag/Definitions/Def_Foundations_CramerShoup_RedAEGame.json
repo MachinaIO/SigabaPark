@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_RedAEGame", "title": "AE query game projection", "description": "Proves the adaptive output projection for the inlined AE channels, using the host challenge history, for every valid seed.", "tags": ["foundations", "cramer-shoup", "reductions"]}

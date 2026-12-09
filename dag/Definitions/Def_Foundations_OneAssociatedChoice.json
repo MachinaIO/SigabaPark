@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedChoice",
+  "title": "Native one-signature challenge for the stopped CCA reduction",
+  "description": "From the raw three-frame left/right/AD challenge, compute the selected ciphertext, submit its exact signing request, return its authenticated wire ciphertext, and install its replay row. The channel law is against an arbitrary stateful signing host.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

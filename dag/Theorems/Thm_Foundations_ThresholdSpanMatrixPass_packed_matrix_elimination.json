@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanMatrixPass.packed_matrix_elimination",
+  "title": "Packed matrix elimination",
+  "statement": "From a packed pivot row and dense matrix the clocked tape computes every reduced entry for the selected nonzero pivot."
+}

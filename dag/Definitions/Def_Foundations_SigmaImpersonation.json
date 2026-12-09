@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaImpersonation",
+  "title": "SigmaImpersonation",
+  "description": "Prefix-restricted commitments and a tight two-run repeated-impersonation extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

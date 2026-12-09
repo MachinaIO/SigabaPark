@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveGuessLoss.adaptiveInversionLoss",
+  "proof_type": "prove",
+  "explanation": "For a ROM client of external query budget Q plus one, one fixed image-only FDH simulator captures at least a one over Q plus one fraction of all accepted unsigned cached messages."
+}

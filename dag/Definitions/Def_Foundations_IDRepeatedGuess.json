@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRepeatedGuess",
+  "title": "IDRepeatedGuess",
+  "description": "Uniform verifier guessing in the complete concurrent machine experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

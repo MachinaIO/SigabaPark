@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelCacheCapacity.bounded_lazy_game",
+  "proof_type": "prove",
+  "explanation": "The actual capped cache transition needs just Q slots for a Q-message PMAC program and is exactly distributed as one eager outer function."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSBudgetRules", "title": "The compiled batched row processor preserves uniform polynomial resource bounds.", "description": "Composition rules for parameter-dependent clocks and for the actual batched BLS row processors.", "tags": ["threshold", "signatures", "pairings"]}

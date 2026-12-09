@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKERegistryOrigin",
+  "title": "Origin of certificate payloads in the adaptive AKE1 signing journal",
+  "description": "For each issued payload the identity is corrupt, or an honest registry entry contains that exact certified public key tuple. The registry maintains unique honest identities disjoint from corrupt identities. These properties hold even when a corrupt registration supplies arbitrary verification keys.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

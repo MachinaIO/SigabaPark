@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSDealerBatch.distributed_tape_simulation",
+  "title": "Distributed tape simulation",
+  "statement": "A single tape simulates the encoded list of dealer proofs and calls the observer with additive finite-precision loss."
+}

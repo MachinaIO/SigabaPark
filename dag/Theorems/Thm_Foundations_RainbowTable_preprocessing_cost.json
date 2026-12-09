@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RainbowTable.preprocessing_cost",
+  "title": "Exact preprocessing and storage costs",
+  "statement": "Generating r endpoint pairs for t-column width-preserving chains performs precisely rt column evaluations and serializes to 2nr bits."
+}

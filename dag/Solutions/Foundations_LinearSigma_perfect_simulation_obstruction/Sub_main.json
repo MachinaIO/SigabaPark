@@ -1,0 +1,1 @@
+{"theorem": "Foundations.LinearSigma.perfect_simulation_obstruction", "proof_type": "prove", "explanation": "For any statement admitting all three scalar witnesses, the generic response law at challenge one would force a fixed-clock scalar law invariant under every shift. No exact special-HVZK simulator can satisfy that identity."}

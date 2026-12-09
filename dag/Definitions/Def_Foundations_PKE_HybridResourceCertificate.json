@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridResourceCertificate",
+  "title": "Joint polynomial resource certificate for the PKE routines",
+  "description": "Primitive counts bound the compiled programs and clocks on all four channels. The joint certificate bounds the actual routine family uniformly in the product of scheme size and adversary cost.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiniteDist.statistical_to_computational",
+  "title": "Corollary 3.12 — A statistical distance of at most two to minus b yields twice b bits in the squared-advantage game",
+  "statement": "A statistical distance of at most two to minus b yields twice b bits in the squared-advantage game."
+}

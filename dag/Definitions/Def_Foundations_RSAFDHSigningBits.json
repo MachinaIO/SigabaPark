@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHSigningBits",
+  "title": "Randomized RSA-FDH signing-bit oracle",
+  "description": "One native PRF evaluation per adaptive signing request, with exact identification of the ideal PRF and persistent random signing-bit tables.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "rsa"
+  ]
+}

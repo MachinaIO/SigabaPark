@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSCCAReplayRecords",
+  "title": "Joint saved-prefix replay records for the ROM parallel-CCA game",
+  "description": "Every selected original response is retained together with the retry result. Erasing the records recovers the original failure monitor. The bound is over the joint law of the actual key, stopped batch and replayed responses.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

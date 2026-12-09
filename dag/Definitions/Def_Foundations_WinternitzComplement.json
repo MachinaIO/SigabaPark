@@ -1,0 +1,1 @@
+{"name":"Foundations_WinternitzComplement","title":"A tape machine complementing Winternitz chain counts","description":"From a framed array of unary counts bounded by the chain depth, computes the complementary verification counts. Proves its deterministic run law and polynomial cost.","tags":["foundations","signatures","cost"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrProverCost.honest_uniform",
+  "title": "Honest uniform",
+  "statement": "One polynomial bounds both choices of the real branch for the compiled first move and response."
+}

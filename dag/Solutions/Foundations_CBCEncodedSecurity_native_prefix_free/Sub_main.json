@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCEncodedSecurity.native_prefix_free",
+  "proof_type": "prove",
+  "explanation": "Native CBC security for an injective prefix-free encoding of a binary message domain."
+}

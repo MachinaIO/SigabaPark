@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoPrivateHost.hidden_fetch",
+  "title": "Private-state handlers share one store while the five-channel source starts with the public key only",
+  "statement": "Private-state handlers share one store while the five-channel source starts with the public key only."
+}

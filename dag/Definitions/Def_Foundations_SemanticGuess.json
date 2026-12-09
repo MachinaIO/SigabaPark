@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SemanticGuess",
+  "title": "Uniform hidden-bit guessing experiment",
+  "description": "Samples a fair challenge bit, runs its experiment and checks the guess. Relates its success probability exactly to left/right distinguishing advantage.",
+  "tags": [
+    "foundations",
+    "semantic-security"
+  ]
+}

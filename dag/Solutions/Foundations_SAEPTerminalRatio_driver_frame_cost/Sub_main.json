@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPTerminalRatio.driver_frame_cost", "proof_type": "prove", "explanation": "A single polynomial in the word width, exponent width and predictor-answer cap bounds the entire routing and modular inverse stage."}

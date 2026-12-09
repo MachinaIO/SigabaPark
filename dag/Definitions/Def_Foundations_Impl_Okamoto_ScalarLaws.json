@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_Okamoto_ScalarLaws",
+  "title": "Okamoto ScalarLaws implementation",
+  "description": "Exact run laws for both field-coordinate machines on the witness, state and transcript frames of the Sigma primitive.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

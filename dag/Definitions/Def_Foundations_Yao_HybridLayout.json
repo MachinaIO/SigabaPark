@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridLayout","title":"Seed and circuit layout for Yao hybrid wire records","description":"Identifies the key and ideal streams consumed by the wire-record tape program, clear bits with actual circuit values, and a static point offset with the selected wire's ideal bank word.","tags":["foundations","garbling","reduction","encoding"]}

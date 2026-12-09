@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSBatchRecordAgreement.reduction_uniform",
+  "title": "Agreement of the signed ElGamal batch search with actual ROM replay records",
+  "statement": "Every matching retained record yields a valid fork, including when the list contains duplicate addresses. A successful retry for any frame naming the ciphertext forces the batch search to succeed. The proof checks the record actually returned by findSome?, independently of which matching frame came first."
+}

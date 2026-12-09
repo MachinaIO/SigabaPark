@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_selective_puncture",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.SelectiveHybrid.adaptive law."
+}

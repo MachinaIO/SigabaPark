@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GeneralLamport.Native.oneTime_advantage",
+  "proof_type": "prove",
+  "explanation": "The success probability of each native forger is bounded by the number of positions times average single-image inversion success plus the PRF distinguishing advantage of the explicit oracle program."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.blind_root_ticket_commitment",
+  "proof_type": "prove",
+  "explanation": "A native q-SDH ticket yields the blinded root-schedule commitment."
+}

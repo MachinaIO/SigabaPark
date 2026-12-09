@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureOutput","title":"Bounded forwarding of threshold submissions","description":"Bounds the extracted signature packet for arbitrary adversarial outputs and proves that the bounded prefix port preserves the original query tape.","tags":["threshold","signature","machines"]}

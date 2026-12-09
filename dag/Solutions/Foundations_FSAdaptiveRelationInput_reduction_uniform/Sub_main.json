@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSAdaptiveRelationInput.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "For an arbitrary predicate on words, the Sigma relation interface permits identity witness and statement encodings and an empty public description. In both honest-programmed and simulated local phases the nonempty-reply bit decides that predicate exactly. Two such relations with the same public input force opposite outputs on one request, for every Sigma implementation. This identifies the additional relation-dependent interface needed to compile the non-pivot service from public parameter bytes alone."
+}

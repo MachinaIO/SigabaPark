@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeBatch.runtime_batch",
+  "title": "Parallel Runtime Batch runtime batch",
+  "statement": "A clocked native batch scans runtime addresses and retains each occupied reply with a proved storage bound."
+}

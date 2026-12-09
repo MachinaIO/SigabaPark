@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HomSigmaCost.native_uniform",
+  "title": "Uniform Sigma machine cost",
+  "statement": "Uniform cost of the five homomorphism entries charging the supplied machines."
+}

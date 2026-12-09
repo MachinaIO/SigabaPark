@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceChallengeAdaptive.adaptive_law",
+  "title": "Adaptive tape realizations for both nonce challengers",
+  "statement": "One external call per submitted request, a private nonce history, and a bounded reply establish equality against arbitrary stateful host oracles."
+}

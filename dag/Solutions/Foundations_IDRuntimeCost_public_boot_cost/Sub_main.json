@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRuntimeCost.public_boot_cost",
+  "proof_type": "prove",
+  "explanation": "The exponent is fixed for the protocol's channel counts. Costs include the initializer, the original adversary, and every pre- and postprocessor."
+}

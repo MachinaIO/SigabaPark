@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_SelectCell","title":"Allocating the planted cascade node on tape","description":"A randomized polynomial-cost tape scan returns an existing cell or allocates a random cache, planted marker, or freshly keyed node at the correct insertion ordinal.","tags":["foundations","cascade","machines"]}

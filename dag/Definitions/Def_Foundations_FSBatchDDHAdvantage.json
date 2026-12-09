@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSBatchDDHAdvantage",
+  "title": "Parallel-CCA batch error in the native signed ElGamal DDH advantage",
+  "description": "The full real experiments are compared with the public saved-prefix games before using the two native DDH tests. Each challenge bit incurs one replay and fresh-acceptance loss. The remaining implementation interface identifies the public transcript with the two-stage execution on the real DDH mask.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

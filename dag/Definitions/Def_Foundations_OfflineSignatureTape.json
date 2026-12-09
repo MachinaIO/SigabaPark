@@ -1,0 +1,1 @@
+{"name": "Foundations_OfflineSignatureTape", "title": "Costed offline generation of a certified one-time key", "description": "A concrete bounded tape program generates a fresh one-time signing pair and certifies its public key, with exact token law and uniform resource bound.", "tags": ["foundations", "cryptography", "signatures"]}

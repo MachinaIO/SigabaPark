@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.eight_port_invariant",
+  "proof_type": "prove",
+  "explanation": "Preservation across every adaptive session, setup, fetch and extraction query."
+}

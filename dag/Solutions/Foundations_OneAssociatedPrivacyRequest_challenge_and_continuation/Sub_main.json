@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacyRequest.challenge_and_continuation",
+  "proof_type": "prove",
+  "explanation": "Canonical admitted pairs reach the one-time cipher host. Denied requests produce a neutral word and preserve the replay history."
+}

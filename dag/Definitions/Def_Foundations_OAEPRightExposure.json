@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPRightExposure","title":"Guessing the hidden OAEP seed without reading the retained mask","description":"With fixed challenge blocks the adaptive continuation can guess the underlying seed without accessing the planted right mask with probability at most its candidate budget divided by the seed space.","tags":["foundations","random-oracle-model"]}

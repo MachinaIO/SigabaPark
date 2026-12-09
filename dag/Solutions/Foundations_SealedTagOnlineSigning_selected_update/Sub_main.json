@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagOnlineSigning.selected_update",
+  "proof_type": "prove",
+  "explanation": "The online port signs an admitted message exactly when the supplied admission count is the selected index and otherwise preserves the real signing log."
+}

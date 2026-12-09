@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveOnline",
+  "title": "The native source-prefix sweep produces the stopping positions and drives the bounded extraction queue",
+  "description": "The native source-prefix sweep produces the stopping positions and drives the bounded extraction queue.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

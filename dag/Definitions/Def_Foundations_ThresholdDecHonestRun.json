@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecHonestRun","title":"Honest-target projection to the embedded CCA oracle","description":"Projects full ciphertext vectors to the selected challenge and associated-data history and compares adaptive threshold sessions to the erased-key base-CCA simulation.","tags":["threshold","encryption","security"]}

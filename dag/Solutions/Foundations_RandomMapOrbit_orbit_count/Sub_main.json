@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomMapOrbit.orbit_count",
+  "proof_type": "prove",
+  "explanation": "Apply the verified cardinality lemma to the specified inputs."
+}

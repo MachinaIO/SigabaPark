@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPGuardedCompletion.original_eager", "title": "Shared-table completion for guarded OAEP", "statement": "Joint adversary output and replay history agree after replacing the original guarded CCA service with a single eager table."}

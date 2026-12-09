@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashPairBudget.multi_bits",
+  "title": "Multi-query UHF bit security for unrestricted machines (Lemma 7.1)",
+  "statement": "On the same public parameters as the single-pair game, every multi-query machine has lambda output bits of security when 2^(2 lambda) times the explicit pair-printer budget fits the single-pair security level."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSBudgetRules.batch_composition", "proof_type": "prove", "explanation": "The compiled batched row processor preserves uniform polynomial resource bounds."}

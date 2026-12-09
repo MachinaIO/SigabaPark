@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.eager_cipher_state",
+  "proof_type": "prove",
+  "explanation": "Full adaptive public observations in the native three-port BF experiment are reproduced by an independently sampled group-valued table, retaining the complete IBE state."
+}

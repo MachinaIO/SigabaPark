@@ -1,0 +1,1 @@
+{"name":"Foundations_ConversationPublicStart","title":"Public-key transcript initialization and native rewind","description":"The tape starts from the public instance, generates Q simulated views, initializes one adversary state, and reruns the same adversary with an explicit joint approximation loss.","tags":["foundations","forking","machines"]}

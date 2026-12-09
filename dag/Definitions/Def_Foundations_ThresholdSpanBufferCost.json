@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanBufferCost",
+  "title": "Uniform buffer-transition cost",
+  "description": "Uniform bounds on the two fixed-width row transitions.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

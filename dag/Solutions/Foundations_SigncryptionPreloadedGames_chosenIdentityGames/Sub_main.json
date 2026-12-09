@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionPreloadedGames.chosenIdentityGames",
+  "proof_type": "prove",
+  "explanation": "The genuine chosen-identity ROM integrity and confidentiality games equal the corresponding preloaded games for a native closed key generator, including final decryption and forward disclosure."
+}

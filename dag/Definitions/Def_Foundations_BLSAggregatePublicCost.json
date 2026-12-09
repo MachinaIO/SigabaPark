@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePublicCost",
+  "title": "Uniform aggregate BLS public port cost",
+  "description": "Bounds every native public signing, hash and possession port by one polynomial in group, sample, table, input and recognizer costs.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

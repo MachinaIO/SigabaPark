@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisDomains.joint_law",
+  "proof_type": "prove",
+  "explanation": "The tag uses suffix one, each payload uses a larger nonwrapping suffix and distinct messages have distinct nonce prefixes. Restrict the random function to this injective address schedule."
+}

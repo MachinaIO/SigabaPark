@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPJournalExposure.plus_joint_exposure", "proof_type": "prove", "explanation": "For an honest OAEP+ pad, parse the mask or checksum seed from each new journal address and bound the challenge gap by old cache collisions, joint mask exposure and bounded guessing."}

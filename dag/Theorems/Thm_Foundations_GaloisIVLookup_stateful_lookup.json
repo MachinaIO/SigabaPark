@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisIVLookup.stateful_lookup",
+  "title": "Query the primitive at the computed counter address",
+  "statement": "The compiled runtime IV and offset computation makes a single stateful primitive lookup and preserves its entire joint answer."
+}

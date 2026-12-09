@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisDomains.joint_law",
+  "title": "Joint uniformity of the GCM random-function values on disjoint domains",
+  "statement": "For a prescribed schedule of distinct nonces, the single hash key, every tag mask and all payload masks are jointly uniform even when messages have different lengths."
+}

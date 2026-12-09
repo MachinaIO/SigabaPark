@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SignThenEncryptCCA.post_selection_simulation", "proof_type": "prove", "explanation": "After identity selection the four-channel sign-then-encrypt CCA wrapper reproduces the complete adaptive output and challenge ciphertext log."}

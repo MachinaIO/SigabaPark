@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionXYGame.adaptiveExperiments",
+  "title": "Chosen-identity wrappers preserve the ROM signcryption games",
+  "statement": "Chosen-identity wrappers preserve the ROM signcryption games. Compiled request admission, honest-key selection and full primitive calls preserve ciphertext integrity and both static and forward-secure confidentiality experiments for every clocked attacker with zero statistical loss."
+}

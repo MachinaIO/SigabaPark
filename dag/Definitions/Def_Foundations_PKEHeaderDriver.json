@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderDriver",
+  "title": "Clocked public-view adapter for authenticated headers",
+  "description": "The four-channel driver submits the source public view before fetching the target public view with the same generated key. A clocked copy preserves the original adversary's answer on both halting and timeout paths.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

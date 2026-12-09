@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisUsedVerification.actual_check",
+  "title": "Verification from the old shortened tag",
+  "statement": "On any genuine recorded transcript, recovering the nonce-mask shift from a previously transmitted prefix agrees with recomputing the real prospective tag from the primitive block value."
+}

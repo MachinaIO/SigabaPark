@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDSlotWrite.bank_update",
+  "title": "Replace one variable-width verifier record and preserve the prefix and suffix on tapes.",
+  "statement": "Replace one variable-width verifier record and preserve the prefix and suffix on tapes."
+}

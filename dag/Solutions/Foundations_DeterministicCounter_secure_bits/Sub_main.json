@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DeterministicCounter.secure_bits",
+  "proof_type": "prove",
+  "explanation": "Apply the compiled fixed-schedule and stream-cipher reductions to the counter embedding."
+}

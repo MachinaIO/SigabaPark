@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawBound.multi_challenge_pke_reduction", "proof_type": "prove", "explanation": "Full raw multi-challenge gap-CCA for the guarded generic scheme reduces to explicit ordinary-PKE component distinguishers for reachable setup branches."}

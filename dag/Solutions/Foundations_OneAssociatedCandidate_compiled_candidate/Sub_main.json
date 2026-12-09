@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedCandidate.compiled_candidate",
+  "proof_type": "prove",
+  "explanation": "Compile the ciphertext and associated-data regrouping for a one-challenge MAC forgery candidate and prove its cost and freshness laws."
+}

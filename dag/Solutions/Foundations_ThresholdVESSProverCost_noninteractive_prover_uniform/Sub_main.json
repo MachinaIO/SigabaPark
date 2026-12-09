@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSProverCost.noninteractive_prover_uniform",
+  "proof_type": "prove",
+  "explanation": "One polynomial uniformly bounds the full bounded-precision dealer prover, including the witness construction, random oracle and oversized-request branch."
+}

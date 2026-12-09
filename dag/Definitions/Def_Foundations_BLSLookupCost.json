@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSLookupCost","title":"Uniform complete BLS dictionary-access cost","description":"A polynomial in message-recognition cost, scalar and mark widths, message width, private table capacity, packet bound, and rejection precision bounds the actual fused access machine.","tags":["foundations","signature","machine","complexity"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSigningTrial.averaged_forgery",
+  "title": "Identify a stopped trial with physical one-use forgery",
+  "statement": "The averaged physical signing adversary and the selected CCA trial have equal success probability, including the one-use quota check."
+}

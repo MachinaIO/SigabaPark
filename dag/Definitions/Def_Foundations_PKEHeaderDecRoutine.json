@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderDecRoutine",
+  "title": "Authenticated-header decryption forwarding channel",
+  "description": "The decryption channel implements the full authenticated-header replay policy.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalKeys.generatedKeyTransfer",
+  "title": "Native RSA-FDH key sampling in the interval forgery experiment",
+  "statement": "The probability of an adaptive native forgery is at most its average under the RSA assumption key law plus the two bounded prime-generation failure probabilities."
+}

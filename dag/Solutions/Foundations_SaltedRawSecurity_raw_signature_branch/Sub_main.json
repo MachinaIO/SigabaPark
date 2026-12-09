@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedRawSecurity.raw_signature_branch", "proof_type": "prove", "explanation": "For canonical legal forgeries the original machine clock covers input fields and log slots, giving the raw signature reducer plus the native TCR client."}

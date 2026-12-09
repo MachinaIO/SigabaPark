@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBankPatch",
+  "title": "IDBankPatch",
+  "description": "Compile a selected verifier record update into a packet circuit with bounded tape cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

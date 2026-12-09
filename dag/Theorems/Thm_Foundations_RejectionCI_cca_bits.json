@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionCI.cca_bits",
+  "title": "Concrete bit consequence with one-time specialization",
+  "statement": "The CCA advantage is bounded by a square-root CPA term and a linear CI term, each using the explicit cost of its wrapper. Both assumptions are restricted to the original encryption-query count, so setting it to one gives the one-time statement."
+}

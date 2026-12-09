@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPivotTape",
+  "title": "Span Pivot Tape",
+  "description": "Modular row elimination on a clocked tape. A work item contains the pivot denominator, the lower row's pivot entry, and both entries of one column. The four arithmetic instructions are independent of matrix size.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

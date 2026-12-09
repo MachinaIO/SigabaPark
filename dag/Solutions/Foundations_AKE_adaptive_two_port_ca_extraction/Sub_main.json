@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_two_port_ca_extraction",
+  "proof_type": "prove",
+  "explanation": "Adaptive two port ca extraction using the underlying AKECAAdaptivePorts theorem."
+}

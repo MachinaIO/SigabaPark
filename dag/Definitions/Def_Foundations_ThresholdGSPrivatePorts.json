@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdGSPrivatePorts", "title": "Every port of the physical GS relay preserves its hidden setup state and the ordinary host state.", "description": "Every port of the physical GS relay preserves its hidden setup state and the ordinary host state.", "tags": ["foundations", "threshold", "cryptography"]}

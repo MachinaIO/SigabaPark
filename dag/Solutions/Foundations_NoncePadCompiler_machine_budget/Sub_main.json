@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadCompiler.machine_budget",
+  "proof_type": "prove",
+  "explanation": "A native nonce-pad reduction for adversaries querying nonce and message together."
+}

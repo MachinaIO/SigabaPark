@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NextBitForward",
+  "title": "NextBitForward",
+  "description": "Compiled adaptive next-bit predictor-to-distinguisher reduction and explicit loss.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

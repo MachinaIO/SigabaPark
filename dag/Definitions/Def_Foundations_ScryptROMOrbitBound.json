@@ -1,0 +1,1 @@
+{"name":"Foundations_ScryptROMOrbitBound","title":"One-query success lower bound for Figure 18.6 at zero","description":"Counts the two self-indexing chain endpoints under an eager uniform random oracle and accounts explicitly for all path collisions.","tags":["foundations","scrypt","random-oracle"]}

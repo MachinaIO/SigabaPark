@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_QueryGrammar","title":"Compositional bounded tape readers for adversarial Yao queries","description":"Recognizes fixed bits, arbitrary bits, bounded unary indices and repeated fields with exact soundness and completeness for consumed prefixes.","tags":["foundations","garbling","machines"]}

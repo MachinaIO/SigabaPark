@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomSigmaVerifier",
+  "title": "HomSigmaVerifier",
+  "description": "Acceptance characterization for arbitrary transcript words.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagCPA.cpa_simulator",
+  "title": "Privacy reduction for MAC-then-encrypt",
+  "statement": "Signing both sides locally and forwarding their tagged plaintexts realizes the complete chosen-plaintext experiment for either challenge bit using at most the source machine clock in host queries."
+}

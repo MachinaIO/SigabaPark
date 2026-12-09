@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagWideSecurity.wide_experiments",
+  "title": "Identify the actual wide-pad PRF games",
+  "statement": "Real and ideal wire experiments use the challenger length guard even on malformed requests."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedDenialPort",
+  "title": "One-use associated-data replay denial",
+  "description": "The physical denial port handles malformed requests, replay, and valid independent requests on its shared tape bank.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

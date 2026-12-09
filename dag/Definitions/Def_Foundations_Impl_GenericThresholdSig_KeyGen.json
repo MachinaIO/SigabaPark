@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_KeyGen", "title": "Key-generation machine for both generic threshold constructions", "description": "Key-generation machine for both generic threshold constructions. Includes iid_snoc, iid_reverse, seq_wire, length_read, run_machine.", "tags": ["foundations", "threshold", "machine"]}

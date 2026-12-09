@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSDealerSound.adaptive_dealer_soundness",
+  "proof_type": "prove",
+  "explanation": "After Q adaptive hash queries, the probability of acceptance of an inconsistent dealer board is at most (Q+1) divided by the challenge space size."
+}

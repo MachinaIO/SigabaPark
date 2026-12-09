@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPGuardedReject.unexposed_decryption", "proof_type": "prove", "explanation": "A uniformly reconstructed seed either hits an old seed binding or exposes a fresh digest check, with the actual table retained in both games."}

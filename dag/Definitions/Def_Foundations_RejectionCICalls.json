@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCICalls",
+  "title": "Preserve encryption query budgets against arbitrary transcript-logging hosts",
+  "description": "Preserve encryption query budgets against arbitrary transcript-logging hosts for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

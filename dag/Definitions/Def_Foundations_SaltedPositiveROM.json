@@ -1,0 +1,1 @@
+{"name":"Foundations_SaltedPositiveROM","title":"Theorem 18.2 for positive online query budgets","description":"Unrestricted preprocessing gives 20(ell Q/(|S||D|)+Q/|D|) as an upper bound for any adaptive randomized online inverter when Q is positive and |D| is at most |Y|.","tags":["foundations","salting","random-oracle"]}

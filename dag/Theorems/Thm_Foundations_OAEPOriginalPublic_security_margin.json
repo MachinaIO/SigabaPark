@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPOriginalPublic.security_margin", "title": "Public RSA-SAEP+ decryption under the security margin", "statement": "The width condition of the original CCA theorem suffices to replace the original RSA decryption port by transcript search."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAggregateWire","title":"Aggregate BLS extraction on public key and proof words","description":"Handles repeated honest and foreign entries using the public-key transfer machine, the masks, and scalar-machine calls. Valid row witnesses prove the public calculation recovers the co-CDH encoding.","tags":["foundations","signature","pairing","machine"]}

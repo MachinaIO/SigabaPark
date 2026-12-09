@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashAuthTape",
+  "title": "One-time MAC tape programs",
+  "description": "Bounded parameter translation, input guards and comparison on arbitrary supplied tags.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

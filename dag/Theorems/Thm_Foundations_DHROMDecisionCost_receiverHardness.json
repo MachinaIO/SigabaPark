@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMDecisionCost.receiverHardness",
+  "title": "Receiver-interactive DH hardness lifts to any two-port machine with a genuine public ROM and the receiver decision test with zero probability loss and uniform time-plus-description overhead",
+  "statement": "Receiver-interactive DH hardness lifts to any two-port machine with a genuine public ROM and the receiver decision test with zero probability loss and uniform time-plus-description overhead."
+}

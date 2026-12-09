@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayQueue",
+  "title": "SigmaReplayQueue",
+  "description": "One multi-extraction queue transition with fixed-width job and witness buffers.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

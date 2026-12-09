@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_FDHNativeInversionCost",
+  "title": "Uniform total cost of the compiled TDP inversion reduction",
+  "description": "Uniform total cost of the compiled TDP inversion reduction.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature",
+    "complexity"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSResponseTape.scalar_replay_cost",
+  "title": "Scalar replay cost",
+  "statement": "The deterministic tape for replaying all response-slot linear forms satisfies an explicit polynomial cost bound."
+}

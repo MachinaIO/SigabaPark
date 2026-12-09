@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQDirectCost",
+  "title": "GQDirectCost",
+  "description": "One fixed polynomial bounds the three-channel RSA inverter and its full clock.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

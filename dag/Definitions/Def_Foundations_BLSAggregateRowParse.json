@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRowParse",
+  "title": "Validate a raw aggregate BLS row",
+  "description": "Checks raw proof framing in the possession variant, membership in the certified key subgroup using the supplied recognizer, and membership in the encoded message image; malformed rows return the empty rejection word.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

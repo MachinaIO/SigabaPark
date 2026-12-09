@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdAccessFamilyTape.implementation_uniform", "proof_type": "prove", "explanation": "Construction 22.1 has a concrete tape dealer and authorized-set reconstruction, with polynomial costs in the explicit representation and joint privacy for every coalition containing no authorized set."}

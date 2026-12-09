@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPDriverTransfer.native_instance_transfer", "proof_type": "prove", "explanation": "Under the terminal Euclidean decoder contract, the squared prediction probability is bounded by 1024 times the full RSA inversion mass plus the exceptional-ratio term."}

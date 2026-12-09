@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelInnerTag",
+  "title": "Parallel Inner Tag",
+  "description": "One fixed-mask inner-oracle machine returns the complete PMAC tag to its adaptive caller.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveFive.relay_execution",
+  "proof_type": "prove",
+  "explanation": "Five-channel active identification compiler for two private prover handlers and three direct verifier operations."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.reachable_journal_storage",
+  "title": "Reachable journal storage",
+  "statement": "Bound the actual signing transcript during an adaptive run by the signer clock and the identification adversary clock."
+}

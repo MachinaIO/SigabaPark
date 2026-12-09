@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPublicBankBoot",
+  "title": "Loading the public input and a fresh transcript bank onto the wrapper tapes",
+  "description": "The sampler takes the actual public game input at runtime. A bounded repeated loop draws one transcript per original machine tick. The final circuit installs the verification key, empty verifier slots, ordered transcript tail and empty log.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

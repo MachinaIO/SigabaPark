@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedCoreCost",
+  "title": "Uniform polynomial overhead of the installed public-key and signing handlers, with linear dependence on native attacker cost",
+  "description": "Uniform polynomial overhead of the installed public-key and signing handlers, with linear dependence on native attacker cost.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

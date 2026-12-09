@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeCipherCall",
+  "title": "Broadcast cipher call and two-stage decryption",
+  "description": "A tape decoder for one-output cipher implementations and carry-along decryption of a wrapped body key followed by the encrypted content.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

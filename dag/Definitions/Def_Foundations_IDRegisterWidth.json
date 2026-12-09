@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRegisterWidth",
+  "title": "Uniform width of the persistent register word",
+  "description": "Uniform width of the persistent register word",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

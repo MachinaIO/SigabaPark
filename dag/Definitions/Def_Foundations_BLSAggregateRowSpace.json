@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRowSpace",
+  "title": "Output size of an aggregate row correction",
+  "description": "Bounds the correction point on every supported path by the scalar evaluator clock.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSSaltedCompleteness.honest_oracle_acceptance",
+  "proof_type": "prove",
+  "explanation": "Every output of the honest prover contains an accepting VESS transcript for the challenge stored at its encoded commitment and salt, provided the public oracle admits the stated address width."
+}

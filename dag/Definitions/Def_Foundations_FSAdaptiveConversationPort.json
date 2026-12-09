@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSAdaptiveConversationPort",
+  "title": "Checked adaptive ROM proof port driven by one local conversation",
+  "description": "The tape duplicates the request, installs a generated transcript with the saved statement and table, and restores the table on rejection. The local conversation law needs to hold only on genuine proof requests. The same port handles honest-programmed and simulated transcript distributions.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

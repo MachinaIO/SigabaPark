@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ProximityComparison",
+  "title": "Private field equality testing with a noncolluding server",
+  "description": "Boneh\u2013Shoup Figure 4.17. Includes the server and Alice transcript laws for fresh keys over repeated tests, perfect completeness, and the exact 1/p false-positive probability.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSignatureJournalGame",
+  "title": "Signature identification primitive experiment",
+  "description": "Runs public verification and actual signing-oracle queries across the entire adaptive identification execution.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

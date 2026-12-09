@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanSolverStep",
+  "title": "Span Solver Step",
+  "description": "Forward reduction and reverse restoration around the solver for the shortened system. An explicit status bit propagates inconsistency.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

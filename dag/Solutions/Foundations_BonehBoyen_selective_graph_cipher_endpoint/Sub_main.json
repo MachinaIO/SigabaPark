@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.selective_graph_cipher_endpoint",
+  "proof_type": "prove",
+  "explanation": "A common native cipher client realizes both selective graph-domain uniform-key endpoint probabilities."
+}

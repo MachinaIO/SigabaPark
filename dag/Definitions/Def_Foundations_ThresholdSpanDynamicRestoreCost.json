@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanDynamicRestoreCost",
+  "title": "Uniform runtime-pivot reverse cost",
+  "description": "Uniform polynomial overhead for all pivot routing, arithmetic, and output-slot selection in the runtime reverse tape.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

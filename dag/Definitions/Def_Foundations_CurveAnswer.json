@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveAnswer",
+  "title": "Bounded validation of arbitrary scalar answers",
+  "description": "Returns the sentinel q for invalid lengths using a bounded loader, and compares complete point encodings. The bounds cover outputs of arbitrary adversaries.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

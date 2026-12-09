@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRawPorts",
+  "title": "Total interpretation of bounded machines deciding external requests",
+  "description": "A closed sanitizer preserves canonical decisions on live requests. For every other output it uses the first frame as the forwarded payload. The saved state and the response each fit within the postprocessor's clock on every input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

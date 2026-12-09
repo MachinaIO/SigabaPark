@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSStatementSimulator.compiled_proof_oracle",
+  "proof_type": "prove",
+  "explanation": "Apply the verified law lemma to the specified inputs."
+}

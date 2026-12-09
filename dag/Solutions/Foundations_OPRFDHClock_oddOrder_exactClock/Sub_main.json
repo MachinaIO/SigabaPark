@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFDHClock.oddOrder_exactClock", "proof_type": "prove", "explanation": "For every odd prime q and fixed first hash response, no decoded closed clocked fair-coin machine has the exact law of the observable first OPRF2 message."}

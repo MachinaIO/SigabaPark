@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionAEAdversary.integrityExperiment",
+  "proof_type": "prove",
+  "explanation": "The selected-pair ROM hybrid with five client channels and a hidden target key implements the AE integrity experiment, including freshness and final decryption."
+}

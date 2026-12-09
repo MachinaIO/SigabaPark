@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateSecurity",
+  "title": "Aggregate BLS security against a closed co-CDH tape machine",
+  "description": "Bounds eligible aggregate forgery probability in either variant by the challenger success probability with finite sampling.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisUsedBlock.reused_iv_integrity",
+  "proof_type": "prove",
+  "explanation": "For a changed ciphertext or AD under a used IV, the real shortened-tag acceptance probability is bounded by one PRP gap, the primitive and nonce birthday terms, and (M+1)/2^t."
+}

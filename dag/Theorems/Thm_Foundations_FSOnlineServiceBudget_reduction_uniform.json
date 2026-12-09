@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSOnlineServiceBudget.reduction_uniform",
+  "title": "Uniform cost of all native calls of the online ROM verifier",
+  "statement": "The budget counts the dispatcher and allows one call to each terminal and cache-processing tape per dispatcher step. It uses the actual dispatcher clock for the serialized table capacity and the public key-independent challenge width. It excludes the external interactive verifier's work."
+}

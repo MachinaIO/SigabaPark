@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPowerTicket",
+  "title": "Boneh Boyen Power Ticket",
+  "description": "Public powers read from either native signature hardness ticket evaluate a polynomial commitment of the specified degree. A native q-SDH ticket yields the blinded root-schedule commitment.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

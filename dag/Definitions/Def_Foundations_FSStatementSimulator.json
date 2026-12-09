@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSStatementSimulator",
+  "title": "Native statement-only simulator with serialized programmable oracle state",
+  "description": "Native statement-only simulator with serialized programmable oracle state.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.StandardMACPadding.ansi_block_split",
+  "proof_type": "prove",
+  "explanation": "Splitting a bounded aligned bit vector into n-bit CBC input blocks preserves injectivity. The ansi definition composes this embedding with the native padding embedding."
+}

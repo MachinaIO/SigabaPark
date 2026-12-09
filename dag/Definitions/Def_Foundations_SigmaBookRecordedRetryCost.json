@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookRecordedRetryCost",
+  "title": "Sampling and recording a fresh continuation have a combined uniform polynomial bound",
+  "description": "Sampling and recording a fresh continuation have a combined uniform polynomial bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

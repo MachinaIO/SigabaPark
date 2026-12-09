@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BLSExchange",
+  "title": "BLS escrow verification and recovery",
+  "description": "Relates the actual pairing product in equation 15.36 to recoverability of the unique BLS signature using the native curve machine.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

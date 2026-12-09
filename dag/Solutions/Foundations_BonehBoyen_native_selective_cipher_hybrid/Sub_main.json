@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_selective_cipher_hybrid",
+  "proof_type": "prove",
+  "explanation": "The selective hybrid invokes the installed native setup and extraction machines and passes its one legal message pair to the native cipher game."
+}

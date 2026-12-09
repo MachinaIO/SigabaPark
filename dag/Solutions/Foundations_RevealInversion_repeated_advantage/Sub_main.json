@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RevealInversion.repeated_advantage", "proof_type": "prove", "explanation": "The planted-index simulation gives the exact factor of card I in Lemma 13.5 for adaptive reveal strategies with finite coins."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionForward.cpa_handler",
+  "title": "Compiled CPA encryption forwarding and recording",
+  "statement": "For every bounded host, forward the complete admitted request once and prepend the returned ciphertext to the encoded log, with explicit clock and state-count bounds."
+}

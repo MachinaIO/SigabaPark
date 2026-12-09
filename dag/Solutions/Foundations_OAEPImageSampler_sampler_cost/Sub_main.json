@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPImageSampler.sampler_cost", "proof_type": "prove", "explanation": "The sampler costs a fixed polynomial in the security parameter and the component implementation cost."}

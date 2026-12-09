@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanWork",
+  "title": "Span Work",
+  "description": "Instrumented row elimination. Pivot search charges at most n field tests. Reducing a dense row charges one division and two field operations per coefficient and target. Each successful back substitution includes a dot product and a full vector update. These are field-operation charges.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceWordFilter",
+  "title": "Nonce query parsing and filtering",
+  "description": "A word-program transformation forwards exactly the valid requests with fresh nonces and preserves its external query budget.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

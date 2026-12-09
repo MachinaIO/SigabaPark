@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceStrideNativeSecurity",
+  "title": "Uniform native nonce counter mode security for partial blocks and arbitrary stride",
+  "description": "Uniform native nonce counter mode security for partial blocks and arbitrary stride.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

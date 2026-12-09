@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadFiltered.pad_only_forgery_driver",
+  "title": "Native pad-only forger with both replay filters",
+  "statement": "The machine samples one hash key, runs the original forger and issues external calls only to the pad oracle, with the exact filtered execution law for any pad backend."
+}

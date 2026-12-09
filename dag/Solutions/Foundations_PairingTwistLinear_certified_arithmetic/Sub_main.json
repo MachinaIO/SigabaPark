@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PairingTwistLinear.certified_arithmetic",
+  "proof_type": "prove",
+  "explanation": "Apply the verified PairingTwistLinear.law law to the parameters of the statement."
+}

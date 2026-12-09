@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHSigningCall",
+  "title": "RSAFDHSigningCall",
+  "description": "Fixed-key machines executing ordinary or PRF-randomized RSA-FDH signing in the shared ROM.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

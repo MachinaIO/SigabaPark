@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_RSAFDHIntervalPacket",
+  "title": "Native RSA-FDH verification after packet validation",
+  "description": "The bounded verifier checks every field width before accepting a runtime residue whose public power equals the one-based digest.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature",
+    "rsa"
+  ]
+}

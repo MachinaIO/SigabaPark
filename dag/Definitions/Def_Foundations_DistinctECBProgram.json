@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBProgram",
+  "title": "Stateful ECB oracle substitution",
+  "description": "Forwards private coins and replaces a valid left-right challenge by one external call per selected block. Other submissions make no external calls.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

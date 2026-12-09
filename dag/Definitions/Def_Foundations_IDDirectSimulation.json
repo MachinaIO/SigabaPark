@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectSimulation",
+  "title": "IDDirectSimulation",
+  "description": "Couple the physically stopped simulator to exact successful challenge and response packets.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

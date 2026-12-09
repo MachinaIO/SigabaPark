@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQProverGame.uniform_challenge_inversion",
+  "proof_type": "prove",
+  "explanation": "The actual compiled inverter succeeds on a uniform RSA unit with probability at least the square of the honest-key impersonation probability minus the fair challenge loss."
+}

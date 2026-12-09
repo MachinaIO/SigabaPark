@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedABI",
+  "title": "Five-algorithm implementation on the disjoint union of witnesses",
+  "description": "The five native Sigma algorithms for the disjoint union of witnesses. The two statements are encoded as a pair, the challenge is shared by XOR, and the witness tag chooses the honest branch.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

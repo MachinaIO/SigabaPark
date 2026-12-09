@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRoutePrivacy",
+  "title": "Privacy machine with private admission history",
+  "description": "Compose the duplicate-input serializer, nonce-admission checker, and accepted and rejected packet serialization routines.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

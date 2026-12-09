@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSampledKey",
+  "title": "Boneh Boyen Sampled Key",
+  "description": "Bounded private sampling in the selective extraction machine preserves a quantified fraction of every key event.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

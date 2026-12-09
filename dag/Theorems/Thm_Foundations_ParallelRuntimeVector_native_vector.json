@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeVector.native_vector",
+  "title": "Parallel Runtime Vector native vector",
+  "statement": "An adaptive one-oracle machine returns bounded response vectors on arbitrary raw messages."
+}

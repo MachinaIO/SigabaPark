@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.eight_port_invariant",
+  "title": "Eight port invariant",
+  "statement": "Preservation across every adaptive session, setup, fetch and extraction query."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotTallyRange",
+  "title": "Integer vote tally recovery and the exact group-order restriction",
+  "description": "Integer vote tally recovery and the exact group-order restriction.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

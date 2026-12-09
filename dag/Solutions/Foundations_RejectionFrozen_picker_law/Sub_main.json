@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionFrozen.picker_law",
+  "proof_type": "prove",
+  "explanation": "After selection the relay returns empty replies and preserves its candidate and host state. Induction handles both encryption admission and the countdown to a decryption request."
+}

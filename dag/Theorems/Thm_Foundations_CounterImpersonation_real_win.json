@@ -1,0 +1,1 @@
+{"name": "Foundations.CounterImpersonation.real_win", "title": "Concrete persistent HOTP impersonation bound", "statement": "For one keyed stream of q+1 distinct counter points, b adaptive verification calls succeed with probability at most b/2^m plus the square root of the compiled PRF distinguishing cost divided by 2^s inside the root."}

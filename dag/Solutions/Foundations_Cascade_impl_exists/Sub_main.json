@@ -1,0 +1,1 @@
+{"theorem":"Foundations.Cascade.impl_exists","proof_type":"prove","explanation":"Apply the uniform cost and run laws of the explicit single-copy PRF cascade, including the zero-length chaining case."}

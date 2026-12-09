@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSemantic.challenge_quota",
+  "proof_type": "prove",
+  "explanation": "Induct over the source oracle program, tracking whether the challenge slot is still available."
+}

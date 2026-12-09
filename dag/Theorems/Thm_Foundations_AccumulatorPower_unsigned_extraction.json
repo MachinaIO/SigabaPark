@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AccumulatorPower.unsigned_extraction",
+  "title": "Extracting an accumulator root on a 42-tape machine for unsigned coefficients",
+  "statement": "For both accepting congruences with nonnegative coefficient k, the compiled deterministic machine outputs an actual p-th root modulo n in L bits. Its time plus description length has an explicit quartic bound uniform in all inputs."
+}

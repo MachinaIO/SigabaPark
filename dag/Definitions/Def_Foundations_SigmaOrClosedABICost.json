@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrClosedABICost",
+  "title": "Uniform total cost of native OR composition",
+  "description": "Uniform cost of the entire native OR interface, including witness dispatch, both native verifier adapters and both tagged witness extractors.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

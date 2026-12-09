@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityAliceTape.compiled_trace",
+  "proof_type": "prove",
+  "explanation": "The certified machine computes both retained field masks, the outgoing masked input, server reply, and decoded comparison for every round. The last field equals zero exactly when Alice accepts."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BlockTagStages",
+  "title": "Framing and truncation stages for block MAC evaluation",
+  "description": "Framing and truncation stages for block MAC evaluation.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

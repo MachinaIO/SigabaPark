@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleDerivationGame.derived_nonce_security", "title": "Derived nonce security", "statement": "A prefix oracle distinguisher transfers the bounded nonce-signature forgery event to indexed-signature security."}

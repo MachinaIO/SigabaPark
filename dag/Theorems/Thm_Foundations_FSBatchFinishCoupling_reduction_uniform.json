@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSBatchFinishCoupling.reduction_uniform",
+  "title": "ROM batch coupling through the final parallel-CCA continuation",
+  "statement": "For every record vector actually sampled at the stop, all coordinates have the required replay support. A statistical error on the whole decryption batch adds to the retry error through the remaining guest computation, including branches that never submit a legal batch."
+}

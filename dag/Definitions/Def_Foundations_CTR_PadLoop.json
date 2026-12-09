@@ -1,0 +1,1 @@
+{"name":"Foundations_CTR_PadLoop","title":"Re-entrant CTR pad evaluation","description":"Evaluate counter calls using a single copy of the PRF machine with a uniform clock and description bound.","tags":["foundations","counter-mode","cost"]}

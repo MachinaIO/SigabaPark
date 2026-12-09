@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSAdaptiveCost",
+  "title": "Uniform full-machine cost for the adaptive computational-HVZK distinguisher",
+  "description": "The bound counts the source machine, number of pivot slots, actual guest input, local packet capacity and three stage machines. Constants precede all these inputs and are shared by the two transcript worlds.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

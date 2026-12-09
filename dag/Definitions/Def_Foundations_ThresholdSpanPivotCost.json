@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPivotCost",
+  "title": "Span Pivot Cost",
+  "description": "The cost of the prepared elimination loop is polynomial in the bit width of the prime, the packet length, and the number of updated entries.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

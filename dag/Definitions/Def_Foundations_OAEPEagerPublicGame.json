@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPEagerPublicGame","title":"Adaptive public decryption with eager masking functions","description":"The full exposed guarded OAEP and OAEP+ executions agree exactly before and after removing the trapdoor from decryption, including the public log and replay list.","tags":["foundations","rom","encryption"]}

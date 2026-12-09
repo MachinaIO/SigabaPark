@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBESelectiveTableGame.finite_coin_reduction",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBESelectiveTableGame.birthday_gap law to the parameters of the statement."
+}

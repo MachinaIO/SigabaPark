@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagFinalGrammar",
+  "title": "Parse and admit the final forgery candidate",
+  "description": "A bounded program tests exact IV width and payload bounds and protects the replay query and the data to open.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

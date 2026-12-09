@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake1_ideal_partner_keys",
+  "proof_type": "prove",
+  "explanation": "Ake1 ideal partner keys using the underlying AKEOnePartner theorem."
+}

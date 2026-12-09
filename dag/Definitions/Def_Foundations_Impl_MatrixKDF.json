@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_MatrixKDF",
+  "title": "Binary-matrix key derivation on sparse sources",
+  "description": "A five-tape carry program computes row inner products, with an explicit polynomial clock and state bound. Restriction of the matrix family to any fixed-width source set preserves universality.",
+  "tags": [
+    "foundations",
+    "kdf",
+    "extractor",
+    "machine"
+  ]
+}

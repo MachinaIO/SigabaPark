@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.public_root_schedule",
+  "title": "Public root schedule",
+  "statement": "For both orientations, computing each quotient point from the public q-SDH powers reproduces the full adaptive reference transcript."
+}

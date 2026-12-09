@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.randomized_native_signing_relay",
+  "title": "Randomized native signing relay",
+  "statement": "With the installed randomized BB signer the closed relay exactly preserves the correlated forgery and signed journal."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptThenSignTight.single_forgery_bound", "proof_type": "prove", "explanation": "The unhalved encrypt-then-sign confidentiality advantage is bounded by one PKE advantage plus one private-bit strong-signature forgery probability."}

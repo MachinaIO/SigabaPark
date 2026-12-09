@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCWireReduction.machine_budget",
+  "proof_type": "prove",
+  "explanation": "Composed tape machine clock and description-size multiplier."
+}

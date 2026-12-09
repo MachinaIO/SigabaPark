@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlindedImages.blinded_images_law", "proof_type": "prove", "explanation": "The two public exponentiations produce the required blinded challenge ciphertexts for canonical inputs."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenForgeryOutput",
+  "title": "Public-point extraction from a strong forgery",
+  "description": "A fresh accepted nonce and its quotient point, the public powers and two pairings give the d-CDH target element. Two clocked multiply-add calls subtract the public quotient point and rescale the difference.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

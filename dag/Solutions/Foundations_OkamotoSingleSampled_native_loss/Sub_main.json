@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoSingleSampled.native_loss",
+  "proof_type": "prove",
+  "explanation": "Sampled Okamoto inversion with an adaptive probe and one resumed attacker."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceStrideChallenger.native_host",
+  "proof_type": "prove",
+  "explanation": "The uniform tape challenger realizes the full counter schedule on every admissible PRF host law and for arbitrary message lengths."
+}

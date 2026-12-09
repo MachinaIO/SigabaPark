@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdRSATwoFull","title":"Two-server split-exponent RSA","description":"Projects to one secret exponent and one partial inversion per server, derives correctness on all residues, and bounds the adaptive CPA game's statistical loss.","tags":["foundations","rsa","threshold"]}

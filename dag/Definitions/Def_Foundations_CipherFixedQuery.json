@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CipherFixedQuery",
+  "title": "CipherFixedQuery",
+  "description": "Fixed equal-length semantic-security oracle challenges with exact fetch simulation.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

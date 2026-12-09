@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PRFMAC.secure_full_uniform", "proof_type": "prove", "explanation": "Use the existing MAC implementation, deterministic evaluation, and the tape adversary directly in the PRF-MAC security theorem."}

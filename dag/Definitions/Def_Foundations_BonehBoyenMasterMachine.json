@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenMasterMachine",
+  "title": "Boneh Boyen Master Machine",
+  "description": "A single tape program powers the forged message, multiplies the base generator and pairs with the challenge twist to obtain the encoded d-CDH target.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

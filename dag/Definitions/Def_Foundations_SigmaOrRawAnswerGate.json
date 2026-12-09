@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawAnswerGate",
+  "title": "Check phase, cap, request and slot before publishing the response",
+  "description": "Check phase, cap, request and slot before publishing the response.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionSessions.server_privacy",
+  "title": "Server-view simulation for honest OPRF intersection",
+  "statement": "If each session admits a server-view simulator given the key and past view, the server transcript for the entire client list is within list length times the session error of a simulator that needs only the list length and the key."
+}

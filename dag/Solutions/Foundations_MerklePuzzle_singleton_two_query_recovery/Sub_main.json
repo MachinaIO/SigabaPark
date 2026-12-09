@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.singleton_two_query_recovery",
+  "proof_type": "prove",
+  "explanation": "Exact recovery probability with two queries and injective labels in the singleton-key experiment."
+}

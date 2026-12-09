@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BlockModeBudget.cmac_budget",
+  "proof_type": "prove",
+  "explanation": "The CMAC machine clock plus description length is bounded by the stated composition of parser, subkey, CBC and truncation costs."
+}

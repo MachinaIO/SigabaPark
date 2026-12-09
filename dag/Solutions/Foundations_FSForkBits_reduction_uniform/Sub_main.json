@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSForkBits.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "With at most 2^r candidate hash positions, b+r+2 challenge bits, 2b+r+4 average witness-extraction bits, and programming error at most 2^(-b-2), the forgery probability of the native machine is at most 2^(-b)."
+}

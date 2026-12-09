@@ -1,0 +1,1 @@
+{"name": "Foundations.CyclicParity.product_parity", "title": "Product parity by two half-order tests (Lemma 16.2)", "statement": "Two binary powers determine parity of the exponent product reduced modulo the even order. The cost is at most four group multiplications per public exponent bit and two identity comparisons."}

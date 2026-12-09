@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridBatchCost","title":"Uniform hybrid row batch and reply cost","description":"A single polynomial in unary parameters and PRF cost bounds the compiled nested loops and one-shot reply serializer for every garbling shape.","tags":["foundations","garbling","cost","machines"]}

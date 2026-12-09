@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGDelivery.asynchronous_delivery_agreement", "proof_type": "prove", "explanation": "Every honest recipient finishing a sealed delivery schedule obtains its evaluation of the same extracted aggregate polynomial despite duplicates and reordering."}

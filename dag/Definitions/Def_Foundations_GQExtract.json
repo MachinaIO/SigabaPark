@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQExtract",
+  "title": "GQExtract",
+  "description": "A two-transcript GQ root extractor for distinct challenges modulo a prime public exponent.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

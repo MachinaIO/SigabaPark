@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagIntegritySecurity.fixed_key_bits",
+  "proof_type": "prove",
+  "explanation": "The real and ideal counter PRF are observed through exactly the terminal MAC authenticity predicate for the same adaptive signed-encryption machine."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedUnion.decryption_sum",
+  "proof_type": "prove",
+  "explanation": "The marked rejection probability is bounded by the sum of stopped MAC host probabilities over decryption-query positions, with admitted honest MAC inputs and off-domain rejection."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.honest_registration_domain",
+  "proof_type": "prove",
+  "explanation": "Honest registration domain using the underlying AKERegistrationDomains theorem."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderCapped",
+  "title": "Bounded authenticated-header replay state",
+  "description": "Cutting off the persistent replay state at the actual adversary clock preserves both experiments and bounds the storage of the two indices.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

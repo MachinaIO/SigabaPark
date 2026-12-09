@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ExtendableKeyedRelay",
+  "title": "Encrypted extendable PRF with an instantiated native encoder (Theorem 6.5)",
+  "description": "The raw word is partitioned and reframed before invoking the given prefix-free implementation. The inner bound uses one common-suffix machine.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.fresh_finish",
+  "title": "Fresh signature verification in the active game",
+  "statement": "At an enabled impersonation session a fresh accepted message induces the ordinary signature forgery predicate with the public input cutoff."
+}

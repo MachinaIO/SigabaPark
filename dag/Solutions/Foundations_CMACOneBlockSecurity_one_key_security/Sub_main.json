@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACOneBlockSecurity.one_key_security",
+  "proof_type": "prove",
+  "explanation": "Single-key CMAC for arbitrary adaptive queries of one complete block."
+}

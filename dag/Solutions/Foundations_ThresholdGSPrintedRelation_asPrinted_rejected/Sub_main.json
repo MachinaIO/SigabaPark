@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSPrintedRelation.asPrinted_rejected", "proof_type": "prove", "explanation": "The common proof port rejects the printed share request whenever the ciphertext coordinate differs from the share commitment."}

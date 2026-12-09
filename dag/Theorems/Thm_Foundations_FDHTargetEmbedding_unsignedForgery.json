@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHTargetEmbedding.unsignedForgery",
+  "title": "Exact public challenge embedding for targeted FDH forgery",
+  "statement": "In the ROM, every fresh forgery at a designated programmed FDH message yields a preimage of the supplied challenge. The public handler receives only the image and can answer all other adaptive signing and hash requests. This fixed-message planting step has zero statistical loss."
+}

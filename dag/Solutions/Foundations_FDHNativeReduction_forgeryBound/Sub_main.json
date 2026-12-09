@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHNativeReduction.forgeryBound",
+  "proof_type": "prove",
+  "explanation": "In the random oracle model the generated-key signature game is bounded by the adversary clock plus one times the actual TDP one-wayness advantage of a fully compiled bounded-cache inverter under the reachable method laws."
+}

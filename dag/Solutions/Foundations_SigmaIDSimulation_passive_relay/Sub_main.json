@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIDSimulation.passive_relay",
+  "proof_type": "prove",
+  "explanation": "An explicit tape adapter and the direct-game relay preserve every game event up to the clock times the per-transcript error."
+}

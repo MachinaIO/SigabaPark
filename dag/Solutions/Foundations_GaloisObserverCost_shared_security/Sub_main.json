@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisObserverCost.shared_security",
+  "proof_type": "prove",
+  "explanation": "The difference between real and permutation experiments for the two native ports satisfies the concrete indistinguishability bound."
+}

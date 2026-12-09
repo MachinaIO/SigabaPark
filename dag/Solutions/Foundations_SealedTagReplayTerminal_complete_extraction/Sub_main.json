@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagReplayTerminal.complete_extraction",
+  "proof_type": "prove",
+  "explanation": "The physical tape machine handles malformed input, replay, invalid payload sizes, absent IVs, unselected rows, and a matching row with a full pad."
+}

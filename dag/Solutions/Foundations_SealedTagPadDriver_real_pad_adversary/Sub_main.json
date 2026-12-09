@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadDriver.real_pad_adversary",
+  "proof_type": "prove",
+  "explanation": "Run every raw source query through a fresh IV, external pad and the concrete local MAC, retaining the correct private log and the true external state."
+}

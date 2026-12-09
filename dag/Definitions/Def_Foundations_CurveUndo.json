@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveUndo",
+  "title": "Scalar subtraction after elliptic-curve challenge randomization",
+  "description": "Reduces an arbitrary-width offset by restoring division and subtracts it from the checked logarithm modulo the certified subgroup order.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

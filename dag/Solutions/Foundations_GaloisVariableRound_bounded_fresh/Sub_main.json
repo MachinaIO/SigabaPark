@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisVariableRound.bounded_fresh",
+  "proof_type": "prove",
+  "explanation": "A uniform fresh primitive table yields an exactly uniform ciphertext of the original byte length and an independent shortened tag."
+}

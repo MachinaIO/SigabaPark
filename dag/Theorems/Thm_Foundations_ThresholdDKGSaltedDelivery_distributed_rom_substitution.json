@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdDKGSaltedDelivery.distributed_rom_substitution",
+  "title": "Distributed rom substitution",
+  "statement": "Substitution of the public oracle simulator for the honest dealer proofs in a distributed DKG transcript bounds the complete observer advantage."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPCandidateTape.candidate_cost", "title": "Uniform native OAEP candidate cost", "statement": "The transcript pair candidate machine costs at most a fixed polynomial in the input frame bound for either guarded OAEP or OAEP+."}

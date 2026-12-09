@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEPublicCPA",
+  "title": "One-message to adaptive CPA security with uniform costs",
+  "description": "Boneh–Shoup Theorem 11.1. Each adjacent hybrid uses one explicit SS adversary. The padded proof uses a rejecting decryption algorithm internally, which lets a public machine simulate every decryption response. Source security bits are measured on the same public game, keeping the algorithm input fixed. For a fixed target and scheme, all sufficiently large source levels meet the gate.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

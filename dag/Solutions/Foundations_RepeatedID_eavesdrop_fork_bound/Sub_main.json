@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RepeatedID.eavesdrop_fork_bound",
+  "proof_type": "prove",
+  "explanation": "Lemma 19.17. The public-key forker receives simulated views and extracts a valid witness with probability at least epsilon squared over r minus epsilon over N."
+}

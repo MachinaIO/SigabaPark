@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSMultiReplay.reduction_uniform",
+  "title": "Quantitative parallel replay in the random oracle model",
+  "statement": "For a batch of saved verifier positions, a bounded number of independent retries per slot gives a union of failure powers with the explicit inverse challenge-space collision term."
+}

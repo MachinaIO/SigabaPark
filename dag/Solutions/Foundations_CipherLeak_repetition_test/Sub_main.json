@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CipherLeak.repetition_test",
+  "proof_type": "prove",
+  "explanation": "An explicit machine detects repeated symbols in substitution ciphertexts (Example 2.6)."
+}

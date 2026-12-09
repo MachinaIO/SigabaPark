@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IBESeededCache.shared_dictionary",
+  "title": "Clocked deterministic lookup from the reserved identity tape",
+  "statement": "Clocked deterministic lookup from the reserved identity tape."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_CacheWrite","title":"Updating a cascade cache in insertion order","description":"A bounded tape program replaces the first matching key or appends a new entry, preserving the ordinal of every old node.","tags":["foundations","cascade","machines"]}

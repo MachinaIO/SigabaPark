@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceSealCorrect",
+  "title": "Probability-one nonce EtM correctness on compatible message spaces",
+  "description": "Probability-one nonce EtM correctness on compatible message spaces.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

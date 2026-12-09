@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveTick.source_coin_tape",
+  "title": "The five-channel game on a fixed private coin tape",
+  "statement": "The same evaluator runs before and after the transition to impersonation. It reads the original transition table, including query continuations."
+}

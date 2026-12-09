@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MACChallengeID.active_replay_loss",
+  "title": "Adaptive replay loss for MAC identification",
+  "statement": "In the full weakActive identification machine experiment, removing wins on paths with a repeated challenge costs at most choose(time,2) divided by 2^n."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.DaviesMeyer.adaptive_collision", "title": "Adaptive Davies\u2013Meyer collision bound in the ideal-cipher model", "statement": "Boneh\u2013Shoup Theorem 8.4. Every randomized adaptive forward/inverse oracle adversary with q calls succeeds with probability at most (q+1)(q+2)/|B|. Checking the returned pair consumes two extra calls."}

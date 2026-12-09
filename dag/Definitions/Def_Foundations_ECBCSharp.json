@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCSharp",
+  "title": "The ECBC oracle-program reduction (Theorem 6.6)",
+  "description": "ECBC applies an independent outer keyed function to the zero-IV CBC tag. The inner PRF estimate is used only on a fixed batch of at most Q inputs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

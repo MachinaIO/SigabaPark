@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyReduction",
+  "title": "One-challenge multi-key hybrid",
+  "description": "A stateful program answers other positions with honest encryptions computed locally. Its single external challenge at the distinguished position changes one hybrid to its neighbor.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

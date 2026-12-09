@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPTargetHit.right_mask_extractor", "proof_type": "prove", "explanation": "A shared-table hit by a native single-port client yields a partial TDF inverter on generated keys with a linear query loss."}

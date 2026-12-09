@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateSetupCost",
+  "title": "Uniform aggregate BLS setup cost",
+  "description": "The total clock and description cost of raw challenge installation, initial mask assignment, and possession-proof generation is polynomial in public dimensions and the native scalar circuit bound.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

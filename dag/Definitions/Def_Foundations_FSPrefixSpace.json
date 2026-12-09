@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSPrefixSpace",
+  "title": "Uniform prefix-space bounds for installing the external challenge",
+  "description": "A live prefix at index j can have inserted at most j entries. Each insertion adds precisely one framed address and challenge to the cache encoding. Both the programmed challenge tape and the random-oracle tape can therefore use fixed bounds determined before seeing any adversarial data.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

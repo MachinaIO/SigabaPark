@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHCacheCapacity.boundedExecution",
+  "proof_type": "prove",
+  "explanation": "Stopping insertions one entry above the clock preserves the entire two-port ROM execution on generated challenges."
+}

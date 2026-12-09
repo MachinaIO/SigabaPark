@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookCoinMark",
+  "title": "Changing later private coins and verifier challenges preserves the marked commitment",
+  "description": "Changing later private coins and verifier challenges preserves the marked commitment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

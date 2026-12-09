@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.adaptive_stopped_mask_loss",
+  "title": "Adaptive stopped mask loss",
+  "statement": "Bounded private residue draws retain a quantified fraction of every terminal output and state in the adaptive three-port simulation."
+}

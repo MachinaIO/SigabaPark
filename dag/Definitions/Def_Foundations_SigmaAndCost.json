@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndCost",
+  "title": "SigmaAndCost",
+  "description": "Uniform total cost for the five algorithms of the composed AND protocol.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

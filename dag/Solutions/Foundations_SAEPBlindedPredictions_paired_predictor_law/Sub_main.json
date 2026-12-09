@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlindedPredictions.paired_predictor_law", "proof_type": "prove", "explanation": "The joint output law is the ordered product of two independent native predictor calls at the blinded images with their arithmetic context."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_PrimeShamirCoins","title":"Bounded fair-bit Shamir seeds","description":"A tape machine samples a bounded seed, decoded into radix-q polynomial coefficients. The joint view of each unauthorized coalition has explicit statistical error and the bit generator has a uniform cost bound.","tags":["foundations","threshold","sampling"]}

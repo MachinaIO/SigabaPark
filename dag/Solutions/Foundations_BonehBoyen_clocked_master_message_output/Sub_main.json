@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.clocked_master_message_output",
+  "proof_type": "prove",
+  "explanation": "A single tape program powers the forged message, multiplies the base generator and pairs with the challenge twist to obtain the encoded d-CDH target."
+}

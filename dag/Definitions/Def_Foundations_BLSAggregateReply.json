@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateReply",
+  "title": "Aggregate BLS signing and message-hash reply circuits",
+  "description": "Executes the challenge-key comparison, both private table accesses, and the appropriate curve operation for each well-formed request, returning the updated dictionary.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

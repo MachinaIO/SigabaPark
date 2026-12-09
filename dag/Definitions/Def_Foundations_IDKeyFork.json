@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDKeyFork",
+  "title": "IDKeyFork",
+  "description": "The complete four-channel identification experiment over generated keys satisfies the tight repeated-verifier extraction bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

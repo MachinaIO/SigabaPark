@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHPairedFinite.allChallenges",
+  "proof_type": "prove",
+  "explanation": "In the randomized RSA-FDH ROM hybrid with ideal signing bits, uniform RSA challenge inversion by bounded blinding scans loses a factor two plus an explicit sampler error. The bound handles all residues and has no multiplicative loss in the signing or hash query counts."
+}

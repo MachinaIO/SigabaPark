@@ -1,0 +1,1 @@
+{"name": "Foundations_EtM_ImplP", "title": "Polynomial encrypt-then-MAC implementation", "description": "Explicit tape preparation separates the joint key and constructs the first encryption call.", "tags": ["foundations", "authenticated-encryption", "cost"]}

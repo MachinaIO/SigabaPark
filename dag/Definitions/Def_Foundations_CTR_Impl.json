@@ -1,0 +1,1 @@
+{"name": "Foundations_CTR_Impl", "title": "Randomized counter mode: explicit machines", "description": "Machines for E and D of randomized counter mode (Boneh-Shoup Theorem 5.3) built from a PRF implementation's machine, with the counter-mode laws and a polynomial cost bound.", "tags": ["implementation", "foundations", "symmetric-encryption"]}

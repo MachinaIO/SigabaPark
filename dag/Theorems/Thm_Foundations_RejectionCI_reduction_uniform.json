@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionCI.reduction_uniform",
+  "title": "Uniform concrete CI reduction",
+  "statement": "The explicit one-channel machine wins at least the stopped ciphertext trial probability, with a polynomial bound covering all its clocks and description lengths."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHRuntimeLookup",
+  "title": "FDHRuntimeLookup",
+  "description": "The FDH port physically samples a candidate root and reads the real associative cache, retaining the canonical key, image and control state in the same trace.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

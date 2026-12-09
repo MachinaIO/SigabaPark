@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrClosedProbe.concurrent_inversion",
+  "proof_type": "prove",
+  "explanation": "Exact special HVZK of the component protocol suffices for hiding in the concurrent native probing experiment. The displayed inversion bound applies to a typed final impersonation strategy."
+}

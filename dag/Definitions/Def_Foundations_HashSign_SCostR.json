@@ -1,0 +1,1 @@
+{"name": "Foundations_HashSign_SCostR", "title": "Hash-and-sign: sizes and clocks of the routines of B_S", "description": "Primitive counts of the programs of the routines of B_S (pc_*), and the states and clock of an instance of the generic routine (gR_bounds).", "tags": ["foundations", "hash-and-sign", "reduction"]}

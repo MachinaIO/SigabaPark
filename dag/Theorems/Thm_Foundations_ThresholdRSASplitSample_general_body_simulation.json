@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdRSASplitSample.general_body_simulation",
+  "title": "General body simulation",
+  "statement": "The auxiliary port runs the arbitrary randomized body machine under its own RSA preimage and delivers both honest RSA shares on all residues."
+}

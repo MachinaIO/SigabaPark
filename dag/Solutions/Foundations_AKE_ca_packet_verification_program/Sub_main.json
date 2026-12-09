@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_packet_verification_program",
+  "proof_type": "prove",
+  "explanation": "Ca packet verification program using the underlying AKEWireCheck theorem."
+}

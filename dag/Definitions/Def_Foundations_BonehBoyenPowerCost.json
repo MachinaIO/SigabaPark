@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPowerCost",
+  "title": "Boneh Boyen Power Cost",
+  "description": "A uniform polynomial bounds the accumulator in source arithmetic costs and public widths.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

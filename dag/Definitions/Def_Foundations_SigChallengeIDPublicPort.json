@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDPublicPort",
+  "title": "Sig Challenge IDPublic Port",
+  "description": "Running the public verifier on the installed key and the submitted pair.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

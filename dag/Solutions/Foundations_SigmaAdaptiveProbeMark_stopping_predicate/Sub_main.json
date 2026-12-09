@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveProbeMark.stopping_predicate",
+  "proof_type": "prove",
+  "explanation": "The native request-count probe computes the stopping predicate for every tested prefix."
+}

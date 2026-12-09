@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDNativeGame",
+  "title": "MACChallenge IDNative Game",
+  "description": "The complete two-level MAC simulator inside the native terminal-submission machine.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

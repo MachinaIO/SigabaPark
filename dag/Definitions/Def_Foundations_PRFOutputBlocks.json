@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PRFOutputBlocks",
+  "title": "Fixed distinct PRF queries and generator output blocks",
+  "description": "The concrete concatenation law of the PRF-to-PRG wrapper in the ideal game, including the evaluation of each query by the existing PRF challenger.",
+  "tags": [
+    "foundations",
+    "prf",
+    "prg",
+    "reduction"
+  ]
+}

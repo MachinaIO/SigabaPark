@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteReply",
+  "title": "Admission-sensitive tag extraction",
+  "description": "Return the ciphertext-tag pair on admission or the empty word on rejection, with the saved nonce history.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

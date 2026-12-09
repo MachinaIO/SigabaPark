@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelOuterCache",
+  "title": "Persistent lazy outer function and live inner oracle",
+  "description": "Persistent lazy outer function and live inner oracle.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

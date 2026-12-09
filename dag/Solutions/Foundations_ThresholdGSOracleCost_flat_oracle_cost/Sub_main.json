@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSOracleCost.flat_oracle_cost", "proof_type": "prove", "explanation": "The complete two-port GS tape has polynomial cost in coalition and server counts, bit widths, reply cap and adversary cost."}

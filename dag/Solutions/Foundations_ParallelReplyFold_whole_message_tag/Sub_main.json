@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelReplyFold.whole_message_tag",
+  "proof_type": "prove",
+  "explanation": "Fold the response vector returned by the masked inner oracle and run the supplied outer evaluator."
+}

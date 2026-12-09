@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadPairJournal.pair_freshness",
+  "proof_type": "prove",
+  "explanation": "For a deterministic correct nonce authenticator the terminal game can use a journal containing just the signed message and nonce pairs."
+}

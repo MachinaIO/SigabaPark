@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelRuntimeStages.runtime_initialization",
+  "proof_type": "prove",
+  "explanation": "The clocked initialization machine extracts the first indexed block, separates the remaining bytes and initializes the XOR accumulator."
+}

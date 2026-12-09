@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDClosedRewind.direct_cost",
+  "proof_type": "prove",
+  "explanation": "Direct cost for the compiled machine."
+}

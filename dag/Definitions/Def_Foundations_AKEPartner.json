@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEPartner",
+  "title": "Effective session keys in the Boneh\u2013Shoup AKE games",
+  "description": "Section 21.9, pp. 887\u2013893. The partner function sees the communication log. A classification is vulnerable, fresh, or connected to a named prior instance. The real key and effective key can differ. An invalid classification produces the distinguished error outcome even when the actual key is the empty word.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

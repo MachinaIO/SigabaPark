@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedPackSeed","title":"Installing the concrete Cramer–Shoup reduction seeds","description":"The packing machine extracts the correct public view from the DDH and TCR seed or the KDF and AE seed and installs it together with empty replay and witness fields.","tags":["foundations","cramer-shoup","reductions"]}

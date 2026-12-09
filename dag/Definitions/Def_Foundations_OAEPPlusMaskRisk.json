@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPPlusMaskRisk","title":"Adaptive three-port OAEP+ challenge programming","description":"Bounds the challenge replacement error by the prior table size times the inverse seed and masked-block spaces for arbitrary continuations observing the entire shared state.","tags":["foundations","encryption","rom"]}

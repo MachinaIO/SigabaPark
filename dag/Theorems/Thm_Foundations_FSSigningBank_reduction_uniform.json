@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSSigningBank.reduction_uniform",
+  "title": "Physical signing bank for a clocked Fiat–Shamir ROM forger",
+  "statement": "A re-entrant native loop draws one simulated conversation per guest transition. It passes the whole ordered bank, public key and saved seed to the continuation. The proof compares the decoded bank to the distribution consumed by both forks."
+}

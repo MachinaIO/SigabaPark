@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPBlindedImages.blinded_images_law", "title": "Arithmetic law of the blinded RSA image driver", "statement": "The two public exponentiations produce the required blinded challenge ciphertexts for canonical inputs."}

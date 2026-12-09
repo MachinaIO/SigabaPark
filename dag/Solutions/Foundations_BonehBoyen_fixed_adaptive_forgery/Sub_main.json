@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.fixed_adaptive_forgery",
+  "proof_type": "prove",
+  "explanation": "Averaging over adaptive public queries and the final verifier costs at most one sampler factor per answered signing query."
+}

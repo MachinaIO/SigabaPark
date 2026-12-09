@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedDenialPort.raw_denial",
+  "title": "One-use associated-data replay denial",
+  "statement": "The physical denial port handles malformed requests, replay, and valid independent requests on its shared tape bank."
+}

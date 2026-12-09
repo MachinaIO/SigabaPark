@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrFork.extractor_dispatch",
+  "title": "Fork extraction on XOR shares",
+  "statement": "For distinct global challenges the dispatcher runs a branch extractor on two distinct challenges."
+}

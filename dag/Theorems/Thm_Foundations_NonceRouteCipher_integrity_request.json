@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceRouteCipher.integrity_request",
+  "title": "Costed signing request for nonce-EtM integrity",
+  "statement": "Using the independent encryption key, form the exact external signing request for the ciphertext and associated data, retaining the ciphertext and updated log."
+}

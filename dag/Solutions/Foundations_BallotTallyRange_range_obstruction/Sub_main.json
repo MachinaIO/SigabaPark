@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotTallyRange.range_obstruction",
+  "proof_type": "prove",
+  "explanation": "Apply the verified necessary lemma to the specified inputs."
+}

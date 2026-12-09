@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOnlineSecurity.encryption_security",
+  "title": "Bound the real PRP gap of the adaptive GCM encryption machine",
+  "statement": "Compare real-key and random-permutation word experiments with one costed observer, including malformed queries."
+}

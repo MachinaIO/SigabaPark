@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSessionSpace",
+  "title": "Invariant preserved by every four-channel operation",
+  "description": "One slot can open only once. A reused slot therefore cannot grow the chronological log, even if the adversary continues to send requests.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

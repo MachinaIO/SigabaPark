@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportGen",
+  "title": "A native key generator samples a single uniform seed, evaluates the PRF and public one-way map, and retains the seed as its secret key",
+  "description": "A native key generator samples a single uniform seed, evaluates the PRF and public one-way map, and retains the seed as its secret key.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

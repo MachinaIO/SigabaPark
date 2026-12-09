@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectGeneratedClient",
+  "title": "Machine for direct-game witness extraction",
+  "description": "The one-slot embedding calls the original verifier and the generated-key extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

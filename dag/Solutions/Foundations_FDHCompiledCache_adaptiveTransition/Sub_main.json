@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHCompiledCache.adaptiveTransition",
+  "proof_type": "prove",
+  "explanation": "The local tape handler uses the runtime public key for TDP evaluation and realizes both adaptive FDH ports up to their observable reply, updated phase and root cache."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawCount",
+  "title": "Count complete private-bank frames",
+  "description": "Count complete private-bank frames.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

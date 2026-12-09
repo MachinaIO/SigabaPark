@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinWirePorts",
+  "title": "Boneh Franklin Wire Ports",
+  "description": "Runtime capacities from serialized registers suffice for the stopped hash and extraction ports. The bounded challenge port preserves the programmed response on a serialized cache.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

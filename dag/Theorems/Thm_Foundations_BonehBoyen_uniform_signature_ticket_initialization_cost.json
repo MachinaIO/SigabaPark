@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.uniform_signature_ticket_initialization_cost",
+  "title": "Uniform signature ticket initialization cost",
+  "statement": "A uniform polynomial charges native ticket parsing, the power accumulator and the pairing evaluator."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSSimPrecision.joint_transcript_error", "proof_type": "prove", "explanation": "The full tape transcript is within (3Nd+N)q/2^t of the exact interactive simulator for every board and fixed challenge."}

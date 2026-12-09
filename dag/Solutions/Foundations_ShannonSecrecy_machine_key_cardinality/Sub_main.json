@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ShannonSecrecy.machine_key_cardinality",
+  "proof_type": "prove",
+  "explanation": "Shannon’s bound for the randomized machine primitive (Theorem 2.5)."
+}

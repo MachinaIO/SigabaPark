@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHPlantedInverter",
+  "title": "FDHPlantedInverter",
+  "description": "A closed selective-target FDH inverter processes the actual TDF challenge image and extracts the candidate signature with the law of the planted ROM experiment.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

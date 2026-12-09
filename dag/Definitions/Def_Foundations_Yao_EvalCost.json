@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_EvalCost","title":"Uniform polynomial bound for Yao evaluation","description":"Bounds the complete evaluator, including input parsing, both nested re-entrant machines, and projection, by a single polynomial in the declared sizes times a fixed power of the PRF cost. Both constants precede all parameters.","tags":["foundations","garbling","cost"]}

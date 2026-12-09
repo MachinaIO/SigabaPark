@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDMarkedCost.original_cost",
+  "proof_type": "prove",
+  "explanation": "The cost includes the selected slot's unary encoding, the private challenge generator, the reply capacity and the two native public verification machines."
+}

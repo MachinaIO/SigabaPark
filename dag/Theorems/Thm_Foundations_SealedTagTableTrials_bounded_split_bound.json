@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagTableTrials.bounded_split_bound",
+  "title": "IV birthday switch for the MAC trials",
+  "statement": "A clock-bounded run switches from a shared random pad table to fresh pads at a cost of choose(T,2)/2^v."
+}

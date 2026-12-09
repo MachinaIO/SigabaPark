@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BlockMACPackage.machine_budget",
+  "title": "A serialized signer and verifier around a deterministic keyed tag evaluator",
+  "statement": "A serialized signer and verifier around a deterministic keyed tag evaluator."
+}

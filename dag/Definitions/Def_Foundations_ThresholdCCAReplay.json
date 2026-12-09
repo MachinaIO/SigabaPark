@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAReplay","title":"Threshold CCA replay handling","description":"The ordinary CCA oracle directly rejects component replays, while a bounded tape machine tests the associated data against the local challenge history.","tags":["threshold","decryption","machines"]}

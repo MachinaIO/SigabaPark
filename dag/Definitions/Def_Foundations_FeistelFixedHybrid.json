@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelFixedHybrid",
+  "title": "Single-key observation with two fixed native round evaluators",
+  "description": "Single-key observation with two fixed native round evaluators.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

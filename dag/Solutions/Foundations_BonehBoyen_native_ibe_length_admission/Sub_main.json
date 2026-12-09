@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_ibe_length_admission",
+  "proof_type": "prove",
+  "explanation": "A bounded tape enforces the complete native identity or message length set on an oracle request."
+}

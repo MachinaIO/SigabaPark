@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedMessageSelect","title":"Selecting the local challenge message","description":"A clocked tape machine validates both message lengths and emits a frame of the selected left or right message, preserving the distinction between an empty accepted message and an invalid request.","tags":["foundations","cramer-shoup","reductions"]}

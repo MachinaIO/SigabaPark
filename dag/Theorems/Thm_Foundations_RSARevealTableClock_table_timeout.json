@@ -1,0 +1,1 @@
+{"name": "Foundations.RSARevealTableClock.table_timeout", "title": "Table timeout", "statement": "For the whole bounded RSA blinding table the probability of any timeout is at most the number of slots times the single-slot geometric tail."}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceSealIntegrity",
+  "title": "Adaptive integrity history projection and canonical scoring for the compiled AEAD",
+  "description": "Adaptive integrity history projection and canonical scoring for the compiled AEAD.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

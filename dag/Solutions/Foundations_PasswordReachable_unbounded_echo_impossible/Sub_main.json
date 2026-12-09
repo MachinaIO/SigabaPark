@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PasswordReachable.unbounded_echo_impossible", "proof_type": "prove", "explanation": "Feed a verifier state one bit longer than the V2 clock. Its decoded output length is bounded by the machine output length, hence by that clock."}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisReservedFlags",
+  "title": "Couple unrestricted GCM transcripts up to a lane collision",
+  "description": "Retain the verifier key alongside the full successful transcript, and return failure on a domain collision.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

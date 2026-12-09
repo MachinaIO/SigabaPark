@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeDeviceInput",
+  "title": "Broadcast receiver on the transmitted wire format",
+  "description": "Tape parsing for the actual sender ciphertext word paired with the provisioned device credential; receiver law and concrete cost.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoCollisionCost.collision_uniform",
+  "title": "Collision uniform",
+  "statement": "Okamoto collision postprocessing has uniform polynomial cost in the binary public parameter width."
+}

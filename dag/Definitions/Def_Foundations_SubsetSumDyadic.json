@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumDyadic",
+  "title": "SubsetSumDyadic",
+  "description": "Finite joint sampling and its single statistical loss.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

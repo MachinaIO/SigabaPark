@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagWidePort",
+  "title": "Expand adaptive pad requests into primitive calls",
+  "description": "A single bit machine expands each runtime IV into indexed PRF requests while preserving the adaptive outer computation.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

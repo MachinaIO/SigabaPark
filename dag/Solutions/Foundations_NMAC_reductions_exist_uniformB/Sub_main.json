@@ -1,0 +1,1 @@
+{"theorem": "Foundations.NMAC.reductions_exist_uniformB", "proof_type": "prove", "explanation": "Use the keyed tape forwarding routine for the outer PRF hop and the two-query prefix-free collision finder for the bounded second hop. Combine both cost bounds with constants independent of the parameters."}

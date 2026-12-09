@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawIndex.prepare_open",
+  "title": "Construct the next private handle and preserved state from an unprepared open request",
+  "statement": "Construct the next private handle and preserved state from an unprepared open request."
+}

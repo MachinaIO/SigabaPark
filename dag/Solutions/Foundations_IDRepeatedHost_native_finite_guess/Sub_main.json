@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRepeatedHost.native_finite_guess",
+  "proof_type": "prove",
+  "explanation": "Each successful execution contributes the dyadic probability of its first accepting slot."
+}

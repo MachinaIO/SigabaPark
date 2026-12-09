@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdGapExposureBound.adaptive_exposure_loss",
+  "proof_type": "prove",
+  "explanation": "Raw adaptive threshold decryption with at most u further exposures at accepted setups has roster loss bounded by (u+1)(n+1)^u."
+}

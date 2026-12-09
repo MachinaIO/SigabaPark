@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ComposePairPrinter.native_bound",
+  "proof_type": "prove",
+  "explanation": "Equation (7.19) with a clocked forwarding reducer, a costed pair printer in the actual UHF experiment, and the supplied wire encoders."
+}

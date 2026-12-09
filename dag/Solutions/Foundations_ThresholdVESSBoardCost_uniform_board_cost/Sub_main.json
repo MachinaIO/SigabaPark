@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSBoardCost.uniform_board_cost", "proof_type": "prove", "explanation": "The complete VESS board tape has polynomial cost in the recipient count, number of coefficients and bit widths."}

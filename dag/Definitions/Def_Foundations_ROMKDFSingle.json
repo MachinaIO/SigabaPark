@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFSingle","title":"Single-guess loss for a simulated ROM query list","description":"A fixed best slot converts a budget-Q list of guesses into a single guess with factor Q, including Q zero.","tags":["foundations","random-oracle","reduction"]}

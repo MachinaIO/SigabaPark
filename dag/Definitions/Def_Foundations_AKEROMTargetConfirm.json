@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMTargetConfirm",
+  "title": "Guessing AKE confirmation before querying its programmed ROM point",
+  "description": "A public query to the target returns the entire programmed ROM value. Other public queries use the genuine memoized ROM, including repeats and overlong queries. Successful comparisons in runs without a target query have probability bounded by the machine clock divided by the tag space.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

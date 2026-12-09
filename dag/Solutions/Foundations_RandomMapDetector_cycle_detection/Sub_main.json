@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomMapDetector.cycle_detection",
+  "proof_type": "prove",
+  "explanation": "Apply the verified half lemma to the specified inputs."
+}

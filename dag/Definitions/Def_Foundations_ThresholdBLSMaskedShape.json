@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSMaskedShape", "title": "The capped physical solver on the runtime-selected rows yields a direction for the actual source coalition.", "description": "Correctness of the runtime owner-mask and padded matrix pair used by the fixed-dimension grouped kernel machine.", "tags": ["threshold", "signatures", "pairings"]}

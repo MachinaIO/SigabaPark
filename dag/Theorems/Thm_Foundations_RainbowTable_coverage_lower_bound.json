@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RainbowTable.coverage_lower_bound",
+  "title": "Collision-sensitive lower bound on rainbow-table coverage",
+  "statement": "For the concrete retained chains, with m total positions and sum E of squared multiplicities, a uniform challenge lies among retained positions with probability at least m squared divided by (2^n E) whenever E is positive."
+}

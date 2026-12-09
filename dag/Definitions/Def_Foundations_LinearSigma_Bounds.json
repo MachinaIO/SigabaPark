@@ -1,0 +1,1 @@
+{"name": "Foundations_LinearSigma_Bounds", "title": "Uniform bounds for linear Sigma pipelines", "description": "Primitive outputs fit the common routing budget. Every arithmetic call increases the cost by at most one explicit polynomial factor.", "tags": ["foundations", "sigma protocols"]}

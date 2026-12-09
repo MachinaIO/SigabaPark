@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CommonSuffixTest",
+  "title": "A common fresh extension for an entire query list",
+  "description": "Existence of a fresh block under the LQ bound, a Q-query transcript identity, and the ideal birthday bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

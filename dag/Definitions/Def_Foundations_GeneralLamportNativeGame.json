@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportNativeGame",
+  "title": "The exact outcome of the native one-time forgery game agrees with evaluation on the PRF-expanded preimage table",
+  "description": "The exact outcome of the native one-time forgery game agrees with evaluation on the PRF-expanded preimage table.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

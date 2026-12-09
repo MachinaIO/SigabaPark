@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ChaumPedersen.sigmaStat_spec", "proof_type": "prove", "explanation": "Use the explicit ModArith machines with their joint output laws and uniform quartic cost bound."}

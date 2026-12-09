@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericSquare.query_bound", "title": "Baby-step/giant-step in the generic discrete-log experiment", "statement": "Section 16.1.1. One adversary for every labeling and exponent returns the exact exponent with probability one using only product queries, at most twice the integer square root of q\u22121."}

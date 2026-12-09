@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveMachine.concurrent_machine",
+  "title": "Active probing machine reduction",
+  "statement": "A witness-independent two-channel probing phase followed by the compiled replay machine has the fair-bit rewind and hidden-witness separation bounds."
+}

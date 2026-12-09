@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPRuntimeRemainder","title":"Uniform native quotient and remainder for Euclidean descent","description":"The restoring division tape machine computes the remainder for an arbitrary bounded runtime dividend and positive runtime divisor, with a joint uniform polynomial cost for quotient and remainder projection.","tags":["foundations","rsa","implementation"]}

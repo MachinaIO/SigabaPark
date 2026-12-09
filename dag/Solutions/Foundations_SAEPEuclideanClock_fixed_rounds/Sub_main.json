@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPEuclideanClock.fixed_rounds", "proof_type": "prove", "explanation": "Two fixed-length passes over a stack compute the same solution as the certified recursive Euclidean decoder."}

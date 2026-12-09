@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSShamirTable", "title": "Runtime Shamir matrix lookup", "description": "A single tape program emits the canonical Shamir matrix for source-selected dimensions, with a bit-width polynomial cost bound.", "tags": ["threshold", "signatures", "pairings"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PasswordID.direct_from_oneWay", "proof_type": "prove", "explanation": "Expand key generation and acceptance, charge an incorrectly sized guess zero and a well-formed preimage its full mass, and apply the search hardness bound to the identical machine."}

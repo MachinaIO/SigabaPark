@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplay.per_query_cost",
+  "title": "Multi-extraction replay budget",
+  "statement": "Theorem 19.24, conditional cost bound. Each output position incurs at most two expected replays, including the low-probability case under the finite cap."
+}

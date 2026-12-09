@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelSampledPorts.canonical_reply",
+  "title": "Native PMAC packet processing (6.11)",
+  "statement": "The compiled message oracle evaluates the exact prime-field indexed hash on each canonical packet sequence, then applies the persistent outer function at the XOR of all replies."
+}

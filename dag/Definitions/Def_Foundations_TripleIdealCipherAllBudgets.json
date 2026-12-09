@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherAllBudgets",
+  "title": "Adaptive triple encryption with a free heavy-query threshold",
+  "description": "Adaptive triple encryption with a free heavy-query threshold.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

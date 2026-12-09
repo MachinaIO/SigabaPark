@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.online_guess_probability",
+  "proof_type": "prove",
+  "explanation": "Uniform online guessing preserves a reciprocal clock-budget fraction of every eligible native terminal event."
+}

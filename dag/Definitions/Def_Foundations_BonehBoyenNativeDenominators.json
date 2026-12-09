@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenNativeDenominators",
+  "title": "Boneh Boyen Native Denominators",
+  "description": "Presampled denominator slots bound adaptive strong forgery with explicit finite sampling loss.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

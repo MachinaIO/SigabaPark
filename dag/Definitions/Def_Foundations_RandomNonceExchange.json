@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceExchange",
+  "title": "Host query with a probabilistically correlated continuation",
+  "description": "Host query with a probabilistically correlated continuation.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

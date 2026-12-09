@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSBaseBudget.complete_base_addition", "proof_type": "prove", "explanation": "The full base-curve point addition machine has a uniform polynomial budget in the base-field bit width."}

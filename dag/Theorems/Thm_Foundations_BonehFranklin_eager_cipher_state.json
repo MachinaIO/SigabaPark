@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.eager_cipher_state",
+  "title": "Eager cipher state",
+  "statement": "Full adaptive public observations in the native three-port BF experiment are reproduced by an independently sampled group-valued table, retaining the complete IBE state."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceHashHybrid.strong_bound",
+  "proof_type": "prove",
+  "explanation": "Under independent pad functions, the strong forgery probability is at most the pad-function distinguishing gap plus max(epsilon,1/N), with the native hash evaluated under the actual uniform word key."
+}

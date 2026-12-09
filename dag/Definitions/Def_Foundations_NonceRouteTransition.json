@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteTransition",
+  "title": "Private nonce history and external host state",
+  "description": "Prove the privacy transaction for all requests, including malformed queries, exhausted histories, empty inputs and replayed nonces.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

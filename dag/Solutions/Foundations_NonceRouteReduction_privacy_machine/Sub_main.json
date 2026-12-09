@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceRouteReduction.privacy_machine",
+  "proof_type": "prove",
+  "explanation": "Use the forwarding-machine simulation, remove its history cap by the original query budget, identify the private and host histories on the diagonal, and commute the independent key samples."
+}

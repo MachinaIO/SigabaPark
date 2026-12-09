@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_verifier_retirement",
+  "proof_type": "prove",
+  "explanation": "Returns the saved challenge and phase on a live index and preserves the table on an invalid index."
+}

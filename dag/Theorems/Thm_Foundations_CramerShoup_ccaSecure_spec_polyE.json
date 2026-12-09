@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CramerShoup.ccaSecure_spec_polyE",
+  "title": "Cramer-Shoup is CCA secure from DDH, TCR, a secure KDF and a 1CCA cipher (Boneh-Shoup Theorems 12.9 and 12.1, with bits) with polynomial adversary cost",
+  "statement": "Uniform K, d and a positive polynomial adversary-cost degree e yield Cramer-Shoup CCA security. The four computational conditions use (e+2) times lambda and the group-order condition uses (e+1) times lambda. The sampler condition and polynomial implementation cost are unchanged."
+}

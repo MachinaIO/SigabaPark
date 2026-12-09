@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSigningGate.signing_gate",
+  "proof_type": "prove",
+  "explanation": "The gate checks the signing request length and the captured or live selector state."
+}

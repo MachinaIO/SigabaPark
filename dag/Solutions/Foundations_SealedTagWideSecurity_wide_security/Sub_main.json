@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagWideSecurity.wide_security",
+  "proof_type": "prove",
+  "explanation": "Every native wide-pad observer obtains the bit bound of its single compiled PRF adversary."
+}

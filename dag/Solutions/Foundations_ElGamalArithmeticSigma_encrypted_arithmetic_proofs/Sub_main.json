@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ElGamalArithmeticSigma.encrypted_arithmetic_proofs",
+  "proof_type": "prove",
+  "explanation": "Examples 20.4\u201320.6 specialize the honest-verifier zero-knowledge circuit protocol to encrypted products, bits and polynomials of arbitrary degree."
+}

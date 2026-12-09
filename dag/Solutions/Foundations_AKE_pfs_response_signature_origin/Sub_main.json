@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.pfs_response_signature_origin",
+  "proof_type": "prove",
+  "explanation": "Pfs response signature origin using the underlying AKETwoOrigin theorem."
+}

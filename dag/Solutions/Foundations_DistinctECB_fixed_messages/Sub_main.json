@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECB.fixed_messages",
+  "proof_type": "prove",
+  "explanation": "A permutation extends the identification of the two plaintext tuples. The resulting equal ideal laws give the two-branch reduction."
+}

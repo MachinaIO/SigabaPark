@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportNativePosition",
+  "title": "Bounding successful native forgeries by the sum of withheld-coordinate preimage events",
+  "description": "Bounding successful native forgeries by the sum of withheld-coordinate preimage events.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

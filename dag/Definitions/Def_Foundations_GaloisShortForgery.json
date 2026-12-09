@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisShortForgery",
+  "title": "Adaptive prefix forgery with fresh and used nonces",
+  "description": "In the independent-mask transcript game, shortened-tag forgery success is at most (B+1)/2^t, including an adaptively chosen nonce, altered ciphertext and associated data.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

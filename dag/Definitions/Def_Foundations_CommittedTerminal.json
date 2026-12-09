@@ -1,0 +1,1 @@
+{"name":"Foundations_CommittedTerminal","title":"Compiled adaptive DDH terminal simulator","description":"Generates the independent first-stage instance and simulated response, evaluates the linear commitment and invokes the terminal adversary with explicit statistical error.","tags":["foundations","sigma-protocol","machines"]}

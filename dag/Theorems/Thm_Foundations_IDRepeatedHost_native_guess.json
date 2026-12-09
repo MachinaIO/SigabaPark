@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRepeatedHost.native_guess",
+  "title": "Native repeated-verifier guessing",
+  "statement": "Uniform verifier guessing in the complete concurrent machine experiment."
+}

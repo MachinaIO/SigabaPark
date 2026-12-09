@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanReverseStack",
+  "title": "Span Reverse Stack",
+  "description": "Forward elimination records each original pivot equation. Reverse traversal restores the solution in last-pivot-first order, including skipped zero rows and inconsistent equations.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

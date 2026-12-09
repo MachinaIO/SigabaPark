@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHROM",
+  "title": "Preimage table for ROM full-domain hash",
+  "description": "Hash and signing handlers and the one-step representation of the real full-domain hash table by public images of sampled preimages.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature"
+  ]
+}

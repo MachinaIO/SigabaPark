@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SigmaConcurrent.specialHVZK_witnessIndependent", "proof_type": "prove", "explanation": "Apply the conditional hidden-state invariant to the actual verifier oracle program, starting from an empty session list."}

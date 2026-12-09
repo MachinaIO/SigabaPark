@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_RSAFDHIntervalExtraction",
+  "title": "Native RSA extraction on winning reveal transcripts",
+  "description": "Every winning interval-reveal output, including the nonunit blinder branch, causes the compiled native recovery machine to return the exact RSA challenge root.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature",
+    "rsa"
+  ]
+}

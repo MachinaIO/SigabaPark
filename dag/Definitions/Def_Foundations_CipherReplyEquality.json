@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CipherReplyEquality",
+  "title": "Two-query equality test for deterministic chosen-plaintext encryption",
+  "description": "Two-query equality test for deterministic chosen-plaintext encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "security-games"
+  ]
+}

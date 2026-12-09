@@ -1,0 +1,1 @@
+{"name":"Foundations_FOImageFilter","title":"Public FO image simulation and exact challenge-unprogramming hop","description":"A clocked adversary with hash and image ports sees the public simulated image oracle; removing the planted challenge coin word preserves the probability of a public query at the hidden plaintext.","tags":["foundations","rom","encryption"]}

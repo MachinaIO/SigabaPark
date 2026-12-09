@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSFlatRosterHost", "title": "Simulate both adaptive Shamir oracle channels at the roster size chosen by the original selector.", "description": "One ordinary two-port machine forwards both adaptive channels and strips the singleton owner frames from accepted Shamir signatures.", "tags": ["threshold", "signatures", "pairings"]}

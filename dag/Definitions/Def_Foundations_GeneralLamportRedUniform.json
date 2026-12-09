@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedUniform",
+  "title": "Explicit native PRF and single-image reduction machines with a shared polynomial multiplying the original adversary cost",
+  "description": "Explicit native PRF and single-image reduction machines with a shared polynomial multiplying the original adversary cost.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

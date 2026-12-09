@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisTablePrivacy.adaptive_privacy",
+  "title": "Adaptive transcript privacy for random-function GCM",
+  "statement": "The fixed-96-bit-nonce transcript of full-tag GCM with a uniform block function has a common distribution for both equal-length challenge messages."
+}

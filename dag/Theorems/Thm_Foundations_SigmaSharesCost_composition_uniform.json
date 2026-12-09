@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaSharesCost.composition_uniform",
+  "title": "Uniform composition costs",
+  "statement": "The sum of the three compiled costs admits one polynomial over all widths and both branch costs."
+}

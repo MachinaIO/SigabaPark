@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChecksumClient","title":"Adaptive CCA checksum exposure for two plus paddings","description":"For concrete three-port challenge, validation and public-hash commands, replaces honest eager checksum tests by exposed-cache tests with one inverse tag-space loss per clock step.","tags":["foundations","rom","encryption"]}

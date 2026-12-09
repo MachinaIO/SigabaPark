@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeVector",
+  "title": "Parallel Runtime Vector native cost",
+  "description": "The time and description cost of the compiled machine is bounded by the stated explicit compiler factors.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

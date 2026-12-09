@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CurveSolver",
+  "title": "Costed random self-reduction of discrete logarithms on certified elliptic curves",
+  "description": "Identify the machine output law with the checked abstract shift experiment using certified scalar multiplication, generator order and runtime verification. Carry the adversary output through a bounded canonical parser and reduce the arbitrary-width offset modulo q before subtraction.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}

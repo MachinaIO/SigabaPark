@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaGeneratedExperiment.standard_inversion",
+  "proof_type": "prove",
+  "explanation": "The same generated keys are used for impersonation and inversion. The public parameters and key are delivered according to Attack Game 19.2."
+}

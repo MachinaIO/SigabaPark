@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEPublicEmbedding",
+  "title": "Embedding CPA in a rejecting-decryption PKE system",
+  "description": "The public-encryption experiments ignore the decryption implementation. For the reduction we install an explicit rejecting decryption program and embed a one-channel adversary in a two-channel machine. Its clock is unchanged.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAHashSetupMachine.sample_parameters",
+  "proof_type": "prove",
+  "explanation": "Apply the verified construction lemma with the same parameters and sampling law."
+}

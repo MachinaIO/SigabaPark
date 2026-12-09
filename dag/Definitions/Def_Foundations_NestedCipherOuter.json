@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NestedCipherOuter",
+  "title": "NestedCipherOuter",
+  "description": "Costed packing, encryption, validation and decoding for every known outer layer of a nested cipher.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

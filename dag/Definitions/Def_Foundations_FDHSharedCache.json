@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHSharedCache",
+  "title": "FDHSharedCache",
+  "description": "Closed two-port machine for adaptive access to one shared lazy random function.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

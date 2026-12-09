@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBESelectivePrelude",
+  "title": "Clocked selective IBE registration prelude",
+  "description": "Register a guessed digest on the actual selective challenger before launching the adaptive machine with its returned master public key.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

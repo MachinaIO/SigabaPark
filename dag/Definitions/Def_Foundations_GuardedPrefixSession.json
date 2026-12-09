@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixSession",
+  "title": "Adaptive guarded-prefix games with native history detection and routing",
+  "description": "Adaptive guarded-prefix games with native history detection and routing.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

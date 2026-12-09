@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNativeReplay",
+  "title": "IDNativeReplay",
+  "description": "Clocked execution with a challenge bank and complete commitment log equals presampled private-tape replay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

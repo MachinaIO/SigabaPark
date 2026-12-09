@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSigningBudget.concrete_mac_loss",
+  "title": "Discharge every stopped MAC trial with a concrete machine",
+  "statement": "The real CCA gap is at most the rejecting-hybrid gap plus twice the sum of the clocked machine costs divided by the MAC security factor."
+}

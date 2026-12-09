@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverRun.threeChannelSession", "proof_type": "prove", "explanation": "The assembled OPRF2 receiver has exactly the full stateful protocol law with fair-coin tape sampling."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedStop.one_signature",
+  "title": "Stopped signing-channel adversary for associated-data decryption",
+  "statement": "Local encryption uses the cipher machine and the adversary makes at most one signing call before returning the selected decryption-query candidate."
+}

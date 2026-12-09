@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPTargetHit.right_mask_extractor", "title": "Uniform guarded OAEP right-mask extraction", "statement": "A shared-table hit by a native single-port client yields a partial TDF inverter on generated keys with a linear query loss."}

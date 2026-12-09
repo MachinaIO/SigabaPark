@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CipherGuessBounds",
+  "title": "CipherGuessBounds",
+  "description": "Costed semantic-security reductions for message recovery, parity and Internet roulette.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

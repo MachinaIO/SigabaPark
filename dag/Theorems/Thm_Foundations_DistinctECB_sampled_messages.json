@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECB.sampled_messages",
+  "title": "ECB security for sampled pairs of distinct-block messages",
+  "statement": "A random choice may determine the common length, two internally distinct block sequences, and the continuation of the observer. If each resulting block-cipher wrapper costs at most C, the acceptance difference is at most twice the square root of C divided by the block-cipher security budget."
+}

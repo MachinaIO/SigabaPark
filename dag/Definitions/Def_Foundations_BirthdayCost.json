@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayCost",
+  "title": "Explicit bit budget for the compiled birthday adversary",
+  "description": "Bound the sampling tape, decoding, batch loop, search and machine composition by arithmetic in bit lengths and the implementation cost.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

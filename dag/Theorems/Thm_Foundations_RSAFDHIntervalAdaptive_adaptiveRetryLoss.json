@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalAdaptive.adaptiveRetryLoss",
+  "title": "Adaptive finite-clock loss for memoized RSA blinders",
+  "statement": "For a client issuing at most N adaptive blinding queries, replacing ideal interval blinders with the decoded compiled retry machine loses at most N times the per-address timeout probability."
+}

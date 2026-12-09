@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECertNativeSource",
+  "title": "Native realization of the registration certificate subprogram",
+  "description": "The private and challenger journals may start with different histories. The routine implements the two-channel source program on every admissible payload, with both chronological updates visible in the output law.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

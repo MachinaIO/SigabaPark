@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanWork.field_operation_bound",
+  "proof_type": "prove",
+  "explanation": "The instrumented finite-field solver computes the row-elimination result with at most m squared times (4n+5) field-operation charges for m equations in n unknowns."
+}

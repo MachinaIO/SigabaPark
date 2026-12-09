@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenChallengeCipher",
+  "title": "Boneh Boyen Challenge Cipher",
+  "description": "The ticket challenge tape runs the native KDF and cipher, then frames the ciphertext and public header. The clocked challenge encryptor implements the marked Boneh–Franklin DBDH ticket body. The selective ticket encryptor implements the installed two-element derivation and cipher with native ciphertext framing. The entire challenge-encryption stage has a uniform polynomial machine cost.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

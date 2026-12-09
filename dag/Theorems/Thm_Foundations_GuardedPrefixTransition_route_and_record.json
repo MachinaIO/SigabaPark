@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedPrefixTransition.route_and_record",
+  "title": "Routing a guarded prefix query and extending its private history (Theorem 6.9)",
+  "statement": "Theorem 6.9 guarded state transition suppresses a closed or conflicting request and frames a clean query with updated history."
+}

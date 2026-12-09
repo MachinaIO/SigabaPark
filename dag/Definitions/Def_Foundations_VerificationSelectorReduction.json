@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSelectorReduction",
+  "title": "Verification Selector Reduction native cost",
+  "description": "The time and description cost of the compiled machine is bounded by the stated explicit compiler factors.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

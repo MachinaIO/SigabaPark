@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHLiveRowCost.freshRowCost",
+  "proof_type": "prove",
+  "explanation": "All runtime challenge row generators share a single description-inclusive polynomial in modulus and exponent widths and the bounded retry count."
+}

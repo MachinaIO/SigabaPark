@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinAbortAudit",
+  "title": "Boneh Franklin Abort Audit",
+  "description": "The persistent abort bit exactly records the extraction and challenge compatibility conditions.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

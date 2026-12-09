@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedCommitRoutine","title":"The TCR initialization routine and its joint game law","description":"The routine commits to the challenge pair and uses the oracle-supplied key in the simulation. Its private state and external commitment record have the required joint distribution.","tags":["foundations","cramer-shoup","reductions"]}

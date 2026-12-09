@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveBatchCost.batch_clock",
+  "title": "Uniform polynomial clock for the whole adaptive batch frontend and bounded retry queue",
+  "statement": "Uniform polynomial clock for the whole adaptive batch frontend and bounded retry queue."
+}

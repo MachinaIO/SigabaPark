@@ -1,0 +1,1 @@
+{"name": "Foundations_SlotEnumeration", "title": "TOTP skew-window slot generator", "description": "Uniform bit machine emitting the entire clipped TOTP skew window, with binary increment, saturating decrement, and an explicit polynomial cost.", "tags": ["foundations", "identification"]}

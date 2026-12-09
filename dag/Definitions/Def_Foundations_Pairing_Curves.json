@@ -1,0 +1,1 @@
+{"name": "Foundations_Pairing_Curves", "title": "BN254, BLS12-381 and a supersingular pairing example", "description": "Explicit generators, twist coefficients, Pratt certificates and q+1 factorizations, and a kernel proof of bilinearity on the small example.", "tags": ["assumption", "foundations", "pairing"]}

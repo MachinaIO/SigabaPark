@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSSharedProofPort.shared_cache_proof_port",
+  "title": "A statement-only proof tape sharing the native tagged cache with the hash tape",
+  "statement": "A statement-only proof tape sharing the native tagged cache with the hash tape."
+}

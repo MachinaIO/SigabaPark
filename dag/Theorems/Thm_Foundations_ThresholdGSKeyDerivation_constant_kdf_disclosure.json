@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdGSKeyDerivation.constant_kdf_disclosure", "title": "For a correct XOR payload cipher with constant key derivation, one public query recovers the challenge bit in every group.", "statement": "For a correct XOR payload cipher with constant key derivation, one public query recovers the challenge bit in every group."}

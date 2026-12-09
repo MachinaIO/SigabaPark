@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectWitnessCost",
+  "title": "Uniform native identification reduction cost",
+  "description": "Charge the malicious machine, challenge and public-key widths, and the supplied postprocessor in one fixed polynomial.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHDynamicExtraction.preimage",
+  "title": "Every successful ROM verification in the dynamic-slot simulation puts an actual preimage of the supplied challenge in the machine output",
+  "statement": "Every successful ROM verification in the dynamic-slot simulation puts an actual preimage of the supplied challenge in the machine output."
+}

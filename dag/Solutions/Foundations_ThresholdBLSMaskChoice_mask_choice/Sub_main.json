@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSMaskChoice.mask_choice", "proof_type": "prove", "explanation": "A runtime bitmap selects public rows with one machine independent of the bitmap."}

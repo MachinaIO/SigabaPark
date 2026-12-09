@@ -1,0 +1,1 @@
+{"theorem": "Foundations.NMAC.impl_exists_uniform", "proof_type": "prove", "explanation": "Instantiate the two-cascade evaluator with both initial states given by the two key halves and one padded block in the outer call."}

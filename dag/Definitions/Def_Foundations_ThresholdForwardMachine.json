@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdForwardMachine","title":"Threshold forwarding machine assembly","description":"Composes the initial, adaptive and final forwarding ports with the original adversary, proves the joint transcript law and bounds the machine cost uniformly using port resources.","tags":["threshold","machines","cost"]}

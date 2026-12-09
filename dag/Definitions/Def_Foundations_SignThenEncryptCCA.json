@@ -1,0 +1,1 @@
+{"name": "Foundations_SignThenEncryptCCA", "title": "Sign-then-encrypt confidentiality (Boneh\u2013Shoup, Theorem 13.9)", "description": "A four-channel post-selection sign-then-encrypt CCA simulator and its exact output and ciphertext-log law.", "tags": ["foundations", "signatures", "cryptography"]}

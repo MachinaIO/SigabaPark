@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisPrefixBound.truncated_alteration",
+  "title": "GHASH alteration with a truncated tag",
+  "statement": "For any t+u=128 and two distinct padded inputs, a chosen prefix of the recomputed tag after message alteration has probability at most (max(blocks x,blocks y)+1)/2^t."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionStoppedHybrid.stoppedConfidentiality",
+  "proof_type": "prove",
+  "explanation": "A common bound on the supported stopped-history advantages bounds the full chosen-identity ROM confidentiality advantage with zero identity-guessing loss."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSBoardCheck.board_response_verification",
+  "title": "Board response verification",
+  "statement": "A clocked verifier receives the original modular board, field challenge and a correctly framed transcript, computes the public bases, and accepts precisely when the complete transcript equals its canonical replay."
+}

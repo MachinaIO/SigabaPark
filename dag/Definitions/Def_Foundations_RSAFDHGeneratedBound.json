@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHGeneratedBound",
+  "title": "RSAFDHGeneratedBound",
+  "description": "The genuine generated-key RSA-FDH ROM forging probability is at most 2.72 times the clock plus one times the sum of the bounded RSA inversion advantage and the explicit finite sampling error.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

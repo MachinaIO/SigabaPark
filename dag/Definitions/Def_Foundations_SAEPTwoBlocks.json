@@ -1,0 +1,1 @@
+{"name":"Foundations_SAEPTwoBlocks","title":"Canonical RSA recovery from two observed low-order blocks","description":"Instantiates the short-solution decoder with the exact public interval for all canonical RSA representatives and bounds its failure over a uniform multiplier.","tags":["foundations","rsa","encryption"]}

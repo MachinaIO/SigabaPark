@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IndependentVoteTape.majority_bound",
+  "proof_type": "prove",
+  "explanation": "Independent linear-approximation votes at a fixed key."
+}

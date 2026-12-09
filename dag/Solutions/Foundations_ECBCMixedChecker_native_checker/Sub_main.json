@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCMixedChecker.native_checker",
+  "proof_type": "prove",
+  "explanation": "A single tape relay with a persistent transcript and final tag query computes the strong-forgery result against any table."
+}

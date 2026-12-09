@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHAdaptiveForgery.ordinaryReplay",
+  "proof_type": "prove",
+  "explanation": "At a fixed generated key and ROM table the actual adaptive RSA-FDH signing and verification game gives the bounded RSA reveal forgery event, including malformed candidates."
+}

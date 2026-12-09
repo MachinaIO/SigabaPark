@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBEIdentityCollisions.ten_hash_counterexample",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBEIdentityCollisions.ten law to the parameters of the statement."
+}

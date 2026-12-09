@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOrRawLive.reject_malformed",
+  "title": "Reject every malformed response request while preserving the private state",
+  "statement": "Reject every malformed response request while preserving the private state."
+}

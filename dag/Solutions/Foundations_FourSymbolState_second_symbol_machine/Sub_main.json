@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FourSymbolState.second_symbol_machine",
+  "proof_type": "prove",
+  "explanation": "Costed output test with exact four-symbol state and ideal acceptance probabilities (Lemma 3.8)."
+}

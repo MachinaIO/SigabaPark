@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDHostSchedule.two_pass_uniform",
+  "proof_type": "prove",
+  "explanation": "Two native invocations with shared private coins and data-dependent splicing of the second challenge bank."
+}

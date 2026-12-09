@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionCI.cca_uniform",
+  "proof_type": "prove",
+  "explanation": "Use monotonicity of each component cost polynomial to bound intermediate clocks by the preceding public cost estimate. The fixed-index machine can then use any slot selected by the advantage proof."
+}

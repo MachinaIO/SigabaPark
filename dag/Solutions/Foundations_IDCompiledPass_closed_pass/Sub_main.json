@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDCompiledPass.closed_pass",
+  "proof_type": "prove",
+  "explanation": "A single closed machine realizes the complete saved-coin replay pass for variable banks."
+}

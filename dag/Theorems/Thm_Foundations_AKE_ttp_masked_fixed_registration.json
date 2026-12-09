@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_masked_fixed_registration",
+  "title": "Hidden enrollment using the CPA challenger key",
+  "statement": "At the designated enrollment, independently distributing only the complementary key simulates the public view even conditional on the fixed hidden challenger key."
+}

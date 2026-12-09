@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.balanced_quadratic_estimate_false",
+  "proof_type": "prove",
+  "explanation": "For every uniform constant there are balanced parameters and arbitrarily large block spaces violating the quadratic estimate at two ideal queries."
+}

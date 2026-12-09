@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AssociatedEtMPrivacy.host_law",
+  "proof_type": "prove",
+  "explanation": "Check admission first, apply the base nonce-cipher transition, and compute the nonce-MAC tag before returning the encoded pair."
+}

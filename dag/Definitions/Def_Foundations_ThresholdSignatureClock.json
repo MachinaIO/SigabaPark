@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureClock","title":"Adaptive signature port state and reply bounds","description":"Bounds the encoded session and every actual setup or signing reply, including the real host component, for use in the ordinary machine compiler.","tags":["threshold","signature","machines"]}

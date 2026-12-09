@@ -1,0 +1,1 @@
+{"name": "Foundations_ScryptROMRandomPacket", "title": "Randomized exactness tradeoff for one Scrypt packet", "description": "A privately randomized single packet with worst-case oracle success at least p has expected cumulative memory at least (2p−1)n d² for d>0 and d²(d+1)<2^n.", "tags": ["foundations", "random-oracle"]}

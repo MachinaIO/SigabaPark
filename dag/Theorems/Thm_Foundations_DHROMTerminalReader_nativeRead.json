@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMTerminalReader.nativeRead",
+  "title": "The compiled terminal decoder reads the complete public ROM log and preserves the cache",
+  "statement": "The compiled terminal decoder reads the complete public ROM log and preserves the cache."
+}

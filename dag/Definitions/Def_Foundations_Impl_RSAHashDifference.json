@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashDifference",
+  "title": "Binary comparison and subtraction",
+  "description": "Two equal-width words enter a fixed eleven-tape operation. The output is either their order bit or their nonnegative difference, under a uniform clock and description bound.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionXYMachine.wrapperCost",
+  "proof_type": "prove",
+  "explanation": "Explicit polynomial cost for a compiled chosen-identity wrapper in the ROM. Both roles, malformed frames, the protected pair, and arbitrary peer keys are covered by the same bound."
+}

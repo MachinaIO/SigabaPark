@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCBCSharpSecurity.equation_5_33",
+  "title": "Concrete nonce CBC advantage with the sharp birthday coefficient",
+  "statement": "Equation (5.33) for native machines with an independently certified query cap Q and at most L blocks per message."
+}

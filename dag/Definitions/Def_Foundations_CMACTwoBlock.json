@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACTwoBlock",
+  "title": "Concrete single-key CMAC bound for two full blocks with zero first block",
+  "description": "Concrete single-key CMAC bound for two full blocks with zero first block.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

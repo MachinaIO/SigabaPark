@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSNamespaceClock.programmableClock", "proof_type": "prove", "explanation": "A clocked word adversary retains its full joint law and both stores under exact domain-separated forwarding with a native programmable public share hash."}

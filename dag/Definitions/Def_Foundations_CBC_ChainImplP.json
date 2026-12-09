@@ -1,0 +1,1 @@
+{"name":"Foundations_CBC_ChainImplP","title":"CBC implementation with table-free chaining","description":"The re-entrant cipher has the CBC encryption and decryption laws, including when blocks have length zero.","tags":["foundations","cbc","cost"]}

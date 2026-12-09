@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPRecoverRSA.two_low_blocks", "proof_type": "prove", "explanation": "For every nonexceptional multiplier the Euclidean search returns the original representative from the two observed low blocks."}

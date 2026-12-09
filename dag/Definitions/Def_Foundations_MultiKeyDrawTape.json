@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyDrawTape",
+  "title": "Fresh-key challenge encryption sampler with tape costs",
+  "description": "Fresh-key challenge encryption sampler with tape costs.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

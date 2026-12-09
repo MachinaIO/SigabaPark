@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagFreshMachine",
+  "title": "Sealed Tag Fresh Machine",
+  "description": "Compile independent message and tag sampling on tapes, realize the one-time MAC experiment and bound the forger cost.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

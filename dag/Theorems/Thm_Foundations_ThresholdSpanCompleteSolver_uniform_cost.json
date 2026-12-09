@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanCompleteSolver.uniform_cost",
+  "title": "Uniform cost of complete packed matrix solver",
+  "statement": "Uniform constants bound the total cost of the public packed-matrix solver by a polynomial in the number of equations, number of variables and bit length of the field characteristic."
+}

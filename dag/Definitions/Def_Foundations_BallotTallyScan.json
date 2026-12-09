@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotTallyScan",
+  "title": "Streaming decryption of the integer election tally with exact group operations",
+  "description": "Streaming decryption of the integer election tally with exact group operations.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

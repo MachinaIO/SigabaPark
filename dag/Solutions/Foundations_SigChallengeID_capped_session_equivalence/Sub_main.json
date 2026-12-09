@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.capped_session_equivalence",
+  "proof_type": "prove",
+  "explanation": "Freezing a saturated host leaves the entire clocked adversary execution unchanged and establishes uniform output and workspace bounds for all its operations."
+}

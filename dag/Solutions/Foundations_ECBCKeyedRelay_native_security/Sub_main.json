@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCKeyedRelay.native_security",
+  "proof_type": "prove",
+  "explanation": "The native CBC encoder yields an outer machine reduction with its explicit cost and the sharpened inner CBC and birthday losses."
+}

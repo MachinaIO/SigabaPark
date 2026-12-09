@@ -1,0 +1,1 @@
+{"name": "Foundations_RandomizedDigestSign", "title": "Signing a randomized digest (Boneh\u2013Shoup \u00a713.2, Theorem 13.2)", "description": "The salted digest and signature algorithms in Theorem 13.2, their correctness and the partition of possible forgery transcripts.", "tags": ["foundations", "signatures", "cryptography"]}

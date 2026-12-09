@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GrayParallelMAC.adaptive_evaluation",
+  "proof_type": "prove",
+  "explanation": "The single-key evaluator on raw variable-length inputs costs at most one initialization query plus (floor(T/n)+1) primitive calls per request."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleDamgard.cr_uniform", "title": "Uniform MerkleDamgard security reduction", "statement": "The implementation cost and collision reduction loss satisfy absolute polynomial bounds in the public sizes. The collision reduction retains sixteenth-power dependence on the compression implementation cost."}

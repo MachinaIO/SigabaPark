@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanMatrixPass.packed_matrix_elimination",
+  "proof_type": "prove",
+  "explanation": "From a packed pivot row and dense matrix the clocked tape computes every reduced entry for the selected nonzero pivot."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_RSARevealResidues", "title": "Repeated RSA simulation over all residues", "description": "Recovery on nonunit challenges, nonunit blinders and unit blinders with an adaptive reveal transcript.", "tags": ["foundations", "cryptography", "signatures"]}

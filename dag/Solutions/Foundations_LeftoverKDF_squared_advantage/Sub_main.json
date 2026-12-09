@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.LeftoverKDF.squared_advantage",
+  "proof_type": "prove",
+  "explanation": "Identify the real and ideal inputs with framed versions of the joint seed-and-digest laws, then apply contraction for randomized tests and the squared leftover-hash lemma."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityComparison.fresh_key_privacy",
+  "proof_type": "prove",
+  "explanation": "Use bijective triangular translations for the server and coordinatewise bijections coupling Alice\u2019s views in rounds with the same equality outcome."
+}

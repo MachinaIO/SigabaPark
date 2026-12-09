@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACPrefixLoss.ideal_conflict_bound",
+  "title": "CMACPrefix Loss ideal conflict bound",
+  "statement": "For a Q-query tree of blocks of depth at most L, the CBC loss is bounded by Q\u00b2L\u00b2/(2\u00b72\u207f) plus the probability of conflicting prefixes under an ideal random table."
+}

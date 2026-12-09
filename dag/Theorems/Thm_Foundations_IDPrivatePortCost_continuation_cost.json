@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivatePortCost.continuation_cost",
+  "title": "Uniform cost of preserving the private verifier bank across a native call",
+  "statement": "The budget includes the input capacity, number of verifier slots, parameter word and verifier machine. The polynomial is independent of their values."
+}

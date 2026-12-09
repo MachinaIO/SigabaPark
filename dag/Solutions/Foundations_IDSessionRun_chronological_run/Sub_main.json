@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSessionRun.chronological_run",
+  "proof_type": "prove",
+  "explanation": "The equivalence is in the free oracle program, so arbitrary interactive challenge policies and subsequent continuations preserve it."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLineCall","title":"Restricted decryption from the nested reduction state","description":"Computes the sampled line, secret key, target and digest argument and runs the restricted decryption algorithm on the clipped ciphertext while keeping the original request.","tags":["foundations","cramer-shoup","reductions"]}

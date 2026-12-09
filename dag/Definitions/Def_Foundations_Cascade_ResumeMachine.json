@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_ResumeMachine","title":"Closed cascade resumption machine","description":"Executes prefix checks, history and child cache lookups, random and planted or keyed cascade branches, and serializes both table updates.","tags":["foundations","cascade","machines"]}

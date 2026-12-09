@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedResume",
+  "title": "Persistent state of the selected-slot relay",
+  "description": "Forwarded requests preserve the entire local verifier bank. Starting the impersonation phase updates its flag even on subsequent start requests.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

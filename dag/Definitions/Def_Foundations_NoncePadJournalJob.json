@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadJournalJob",
+  "title": "Signing and terminal replay keys",
+  "description": "Separate nonce and message/nonce keys on a single binary journal exactly implement the two different freshness predicates.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

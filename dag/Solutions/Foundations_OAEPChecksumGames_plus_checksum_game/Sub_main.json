@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPChecksumGames.plus_checksum_game", "proof_type": "prove", "explanation": "Couples the honest three-port OAEP+ CCA game to forced rejection of fresh checksum validations including key sampling and all oracle updates."}

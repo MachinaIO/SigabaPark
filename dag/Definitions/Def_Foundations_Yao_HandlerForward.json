@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HandlerForward","title":"Forwarding the Yao one-shot handler to the host PRF","description":"Sequences the embedded prefetch and residual machine, proves StepHandlerRuns given the deterministic local kernel law, and derives the reduction law by InlineForward.","tags":["foundations","garbling","reduction"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQIDImpl.completeness",
+  "title": "Completeness",
+  "statement": "Every honestly generated key and every supported honest interaction ends in acceptance when the binary challenge space fits inside the public exponent."
+}

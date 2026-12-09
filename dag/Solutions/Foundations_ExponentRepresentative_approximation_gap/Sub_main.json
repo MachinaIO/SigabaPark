@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ExponentRepresentative.approximation_gap", "proof_type": "prove", "explanation": "Check the admissible prime pair and the private exponent bound directly. The exponent lifts preserve the inverse relation and the signed rational gap grows with the lift."}

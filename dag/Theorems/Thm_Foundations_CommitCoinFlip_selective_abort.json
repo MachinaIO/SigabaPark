@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CommitCoinFlip.selective_abort",
+  "title": "Section 3.12 — Completing only a preferred honest-receiver challenge yields an exactly biased conditional output with constant decision cost",
+  "statement": "Completing only a preferred honest-receiver challenge yields an exactly biased conditional output with constant decision cost."
+}

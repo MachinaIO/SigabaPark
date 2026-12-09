@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACPrefixPair",
+  "title": "Two independent hidden points in CMAC",
+  "description": "At a nonzero fixed first block the ideal-function CMAC tag law is exactly a twice-reprogrammed random function under the translated last-block coordinate.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

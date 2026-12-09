@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.adaptive_atom_ratio",
+  "proof_type": "prove",
+  "explanation": "Replay the transcript as permutation restrictions, split the observed partial matching into paths, and inject globally distinct component labels into compatible permutation completions."
+}

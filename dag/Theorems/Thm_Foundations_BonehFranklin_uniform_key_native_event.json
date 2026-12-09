@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.uniform_key_native_event",
+  "title": "Uniform key native event",
+  "statement": "Uniform-key stopped KDF simulation has the reciprocal-clock-budget event mass of unstopped native cipher-only privacy."
+}

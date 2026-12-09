@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPackedAffine.packed_inner_product",
+  "proof_type": "prove",
+  "explanation": "The packed tape computes the inner product of two runtime field vectors when supplied a zero accumulator."
+}

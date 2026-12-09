@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceMaskReduction",
+  "title": "One external PRF call per fresh nonce with a local probabilistic responder",
+  "description": "One external PRF call per fresh nonce with a local probabilistic responder.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

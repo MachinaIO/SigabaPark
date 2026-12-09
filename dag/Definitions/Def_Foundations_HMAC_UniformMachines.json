@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_UniformMachines","title":"Uniform implementations of NMAC, the two-key nest and HMAC","description":"Combines the two-cascade evaluator, the optional XOR-pad preparation, and the zero-bit output case into a single family theorem with absolute cost constants.","tags":["foundations","prf","nmac","hmac","cost"]}

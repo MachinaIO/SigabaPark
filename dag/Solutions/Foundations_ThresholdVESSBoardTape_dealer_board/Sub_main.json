@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSBoardTape.dealer_board", "proof_type": "prove", "explanation": "A concrete tape computes the complete modular bitwise ElGamal board from runtime recipient keys, coefficients and encryption randomness."}

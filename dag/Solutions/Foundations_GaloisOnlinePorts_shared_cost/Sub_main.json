@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOnlinePorts.shared_cost",
+  "proof_type": "prove",
+  "explanation": "Bound the two-port observer including all routing, primitive lookups, setup and tag comparisons."
+}

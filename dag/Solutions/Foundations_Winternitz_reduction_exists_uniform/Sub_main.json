@@ -1,0 +1,1 @@
+{"theorem":"Foundations.Winternitz.reduction_exists_uniform","proof_type":"prove","explanation":"WinternitzUniformR.machine is a concrete reducer. Its law uses one index-one challenge and simulates the encoder-backed signing oracle on its physical state. The explicit overhead is bounded by one fixed polynomial and the adversary cost is linear."}

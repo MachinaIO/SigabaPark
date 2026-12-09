@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionTags.error_count",
+  "title": "Finite-key error bound for honest private set intersection",
+  "statement": "Under a pairwise collision bound of 2^-bits on cross-set pairs, the honest tag-matching output is wrong with probability at most |A minus B| times |B| divided by 2^bits over a uniform nonempty key set."
+}

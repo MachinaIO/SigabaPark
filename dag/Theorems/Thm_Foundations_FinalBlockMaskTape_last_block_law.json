@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FinalBlockMaskTape.last_block_law",
+  "title": "Final-block XOR encoding",
+  "statement": "The binary tape encoding masks the last key-width block with XOR and preserves every preceding bit."
+}

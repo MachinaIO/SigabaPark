@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SchnorrGeneratedViews",
+  "title": "The generated Schnorr key and publicly simulated transcript stream",
+  "description": "The two native protocols use the same encoded group statement. On arbitrary commitments the bounded verifier uses cutW. Only the analytic decoding of a public key uses the inverse of an injective encoding.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

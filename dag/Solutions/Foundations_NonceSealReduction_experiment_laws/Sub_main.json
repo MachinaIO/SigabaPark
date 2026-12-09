@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceSealReduction.experiment_laws",
+  "proof_type": "prove",
+  "explanation": "Project the enriched histories to both hosts, transfer every possible final output through the compiled converter, and split the uniform AEAD key into independent cipher and MAC keys."
+}

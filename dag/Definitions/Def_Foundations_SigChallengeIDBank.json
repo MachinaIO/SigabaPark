@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDBank",
+  "title": "Sig Challenge IDBank",
+  "description": "Executing the session tape programs in their physical 24-tape bank.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

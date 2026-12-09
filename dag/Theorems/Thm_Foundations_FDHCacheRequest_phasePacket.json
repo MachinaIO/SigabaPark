@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHCacheRequest.phasePacket",
+  "title": "Native admission and cache insertion for FDH phase transitions",
+  "statement": "The native request builder emits the exact phase transition packet after keyed forward evaluation, including rejection, cache hits, fresh preimages and the public pivot test."
+}

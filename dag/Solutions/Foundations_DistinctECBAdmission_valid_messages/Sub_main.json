@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECBAdmission.valid_messages",
+  "proof_type": "prove",
+  "explanation": "Tape admission for distinct-block ECB."
+}

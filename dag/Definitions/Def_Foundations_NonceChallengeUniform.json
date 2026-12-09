@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceChallengeUniform",
+  "title": "Full concrete nonce-based CPA security of derived-key encryption",
+  "description": "Full concrete nonce-based CPA security of derived-key encryption.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CramerShoup_CCAPolyE",
+  "title": "CCA security accounting for polynomial hybrid adversaries",
+  "description": "Generalizes the hybrid bound to arbitrary cost functions and pays for polynomial adversary cost in the explicit Cramer-Shoup security conditions.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "hybrid"
+  ]
+}

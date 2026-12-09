@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.master_signing_forgery_interpolation",
+  "proof_type": "prove",
+  "explanation": "The polynomial and function experiments agree jointly on the master coordinate, adaptive signatures and final forgery coordinate."
+}

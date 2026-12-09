@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealSamplerGap.semantic_and_native_retry_rates", "proof_type": "prove", "explanation": "The finite-retry RSA strategy and tape sampler have different laws"}

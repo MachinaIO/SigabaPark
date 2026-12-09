@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.honest_agreement",
+  "proof_type": "prove",
+  "explanation": "Bob returns the private label and secret exactly when his zero-marker check identifies a unique key."
+}

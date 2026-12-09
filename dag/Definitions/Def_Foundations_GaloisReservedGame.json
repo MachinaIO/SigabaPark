@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisReservedGame",
+  "title": "Retain the private GCM key with the zero short IV",
+  "description": "The completed primitive table and the independent fresh-lane transcript agree through the first repeated or reserved hashed lane, jointly with the verifier key.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

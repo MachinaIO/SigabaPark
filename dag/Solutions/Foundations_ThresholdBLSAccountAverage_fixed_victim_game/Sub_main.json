@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountAverage.fixed_victim_game", "proof_type": "prove", "explanation": "The concrete machine bounds the designated victim game averaged over ordinary keys and the shared hash oracle, with bounded sampling loss."}

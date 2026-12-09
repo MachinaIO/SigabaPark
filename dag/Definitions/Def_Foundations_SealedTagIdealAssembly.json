@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagIdealAssembly",
+  "title": "Ideal-pad integrity trial assembly",
+  "description": "The online ideal probability is exactly the sum of the MAC trials plus a fresh-pad experiment on a key-independent public transcript, for arbitrary machine outputs and early halting.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

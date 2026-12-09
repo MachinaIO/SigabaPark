@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RSAFDHPairedInverter",
+  "title": "RSAFDHPairedInverter",
+  "description": "A public RSA inverter using one hidden blinding branch per message in the randomized full-domain hash hybrid.",
+  "tags": [
+    "foundations",
+    "random-oracle"
+  ]
+}

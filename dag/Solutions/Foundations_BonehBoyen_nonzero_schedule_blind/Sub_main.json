@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.nonzero_schedule_blind",
+  "proof_type": "prove",
+  "explanation": "On every non-vanishing root schedule, a uniform scalar blind produces the correct uniform signing base exponent."
+}

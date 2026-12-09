@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelRuntimeBatch",
+  "title": "Parallel Runtime Batch runtime batch",
+  "description": "A clocked native batch scans runtime addresses and retains each occupied reply with a proved storage bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

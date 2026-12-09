@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdReductionSetupTape.gs_setup_precision_uniform", "proof_type": "prove", "explanation": "The bounded-coin GS simulator initialization has uniform polynomial tape cost and error at most (t\u22121)q/2^b for every event on the final decision and associated-data state."}

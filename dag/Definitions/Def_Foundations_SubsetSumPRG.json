@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumPRG",
+  "title": "SubsetSumPRG",
+  "description": "Deterministic modular subset-sum generator packaged and framed as a Foundations PRG.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_SaltedCompletion","title":"Eager and lazy salted query transcripts with conditional completion","description":"Exposes all adaptive plaintext queries and the challenge from a single random-function table, using independent per-round response tape and retaining the completed table for subsequent trials.","tags":["foundations","salting","random-oracle"]}

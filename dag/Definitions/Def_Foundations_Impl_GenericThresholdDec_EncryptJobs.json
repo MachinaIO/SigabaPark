@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_EncryptJobs", "title": "Decode arbitrary sharing outputs and route the component encryptions", "description": "Decode arbitrary sharing outputs and route the component encryptions. Includes field_bound, vec_len, vec_width, vec_eq, shape, norm_run, machine_run.", "tags": ["foundations", "threshold", "machine"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedPrivacyRequest.challenge_and_continuation",
+  "title": "Prepare the cipher challenge and private continuation",
+  "statement": "Canonical admitted pairs reach the one-time cipher host. Denied requests produce a neutral word and preserve the replay history."
+}

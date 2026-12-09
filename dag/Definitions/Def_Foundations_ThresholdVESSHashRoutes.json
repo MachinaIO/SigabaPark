@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSHashRoutes",
+  "title": "VESSHash Routes",
+  "description": "Clocked variable-width packet routing for the public verifier. The commitment used as the hash input is also the first field of the exact transcript forwarded for comparison.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

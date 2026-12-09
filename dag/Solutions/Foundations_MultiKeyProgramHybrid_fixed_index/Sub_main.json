@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MultiKeyProgramHybrid.fixed_index",
+  "proof_type": "prove",
+  "explanation": "Fixed-index single-challenge hybrid."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceIntegrityBits.ci_security",
+  "title": "Theorem 9.4 integrity bound for nonce encrypt-then-MAC",
+  "statement": "Two raised to the nonce-MAC security bits times the AEAD forgery probability is bounded by the complete signing-channel adversary cost. The fixed reduction coefficient is quantified before the primitive parameters."
+}

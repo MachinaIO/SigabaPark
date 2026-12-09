@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSAccountFinish.terminal_correction", "proof_type": "prove", "explanation": "The terminal continuation decodes the saved candidate and emits the correct victim message and signature."}

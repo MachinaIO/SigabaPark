@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSSigma.board_extraction", "proof_type": "prove", "explanation": "Two accepting transcripts with the same first messages and distinct challenges certify recipient consistency."}

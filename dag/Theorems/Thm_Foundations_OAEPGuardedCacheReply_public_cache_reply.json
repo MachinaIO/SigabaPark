@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPGuardedCacheReply.public_cache_reply", "title": "Public cached answer with the exact guarded decryption state marginal", "statement": "Guarded decryption can return the public forward-search answer computed from the pre-query cache, while its private hash updates are retained for later calls."}

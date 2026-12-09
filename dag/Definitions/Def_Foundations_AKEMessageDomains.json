@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEMessageDomains",
+  "title": "Message domains for an AKE experiment with adversarially chosen identities",
+  "description": "The book permits arbitrary bit strings as identities (p. 858). The repository's concrete primitive parameters permit finite sets of message lengths. At fixed parameters some well-formed certificate, encrypted identity, and OnlineTTP authentication messages lie outside the respective primitive games. A bounded identity family can instead choose adequate primitive lengths explicitly.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

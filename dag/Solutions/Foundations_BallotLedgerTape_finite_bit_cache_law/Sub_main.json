@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotLedgerTape.finite_bit_cache_law",
+  "proof_type": "prove",
+  "explanation": "Apply the verified ballot_update lemma to the specified inputs."
+}

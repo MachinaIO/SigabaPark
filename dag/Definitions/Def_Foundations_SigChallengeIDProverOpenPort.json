@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDProverOpenPort",
+  "title": "Native prover opening on the shared packet",
+  "description": "Preserves the verifier journal and all header fields across successful and denied prover opening.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

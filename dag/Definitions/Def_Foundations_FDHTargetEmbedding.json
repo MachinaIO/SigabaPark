@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHTargetEmbedding",
+  "title": "Full-domain hash public challenge embedding",
+  "description": "Lazily maintained preimage table and exact simulation of unsigned-target transcripts under programming at a designated message.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.adaptive_hsm_ciphertext_prequery_bound",
+  "proof_type": "prove",
+  "explanation": "Adaptive hsm ciphertext prequery bound using the underlying AKEHSMPrequery theorem."
+}

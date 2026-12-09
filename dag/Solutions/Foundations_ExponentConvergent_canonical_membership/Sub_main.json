@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ExponentConvergent.canonical_membership", "proof_type": "prove", "explanation": "Use the canonical approximation inequality, prove coprimality from the inverse identity, identify the reduced denominator, and apply Legendre\u2019s theorem."}

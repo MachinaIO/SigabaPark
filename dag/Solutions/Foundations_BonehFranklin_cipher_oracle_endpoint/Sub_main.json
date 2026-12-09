@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.cipher_oracle_endpoint",
+  "proof_type": "prove",
+  "explanation": "One bit-independent client using the actual cipher oracle gives the eager uniform-key endpoint on both bits."
+}

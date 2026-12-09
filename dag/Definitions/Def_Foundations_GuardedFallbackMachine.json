@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedFallbackMachine",
+  "title": "Guarded Fallback Machine",
+  "description": "A single one-oracle machine guards an arbitrary caller, including its terminal fallback verdict.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

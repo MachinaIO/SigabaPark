@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTerminalRatio.driver_frame_law", "title": "Native extraction of the RSA affine multiplier", "statement": "On the variable-length output frame of the two blinded predictors, the tape program computes v/u and retains both answers and the original context."}

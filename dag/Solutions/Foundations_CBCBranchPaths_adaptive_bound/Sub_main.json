@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCBranchPaths.adaptive_bound",
+  "proof_type": "prove",
+  "explanation": "Adaptive CBC smoothing for branch-dependent prefix-free query histories (Theorem 6.3)."
+}

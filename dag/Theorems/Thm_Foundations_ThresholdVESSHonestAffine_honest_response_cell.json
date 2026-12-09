@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSHonestAffine.honest_response_cell",
+  "title": "Honest response cell",
+  "statement": "For every supported honest strategy, a clocked field machine advances each response coordinate from the zero-challenge transcript using the encrypted bit and witness slope."
+}

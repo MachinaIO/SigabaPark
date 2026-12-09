@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RevocationTree.header_bound",
+  "title": "Broadcast subset-cover header bound",
+  "statement": "Boneh-Shoup v0.6, Theorem 5.8, p. 207. For any nonempty revoked set of r leaves among 2^h devices, the recursive cover uses at most r log2(2^h/r) blocks."
+}

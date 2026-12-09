@@ -1,0 +1,1 @@
+{"name": "Foundations.CBC.secure_full_uniform_poly", "title": "Uniform polynomial cost and reduction loss for CBC", "statement": "The CBC chain uses a fixed sixth power of block-cipher cost. The CPA forwarding factor is polynomial in the public parameters."}

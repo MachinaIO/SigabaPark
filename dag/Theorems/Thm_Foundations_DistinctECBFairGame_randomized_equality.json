@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECBFairGame.randomized_equality",
+  "title": "Exact randomized ECB advantage equality",
+  "statement": "Equation (4.3). A costed native oracle machine chooses the challenge side by a fair coin, runs that side on the block-cipher oracle, and tests whether the output correctly guesses the side."
+}

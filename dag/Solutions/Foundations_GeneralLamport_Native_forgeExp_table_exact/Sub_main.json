@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GeneralLamport.Native.forgeExp_table_exact",
+  "proof_type": "prove",
+  "explanation": "For every native oracle machine, the entire Boolean outcome law of the one-time experiment equals the table game driven by one uniform PRF key."
+}

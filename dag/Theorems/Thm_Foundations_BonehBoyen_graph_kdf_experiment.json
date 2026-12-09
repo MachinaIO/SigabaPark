@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.graph_kdf_experiment",
+  "title": "Graph kdf experiment",
+  "statement": "The element-only selective simulator uses a graph-distributed KDF ticket directly without rejection."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_LiveCache", "title": "Fixed-capacity replay state after arbitrary TOTP sessions", "description": "Every reachable cache fits 4c+1 records even immediately after an acceptance, allowing one fixed machine to carry out each update for an arbitrarily long session history.", "tags": ["foundations", "identification"]}

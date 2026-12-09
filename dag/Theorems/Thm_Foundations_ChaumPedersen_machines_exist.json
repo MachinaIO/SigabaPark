@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ChaumPedersen.machines_exist",
+  "title": "ChaumPedersen machines exist",
+  "statement": "Existence of five machines satisfying the protocol laws with a uniform polynomial cost."
+}

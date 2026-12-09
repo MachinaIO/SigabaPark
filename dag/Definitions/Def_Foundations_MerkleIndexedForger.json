@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleIndexedForger", "title": "An indexed-signature adversary for the Merkle construction", "description": "An indexed-signature attacker with its own slot sampler, transcript recorder, first-unissued-edge extraction and distinct-index cache.", "tags": ["foundations", "cryptography", "signatures"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.terminal_primitive_forgery",
+  "title": "Primitive acceptance of the extracted terminal forgery",
+  "statement": "Any compatible sequence of answered signing calls preserves freshness, and the primitive verifier accepts the extracted candidate with probability one."
+}

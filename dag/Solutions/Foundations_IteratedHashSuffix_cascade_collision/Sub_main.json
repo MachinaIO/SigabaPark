@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IteratedHashSuffix.cascade_collision",
+  "proof_type": "prove",
+  "explanation": "The cascade instantiated on one extra block gives a sharp birthday term plus the square-root security-bit cost of a common-suffix tester, for arbitrary independent batches."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.verifier_retirement_clock_and_states",
+  "proof_type": "prove",
+  "explanation": "Returns the saved challenge and phase on a live index and preserves the table on an invalid index."
+}

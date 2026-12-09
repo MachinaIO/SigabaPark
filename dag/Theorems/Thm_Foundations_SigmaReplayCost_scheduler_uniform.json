@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayCost.scheduler_uniform",
+  "title": "Scheduler uniform",
+  "statement": "Scheduler uniform for the compiled machine."
+}

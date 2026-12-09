@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashStopping.iterated_inversion_bits", "proof_type": "prove", "explanation": "After q eavesdrops reconstruct the public history with the re-entrant hash machine and run the policy once. Search success agrees exactly with the per-level valid-candidate probability. Sum those bounds over all possible stopping rounds."}

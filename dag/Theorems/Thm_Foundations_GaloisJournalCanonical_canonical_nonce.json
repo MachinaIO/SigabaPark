@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisJournalCanonical.canonical_nonce",
+  "title": "Suppress repeated GCM encryption nonces",
+  "statement": "A new IV commits both its nonce and the authenticated ciphertext record, and a used IV produces the empty reply."
+}

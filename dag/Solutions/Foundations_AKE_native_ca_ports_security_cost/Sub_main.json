@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.native_ca_ports_security_cost",
+  "proof_type": "prove",
+  "explanation": "Native ca ports security cost using the underlying AKENativeCA theorem."
+}

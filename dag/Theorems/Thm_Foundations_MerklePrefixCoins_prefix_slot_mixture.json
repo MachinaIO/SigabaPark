@@ -1,0 +1,1 @@
+{"name": "Foundations.MerklePrefixCoins.prefix_slot_mixture", "title": "Prefix slot mixture", "statement": "Uniform prefix-indexed and slot-indexed key tables induce the same bounded adaptive transcript probabilities."}

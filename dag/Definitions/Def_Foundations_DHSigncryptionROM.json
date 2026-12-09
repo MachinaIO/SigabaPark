@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHSigncryptionROM",
+  "title": "DH signcryption coordinates and decision oracles",
+  "description": "Framed static and ephemeral coordinates, costed key derivation, double-interactive and receiver-only CDH games, and a DH query-log extractor.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signcryption"
+  ]
+}

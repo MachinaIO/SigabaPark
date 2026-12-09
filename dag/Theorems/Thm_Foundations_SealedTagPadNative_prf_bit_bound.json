@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadNative.prf_bit_bound",
+  "title": "Concrete online PRF reduction for MAC-then-encrypt queries",
+  "statement": "Use the real PRF bit-security bound directly for the fully assembled adaptive signed encryption transcript observable by the source machine."
+}

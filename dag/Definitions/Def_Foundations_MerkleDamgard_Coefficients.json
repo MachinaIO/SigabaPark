@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleDamgard_Coefficients", "title": "Explicit single-chain and paired-chain cost coefficients", "description": "Factors the compression implementation cost to degree ten with explicit dependence on program clock certificates and compiled descriptions.", "tags": ["foundations", "hash", "cost"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_adaptive_ticket_guard",
+  "proof_type": "prove",
+  "explanation": "Online ttp adaptive ticket guard using the underlying AKETicketGuard theorem."
+}

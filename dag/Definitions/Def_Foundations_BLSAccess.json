@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSAccess","title":"Native input installation, key fetch and terminal state access","description":"The setup wraps the initial state with a query counter. Fetch and finish preserve the private challenge layout and route the actual output and final table to the terminal machine.","tags":["foundations","signature","machine"]}

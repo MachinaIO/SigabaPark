@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTPublicationEnd",
+  "title": "Distinguishing the published OPRF-keyed database",
+  "description": "Transfer the independent-key encryption bound to the serialized published database by a bounded change of field order.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

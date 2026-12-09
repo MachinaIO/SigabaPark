@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaVariableCost",
+  "title": "SigmaVariableCost",
+  "description": "Uniform time and description bound of the variable-width passive relay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

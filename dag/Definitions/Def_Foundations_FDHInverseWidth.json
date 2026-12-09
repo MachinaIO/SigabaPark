@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHInverseWidth",
+  "title": "Inverse width of a uniform full-domain permutation",
+  "description": "The native RSA interval signer cannot instantiate the fixed-width full-domain permutation game.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature"
+  ]
+}

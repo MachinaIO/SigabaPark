@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisRuntimeStream.primitive_stream",
+  "title": "Evaluate the GCM counter stream on a runtime IV",
+  "statement": "Compile the hashed or short IV and read the mask and every payload counter from a single word primitive."
+}

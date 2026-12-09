@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AssociatedEtMForge.submission",
+  "proof_type": "prove",
+  "explanation": "Use two tuple reads and two tuple writes, and bound the loop-free bit cost. Both history encodings recover all four fields, so reversing the history preserves the freshness test."
+}

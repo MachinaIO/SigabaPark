@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoClockedExecution.fork_execution",
+  "proof_type": "prove",
+  "explanation": "The whole machine samples one key, forks the actual attacker, and processes the extracted representation."
+}

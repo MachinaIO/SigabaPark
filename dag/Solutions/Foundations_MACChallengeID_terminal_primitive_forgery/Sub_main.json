@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.terminal_primitive_forgery",
+  "proof_type": "prove",
+  "explanation": "Any compatible sequence of answered signing calls preserves freshness, and the primitive verifier accepts the extracted candidate with probability one."
+}

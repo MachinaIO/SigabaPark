@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayPrices",
+  "title": "SigmaReplayPrices",
+  "description": "Charge capped and geometric retries per job in one physical multi-session queue.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

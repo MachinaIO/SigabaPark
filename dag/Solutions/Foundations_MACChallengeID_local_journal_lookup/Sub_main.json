@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.local_journal_lookup",
+  "proof_type": "prove",
+  "explanation": "Realize insertion and membership as forwarding routines on the serialized MAC host journal."
+}

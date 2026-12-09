@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSInteractiveSound",
+  "title": "Fiat–Shamir ROM soundness from statistical interactive soundness",
+  "description": "An upper bound on the success of every unbounded interactive strategy gives ROM soundness against each clocked machine with the exact verifier-inclusive factor time plus one.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

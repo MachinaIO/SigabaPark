@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPairLoader",
+  "title": "IDPairLoader",
+  "description": "Explicit two-frame decoders for saved coins and the virtual input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

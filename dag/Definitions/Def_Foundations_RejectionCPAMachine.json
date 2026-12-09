@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCPAMachine",
+  "title": "Explicit one-channel rejection-simulation machine",
+  "description": "Inline both forwarding routines, bound the ciphertext log by the adversary clock, and identify the resulting CPA acceptance probability with the rejection hybrid.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

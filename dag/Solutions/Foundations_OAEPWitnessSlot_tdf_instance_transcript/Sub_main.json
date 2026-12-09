@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPWitnessSlot.tdf_instance_transcript", "proof_type": "prove", "explanation": "Averaging the local challenge at the selected accepted slot over generated keys gives precisely the joint preimage and final transcript of a client supplied only the public image from an ordinary TDF instance, even when the slot is never reached."}

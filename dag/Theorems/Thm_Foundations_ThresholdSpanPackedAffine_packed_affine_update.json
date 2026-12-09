@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdSpanPackedAffine.packed_affine_update",
+  "title": "Packed affine update",
+  "statement": "A single physical tape updates the entire packed field vector by coordinatewise multiply-add with all three operands supplied at runtime."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_interleaved_effective_keys",
+  "proof_type": "prove",
+  "explanation": "For clean honest pairs the first completion selects an independent uniform key and the other completion copies it across unrelated intervening records. Corrupt peers preserve the actual session key."
+}

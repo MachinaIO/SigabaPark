@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSTwistBudget.complete_twist_addition", "proof_type": "prove", "explanation": "The full twist point addition machine has a uniform polynomial budget in the base-field bit width."}

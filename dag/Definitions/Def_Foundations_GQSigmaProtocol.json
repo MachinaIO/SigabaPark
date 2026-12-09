@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQSigmaProtocol",
+  "title": "GQSigmaProtocol",
+  "description": "Native RSA Sigma completeness and special soundness.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

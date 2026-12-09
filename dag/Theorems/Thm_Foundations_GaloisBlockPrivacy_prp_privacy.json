@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisBlockPrivacy.prp_privacy",
+  "title": "Chosen-plaintext privacy of fixed-96-bit-nonce GCM",
+  "statement": "Two explicit block-cipher observers realize the adaptive left and right experiments. The privacy advantage is bounded by their two PRP gaps plus twice the switching cost for Q(L+2) calls."
+}

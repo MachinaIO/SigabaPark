@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSProductTape.product_cost", "proof_type": "prove", "explanation": "The resource bound includes the modular product and all runtime coalition word selections."}

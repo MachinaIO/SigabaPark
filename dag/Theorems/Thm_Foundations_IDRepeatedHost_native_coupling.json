@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRepeatedHost.native_coupling",
+  "title": "Native repeated-verifier coupling",
+  "statement": "State-preserving embedding of a marked verifier into the native oracle experiment."
+}

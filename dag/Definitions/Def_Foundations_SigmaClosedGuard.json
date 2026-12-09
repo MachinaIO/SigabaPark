@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaClosedGuard",
+  "title": "Pattern guard for arbitrary Sigma machines",
+  "description": "Strict nested-packet validation preserves a valid machine execution and erases the output on every malformed input, with uniform polynomial overhead.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

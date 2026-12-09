@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCKeyedBlocks",
+  "title": "An injective raw-word interface for zero-IV CBC, including empty input",
+  "description": "An injective raw-word interface for zero-IV CBC, including empty input.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

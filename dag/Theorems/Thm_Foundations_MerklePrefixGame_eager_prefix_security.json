@@ -1,0 +1,1 @@
+{"name": "Foundations.MerklePrefixGame.eager_prefix_security", "title": "Eager prefix security", "statement": "The bounded fresh-path forgery event under uniformly sampled prefix keys reduces to the cached indexed-signature game."}

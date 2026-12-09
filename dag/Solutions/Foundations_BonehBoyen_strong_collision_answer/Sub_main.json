@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.strong_collision_answer",
+  "proof_type": "prove",
+  "explanation": "A distinct accepted signature with a colliding tag yields an accepted search answer for a nonzero signing base."
+}

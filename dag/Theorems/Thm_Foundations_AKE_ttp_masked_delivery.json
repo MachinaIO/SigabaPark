@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_masked_delivery",
+  "title": "Guarded OnlineTTP delivery on a masked store",
+  "statement": "The complete guarded delivery port runs without a scheme on a roster, session list and journal that omit the selected credential. The result is the projection of the original port."
+}

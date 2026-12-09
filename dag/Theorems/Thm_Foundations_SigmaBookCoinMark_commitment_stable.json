@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaBookCoinMark.commitment_stable",
+  "title": "Changing later private coins and verifier challenges preserves the marked commitment",
+  "statement": "Changing later private coins and verifier challenges preserves the marked commitment."
+}

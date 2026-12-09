@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaConstraints.range_linearization",
+  "proof_type": "prove",
+  "explanation": "Section 20.4.1. A binary expansion is equivalent to the linear constraints on auxiliary encrypted digits, their shared randomizer and the reconstructed field element."
+}

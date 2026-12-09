@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSSeedProver",
+  "title": "VESSSeed Prover",
+  "description": "Bounded-coin dealer prover with prepared private slope vector. It samples the first transcript and salt, queries the shared private hash cache and replays the response from the retained transcript.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

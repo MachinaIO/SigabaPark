@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignCCA", "title": "The modified confidentiality game for encrypt-then-sign", "description": "Exact simulation of the modified encrypt-then-sign confidentiality game and extraction from a decryption discrepancy.", "tags": ["foundations", "signatures", "cryptography"]}

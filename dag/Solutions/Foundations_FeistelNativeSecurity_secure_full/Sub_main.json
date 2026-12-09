@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelNativeSecurity.secure_full",
+  "proof_type": "prove",
+  "explanation": "A finite public bound on the overhead for each admissible clock and auxiliary key, together with a birthday inequality, suffices for every native block cipher adversary."
+}

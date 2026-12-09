@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSSubgroupTest","title":"Three-torsion outside the certified toy G2 subgroup","description":"An explicit on-curve point over F11 squared is killed by q=3 while its canonical word lies outside the specified G2 subgroup. This checks the reason for subgroup-specific recognition in aggregate BLS.","tags":["foundations","signature","pairing"]}

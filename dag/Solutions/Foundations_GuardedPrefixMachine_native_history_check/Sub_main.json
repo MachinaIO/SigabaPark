@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixMachine.native_history_check",
+  "proof_type": "prove",
+  "explanation": "Bounded native detector for distinct requests with prefix-comparable encodings."
+}

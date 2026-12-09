@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ticket_signing_journal",
+  "proof_type": "prove",
+  "explanation": "Online ticket signing journal using the underlying AKETicketMAC theorem."
+}

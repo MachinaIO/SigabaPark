@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSealTape",
+  "title": "Costed full associated-data encryption handler",
+  "description": "The concrete bit machine runs the local algorithms on canonical tape inputs and returns both the public ciphertext and its replay record. Its bound includes all compilation and local algorithm costs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

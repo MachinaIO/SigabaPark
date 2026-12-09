@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrRawResult",
+  "title": "Execute the complete raw response port on arbitrary primitive outputs",
+  "description": "Execute the complete raw response port on arbitrary primitive outputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

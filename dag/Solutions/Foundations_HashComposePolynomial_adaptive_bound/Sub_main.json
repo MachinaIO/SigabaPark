@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashComposePolynomial.adaptive_bound",
+  "proof_type": "prove",
+  "explanation": "A Mersenne-prime polynomial hash over up to \u2113 blocks has an implementation cost certificate and adds at most choose(Q,2)(\u2113+1)/2^K to the outer distinguishing advantage."
+}

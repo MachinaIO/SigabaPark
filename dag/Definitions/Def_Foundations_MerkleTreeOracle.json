@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTreeOracle", "title": "The key-derivation oracle hop for Merkle indexed signatures", "description": "Adaptive signing through a key-derivation oracle, its exact transcript law and per-path query count.", "tags": ["foundations", "cryptography", "signatures"]}

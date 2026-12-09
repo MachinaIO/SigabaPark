@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCSharpSecurity",
+  "title": "Nonce CBC security with the collision coefficient of equation (5.33)",
+  "description": "Nonce CBC security with the collision coefficient of equation (5.33).",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

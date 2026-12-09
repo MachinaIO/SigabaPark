@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPublicWitness",
+  "title": "A repeated impersonator yields an inverter taking only the public key",
+  "description": "Boneh\u2013Shoup, Lemma 19.17. The compiled inverter constructs the ID and Sigma headers on tape, generates transcripts before impersonation and performs the two-pass extraction. The square is taken after honest key generation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

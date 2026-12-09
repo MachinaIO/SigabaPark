@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMPrefixBridge","title":"Implementation equivalence for secret-prefix ROM PRF games","description":"Relates the real scheme machine and the independent ideal PRF cache to the tagged proof games by state projections preserving every adaptive machine output.","tags":["foundations","random-oracle","implementation","prf"]}

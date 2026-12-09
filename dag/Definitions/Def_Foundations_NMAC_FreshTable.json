@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_FreshTable", "title": "The serialized fresh-answer table used in the NMAC game", "description": "Serializes the cache, ordered query list and remaining capacity, with a length bound and a case decomposition of a simulated oracle step.", "tags": ["foundations", "prf", "nmac", "machine"]}

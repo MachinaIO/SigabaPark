@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_QueryGate","title":"Cascade query validation against the complete accepted history","description":"A polynomial tape machine checks raw framing, block width, nonemptiness, maximum depth, and all strict prefix conflicts before forwarding a query.","tags":["foundations","cascade","machines"]}

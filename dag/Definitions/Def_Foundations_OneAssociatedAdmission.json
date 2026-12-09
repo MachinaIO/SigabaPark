@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedAdmission",
+  "title": "Total associated-data challenge admission",
+  "description": "A six-tape grammar decides admission on all bitstrings, including malformed triples, disallowed lengths and previously used challenge slots.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

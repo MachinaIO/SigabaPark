@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AssemblyCost","title":"Uniform polynomial cost of the Yao implementation assembly","description":"Bounds the total cost by the additive costs of Garble and Eval and a uniform polynomial in the numerical parameters. This includes the full guarded decoder and both token selectors.","tags":["foundations","garbling","cost"]}

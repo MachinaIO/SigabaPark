@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IntersectionOracle",
+  "title": "Costed PRF reduction for private set intersection",
+  "description": "Compile the distinct identifier schedule into the standard PRF oracle machine. Charge the supplied session simulator and encoding machine, identify both output laws, and apply PRF security and the session hybrid.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}

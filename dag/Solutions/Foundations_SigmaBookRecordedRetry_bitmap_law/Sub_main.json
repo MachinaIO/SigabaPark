@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookRecordedRetry.bitmap_law",
+  "proof_type": "prove",
+  "explanation": "The online bitmap from a resampled continuation agrees with the source nomination."
+}

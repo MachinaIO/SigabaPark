@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagRepeated",
+  "title": "Selected reused-IV verification is a one-time MAC forgery",
+  "description": "Check a fresh ciphertext at the first matching selected IV against its true retained pad. Its verification probability equals that of an explicit one-signature host program on the original signature history.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQSample.bounded_unit_error",
+  "title": "Unit sampler error",
+  "statement": "Bounded fair-bit rejection sampling of units modulo a public RSA modulus."
+}

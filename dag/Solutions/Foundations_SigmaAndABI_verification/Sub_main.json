@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndABI.verification",
+  "proof_type": "prove",
+  "explanation": "Verification through the compiled interface."
+}

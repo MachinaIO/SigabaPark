@@ -1,0 +1,1 @@
+{"name": "Foundations.HashStopping.iterated_inversion_bits", "title": "S/key bit security for adaptive randomized history machines", "statement": "Bound adaptive impersonation by bit-security of ordinary one-step preimage search on the n reachable iterate distributions. All reduction costs, including hash calls and history reconstruction, are explicit."}

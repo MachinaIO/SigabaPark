@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadResponse.admitted_reply",
+  "title": "Handle the real counter-pad reply",
+  "statement": "After a fresh counter pad arrives from the external primitive, the machine signs, masks and records an admitted request or restores the journal after denial."
+}

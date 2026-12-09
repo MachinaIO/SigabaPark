@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaConstraints.range_linearization",
+  "title": "Range-proof witness constraints",
+  "statement": "Section 20.4.1. A binary expansion is equivalent to the linear constraints on auxiliary encrypted digits, their shared randomizer and the reconstructed field element."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridRow","title":"Compiled hybrid row with real, host and ideal masks","description":"Runs both supplied PRF queries, selects each mask source independently, computes length-truncating XORs, and returns the framed row on arbitrary decoded PRF and host response lengths.","tags":["foundations","garbling","reduction","machines"]}

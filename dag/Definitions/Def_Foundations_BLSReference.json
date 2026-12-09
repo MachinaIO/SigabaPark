@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSReference","title":"Reference co-CDH solver for marked BLS forgeries","description":"Parsing of the challenger instance, reference simulation and costed arithmetic extraction; accepted clean marked transcripts contribute to recovery of the co-CDH answer.","tags":["foundations","signature","pairing","security-reduction"]}

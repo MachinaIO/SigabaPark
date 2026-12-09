@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSForkController.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The first pass returns an index and its payload. The controller splices the two packed vectors at that run-time index, restores the same private state for the second pass, and preserves both original vectors and the first result for extraction."
+}

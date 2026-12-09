@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_RedFamily","title":"Uniform raw-key NMAC simulators for the HMAC hybrids","description":"Uniform constants bound the cost of a closed simulator of the complete key game, including zero chaining length and malformed queries.","tags":["foundations","hmac","machines","reduction"]}

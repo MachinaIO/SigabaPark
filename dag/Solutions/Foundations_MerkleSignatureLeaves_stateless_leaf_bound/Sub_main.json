@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSignatureLeaves.stateless_leaf_bound", "proof_type": "prove", "explanation": "The probability of a repeated leaf in Q independent q-ary depth-d paths is at most choose Q 2 divided by q to the power d."}

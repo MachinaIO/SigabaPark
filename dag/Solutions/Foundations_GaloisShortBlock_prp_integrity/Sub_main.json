@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisShortBlock.prp_integrity",
+  "proof_type": "prove",
+  "explanation": "For the 96-bit nonce branch, one adaptive real block-cipher observer uses N=Q(L+2)+2 calls. Integrity is at most one PRP gap, choose(N,2)/2^128 and (B+1)/2^t. The adversary may even use the full encryption tags."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDReduction",
+  "title": "Sig Challenge IDReduction",
+  "description": "Concrete security of MAC and signature challenge-response identification.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

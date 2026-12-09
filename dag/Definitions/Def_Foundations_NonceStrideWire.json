@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceStrideWire",
+  "title": "Nonce and message adapter for a general counter stride",
+  "description": "Nonce and message adapter for a general counter stride.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

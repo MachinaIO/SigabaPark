@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedPrefixPacket.packet_budget",
+  "proof_type": "prove",
+  "explanation": "Explicit clock-plus-description bound for the combined scan and routing machine."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLogStep","title":"Reachable local query programs equal the represented oracle","description":"Relates the actual normalized encryption, decryption and view programs to each private-log step, using support bounds to discharge the return caps.","tags":["foundations","cramer-shoup","reductions"]}

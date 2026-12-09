@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityPartyViews.alice_transcript",
+  "title": "Exact repeated comparison privacy for the master-key holder",
+  "statement": "Figure 4.17. With fresh independent uniform multipliers, the complete Alice transcript including her master key, all counters, outgoing and incoming messages, and decisions has exactly the same law for any two Bob input vectors with matching equality outcomes."
+}

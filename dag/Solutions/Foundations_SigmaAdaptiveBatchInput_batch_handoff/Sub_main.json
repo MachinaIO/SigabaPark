@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveBatchInput.batch_handoff",
+  "proof_type": "prove",
+  "explanation": "Execute the native queue handoff on all original adaptive prefix test results and records."
+}

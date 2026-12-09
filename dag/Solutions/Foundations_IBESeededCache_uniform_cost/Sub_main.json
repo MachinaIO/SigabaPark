@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBESeededCache.uniform_cost",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBESeededCache.uniform law to the parameters of the statement."
+}

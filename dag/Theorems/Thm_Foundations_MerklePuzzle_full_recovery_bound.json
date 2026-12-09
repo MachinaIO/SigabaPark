@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.full_recovery_bound",
+  "title": "Full secret recovery against bidirectional ideal-cipher queries",
+  "statement": "Bounds the complete success probability by Q/(|K|+1-Q) plus the public-plaintext collision and residual guessing terms. Includes a random shuffle, random slot, abort outcomes, all queried plaintexts, and independent observer coins."
+}

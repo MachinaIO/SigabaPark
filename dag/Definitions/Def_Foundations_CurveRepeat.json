@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveRepeat",
+  "title": "Fixed-width elliptic-curve state iteration",
+  "description": "Re-enters one compiled update for K rounds, preserving the fixed-width encoding and charging a fixed-degree cost bound.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

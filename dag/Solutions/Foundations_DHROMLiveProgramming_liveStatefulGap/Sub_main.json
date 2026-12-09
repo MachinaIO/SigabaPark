@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMLiveProgramming.liveStatefulGap",
+  "proof_type": "prove",
+  "explanation": "The mixed ROM programming gap is bounded by the probability of querying the programmed coordinate even with interleaved stateful decision queries."
+}

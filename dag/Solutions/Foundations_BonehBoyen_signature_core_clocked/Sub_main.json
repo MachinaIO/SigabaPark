@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.signature_core_clocked",
+  "proof_type": "prove",
+  "explanation": "Applies the verified Foundations.BonehBoyen.SignMachine.core_run law."
+}

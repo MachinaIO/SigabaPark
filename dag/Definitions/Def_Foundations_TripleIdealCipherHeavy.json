@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherHeavy",
+  "title": "Tail probability for probes to random secret key labels",
+  "description": "Tail probability for probes to random secret key labels.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

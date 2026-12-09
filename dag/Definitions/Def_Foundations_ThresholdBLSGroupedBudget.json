@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSGroupedBudget", "title": "Bound public lookup, kernel solving, setup, commitments and source-view serialization jointly.", "description": "One width-polynomial bound for the two-stage grouped installer and its adaptive host, including the public matrix lookup and the shared-loop kernel solver.", "tags": ["threshold", "signatures", "pairings"]}

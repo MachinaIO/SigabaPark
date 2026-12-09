@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_recipient_presampling",
+  "proof_type": "prove",
+  "explanation": "An arbitrary adaptive seven-channel run, including its store and partner records, has the same law when one honest enrollment consumes its selected key from an independent presample."
+}

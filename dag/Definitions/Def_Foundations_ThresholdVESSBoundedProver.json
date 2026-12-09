@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSBoundedProver",
+  "title": "VESSBounded Prover",
+  "description": "A bounded-precision noninteractive dealer machine on the public board, private polynomial and encryption witnesses, and shared cache. The bit depth and scalar encoding width are independent.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

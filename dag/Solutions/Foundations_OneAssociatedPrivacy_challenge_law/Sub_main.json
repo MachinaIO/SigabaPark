@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedPrivacy.challenge_law",
+  "proof_type": "prove",
+  "explanation": "Project away the bad-event flag. Replayed and malformed requests receive the prescribed public replies and every other decryption is replaced by explicit rejection."
+}

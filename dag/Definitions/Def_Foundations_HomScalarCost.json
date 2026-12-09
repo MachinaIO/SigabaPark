@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarCost",
+  "title": "HomScalarCost",
+  "description": "Uniform compiler cost accounting for group machines and the public order bit width.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQIDStageCost.honest_cost",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds all five GQ identification machine costs and the public simulator, including finite sampling precision."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PermutationJoin.two_pass_query_bound",
+  "proof_type": "prove",
+  "explanation": "Theorem 4.2. Both passes together use exactly two times Q times the key-space size cipher calls. The table search returns a pair consistent with every supplied sample whenever such a pair exists. Local comparison work is outside the oracle cost."
+}

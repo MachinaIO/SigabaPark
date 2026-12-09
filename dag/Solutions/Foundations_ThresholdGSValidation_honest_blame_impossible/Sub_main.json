@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSValidation.honest_blame_impossible", "proof_type": "prove", "explanation": "Completeness of honest DH proofs prevents a correctly generated decryption share from appearing in any blame set."}

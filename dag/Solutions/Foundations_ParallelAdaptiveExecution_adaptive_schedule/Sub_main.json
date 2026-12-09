@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelAdaptiveExecution.adaptive_schedule",
+  "proof_type": "prove",
+  "explanation": "Native per-message schedules on an arbitrary adaptive tree return exactly the transcript of the indexed block hash and outer evaluator."
+}

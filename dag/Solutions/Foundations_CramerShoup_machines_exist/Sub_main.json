@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CramerShoup.machines_exist", "proof_type": "prove", "explanation": "Assemble the sampled key generator, group-and-component encryption pipeline, and deterministic checked decryption machine. The three machine laws and costs compose with polynomial constants quantified before the component bundle and coin budget."}

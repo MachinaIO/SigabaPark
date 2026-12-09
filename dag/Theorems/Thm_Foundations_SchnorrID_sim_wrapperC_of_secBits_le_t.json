@@ -1,0 +1,1 @@
+{"name": "Foundations.SchnorrID.sim_wrapperC_of_secBits_le_t", "title": "Schnorr identification simulator with security prefix bounded by the sampling width", "statement": "Uniform cost K times the adversary cost times (w+l+t+1)^e for the simulated-transcript impersonator whenever the security parameter is at most t, as implied by the sampling hypothesis of Theorem 19.3."}

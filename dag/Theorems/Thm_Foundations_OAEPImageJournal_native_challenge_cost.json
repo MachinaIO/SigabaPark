@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPImageJournal.native_challenge_cost", "title": "Uniform OAEP replay update cost", "statement": "The complete accepted-image service, including its image sampler and replay update, has a uniform polynomial cost."}

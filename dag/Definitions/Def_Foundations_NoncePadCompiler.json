@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadCompiler",
+  "title": "A native nonce-pad reduction for adversaries querying nonce and message together",
+  "description": "A native nonce-pad reduction for adversaries querying nonce and message together.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

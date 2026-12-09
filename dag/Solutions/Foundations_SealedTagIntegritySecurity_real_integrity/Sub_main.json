@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagIntegritySecurity.real_integrity",
+  "proof_type": "prove",
+  "explanation": "The concrete integrity bound charges the compiled PRF machine, one bounded one-time MAC trial per encryption position, a fresh-pad trial and the birthday probability."
+}

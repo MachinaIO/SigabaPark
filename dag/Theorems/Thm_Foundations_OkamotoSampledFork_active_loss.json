@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoSampledFork.active_loss",
+  "title": "Active loss",
+  "statement": "The active Okamoto fork with native external-base key generation and finite-key statistical loss."
+}

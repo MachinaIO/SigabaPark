@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSStrongOrdinary.physicalClock", "proof_type": "prove", "explanation": "The ordinary strong-challenger reducer includes the entire host dispatch and client execution clock."}

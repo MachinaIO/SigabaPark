@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHReachableGame",
+  "title": "Generated-key FDH on reachable ROM states",
+  "description": "The actual generated-key ROM signature forgery probability is bounded by the dynamic inversion event with the explicit client-clock-plus-one loss, using signing and verification laws only on well-sized hash tables.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PrimeAccumulator.double_opening_root",
+  "title": "Opposite accumulator openings yield a nontrivial root",
+  "statement": "For any accepted membership and nonmembership proofs for the same prime label and commitment, the explicit element b times a to the signed witness exponent is a p-th root of the public base, with p greater than one."
+}

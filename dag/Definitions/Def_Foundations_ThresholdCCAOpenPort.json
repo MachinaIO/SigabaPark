@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAOpenPort","title":"Hosted opening of an authorized threshold ciphertext","description":"Runs an actual stateful ordinary opening and the auxiliary decryption batch, authenticates the returned share and reconstructs the ordered threshold reply while preserving private state.","tags":["threshold","decryption","machines"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFReceiverArithmetic.unblindPhase_correct", "proof_type": "prove", "explanation": "The last variable-input receiver tape correctly unmasks every submitted group response for every nonzero blinder."}

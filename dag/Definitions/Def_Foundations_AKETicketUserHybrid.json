@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketUserHybrid",
+  "title": "Recipient-indexed OnlineTTP ciphertext games",
+  "description": "Hybrid endpoints and telescoping loss for an adaptive seven-channel client.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

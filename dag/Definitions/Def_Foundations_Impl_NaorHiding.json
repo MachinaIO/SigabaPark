@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_NaorHiding",
+  "title": "The real and uniform-pad experiments of Naor bit commitment",
+  "description": "Identifies the adaptive real hiding experiment with a public-mask experiment using the generator output and proves perfect transcript equality with a uniform pad.",
+  "tags": [
+    "foundations",
+    "commitment",
+    "hiding",
+    "prg"
+  ]
+}

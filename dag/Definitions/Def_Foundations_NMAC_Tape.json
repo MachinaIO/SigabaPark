@@ -1,0 +1,1 @@
+{"name":"Foundations_NMAC_Tape","title":"Inner and outer input machines for NMAC and the two-key nest","description":"Explicit tape programs prepare the inner keyed cascade, carry the outer key, and format the padded digest for the outer invocation. Their clocks and descriptions have uniform polynomial bounds.","tags":["foundations","prf","nmac","hmac","machines"]}

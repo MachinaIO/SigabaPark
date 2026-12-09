@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndABI.first_and_simulator",
+  "proof_type": "prove",
+  "explanation": "First and simulator through the compiled interface."
+}

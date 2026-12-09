@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDDispatchCall.native_forward",
+  "title": "Four-channel forwarding law",
+  "statement": "Execute the four-channel decision machine and its conditional external port on shared tapes with a stateful host."
+}

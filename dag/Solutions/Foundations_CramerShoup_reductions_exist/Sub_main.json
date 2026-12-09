@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CramerShoup.reductions_exist", "proof_type": "disprove", "explanation": "The theorem permits an empty AE message domain and a PKE domain containing one-bit messages. Both external cipher oracles are identical, but the explicit echo cipher and adversary give different hybrid win probabilities, contradicting CipherLaw for every wrapper."}

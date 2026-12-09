@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAdaptiveHandoff.queue_execution",
+  "title": "Pass each reached nomination and its original record through the bounded replay queue",
+  "statement": "Pass each reached nomination and its original record through the bounded replay queue."
+}

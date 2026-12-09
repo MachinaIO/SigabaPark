@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSReplayFailure.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Averaging over both selection by the original pass and n independent replays yields inverse challenge-space size plus 1/(n+1), with no lower bound on the success probability of the continuation."
+}

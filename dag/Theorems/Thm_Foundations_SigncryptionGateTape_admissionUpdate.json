@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionGateTape.admissionUpdate",
+  "title": "The compiled gate updates its protected admission bit from the actual selection reply and restores the native query and reply tapes",
+  "statement": "The compiled gate updates its protected admission bit from the actual selection reply and restores the native query and reply tapes."
+}

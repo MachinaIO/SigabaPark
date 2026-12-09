@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AccumulatorExternal.binding_bits",
+  "title": "RSA accumulator binding for the book’s raw opening interface",
+  "statement": "The forger outputs only the claimed commitment, the message, and both opening witnesses. It yields a strong-RSA solver with at least the same success probability and a uniform explicit cost multiplier, including evaluation of the prime-valued message hash."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelSampledPorts.cached_caller",
+  "proof_type": "prove",
+  "explanation": "Composition of the bounded-clock caller and lazy cache matches a single eager uniform outer table and an independent mask shared across the entire adversarial run."
+}

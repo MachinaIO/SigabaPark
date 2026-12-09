@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagWideSecurity.wide_experiments",
+  "proof_type": "prove",
+  "explanation": "Real and ideal wire experiments use the challenger length guard even on malformed requests."
+}

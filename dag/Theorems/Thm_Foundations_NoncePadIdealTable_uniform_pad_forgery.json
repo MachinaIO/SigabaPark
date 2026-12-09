@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadIdealTable.uniform_pad_forgery",
+  "title": "Uniform binary pad in the filtered forgery game",
+  "statement": "The native ideal PRF experiment is exactly the filtered forgery game with a uniform nonce-indexed residue function."
+}

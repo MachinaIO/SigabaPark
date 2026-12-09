@@ -1,0 +1,1 @@
+{"theorem": "Foundations.DDHOT.receiver_private", "proof_type": "prove", "explanation": "Replace each receiver exponent law by uniform, paying q / 2^t twice, and square the resulting bound in the existing OT game."}

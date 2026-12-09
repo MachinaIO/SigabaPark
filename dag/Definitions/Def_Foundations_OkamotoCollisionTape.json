@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoCollisionTape",
+  "title": "OkamotoCollisionTape",
+  "description": "Concrete subtraction and modular exponentiation recover a discrete logarithm from a collision of Okamoto representations.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

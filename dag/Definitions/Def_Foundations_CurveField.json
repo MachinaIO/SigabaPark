@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveField",
+  "title": "Straight-line finite-field tape arithmetic",
+  "description": "Compiles runtime field registers and public constants to modular addition, subtraction, multiplication and inverse-exponent programs. Each compiled stage carries its concrete clock and description bound.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

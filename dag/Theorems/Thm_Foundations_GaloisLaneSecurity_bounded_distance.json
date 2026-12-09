@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisLaneSecurity.bounded_distance",
+  "title": "Distance to an independent variable-IV transcript",
+  "statement": "For any transcript event, the distinguishing gap under one shared uniform primitive is bounded by the ideal probability of a used or reserved high lane."
+}

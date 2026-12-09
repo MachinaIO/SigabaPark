@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.bounded_product_ticket_client",
+  "proof_type": "prove",
+  "explanation": "The graph-checked native KDF challenge transfers the full selective transcript law with the inverse-field-order and bounded draw factors."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_CompareFormat", "title": "Formatting a selected NMAC pair for the two-query tape machine", "description": "Transforms a prepared query pair into the input tapes for two host queries.", "tags": ["foundations", "prf", "nmac", "machine"]}

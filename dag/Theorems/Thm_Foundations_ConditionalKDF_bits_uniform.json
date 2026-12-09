@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ConditionalKDF.bits_uniform",
+  "title": "Matrix key derivation with public side information and a repeated-use budget",
+  "statement": "Conditionally independent inputs with at least e bits of pointwise conditional min-entropy yield sec-bit indistinguishability when t²·2^(sec+m) ≤ 4·2^e. The theorem charges up to t evaluator clocks and one stored description."
+}

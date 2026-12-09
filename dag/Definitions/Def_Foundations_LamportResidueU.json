@@ -1,0 +1,1 @@
+{"name": "Foundations_LamportResidueU", "title": "Sampling a bounded one-time signature position", "description": "A pair of unary counters accumulates fair little-endian bits modulo the number of positions. Proves the full store law for the exponential sampler and a quadratic-in-modulus instruction bound per bit.", "tags": ["foundations", "signatures", "sampling"]}

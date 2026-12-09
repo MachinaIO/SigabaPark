@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ProximityDerivedMask",
+  "title": "Random-access PRF-derived proximity mask",
+  "description": "A tape machine evaluates the PRF at a runtime label and reduces the output modulo p squared. It implements a pair of field masks in canonical residue encoding.",
+  "tags": [
+    "foundations",
+    "prf"
+  ]
+}

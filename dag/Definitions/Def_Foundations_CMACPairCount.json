@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACPairCount",
+  "title": "CMACPair Count",
+  "description": "A finite, parameter-specific CMAC bound obtained by counting bad seed values for each pair of raw messages, including the seed query.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

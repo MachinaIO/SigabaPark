@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionCPA.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Inline the compiled encryption and decryption handlers. Apply the budgeted-run equivalence and flag projection for equality of laws. Bound time and description length by counts of instructions, tapes and states, then apply CPA security to this one-channel machine."
+}

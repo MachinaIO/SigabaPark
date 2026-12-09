@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashUnitCost",
+  "title": "Machine cost of sampling an RSA unit",
+  "description": "The clock and description of the fixed-tape unit sampler are bounded simultaneously in the public word width and trial count.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

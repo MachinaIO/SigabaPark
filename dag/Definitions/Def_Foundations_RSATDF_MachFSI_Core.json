@@ -1,0 +1,1 @@
+{"name": "Foundations_RSATDF_MachFSI_Core", "title": "RSA machines F and I: the modular-exponentiation core", "description": "The shared NoGrow core (mulModP then powModP) and output of the explicit RSA trapdoor machines F and I, and frame-prefix parsing.", "tags": ["foundations", "rsa", "machines"]}

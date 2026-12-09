@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyFixedGame",
+  "title": "Concrete multi-key semantic-security reduction to a native single-challenge machine",
+  "description": "Concrete multi-key semantic-security reduction to a native single-challenge machine.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

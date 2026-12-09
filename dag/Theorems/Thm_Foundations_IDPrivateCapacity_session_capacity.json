@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateCapacity.session_capacity",
+  "title": "Tape capacities for private verifier states and honest replies",
+  "statement": "Each live row is charged at the first verifier's clock. The whole request and the continuation packet fit even when all sessions are pending simultaneously."
+}

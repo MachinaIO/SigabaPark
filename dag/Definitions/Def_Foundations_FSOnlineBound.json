@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSOnlineBound",
+  "title": "ROM soundness against the physical, randomly indexed online dispatcher",
+  "description": "The success event checks the externally submitted address, the single verifier reply, and the native output. A winning false statement has a first fresh query at one of the dyadic slots, including the final service. The loss is ceil(log2(time+1)) bits and the client has a uniform polynomial transition-table and clock bound.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

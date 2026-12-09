@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETwoOrigin",
+  "title": "Ordinary signature origin implies loose first and second AKE2 flow matches",
+  "description": "A journal entry names the signer, sending instance and public flow. Matching the accepted message to the signer's earlier submitted payload determines the role and all signed fields, without requiring identical signature bytes.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

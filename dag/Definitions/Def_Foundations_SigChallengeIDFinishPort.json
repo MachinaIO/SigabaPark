@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDFinishPort",
+  "title": "Sig Challenge IDFinish Port",
+  "description": "Execute the complete verifier port on live and rejected requests against a verification channel.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDealerSharing.encrypted_sharing_spec", "proof_type": "prove", "explanation": "Honest proposals satisfy the VESS relation, honest recipients decrypt consistent evaluations, and an independent honest summand makes the aggregate polynomial uniform."}

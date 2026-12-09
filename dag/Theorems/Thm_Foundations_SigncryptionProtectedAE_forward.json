@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionProtectedAE.forward",
+  "title": "Uniform cost of protected signcryption challenger forwarding",
+  "statement": "After ROM key replacement the six-tape routine forwards a protected encryption or decryption request, retains the complete answer and restores the private continuation. Its time and state bounds are uniform in the AE implementation and request bounds."
+}

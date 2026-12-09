@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPJournalExposure.guarded_joint_exposure", "proof_type": "prove", "explanation": "For an honest guarded OAEP pad and arbitrary continuation of journal length at most Q, charge collisions with either old mask address, a joint exposure in the new journal, and Q divided by the seed space."}

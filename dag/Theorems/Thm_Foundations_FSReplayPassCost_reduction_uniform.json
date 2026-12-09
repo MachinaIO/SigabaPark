@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSReplayPassCost.reduction_uniform",
+  "title": "Uniform two-port replay cost for identification and signature extraction",
+  "statement": "The loader reads two frames, including every saved private bit and the public input. Its cost is linear in the source machine cost plus the serialized input length. The transition table covers both original ports."
+}

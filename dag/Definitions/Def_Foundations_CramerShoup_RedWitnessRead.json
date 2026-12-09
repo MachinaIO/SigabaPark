@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedWitnessRead","title":"Returning the stored collision witness","description":"A forwarding routine reads one framed witness and preserves the remaining private state and original query.","tags":["foundations","cramer-shoup","reductions"]}

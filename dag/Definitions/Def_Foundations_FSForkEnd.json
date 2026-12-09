@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSForkEnd",
+  "title": "ROM signature fork acceptance and transcript extraction packet",
+  "description": "Each completed pass retains its named challenge with its payload and presence bit. The tape checks both presence bits, compares the indices and requires distinct challenges. The success output contains the index and both payloads in order.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

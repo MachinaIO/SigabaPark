@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSLiveSetup.internal_adaptive_setup", "proof_type": "prove", "explanation": "One ordinary-oracle program samples the initial public view internally and reuses its sampled share word for every adaptive decryption."}

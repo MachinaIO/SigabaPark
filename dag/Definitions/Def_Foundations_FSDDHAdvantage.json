@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSDDHAdvantage",
+  "title": "Two clocked DDH tests for an adaptive masked ElGamal challenge",
+  "description": "Both tests read raw DDH triples. Their summed distinguishing advantages bound the left-or-right challenge advantage for the supplied native message stage and continuation. At equal advantage the hybrid doubles the probability gap.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

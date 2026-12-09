@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrIDPublicView.id_public_comparison",
+  "proof_type": "prove",
+  "explanation": "Public-view inversion using the active identification prover ports and public inputs."
+}

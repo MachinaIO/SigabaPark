@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericLogSymbolic.transcript_bound", "title": "Collision-or-guess bound for the executed symbolic group oracle", "statement": "For the explicit adaptive Game 2 execution, T group queries give at most 3T+2 formal polynomials of degree at most one, and the combined chance of a correct guess or evaluated collision is at most (choose(3T+2,2)+1)/q."}

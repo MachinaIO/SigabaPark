@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedFamily",
+  "title": "Native marked-slot handler family",
+  "description": "At each request the original machine resumes after at most one external call. The selected slot is redirected to the matching external channel.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

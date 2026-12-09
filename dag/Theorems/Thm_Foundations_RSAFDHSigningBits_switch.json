@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHSigningBits.switch",
+  "title": "One-bit PRF switch in randomized RSA-FDH",
+  "statement": "In the randomized RSA-FDH ROM reduction, the ideal one-bit PRF answers coincide exactly with the persistent signing-bit table used by the paired-root inverter. The clocked PRF distinguisher incurs the native squared-advantage bit bound at its actual description-inclusive cost."
+}

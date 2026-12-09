@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimeWires.validatedCandidate",
+  "proof_type": "prove",
+  "explanation": "The native candidate parser returns the exact forgery component on every bounded bitstring, including malformed tuples."
+}

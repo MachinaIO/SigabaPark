@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMDecisionHash",
+  "title": "DHROMDecisionHash",
+  "description": "The complete interactive DH challenge with an independent genuine public ROM is implemented by a native adversary with live decision channels and an internal lazy hash cache, with zero probability loss.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

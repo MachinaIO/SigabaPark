@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EncryptedCircuitMachines.sigma_stat_uniform", "proof_type": "prove", "explanation": "The five compiled Sigma phases satisfy correctness, special soundness and statistical HVZK for represented encrypted multiplication circuits at uniform polynomial cost."}

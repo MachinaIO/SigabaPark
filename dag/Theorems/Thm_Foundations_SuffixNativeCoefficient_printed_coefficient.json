@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SuffixNativeCoefficient.printed_coefficient",
+  "title": "Base-PRF advantage for scheduled cascade collision tests",
+  "statement": "For a key-independent distribution over at most Q distinct inputs, one explicit indexed tester gives multiplier Q(L+1) with an explicit machine budget and birthday term."
+}

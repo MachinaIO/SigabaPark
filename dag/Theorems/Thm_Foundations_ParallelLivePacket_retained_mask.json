@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelLivePacket.retained_mask",
+  "title": "Parallel Live Packet retained mask",
+  "statement": "Retain the sampled session word across every call to the masked-address evaluator."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_VerifyP", "title": "An explicit Merkle verifier", "description": "Recognizes bounded canonical inputs, runs the single climb on the base hash machine, and returns the specified verification bit on all inputs.", "tags": ["foundations", "merkle-tree"]}

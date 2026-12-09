@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveTick.source_coin_tape",
+  "proof_type": "prove",
+  "explanation": "The same evaluator runs before and after the transition to impersonation. It reads the original transition table, including query continuations."
+}

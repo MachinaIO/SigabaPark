@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDRelayCost",
+  "title": "IDRelayCost",
+  "description": "Uniform cost of the relay including both input machine descriptions and both public interface widths.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.native_active_security",
+  "title": "Native active security",
+  "statement": "Native active identification reduction to the standard signature forgery game."
+}

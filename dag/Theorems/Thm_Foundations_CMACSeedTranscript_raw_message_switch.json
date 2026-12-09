@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACSeedTranscript.raw_message_switch",
+  "title": "CMACSeed Transcript raw message switch",
+  "statement": "Arbitrary mixed-length CMAC is compared with a truly random table on raw messages. The two residual events are prefix conflicts and collisions in the normalized encoding."
+}

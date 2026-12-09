@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDChronologicalNomination.compiled_nomination",
+  "title": "Two-pass chronological nomination on tapes",
+  "statement": "The scanner first selects a winning slot in bank order, then identifies the first matching challenge in arrival order. Both passes re-enter a single transition machine and are bounded for arbitrary serialized inputs."
+}

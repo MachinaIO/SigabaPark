@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HashPairBudget",
+  "title": "Explicit pair-test costs and unordered-pair collision bound",
+  "description": "A two-tape constant-output program tests a specified pair. Its uniform cost bound and the union over all unordered positions give the multi-query security bound.",
+  "tags": [
+    "foundations",
+    "universal-hashing",
+    "machines"
+  ]
+}

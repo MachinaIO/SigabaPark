@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDBootstrap",
+  "title": "Sig Challenge IDBootstrap",
+  "description": "Total initialization of the session store on arbitrary driver inputs.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

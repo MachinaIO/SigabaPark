@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFOneMoreTargetHash.nativeDigest", "title": "The actual hash port allocates the ticket and installs the digest and journal jointly.", "statement": "The actual hash port allocates the ticket and installs the digest and journal jointly."}

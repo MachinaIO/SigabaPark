@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CBC.reduction_factor_poly", "proof_type": "prove", "explanation": "Specialize the uniform polynomial bound on the generated handler clock and description to the mode parameters."}

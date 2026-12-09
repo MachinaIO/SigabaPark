@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCTwoRates.primitive_advantages",
+  "proof_type": "prove",
+  "explanation": "Explicit two-primitive collision and query terms for the fixed-clock ECBC checker, with sharp one-half smoothing loss."
+}

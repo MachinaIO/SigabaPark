@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadJournalDriver.compiled_journal",
+  "title": "Complete adaptive nonce journal driver",
+  "statement": "The one-oracle machine runs arbitrary three-channel callers while handling admission and terminal freshness privately, including silent invalid and replayed requests."
+}

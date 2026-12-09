@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityMultiplier.bounded_alice_privacy",
+  "proof_type": "prove",
+  "explanation": "For each retained master key and any complete transcript test, two equality-equivalent input vectors have output distributions at distance at most twice the t-round multiplier approximation error."
+}

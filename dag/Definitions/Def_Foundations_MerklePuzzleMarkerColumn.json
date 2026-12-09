@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleMarkerColumn",
+  "title": "Shared marker-column dependence",
+  "description": "The full relation of compatible ideal keys to public puzzle slots factors through the common marker column. Distinct markers have disjoint candidate sets.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

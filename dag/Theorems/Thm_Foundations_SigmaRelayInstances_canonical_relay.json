@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaRelayInstances.canonical_relay",
+  "title": "Canonical Sigma simulation in the direct game",
+  "statement": "Both canonical Sigma simulators can be used as the transcript generator of the explicit adaptive direct adversary."
+}

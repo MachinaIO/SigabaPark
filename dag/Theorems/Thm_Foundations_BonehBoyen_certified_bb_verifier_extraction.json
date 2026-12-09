@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.certified_bb_verifier_extraction",
+  "title": "Certified bb verifier extraction",
+  "statement": "A native accepting subgroup forgery outside the root schedule yields an accepted q-SDH answer."
+}

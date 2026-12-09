@@ -1,0 +1,1 @@
+{"name": "Foundations_GeneralLamportSingleton", "title": "The singleton-message boundary of general Lamport security", "description": "An empty codeword on a singleton message domain verifies without revealing any secret.", "tags": ["foundations", "signatures", "cryptography"]}

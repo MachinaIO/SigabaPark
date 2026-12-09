@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEPublicROQuery",
+  "title": "Recovering the Chapter 21 DH term from a public random-oracle query",
+  "description": "A uniform index selects a word from the public ROM journal. The extraction uses the mixed and ephemeral components of that word and the known scalar and public group elements. The loss applies to any joint terminal trace law, including adaptively chosen public queries and repeated words.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyFixedIndex",
+  "title": "Costed adaptive single-challenge adversary with native host forwarding",
+  "description": "Costed adaptive single-challenge adversary with native host forwarding.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

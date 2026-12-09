@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CommittedCircuitVector",
+  "title": "Sigma protocols for unconstrained arithmetic circuits",
+  "description": "Generates fresh shared-nonce auxiliary encryptions, runs the actual constrained Sigma protocol, extracts the original witness and reduces distinguishing the simulation to a group vector-DDH test.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

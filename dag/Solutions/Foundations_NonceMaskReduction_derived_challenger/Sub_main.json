@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceMaskReduction.derived_challenger",
+  "proof_type": "prove",
+  "explanation": "Single-call adaptive PRF challenger for nonce-derived keys."
+}

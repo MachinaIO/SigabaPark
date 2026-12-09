@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawOpenCost.open_uniform",
+  "proof_type": "prove",
+  "explanation": "The complete raw private open operation has uniform polynomial cost."
+}

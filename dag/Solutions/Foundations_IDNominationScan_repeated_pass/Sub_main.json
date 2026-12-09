@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNominationScan.repeated_pass",
+  "proof_type": "prove",
+  "explanation": "The first pass keeps the first slot with a framed accepting response. The second pass keeps the first matching chronological commitment/challenge pair. A framed index distinguishes index zero from an unsuccessful search."
+}

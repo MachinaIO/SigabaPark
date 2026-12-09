@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndClosed.protocol_uniform",
+  "proof_type": "prove",
+  "explanation": "The five native machines satisfy completeness, special soundness on arbitrary strings and special HVZK on the product relation. One polynomial bounds total implementation cost in the fixed-width interfaces and the two component costs."
+}

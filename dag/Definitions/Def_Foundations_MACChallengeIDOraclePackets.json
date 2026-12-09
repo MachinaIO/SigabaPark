@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDOraclePackets",
+  "title": "MACChallenge IDOracle Packets",
+  "description": "Stage a primitive signing query, record its response and check cached verification pairs.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

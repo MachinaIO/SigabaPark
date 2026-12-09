@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagReplayTerminal.extraction_cost",
+  "proof_type": "prove",
+  "explanation": "The cost accounts for request admission, both serialized transcripts, replay detection, the selected pad and opening the forged pair."
+}

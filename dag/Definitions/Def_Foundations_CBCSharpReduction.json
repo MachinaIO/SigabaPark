@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCSharpReduction",
+  "title": "The adaptive block-oracle reduction of Theorem 6.3, p. 226",
+  "description": "The adaptive block-oracle reduction of Theorem 6.3, p. 226.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

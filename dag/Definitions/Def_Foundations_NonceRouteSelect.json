@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteSelect",
+  "title": "Integrity signing-request selector",
+  "description": "Select the local cipher-generated packet or a malformed dummy request, retaining the old nonce log on rejection.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

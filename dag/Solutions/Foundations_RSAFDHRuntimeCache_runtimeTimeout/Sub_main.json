@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHRuntimeCache.runtimeTimeout",
+  "proof_type": "prove",
+  "explanation": "On a fresh runtime coordinate with a permuted multiplier the actual native memoizing RSA row generator times out with probability exactly three quarters to the retry count."
+}

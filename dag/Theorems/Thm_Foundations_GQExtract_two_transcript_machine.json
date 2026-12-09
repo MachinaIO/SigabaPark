@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQExtract.two_transcript_machine",
+  "title": "Compiled two-transcript extractor",
+  "statement": "A two-transcript GQ root extractor for distinct challenges modulo a prime public exponent."
+}

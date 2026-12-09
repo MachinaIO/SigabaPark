@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CacheTransition.update_cache", "proof_type": "prove", "explanation": "Generate the entire live timestamp range by saturating binary decrement. A bounded scan copies each still-live record, preserving order, and prepends the accepted submission. Prove the machine cost using loop-free instruction counts."}

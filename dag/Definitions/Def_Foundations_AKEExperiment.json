@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEExperiment",
+  "title": "Real and effective keys at the protocol boundary in the Chapter 21 attack game",
+  "description": "The protocol driver owns registration, user and TTP machines, a network-only log, and timestamps. Its step updates ordinary state independently of the choice of experiment. On completion the challenger supplies either the real or effective key together with the outgoing message and the public partner identity.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

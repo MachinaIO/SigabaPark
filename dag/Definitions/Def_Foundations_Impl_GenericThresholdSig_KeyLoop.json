@@ -1,0 +1,1 @@
+{"name":"Foundations_Impl_GenericThresholdSig_KeyLoop","title":"Independent key-generation loop for generic threshold schemes","description":"Reuse the base key generator n times, frame its raw outputs and pass them to the specified key packer. Includes the independent-sampling law and explicit polynomial cost.","tags":["foundations","threshold","machine"]}

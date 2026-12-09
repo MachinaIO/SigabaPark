@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedSilentGame",
+  "title": "Guarded Silent Game",
+  "description": "A stopped prefix guard preserves an arbitrary host state and emits no further host requests.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

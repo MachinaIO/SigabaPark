@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDVerifierDecision",
+  "title": "IDVerifierDecision",
+  "description": "Obtain the normalized stored commitment and decision from the supplied native verifier entries.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

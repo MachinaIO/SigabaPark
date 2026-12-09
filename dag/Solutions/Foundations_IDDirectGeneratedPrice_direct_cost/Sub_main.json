@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDDirectGeneratedPrice.direct_cost",
+  "proof_type": "prove",
+  "explanation": "The cost uses the original three-channel attacker and the honest protocol algorithms."
+}

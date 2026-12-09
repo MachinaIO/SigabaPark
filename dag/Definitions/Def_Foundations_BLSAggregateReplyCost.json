@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateReplyCost",
+  "title": "Uniform aggregate lookup and reply costs",
+  "description": "Bounds the comparison, two shared table accesses, and native group reply for each public hash and signing variant.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisMaskGame.adaptive_alteration",
+  "title": "Adaptive repeated-nonce forgery bound for GCM with independent masks",
+  "statement": "After Q adaptive queries, an attacker who picks a previously answered nonce and changes its authenticated input succeeds with probability at most (B+1)/2^128 for inputs of at most B blocks."
+}

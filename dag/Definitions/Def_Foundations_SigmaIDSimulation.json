@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaIDSimulation",
+  "title": "SigmaIDSimulation",
+  "description": "Serializing fixed-width native Sigma simulation for adaptive identification eavesdropping.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

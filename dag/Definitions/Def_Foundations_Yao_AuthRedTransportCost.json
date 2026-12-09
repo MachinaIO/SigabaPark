@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedTransportCost","title":"Cost of recovering and routing authenticity state","description":"Bounds execution time and encoded machine size for recovering the terminal wire records and routing circuit outputs.","tags":["foundations","garbling","reductions"]}

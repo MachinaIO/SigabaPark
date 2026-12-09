@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.second_orientation_search_bits",
+  "proof_type": "prove",
+  "explanation": "Bounded normalization of a fresh second-orientation forgery gives a q-SDH search bound."
+}

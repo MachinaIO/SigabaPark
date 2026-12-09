@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeOrderDigits.full_factorization", "proof_type": "prove", "explanation": "Induct on factor prefixes to get divisibility. Apply the subgroup digit criterion at each reply and the mixed-radix remainder identity. At the final prefix the modulus is the whole group order."}

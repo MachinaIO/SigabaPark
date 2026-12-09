@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.nonce_domain",
+  "title": "Total signing and the zero-key exception",
+  "statement": "For a nonzero second secret scalar the nonce map is a bijection, and inversion of this map sends every nonzero denominator to an admissible nonce. At zero the message minus the first secret scalar admits no nonce."
+}

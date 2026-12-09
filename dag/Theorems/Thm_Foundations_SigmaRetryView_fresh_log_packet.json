@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaRetryView.fresh_log_packet",
+  "title": "Recover the exact raw prover output and chronological query log while retaining the fresh challenges and the marked retry row",
+  "statement": "Recover the exact raw prover output and chronological query log while retaining the fresh challenges and the marked retry row."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.verification_oracle_forwarding",
+  "proof_type": "prove",
+  "explanation": "For any authentic signing history and correctly sized challenge, the key-independent forwarding program reproduces the ID decision and updates the real MAC verification oracle flag only for an accepted fresh pair."
+}

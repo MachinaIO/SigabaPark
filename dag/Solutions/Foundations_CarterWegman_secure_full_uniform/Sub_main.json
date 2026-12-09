@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CarterWegman.secure_full_uniform", "proof_type": "prove", "explanation": "Compose the proved tape adversary law, the whole-reduction polynomial cost bound, and the Carter-Wegman game bound."}

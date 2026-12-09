@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagOnlineSigning.selected_update",
+  "title": "Update the real MAC signing log at the selected position",
+  "statement": "The online port signs an admitted message exactly when the supplied admission count is the selected index and otherwise preserves the real signing log."
+}

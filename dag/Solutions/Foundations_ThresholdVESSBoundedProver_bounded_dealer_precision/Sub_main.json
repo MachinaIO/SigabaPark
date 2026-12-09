@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSBoundedProver.bounded_dealer_precision",
+  "proof_type": "prove",
+  "explanation": "The bounded-coin noninteractive prover constructs the private response slopes from packed witnesses, queries the shared cache, and has statistical error at most the number of field coins times q divided by two to the sampling precision."
+}

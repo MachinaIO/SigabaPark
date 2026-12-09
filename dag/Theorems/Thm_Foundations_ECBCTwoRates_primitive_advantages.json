@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCTwoRates.primitive_advantages",
+  "title": "Separating the two independent primitive advantages of truncated ECBC",
+  "statement": "Explicit two-primitive collision and query terms for the fixed-clock ECBC checker, with sharp one-half smoothing loss."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPExposureLedger", "title": "Public decryption from a bounded checksum ledger", "description": "A finite table restricted to the issued and public addresses admits a trapdoor-free sparse decryption law including replay rejection.", "tags": ["foundations", "rom", "encryption"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDTerminalState.chronology_read",
+  "title": "Final register read after timeout",
+  "statement": "The fifth request is issued even if the original adversary consumes its clock. The public response bound uses only the original clock and transcript budget."
+}

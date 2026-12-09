@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OPRFDialogue.sender_computational_uniform",
+  "title": "Adaptive correct-or-random simulation for multiround OPRF",
+  "statement": "A computational correct-or-random guarantee for the joint view and key yields adaptive sender simulation for a bounded delivery machine, with a per-session ciphertext-integrity loss."
+}

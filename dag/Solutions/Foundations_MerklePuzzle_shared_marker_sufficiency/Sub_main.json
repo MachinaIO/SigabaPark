@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.shared_marker_sufficiency",
+  "proof_type": "prove",
+  "explanation": "Any two ciphers agreeing on the marker column give identical key candidate sets simultaneously at every public puzzle slot."
+}

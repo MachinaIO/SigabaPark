@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaPassiveCost.native_uniform",
+  "proof_type": "prove",
+  "explanation": "A single polynomial bounds the complete simulated direct adversary, charging its subroutines and the ordinary attacker."
+}

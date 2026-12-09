@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_CurveCase",
+  "title": "Runtime field comparisons for elliptic-curve addition",
+  "description": "Compiles comparison on two field registers and the vertical-line condition. Keeps the two original points available to the selected arithmetic branch.",
+  "tags": [
+    "foundations",
+    "elliptic-curves",
+    "machines"
+  ]
+}

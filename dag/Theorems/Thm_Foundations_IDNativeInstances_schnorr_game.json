@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDNativeInstances.schnorr_game",
+  "title": "Native schnorr identification game",
+  "statement": "The actual Schnorr named-verifier game admits the discrete-logarithm fork bound."
+}

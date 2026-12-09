@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedGatedExchange.skip_denied",
+  "proof_type": "prove",
+  "explanation": "A refused challenge leaves the external signing state unchanged and returns an empty reply."
+}

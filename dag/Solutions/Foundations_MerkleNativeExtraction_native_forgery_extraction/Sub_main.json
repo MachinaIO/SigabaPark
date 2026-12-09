@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleNativeExtraction.native_forgery_extraction", "proof_type": "prove", "explanation": "Native Merkle extraction agrees with the adaptive forgery game"}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceCounterHybrid",
+  "title": "Nonce-based counter-mode query translation",
+  "description": "A stateful program derives each accepted challenge pad by querying its nonce counter range and XORs with the selected message. Includes its full joint law.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

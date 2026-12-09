@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityComparison.fresh_key_privacy",
+  "title": "Fresh-key privacy and exact error for private comparison",
+  "statement": "Across t tests with fresh independent field masks and multipliers the complete server transcript is uniform. Alice learns only the equality pattern. Equal inputs always pass, unequal inputs pass with probability 1/p."
+}

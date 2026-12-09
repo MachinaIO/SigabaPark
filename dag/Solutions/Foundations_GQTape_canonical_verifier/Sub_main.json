@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQTape.canonical_verifier",
+  "proof_type": "prove",
+  "explanation": "Tape machines for GQ commitment, response, verification and simulation with canonical unit encodings."
+}

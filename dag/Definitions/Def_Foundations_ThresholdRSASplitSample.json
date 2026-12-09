@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdRSASplitSample",
+  "title": "RSASplit Sample",
+  "description": "Bounded local sampling for the two-server RSA auxiliary port. Both the header and any randomized body encryption use the same sampled residue.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

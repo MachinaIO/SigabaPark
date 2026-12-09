@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionRouter.host_laws",
+  "title": "Exact CPA and CI host laws for the bounded rejection router",
+  "statement": "For either experiment bit and either encryption query regime, the adaptive router capped at the machine clock has the same output and ciphertext history as the rejection hybrid against either host."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedKeyGame", "title": "Native key generation and verification in the salted signature bound", "description": "Averaging real setup and deterministic verification yields the native signature forgery experiment and an independently initialized planted TCR client.", "tags": ["foundations", "cryptography", "signatures"]}

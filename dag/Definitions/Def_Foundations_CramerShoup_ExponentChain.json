@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_ExponentChain", "title": "Cramer\u2013Shoup decryption group operations", "description": "Nine explicitly routed deterministic group instructions compute subgroup tests, a shared secret, and the verification tag with a uniform polynomial bound.", "tags": ["foundations", "cramer-shoup", "machines"]}

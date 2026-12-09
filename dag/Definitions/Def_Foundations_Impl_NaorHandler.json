@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_NaorHandler",
+  "title": "Finite-query handler for the Naor hiding reduction",
+  "description": "A six-tape program compares the query with the four legal bit-pair encodings, preserves the challenge after invalid queries, and runs in a bounded constant plus linear query time.",
+  "tags": [
+    "foundations",
+    "commitment",
+    "hiding",
+    "machine"
+  ]
+}

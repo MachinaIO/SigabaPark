@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACCellFibres.collision_count",
+  "proof_type": "prove",
+  "explanation": "Two distinct symbolic cells coincide at at most four seeds for every odd width-matched reduction word."
+}

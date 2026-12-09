@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_BlameLoop", "title": "Ordered verification of a threshold signature's shares and collection of blame", "description": "Ordered verification of a threshold signature's shares and collection of blame. Includes concat_shape, concat_count, concat_run, concatM_run, machine_run.", "tags": ["foundations", "threshold", "machine"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HMAC.hmac_reductions_exist", "proof_type": "prove", "explanation": "Instantiate the explicit reduction machines independently of unused security levels and bound the fixed-input NMAC forwarder directly."}

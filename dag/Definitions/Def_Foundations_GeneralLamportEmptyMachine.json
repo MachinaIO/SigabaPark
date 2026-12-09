@@ -1,0 +1,1 @@
+{"name": "Foundations_GeneralLamportEmptyMachine", "title": "Native zero-query empty-support forger", "description": "An explicit parameter-independent tape machine outputs the empty message and empty signature, preserving the empty signing log in the native one-time game.", "tags": ["foundations", "signatures", "cryptography"]}

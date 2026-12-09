@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSSavedRun",
+  "title": "Native probabilistic oracle continuations at saved query prefixes",
+  "description": "Record the live continuation and incoming state at every external call of the one original run. For any slot, the joint law of the prefix, reply and eventual outcome is identical to pausing before that slot, sampling its reply, and running the saved continuation with fresh private randomness. This keeps correlations between slots.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

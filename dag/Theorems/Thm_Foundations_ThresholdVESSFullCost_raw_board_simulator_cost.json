@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSFullCost.raw_board_simulator_cost",
+  "title": "Raw board simulator cost",
+  "statement": "The whole proof simulator has uniform polynomial cost in the board dimensions, group and field widths and sampling precision, including the normalization of public proof statements."
+}

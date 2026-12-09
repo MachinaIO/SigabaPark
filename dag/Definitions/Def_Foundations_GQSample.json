@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQSample",
+  "title": "GQSample",
+  "description": "Bounded fair-bit rejection sampling of units modulo a public RSA modulus.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

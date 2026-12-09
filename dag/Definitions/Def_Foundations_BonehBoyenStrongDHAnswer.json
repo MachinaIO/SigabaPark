@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenStrongDHAnswer",
+  "title": "Clocked q-SDH answer from a fresh root tag",
+  "description": "The clocked output circuit produces a word accepted by the original q-SDH challenger from a verified fresh-tag forgery and its public quotient data.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

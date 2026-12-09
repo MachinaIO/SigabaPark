@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPSnapshotCost.cache_cost", "proof_type": "prove", "explanation": "The degree and coefficient are independent of the random oracle parameters and adaptive client."}

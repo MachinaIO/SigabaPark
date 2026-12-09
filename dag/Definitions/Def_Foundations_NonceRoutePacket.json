@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRoutePacket",
+  "title": "Privacy packet preprocessing",
+  "description": "Compile the duplicate-input and MAC-input serializers and prove their laws and costs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMLifts","title":"ROM interpretations of existing signature, public-key, PRF, KDF and proof primitives","description":"Twelve lifts retain the plain parameter and proposition indices, with an extra hash channel for every machine and the original cost weights.","tags":["foundations","random-oracle","primitive"]}

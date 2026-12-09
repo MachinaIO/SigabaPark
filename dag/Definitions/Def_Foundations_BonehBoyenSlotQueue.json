@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSlotQueue",
+  "title": "Boneh Boyen Slot Queue",
+  "description": "The queue initializer routes the native q-SDH ticket into each programmed row without revealing the hidden scalar.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

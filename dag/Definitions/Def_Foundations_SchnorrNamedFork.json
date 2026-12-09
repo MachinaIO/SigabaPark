@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SchnorrNamedFork",
+  "title": "SchnorrNamedFork",
+  "description": "Named-verifier forking with the concrete Schnorr verifier and extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

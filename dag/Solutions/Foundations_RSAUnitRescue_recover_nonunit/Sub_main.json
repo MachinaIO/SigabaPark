@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAUnitRescue.recover_nonunit",
+  "proof_type": "prove",
+  "explanation": "Test for zero and recover from either proper prime divisor using the compiled RSA factor branch."
+}

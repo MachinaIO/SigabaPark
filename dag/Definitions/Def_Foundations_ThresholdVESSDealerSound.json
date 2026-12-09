@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSDealerSound",
+  "title": "VESSDealer Sound",
+  "description": "Adaptive malicious dealers may choose their board and proof after any bounded sequence of public random-oracle calls. An inconsistent encrypted share passes the public verifier with probability at most (Q+1)/2^outLen.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

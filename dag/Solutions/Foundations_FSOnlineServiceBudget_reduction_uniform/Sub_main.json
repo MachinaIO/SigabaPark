@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOnlineServiceBudget.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The budget counts the dispatcher and allows one call to each terminal and cache-processing tape per dispatcher step. It uses the actual dispatcher clock for the serialized table capacity and the public key-independent challenge width. It excludes the external interactive verifier's work."
+}

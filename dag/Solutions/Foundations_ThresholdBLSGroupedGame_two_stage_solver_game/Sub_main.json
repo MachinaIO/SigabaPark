@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupedGame.two_stage_solver_game", "proof_type": "prove", "explanation": "The actual source-selected grouped experiment equals the ordinary oracle program that executes the compiled solver on the chosen coalition."}

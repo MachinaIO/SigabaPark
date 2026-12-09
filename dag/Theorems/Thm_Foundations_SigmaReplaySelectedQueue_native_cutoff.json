@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplaySelectedQueue.native_cutoff",
+  "title": "Native cutoff",
+  "statement": "Clocked native multi-session replay using fixed-width recorder and extractor interfaces, with a uniform total machine cost and cutoff bound for arbitrarily correlated selections."
+}

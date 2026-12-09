@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelLiveTag.sampled_distinguisher",
+  "proof_type": "prove",
+  "explanation": "Adaptive full-message PMAC evaluation by one mask-sampling inner-oracle machine."
+}

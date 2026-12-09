@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDTerminalMachine",
+  "title": "Complete four-channel native terminal-state wrapper",
+  "description": "The returned word contains the final phase, all slots, the rest of the transcript stream and the chronological commitment/challenge list.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

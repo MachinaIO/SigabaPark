@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisKeyedIntegrity",
+  "title": "Galois Keyed Integrity",
+  "description": "Instantiate the integrity observer with the fixed-length Foundations PRF evaluator and a uniformly sampled key.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

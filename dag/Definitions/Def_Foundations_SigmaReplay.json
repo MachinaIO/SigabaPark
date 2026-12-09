@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplay",
+  "title": "SigmaReplay",
+  "description": "Expected replay counts and the global timeout bound for multi-extraction.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

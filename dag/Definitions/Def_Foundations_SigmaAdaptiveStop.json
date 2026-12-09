@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveStop",
+  "title": "The selected transition count is the first prefix reaching the marked verifier query",
+  "description": "The selected transition count is the first prefix reaching the marked verifier query.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

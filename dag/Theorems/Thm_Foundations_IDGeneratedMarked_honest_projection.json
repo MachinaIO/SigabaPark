@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDGeneratedMarked.honest_projection",
+  "title": "A marked-slot adversary independent of the generated verification key",
+  "statement": "A single runtime machine reads the ordinary challenger's public game input. The selected slot and adversary output have their original joint distribution after honest key generation."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ShamirRoot",
+  "title": "Signed Shamir extraction for nontrivial exponents",
+  "description": "A sequential assembly of compiled tape machines evaluates a Bezout root in the unit group without knowing the factorization or group order.",
+  "tags": [
+    "foundations",
+    "number-theory",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.deterministic_schedule_row_vector",
+  "title": "Deterministic schedule row vector",
+  "statement": "On each nonvanishing schedule, every physical row evaluation has the prescribed point and nonce in the original order."
+}

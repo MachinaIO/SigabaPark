@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PolynomialDBDHGame",
+  "title": "Selective polynomial feature encryption game",
+  "description": "Adaptive functional key extraction and challenge conversion for target-group linear functional encryption.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

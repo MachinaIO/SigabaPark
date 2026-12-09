@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.bounded_stopped_dispatch",
+  "proof_type": "prove",
+  "explanation": "All adaptive stopped dispatch branches preserve the reference trace up to the stated bounded sampling loss."
+}

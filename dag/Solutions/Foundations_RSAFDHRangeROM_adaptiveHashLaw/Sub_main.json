@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHRangeROM.adaptiveHashLaw",
+  "proof_type": "prove",
+  "explanation": "Any randomized adaptive hash client restricted to a finite encoded domain has the same output law under the shared lazy random oracle as under an eager restricted RSA root table. The table returns the little-endian rank of each public RSA image with exactly zero statistical loss."
+}

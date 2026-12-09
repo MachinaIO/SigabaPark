@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.deterministic_schedule_row_vector",
+  "proof_type": "prove",
+  "explanation": "On each nonvanishing schedule, every physical row evaluation has the prescribed point and nonce in the original order."
+}

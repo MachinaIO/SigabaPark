@@ -1,0 +1,1 @@
+{"name": "Foundations_ClockDecision", "title": "TOTP replay and candidate decision with state output", "description": "One tape machine reads retained replay records, the concatenated PRF outputs, the current slot, and the proposed token. It emits the decision and complete resulting replay state.", "tags": ["foundations", "identification"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupedKernel.denied_direction", "proof_type": "prove", "explanation": "Elimination on the runtime-selected owner rows returns a direction invisible to that coalition."}

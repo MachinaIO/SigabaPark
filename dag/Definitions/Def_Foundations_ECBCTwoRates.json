@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ECBCTwoRates",
+  "title": "Separating the two independent primitive advantages of truncated ECBC",
+  "description": "Separating the two independent primitive advantages of truncated ECBC.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

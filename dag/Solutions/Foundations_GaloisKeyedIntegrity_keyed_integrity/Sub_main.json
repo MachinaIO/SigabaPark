@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisKeyedIntegrity.keyed_integrity",
+  "proof_type": "prove",
+  "explanation": "Instantiate the integrity observer with the fixed-length Foundations PRF evaluator and a uniformly sampled key."
+}

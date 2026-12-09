@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreCacheExecution.freshChallenge", "proof_type": "prove", "explanation": "The first-cache miss execution samples a fresh native challenge, installs its word and ordinal, and updates the ledger."}

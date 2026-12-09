@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACQuadraticFibre.quadratic_seed_bound",
+  "title": "Quadratic CMAC mask fibres",
+  "statement": "For every positive block width, each value of any monic quadratic combination of the doubling schedule has at most four seed preimages."
+}

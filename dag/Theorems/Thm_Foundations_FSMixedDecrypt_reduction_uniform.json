@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSMixedDecrypt.reduction_uniform",
+  "title": "Mixed signed ElGamal batch continuation on retained ROM replay records",
+  "statement": "The public continuation parses the submitted list in order and performs verification in the shared random oracle. It rejects malformed and invalid proofs, handles the identity without extraction, and searches the retained forks by address and original challenge for every other accepted ciphertext."
+}

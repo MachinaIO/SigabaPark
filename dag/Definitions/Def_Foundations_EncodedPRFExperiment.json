@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFExperiment",
+  "title": "Real and ideal machine laws under input encodings",
+  "description": "Forwarding an embedding through compatible partial parsers preserves the real experiment and uniform ideal function experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenGraphCipher",
+  "title": "Boneh Boyen Graph Cipher",
+  "description": "A common native cipher client realizes both selective graph-domain uniform-key endpoint probabilities.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

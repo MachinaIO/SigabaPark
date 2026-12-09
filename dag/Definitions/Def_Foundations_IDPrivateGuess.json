@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateGuess",
+  "title": "Unrestricted repeated impersonation reduces to one ordinary verifier",
+  "description": "Boneh\u2013Shoup, Lemma 19.6. For every positive number of concurrent verifiers, one native four-channel adversary achieves the repeated success probability divided by that number. Its uniform cost includes every private register.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

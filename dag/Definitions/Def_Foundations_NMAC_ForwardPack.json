@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardPack", "title": "Packing the host request after the keyed cascade", "description": "Produces the bounded host request and stores the selected key after the cascade evaluation.", "tags": ["foundations", "prf", "nmac", "machine"]}

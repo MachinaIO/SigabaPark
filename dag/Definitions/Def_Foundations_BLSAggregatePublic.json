@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregatePublic",
+  "title": "Refinement of the aggregate forger oracle bank",
+  "description": "On every raw request the native signing, message hashing and possession services implement the adaptive shared-state game, including the reply, signing quota and resulting dictionary.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

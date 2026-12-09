@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagCPA.cpa_simulator",
+  "proof_type": "prove",
+  "explanation": "Signing both sides locally and forwarding their tagged plaintexts realizes the complete chosen-plaintext experiment for either challenge bit using at most the source machine clock in host queries."
+}

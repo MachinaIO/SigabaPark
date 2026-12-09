@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorReduction.native_cost",
+  "title": "Verification Selector Reduction native cost",
+  "statement": "The time and description cost of the compiled machine is bounded by the stated explicit compiler factors."
+}

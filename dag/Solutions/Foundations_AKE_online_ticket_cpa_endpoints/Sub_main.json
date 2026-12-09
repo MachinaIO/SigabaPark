@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ticket_cpa_endpoints",
+  "proof_type": "prove",
+  "explanation": "Online ticket cpa endpoints using the underlying AKETicketCPA theorem."
+}

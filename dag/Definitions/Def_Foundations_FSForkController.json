@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSForkController",
+  "title": "Physical second-pass controller for Fiat–Shamir signature forking in the ROM",
+  "description": "The first pass returns an index and its payload. The controller splices the two packed vectors at that run-time index, restores the same private state for the second pass, and preserves both original vectors and the first result for extraction.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

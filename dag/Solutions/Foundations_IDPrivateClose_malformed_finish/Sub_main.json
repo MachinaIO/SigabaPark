@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateClose.malformed_finish",
+  "proof_type": "prove",
+  "explanation": "The ordinary verifier checks the canonical zero handle. A malformed finish preserves a live private register, while every successful lookup retires it."
+}

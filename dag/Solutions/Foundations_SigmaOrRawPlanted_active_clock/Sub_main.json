@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawPlanted.active_clock",
+  "proof_type": "prove",
+  "explanation": "The complete five-channel machine uses the actual OR commit and respond primitives with uniform cost."
+}

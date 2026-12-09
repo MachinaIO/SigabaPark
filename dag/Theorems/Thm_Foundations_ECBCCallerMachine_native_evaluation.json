@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCCallerMachine.native_evaluation",
+  "title": "Padded and truncated two-key ECBC with a serialized key argument",
+  "statement": "Padded and truncated two-key ECBC with a serialized key argument."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_Final", "title": "NMAC (Theorem 6.7): the node statement from the uniform statement", "description": "NMAC.secure_node_of: the statement of Foundations.NMAC.secure (constants after kappa, n, l, fpad) follows from the uniform statement of Foundations.NMAC.secure_uniform (constants before every parameter).", "tags": ["foundations", "prf", "nmac"]}

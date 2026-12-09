@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPRF.terminal_observer",
+  "title": "Sealed-tag terminal PRF observer",
+  "statement": "The adaptive observer runs the original adversary on its input and looks up the final chosen IV with at most one extra primitive query."
+}

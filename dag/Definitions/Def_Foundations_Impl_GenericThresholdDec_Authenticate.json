@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_Authenticate", "title": "Validate the associated data on a base decryption result", "description": "Validate the associated data on a base decryption result. Includes untag_true, shape, run_machine.", "tags": ["foundations", "threshold", "machine"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FreshNonceHybrid.derived_key_game",
+  "title": "Fresh-key hybrid for nonce-derived encryption",
+  "statement": "For an interactive adversary using the fresh-nonce interface, using a random function from nonces to keys gives exactly the full joint distribution of independently keyed encryptions, for any supplied cipher implementation."
+}

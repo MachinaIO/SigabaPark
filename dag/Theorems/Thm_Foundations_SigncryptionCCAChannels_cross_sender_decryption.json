@@ -1,0 +1,1 @@
+{"name": "Foundations.SigncryptionCCAChannels.cross_sender_decryption", "title": "Cross sender decryption", "statement": "Encrypt-then-sign confidentiality over the ordinary two-channel CCA oracle"}

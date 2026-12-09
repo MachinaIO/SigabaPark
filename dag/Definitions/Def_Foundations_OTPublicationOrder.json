@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTPublicationOrder",
+  "title": "Bounded field reordering for disclosed keys",
+  "description": "Move the unopened ciphertext after the disclosed fixed-width item keys. The adapter reads one frame, transfers an exactly determined key prefix, and leaves the remaining ciphertext ordering unchanged.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

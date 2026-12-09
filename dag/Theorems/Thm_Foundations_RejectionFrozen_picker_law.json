@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RejectionFrozen.picker_law",
+  "title": "Full-run law of the frozen CI relay",
+  "statement": "For every source program and host, running to completion gives the stopped program\u2019s joint distribution of the selected ciphertext and host state."
+}

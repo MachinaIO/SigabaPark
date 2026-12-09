@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFPadForward",
+  "title": "Clean tape program for 10-star padding",
+  "description": "Preserves the query word and writes canonical next-block padding on the encoder output tape.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

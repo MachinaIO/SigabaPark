@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedAdaptiveSecurity", "title": "Adaptive randomized-digest signature security with a native target game", "description": "Bounded fresh-message forgery against randomized digest signing pays one base-signature forgery term and Q times success in the native TCR game.", "tags": ["foundations", "cryptography", "signatures"]}

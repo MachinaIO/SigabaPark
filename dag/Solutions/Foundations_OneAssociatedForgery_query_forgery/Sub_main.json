@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedForgery.query_forgery",
+  "proof_type": "prove",
+  "explanation": "Compare a fresh, domain-admitted decryption query with the MAC verification experiment on the same message and tag."
+}

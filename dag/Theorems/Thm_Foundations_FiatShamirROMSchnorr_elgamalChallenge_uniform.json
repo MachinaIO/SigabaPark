@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMSchnorr.elgamalChallenge_uniform",
+  "title": "Simulated proof for the signed ElGamal challenge ciphertext",
+  "statement": "Given a shared table of length L, simulating the Schnorr proof for the challenge costs at most L times the explicit nonce atom bound plus the finite-coin transcript error. The label binds the public key and both ciphertext components. This proves the challenge-programming hybrid of Theorem 19.25."
+}

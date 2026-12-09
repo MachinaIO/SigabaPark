@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCMixedRouter.candidate_parser",
+  "title": "Bounded-length native forgery parser",
+  "statement": "An accepted terminal word supplies exactly two framed strings with the stated message and tag length limits."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPaddedRounds.fixed_width_rounds",
+  "proof_type": "prove",
+  "explanation": "Two fixed-count iterations over padded buffers agree with first-pivot elimination and reverse substitution, including inconsistent matrices."
+}

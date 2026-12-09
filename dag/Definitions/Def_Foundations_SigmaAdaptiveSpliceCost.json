@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveSpliceCost",
+  "title": "Polynomial clock for the queue splicer",
+  "description": "Polynomial clock for the queue splicer.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

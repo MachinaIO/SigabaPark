@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MaskedLastPrefix",
+  "title": "Final-block masking for randomized prefix encoding",
+  "description": "Any two distinct nonempty messages have prefix-comparable masked encodings with probability at most one divided by the alphabet size.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

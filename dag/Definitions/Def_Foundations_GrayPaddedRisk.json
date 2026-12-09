@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayPaddedRisk",
+  "title": "Padded-final checksum collision in the independent-port hybrid",
+  "description": "A sentinel for the seed address gives a concrete bound on the probability of an adaptive padded-final zero checksum, via equality of complete transcript atoms off the augmented collision event.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

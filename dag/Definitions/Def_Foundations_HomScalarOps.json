@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarOps",
+  "title": "HomScalarOps",
+  "description": "Encoded honest operations for homomorphism Sigma protocols.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

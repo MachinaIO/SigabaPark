@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HashPrediction",
+  "title": "Offset hashing and one-time authentication games",
+  "description": "A uniform independent residue masks a DUF digest. One-time hash authentication uses pair freshness and allows zero signing queries.",
+  "tags": [
+    "foundations",
+    "universal-hashing",
+    "mac"
+  ]
+}

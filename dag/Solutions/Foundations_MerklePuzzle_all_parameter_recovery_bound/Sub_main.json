@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.all_parameter_recovery_bound",
+  "proof_type": "prove",
+  "explanation": "Bounds the full experiment for every finite parameter choice and query count, including saturated budgets, using an explicit recovery bound clamped by one."
+}

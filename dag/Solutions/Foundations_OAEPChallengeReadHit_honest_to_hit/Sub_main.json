@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPChallengeReadHit.honest_to_hit", "proof_type": "prove", "explanation": "For arbitrary prechallenge state and adaptive continuation, replacing the honest challenge by a fresh masked word with no programming costs the old-table collision probability and the two-address read probability in the unprogrammed continuation."}

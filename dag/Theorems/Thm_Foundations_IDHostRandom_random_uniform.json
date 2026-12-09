@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDHostRandom.random_uniform",
+  "title": "Uniform randomized scheduler cost",
+  "statement": "A randomized closed scheduler invoking the extractor on the common public input."
+}

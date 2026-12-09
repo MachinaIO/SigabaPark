@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaParsedReplay",
+  "title": "Read nominations and response records from the source and drive the adaptive replay queue",
+  "description": "Read nominations and response records from the source and drive the adaptive replay queue.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

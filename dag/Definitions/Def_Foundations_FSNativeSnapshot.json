@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSNativeSnapshot",
+  "title": "Native PTM configuration and remaining clock at an external query",
+  "description": "A paused machine stores the native multitape configuration, pending channel, destination state and remaining clock. Supplying a reply performs the original receive transition and resumes at that clock. An arbitrary final verifier computation can be appended after adversary termination.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

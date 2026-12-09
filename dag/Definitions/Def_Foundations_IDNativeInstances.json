@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNativeInstances",
+  "title": "IDNativeInstances",
+  "description": "Direct, Schnorr and RSA instantiations of the native named-verifier game.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

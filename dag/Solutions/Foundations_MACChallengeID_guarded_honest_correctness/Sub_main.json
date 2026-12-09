@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.guarded_honest_correctness",
+  "proof_type": "prove",
+  "explanation": "Honest correctness of the guarded implementations used by the native reductions."
+}

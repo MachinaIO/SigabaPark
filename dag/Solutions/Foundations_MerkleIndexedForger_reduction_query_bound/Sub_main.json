@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleIndexedForger.reduction_query_bound", "proof_type": "prove", "explanation": "An indexed-signature attacker with its own slot sampler, transcript recorder, first-unissued-edge extraction and distinct-index cache."}

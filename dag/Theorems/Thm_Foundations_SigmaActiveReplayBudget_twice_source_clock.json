@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveReplayBudget.twice_source_clock",
+  "title": "Source-transition budget for the planted active reduction",
+  "statement": "A successful snapshot stores a suffix of the very same private tape. Probing and two continuations together consume at most twice the original source clock; this counts transitions of the original adversary."
+}

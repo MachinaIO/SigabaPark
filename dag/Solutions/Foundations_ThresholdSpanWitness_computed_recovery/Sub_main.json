@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanWitness.computed_recovery",
+  "proof_type": "prove",
+  "explanation": "Elimination computes coefficients from a qualified coalition matrix and the recovery tape using those coefficients recovers every shared secret."
+}

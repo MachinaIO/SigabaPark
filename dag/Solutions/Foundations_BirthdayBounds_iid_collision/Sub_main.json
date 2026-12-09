@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BirthdayBounds.iid_collision",
+  "proof_type": "prove",
+  "explanation": "Collision lower bounds for arbitrary independent identically distributed draws (Corollary B.2)."
+}

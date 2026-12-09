@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalPacket.checkedVerification",
+  "title": "Native RSA-FDH verification after packet validation",
+  "statement": "The bounded verifier checks every field width before accepting a runtime residue whose public power equals the one-based digest."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BatchMembership.size",
+  "title": "Multipoint membership proof size",
+  "statement": "Boneh\u2013Shoup Theorem 8.7. For r selected positions among 2^h leaves, the witness reconstructs the stored root and contains at most r log2(2^h/r) digests of t bits each."
+}

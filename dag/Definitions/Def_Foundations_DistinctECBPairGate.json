@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DistinctECBPairGate",
+  "title": "Checking both distinct-block challenge messages on tape",
+  "description": "Checking both distinct-block challenge messages on tape.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

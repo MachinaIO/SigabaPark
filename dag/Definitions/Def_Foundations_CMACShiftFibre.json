@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACShiftFibre",
+  "title": "At most two preimages for the XOR of a block with its CMAC double",
+  "description": "At most two preimages for the XOR of a block with its CMAC double.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

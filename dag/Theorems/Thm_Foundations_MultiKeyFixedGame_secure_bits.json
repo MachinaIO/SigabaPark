@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyFixedGame.secure_bits",
+  "title": "Uniform concrete multi-key security",
+  "statement": "The field and clock losses enter as explicit natural numbers in the bit inequality. The statement includes zero-query adversaries."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrFork",
+  "title": "OR fork extraction",
+  "description": "Compute the two right shares and run the branch extractor whose challenges differ.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

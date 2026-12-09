@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayLoop.bounded_scheduler",
+  "title": "Bounded scheduler",
+  "statement": "One global replay clock over the entire queue, with an exact law for state-dependent randomized replay."
+}

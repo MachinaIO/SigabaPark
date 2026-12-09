@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FreshNonceHybrid",
+  "title": "Sampling keys on fresh nonces",
+  "description": "An arbitrary adaptive program sees the same outputs and accepted nonce history from an eager random function table and independent keys sampled at first acceptance.",
+  "tags": [
+    "foundations",
+    "ecb"
+  ]
+}

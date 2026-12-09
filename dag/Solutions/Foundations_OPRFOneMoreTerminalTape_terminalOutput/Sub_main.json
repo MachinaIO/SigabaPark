@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreTerminalTape.terminalOutput", "proof_type": "prove", "explanation": "Decoding the clocked terminal tape output yields the one-more target candidates jointly with the challenge and solve ledger."}

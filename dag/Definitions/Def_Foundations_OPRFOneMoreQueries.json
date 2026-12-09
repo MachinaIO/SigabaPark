@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFOneMoreQueries","title":"One-more DH query budget of the adaptive OPRF reduction","description":"The total number of target challenge and solve queries is at most the receiver's external request budget, even with arbitrary private coin branching.","tags":["foundations","oprf","random-oracle"]}

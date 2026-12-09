@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.compiled_selective_kdf_ticket",
+  "proof_type": "prove",
+  "explanation": "The native KDF challenge passes through an explicit pair-checking and filtering machine into the adaptive selective IBE experiment with exact accepted mass."
+}

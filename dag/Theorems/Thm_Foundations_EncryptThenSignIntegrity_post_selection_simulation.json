@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptThenSignIntegrity.post_selection_simulation", "title": "Projection of the sender signature log yields exactly the encrypt-then-sign ciphertext integrity transcript after identity selection", "statement": "Projection of the sender signature log yields exactly the encrypt-then-sign ciphertext integrity transcript after identity selection."}

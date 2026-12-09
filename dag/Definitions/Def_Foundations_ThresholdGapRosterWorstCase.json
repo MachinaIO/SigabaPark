@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdGapRosterWorstCase",
+  "title": "Gap Roster Worst Case",
+  "description": "A guarantee on every fixed full-threshold coalition forces an exponential number of advance guesses for any constant success probability.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

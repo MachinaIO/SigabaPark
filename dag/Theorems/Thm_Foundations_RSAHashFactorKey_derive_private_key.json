@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashFactorKey.derive_private_key",
+  "title": "Runtime prime factors yield the RSA private exponent",
+  "statement": "An explicitly compiled finalizer on the two runtime prime words computes the private exponent and emits its RSA keypair with a uniform polynomial machine bound."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineNonce",
+  "title": "Nonce repetitions in the complete adaptive OnlineTTP experiment",
+  "description": "Each honest initiator start and each responder's first well-formed incoming flight contributes exactly one fresh nonce. TTP requests, retries, and aborted or completed sessions contribute none. The birthday bound applies jointly across the two roles in both key experiments.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

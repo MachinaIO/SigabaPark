@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQChecked.adversarial_verification",
+  "title": "Adversarial verification",
+  "statement": "Total GQ verification on arbitrary strings, checking all field lengths, three unit memberships, the challenge range and the verification equation."
+}

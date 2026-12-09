@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ComposePairPrinter",
+  "title": "Pair-printer adversary for hash-then-PRF",
+  "description": "The actual two-message UHF experiment agrees with the typed pair collision probability.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

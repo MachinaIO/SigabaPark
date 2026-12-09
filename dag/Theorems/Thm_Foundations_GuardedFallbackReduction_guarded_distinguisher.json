@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedFallbackReduction.guarded_distinguisher",
+  "title": "Guarded Fallback Reduction guarded distinguisher",
+  "statement": "An explicit one-oracle machine runs the original adaptive caller at its supplied input and outputs the selected fallback bit exactly on a stopped journal."
+}

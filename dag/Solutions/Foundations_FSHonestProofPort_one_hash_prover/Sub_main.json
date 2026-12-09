@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSHonestProofPort.one_hash_prover",
+  "proof_type": "prove",
+  "explanation": "Apply the verified complete lemma to the specified inputs."
+}

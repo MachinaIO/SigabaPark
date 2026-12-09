@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinGuessClock",
+  "title": "Native adaptive ROM guess and its clock budget",
+  "description": "In the native adaptive privacy game each transcript with a selected target has exactly reciprocal-clock-budget mass after checking an independent first-lookup index. The protected native privacy event probability scales by exactly the reciprocal of the first-lookup index budget for all events requiring a legal selected target.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

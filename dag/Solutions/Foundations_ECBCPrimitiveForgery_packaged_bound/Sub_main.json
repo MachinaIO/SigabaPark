@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ECBCPrimitiveForgery.packaged_bound",
+  "proof_type": "prove",
+  "explanation": "The padded, truncated native ECBC package has fixed-length strong-forgery probability bounded by the two primitive advantages, plus CBC collisions and one truncated-tag guess."
+}

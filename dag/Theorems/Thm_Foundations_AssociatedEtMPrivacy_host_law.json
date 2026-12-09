@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AssociatedEtMPrivacy.host_law",
+  "title": "Exact adaptive CPA host law for nonce-based encrypt-then-MAC",
+  "statement": "The nonce-based privacy experiment is reproduced by issuing its underlying cipher query and tagging the ciphertext and associated data. The output and the nonce history agree exactly for every adaptive machine and both challenge bits."
+}

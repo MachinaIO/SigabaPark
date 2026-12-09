@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAdaptiveProbeCost.prefix_uniform",
+  "proof_type": "prove",
+  "explanation": "The native stopping-position probe has uniform polynomial cost."
+}

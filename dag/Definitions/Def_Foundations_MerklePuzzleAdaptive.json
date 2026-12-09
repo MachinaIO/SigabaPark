@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MerklePuzzleAdaptive",
+  "title": "Merkle-puzzle transcripts with adaptive bidirectional ideal-cipher access",
+  "description": "Model the complete published transcript, arbitrarily adaptive ideal-cipher requests and all their responses. Relabeling any unqueried cipher keys preserves a fixed transcript.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

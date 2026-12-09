@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_seven_channel_cipher_hybrid",
+  "proof_type": "prove",
+  "explanation": "Ttp seven channel cipher hybrid using the underlying AKEOnlineCipherHybrid theorem."
+}

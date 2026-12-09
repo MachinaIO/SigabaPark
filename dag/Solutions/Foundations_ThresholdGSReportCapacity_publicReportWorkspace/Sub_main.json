@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSReportCapacity.publicReportWorkspace", "proof_type": "prove", "explanation": "A reused physical prover produces the full ordered report vector with a public workspace linear in the number of servers."}

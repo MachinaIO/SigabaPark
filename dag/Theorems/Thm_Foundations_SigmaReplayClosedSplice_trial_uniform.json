@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayClosedSplice.trial_uniform",
+  "title": "Native fresh-challenge replay with frozen coins",
+  "statement": "One uniform polynomial bounds the full clock of the trial, including the supplied backend. Its two tapes share every challenge outside the replaced slot."
+}

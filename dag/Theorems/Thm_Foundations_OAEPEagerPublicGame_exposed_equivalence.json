@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPEagerPublicGame.exposed_equivalence", "title": "Adaptive exposed OAEP+ public decryption", "statement": "Substitution of trapdoor-free search for exposed inverse decryption preserves the entire eager execution with a fixed raw oracle."}

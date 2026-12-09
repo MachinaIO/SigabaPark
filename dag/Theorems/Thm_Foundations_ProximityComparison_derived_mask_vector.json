@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityComparison.derived_mask_vector",
+  "title": "Computational security of a fresh vector of PRF-derived mask pairs",
+  "statement": "For any public injective label schedule and any observing machine, one shared PRF seed yields a vector of encoded field-mask pairs indistinguishable from independent uniform pairs. The loss includes the compiled conversion cost and the sum of the exact modulo remainder bounds."
+}

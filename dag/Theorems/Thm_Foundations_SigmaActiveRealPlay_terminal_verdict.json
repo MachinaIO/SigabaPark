@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveRealPlay.terminal_verdict",
+  "title": "Coupling the original native win bit to public challenge replay",
+  "statement": "Every continuation uses the same exact machine configuration and private bits. The verifier may normalize the commitment when it builds its private state."
+}

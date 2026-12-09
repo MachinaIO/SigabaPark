@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorReduction.selected_output",
+  "title": "Verification Selector Reduction selected output",
+  "statement": "The signing-only machine returns the selected candidate with the same genuine signing history."
+}

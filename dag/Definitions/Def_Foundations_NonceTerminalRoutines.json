@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceTerminalRoutines",
+  "title": "Forwarding and output-processing routines",
+  "description": "Give the two concrete tape routines and their step laws for preserving one active host channel while transforming the final output.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

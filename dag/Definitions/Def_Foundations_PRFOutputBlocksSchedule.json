@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PRFOutputBlocksSchedule",
+  "title": "Compiled forwarding handler for fixed PRF queries",
+  "description": "A sequence of tape programs installs the literal public questions, calls the host oracle on a single channel, and appends each answer block on tape. Includes the run invariant and the exact oracle program law.",
+  "tags": [
+    "foundations",
+    "prf",
+    "machines"
+  ]
+}

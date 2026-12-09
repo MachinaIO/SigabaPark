@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MerklePuzzle.honest_queries",
+  "proof_type": "prove",
+  "explanation": "Alice uses exactly three forward cipher queries per public puzzle. Bob checks every key and makes two further inverse queries precisely on success."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedHostGate.parse_before_exchange",
+  "title": "Admit raw two-port requests before the local operation",
+  "statement": "The physical router binds its request flag to the canonical parser and preserves the replay state."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityTranscriptSecurity.server_privacy",
+  "title": "Complete server transcript for the binary PRF comparison protocol",
+  "statement": "For every clocked observer, simulating the repeated comparison costs one explicit affine transformation after the PRF-to-PRG reduction. Each two-half mask incurs two modular conversion errors per round. The simulator is independent of both input vectors and uses the same independent multiplier law."
+}

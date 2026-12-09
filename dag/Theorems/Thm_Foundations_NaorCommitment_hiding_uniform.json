@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NaorCommitment.hiding_uniform",
+  "title": "Naor hiding reduces to standard PRG security with an explicit uniform loss",
+  "statement": "For every realization of the Naor laws, the two adaptive commitment games are indistinguishable at sec bits under the indicated PRG budget."
+}

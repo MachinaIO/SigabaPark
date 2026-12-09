@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSPairFormat","title":"Bounded two-frame admission for BLS wire messages","description":"The fixed tape program accepts exactly a canonical encoding of two words within the byte limit and rejects truncated, overlong and noncanonical inputs.","tags":["foundations","signature","machine"]}

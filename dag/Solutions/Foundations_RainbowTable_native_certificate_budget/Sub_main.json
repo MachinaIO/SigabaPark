@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RainbowTable.native_certificate_budget",
+  "proof_type": "prove",
+  "explanation": "Charges both words of every retained row, the verifier description once, and verifier time per candidate. Bounds the cost even when queried endpoints or stored endpoints repeat."
+}

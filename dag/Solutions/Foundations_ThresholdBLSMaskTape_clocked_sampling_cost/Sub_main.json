@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSMaskTape.clocked_sampling_cost", "proof_type": "prove", "explanation": "The sampler has one polynomial clock bound in scalar width, attempts, coordinates and continuation cost."}

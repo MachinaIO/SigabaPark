@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateDriverLemmas",
+  "title": "Aggregate driver execution at a sampled state and equality of dictionary oracles",
+  "description": "Aggregate driver execution at a sampled state and equality of dictionary oracles.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

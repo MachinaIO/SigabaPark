@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinBoundedPorts",
+  "title": "Boneh Franklin Bounded Ports",
+  "description": "Bounded private residue draws retain a quantified fraction of every terminal output and state in the adaptive three-port simulation.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

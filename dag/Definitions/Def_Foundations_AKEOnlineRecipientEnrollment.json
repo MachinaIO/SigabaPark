@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineRecipientEnrollment",
+  "title": "Presampling the selected OnlineTTP recipient encryption key",
+  "description": "The selected honest registration consumes a presampled encryption key with the genuine enrollment law. At each skipped enrollment its independent uniform law can be commuted past the registration. Inserting the key establishes the selected recipient slot invariant.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

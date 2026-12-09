@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHNativeSecurity.theorem13_3",
+  "title": "Boneh\u2013Shoup Theorem 13.3 in the random-oracle model",
+  "statement": "For the native full-domain hash signature from a fixed-width trapdoor permutation, the explicit bounded-cache inverter loses a factor of at most the forger clock plus one, or the ceiling binary logarithm of that factor in security bits, at uniform total reduction cost."
+}

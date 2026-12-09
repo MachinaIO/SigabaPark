@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCMaskHost",
+  "title": "Reduction of nonce masking to the native PRF game",
+  "description": "Reduction of nonce masking to the native PRF game.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

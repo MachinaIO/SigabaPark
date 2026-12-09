@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_forgery_sampling",
+  "proof_type": "prove",
+  "explanation": "Native strong-forgery probability is bounded by the ideal signing game with multiplicative sampling loss raised to the query cap."
+}

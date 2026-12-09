@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyAdaptiveTape",
+  "title": "Exchange handler with a private query schedule",
+  "description": "Exchange handler with a private query schedule.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

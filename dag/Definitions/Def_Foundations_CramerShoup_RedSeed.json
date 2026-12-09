@@ -1,0 +1,6 @@
+{
+  "name": "Foundations_CramerShoup_RedSeed",
+  "title": "Independent tape initialization for the Cramer–Shoup KDF and cipher wrappers",
+  "description": "Explicit polynomial-cost machines retain the secret hash key and six secret exponents, sample the line exponent and challenge coordinates, and preserve the KDF challenge input.",
+  "tags": ["foundations", "cramer-shoup", "reductions"]
+}

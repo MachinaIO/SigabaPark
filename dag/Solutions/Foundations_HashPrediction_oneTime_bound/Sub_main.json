@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashPrediction.oneTime_bound",
+  "proof_type": "prove",
+  "explanation": "The forgery probability is at most epsilon for every mixture of zero- or one-query strategies on a domain with at least two messages."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SignatureExchangeDriver.stateful_execution", "proof_type": "prove", "explanation": "Adaptive tape driver for a sampled signing request and a private continuation"}

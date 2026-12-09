@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelSampledPorts",
+  "title": "Compiled one-port PMAC caller with private mask and persistent outer cache",
+  "description": "The compiled three-port tape machine samples the private mask once and runs any one-port caller. The canonical packet reply and its composition with the native lazy cache agree with the whole-message PMAC experiment.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

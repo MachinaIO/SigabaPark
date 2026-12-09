@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectPublicViews",
+  "title": "Public views for the direct-game reduction",
+  "description": "A direct attacker can invoke only the original verifier. Its repeated-game embedding uses an auxiliary prover with constant messages. This makes all auxiliary conversations publicly samplable without an HVZK hypothesis.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

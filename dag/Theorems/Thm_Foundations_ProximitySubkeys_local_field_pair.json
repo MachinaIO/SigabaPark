@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximitySubkeys.local_field_pair",
+  "title": "Local counter-specific derivation of both field masks",
+  "statement": "Unpacking the collected replies at indices 2i and 2i+1 gives exactly the modular values of the two halves of the reply at the i-th counter."
+}

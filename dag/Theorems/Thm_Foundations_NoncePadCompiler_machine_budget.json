@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadCompiler.machine_budget",
+  "title": "A native nonce-pad reduction for adversaries querying nonce and message together",
+  "statement": "A native nonce-pad reduction for adversaries querying nonce and message together."
+}

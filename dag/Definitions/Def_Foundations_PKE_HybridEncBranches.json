@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridEncBranches",
+  "title": "Local and forwarded PKE encryption branches",
+  "description": "The local branch runs the encryption machine and the forwarded branch queries the host. Both execute the same serialized update and expose the ciphertext on the answer tape.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

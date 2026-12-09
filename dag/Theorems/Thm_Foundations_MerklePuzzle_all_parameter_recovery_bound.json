@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.all_parameter_recovery_bound",
+  "title": "Full recovery for arbitrary query budgets",
+  "statement": "Bounds the full experiment for every finite parameter choice and query count, including saturated budgets, using an explicit recovery bound clamped by one."
+}

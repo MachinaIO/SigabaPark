@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ReceiverDHReduction.bits",
+  "title": "Uniform receiver-channel DH reduction",
+  "statement": "The interactive DH assumption for the static ROM signcryption reduction implies the receiver-only assumption at a loss of three bits. The machine preserves the clock and its description-inclusive cost grows by at most five."
+}

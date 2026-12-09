@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapMultiOpening.adaptive_multichallenge_privacy", "proof_type": "prove", "explanation": "Interleaved adaptive under-threshold reveals of independently shared challenge secrets have identical joint transcripts for any two secret vectors."}

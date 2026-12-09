@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHAdaptiveTableSplit.independentCoordinates",
+  "proof_type": "prove",
+  "explanation": "In the full ROM forgery game, auxiliary public coordinates may be sampled independently before the signing coordinates while preserving all generated-key and adaptive query correlations."
+}

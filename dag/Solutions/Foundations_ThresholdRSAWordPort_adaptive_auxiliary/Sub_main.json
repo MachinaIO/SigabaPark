@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAWordPort.adaptive_auxiliary", "proof_type": "prove", "explanation": "The complete adaptive word reduction on one ordinary host simulates the full auxiliary channel with loss at most clock times n over the coin space."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDNormalHost",
+  "title": "IDNormalHost",
+  "description": "Exact four-channel repeated identification normalization for every native attacker.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

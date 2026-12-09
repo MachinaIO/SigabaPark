@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaAndCost.implementation_uniform",
+  "title": "Implementation uniform",
+  "statement": "The sum of the five AND machine costs has one fixed polynomial bound in the two component implementations and field widths."
+}

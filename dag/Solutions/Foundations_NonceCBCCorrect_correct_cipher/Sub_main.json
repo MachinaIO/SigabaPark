@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCBCCorrect.correct_cipher",
+  "proof_type": "prove",
+  "explanation": "Decryption recovers each legal whole-block plaintext for every key and nonce."
+}

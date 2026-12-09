@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisRoundExchange.data_port",
+  "title": "Compile the adaptive GCM encryption transaction",
+  "statement": "A native word routine forwards runtime counter addresses, encrypts and authenticates the payload, and retains the private hash key."
+}

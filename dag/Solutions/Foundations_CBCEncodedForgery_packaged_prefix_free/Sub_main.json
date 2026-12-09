@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCEncodedForgery.packaged_prefix_free",
+  "proof_type": "prove",
+  "explanation": "Strong forgery of packaged, prefix-free encoded CBC-MAC against the underlying block PRF."
+}

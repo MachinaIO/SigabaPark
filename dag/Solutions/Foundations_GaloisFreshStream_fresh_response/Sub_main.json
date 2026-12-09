@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisFreshStream.fresh_response",
+  "proof_type": "prove",
+  "explanation": "Prove exact uniformity of the visible response for a fixed nonce row with nonwrapping payload counters, including partial final blocks."
+}

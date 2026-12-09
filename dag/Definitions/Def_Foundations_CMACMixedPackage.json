@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACMixedPackage",
+  "title": "The strong forgery experiment of the actual bounded mixed-length CMAC implementation equals the corresponding single-key tag-table game",
+  "description": "The strong forgery experiment of the actual bounded mixed-length CMAC implementation equals the corresponding single-key tag-table game.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

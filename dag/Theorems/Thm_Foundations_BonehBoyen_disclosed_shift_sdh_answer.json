@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.disclosed_shift_sdh_answer",
+  "title": "Disclosed shift sdh answer",
+  "statement": "A message disclosing the shifted master exponent yields an accepted answer using only its field encoding."
+}

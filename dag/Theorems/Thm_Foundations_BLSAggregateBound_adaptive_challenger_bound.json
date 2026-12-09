@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateBound.adaptive_challenger_bound",
+  "title": "Adaptive aggregate BLS security on co-CDH",
+  "statement": "For either aggregate scheme and N below the certified prime order, the probability of an eligible forgery by any adaptive machine is bounded by 2.72(Q+1) times the certified co-CDH success of the reference solver using the public transfer machine."
+}

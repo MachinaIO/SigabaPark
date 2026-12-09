@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GeneralLamport.compressed_oneTime_secure", "proof_type": "prove", "explanation": "For a family of finite one-time games, polynomial position count and negligible advantages of the explicit one-way inverter and PRF distinguisher imply negligible forgery probability."}

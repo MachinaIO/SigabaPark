@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFDHSenderView","title":"Joint OPRF2 sender and receiver transcript simulation","description":"Exact joint law for the sender view and receiver group output with an arbitrary malicious response kernel and an explicit identity test for OPRF1.","tags":["foundations","oprf","random-oracle"]}

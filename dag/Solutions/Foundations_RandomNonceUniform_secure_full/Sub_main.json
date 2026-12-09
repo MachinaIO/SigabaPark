@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RandomNonceUniform.secure_full",
+  "proof_type": "prove",
+  "explanation": "Theorem 5.2 for every native CPA adversary under explicit bounds on the nonce space and the security bits of both inputs."
+}

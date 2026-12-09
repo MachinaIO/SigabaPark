@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisConcreteField",
+  "title": "Galois Concrete Field",
+  "description": "Prove irreducibility of the binary GHASH pentanomial and construct the field and its 128-bit coordinate bijection.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

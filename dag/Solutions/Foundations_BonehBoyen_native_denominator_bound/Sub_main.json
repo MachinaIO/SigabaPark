@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.native_denominator_bound",
+  "proof_type": "prove",
+  "explanation": "Presampled denominator slots bound adaptive strong forgery with explicit finite sampling loss."
+}

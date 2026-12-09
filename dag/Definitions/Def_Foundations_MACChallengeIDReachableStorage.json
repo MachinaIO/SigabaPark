@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDReachableStorage",
+  "title": "MACChallenge IDReachable Storage",
+  "description": "Bound the actual signing transcript during an adaptive run by the signer clock and the identification adversary clock.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

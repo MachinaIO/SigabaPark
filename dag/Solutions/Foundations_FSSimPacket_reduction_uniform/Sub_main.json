@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSimPacket.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The tape draws the challenge itself and invokes the protocol's actual simulator on the public statement. Its output retains the challenge next to the raw simulator response, including when the implementation returns malformed data."
+}

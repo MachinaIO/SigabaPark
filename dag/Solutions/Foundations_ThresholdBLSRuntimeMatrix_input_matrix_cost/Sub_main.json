@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSRuntimeMatrix.input_matrix_cost", "proof_type": "prove", "explanation": "Bound evaluation of an arbitrary input matrix in the bit width and its public dimensions."}

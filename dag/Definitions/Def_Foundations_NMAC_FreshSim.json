@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_FreshSim", "title": "A polynomial-cost simulation of the NMAC fresh-answer game", "description": "The simulation returns the encoded ordered query list needed by the pair selector. The virtual input and the serialized initial oracle state can be chosen independently.", "tags": ["foundations", "prf", "nmac", "machine"]}

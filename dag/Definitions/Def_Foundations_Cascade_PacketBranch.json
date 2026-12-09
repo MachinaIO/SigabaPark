@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PacketBranch","title":"Bounded selection of randomized packet subroutines","description":"Composes two closed subroutines on distinct encoded arguments and returns the selected output distribution.","tags":["foundations","cascade","machines"]}

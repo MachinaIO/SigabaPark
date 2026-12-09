@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineTicketOrigin",
+  "title": "Fresh ticket submissions at the OnlineTTP delivery interface",
+  "description": "Both waiting roles pass the submitted ciphertext and tag to the MAC checker. For a fresh pair the mass of supported completions on the actual delivery step is bounded by terminal verification in the recipient's MAC game. The journal is the recipient's signing history.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

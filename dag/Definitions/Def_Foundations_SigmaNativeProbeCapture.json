@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaNativeProbeCapture",
+  "title": "Capture the impersonation configuration and unused coins of the probing machine",
+  "description": "Capture the impersonation configuration and unused coins of the probing machine.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

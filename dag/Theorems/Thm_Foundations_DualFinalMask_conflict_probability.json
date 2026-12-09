@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DualFinalMask.conflict_probability",
+  "title": "CMAC two-class final-block mask bound",
+  "statement": "Independent masks for full and padded last blocks bound every distinct pair\u2019s prefix-conflict probability by the inverse alphabet size."
+}

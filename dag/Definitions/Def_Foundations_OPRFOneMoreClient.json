@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFOneMoreClient","title":"Adaptive challenge-and-solve simulation of the DH OPRFs","description":"An explicit interactive reduction interleaves fresh DH requests, solve calls and local second-hash samples. Its target execution equals the indexed receiver transcript for every adaptive query tree.","tags":["foundations","oprf","random-oracle"]}

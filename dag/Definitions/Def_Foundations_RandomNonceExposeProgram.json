@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceExposeProgram",
+  "title": "Exact oracle semantics of the nonce publication machine",
+  "description": "Exact oracle semantics of the nonce publication machine.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

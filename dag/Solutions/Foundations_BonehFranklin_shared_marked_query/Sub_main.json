@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.shared_marked_query",
+  "proof_type": "prove",
+  "explanation": "A public query for a programmed identity returns the same special base point and records the lookup."
+}

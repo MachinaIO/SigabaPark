@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportVerifyLaw",
+  "title": "Fixed-width canonical verification for arbitrary ordered Lamport subtuples and a padding equivalence valid on malformed bit strings",
+  "description": "Fixed-width canonical verification for arbitrary ordered Lamport subtuples and a padding equivalence valid on malformed bit strings.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSBitPlan.concrete_plan", "proof_type": "prove", "explanation": "Bitwise ElGamal encryption of Shamir shares supplies witnesses for all public bit and Feldman consistency statements."}

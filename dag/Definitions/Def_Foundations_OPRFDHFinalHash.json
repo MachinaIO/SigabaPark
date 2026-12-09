@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFDHFinalHash","title":"Joint sender-view and final-output privacy of OPRF2","description":"An arbitrary malicious sender's cached second-hash coordinates change the independent-random-error simulation by at most Q divided by the number of nonzero exponents.","tags":["foundations","oprf","random-oracle"]}

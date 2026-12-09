@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagSelection.index_bound",
+  "proof_type": "prove",
+  "explanation": "Partition the score by the chronological first occurrence, commute a finite sum with expectation, and choose the largest index score."
+}

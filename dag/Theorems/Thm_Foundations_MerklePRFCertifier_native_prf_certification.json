@@ -1,0 +1,1 @@
+{"name": "Foundations.MerklePRFCertifier.native_prf_certification", "title": "Native prf certification", "statement": "Signing a random Merkle path from the PRF oracle's actual replies"}

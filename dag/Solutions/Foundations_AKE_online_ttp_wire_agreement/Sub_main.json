@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_wire_agreement",
+  "proof_type": "prove",
+  "explanation": "Online ttp wire agreement using the underlying AKEOnlineDelivery theorem."
+}

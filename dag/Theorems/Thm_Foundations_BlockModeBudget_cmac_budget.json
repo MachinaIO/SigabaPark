@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BlockModeBudget.cmac_budget",
+  "title": "Concrete time and description budgets for the standard-mode evaluators (cmac budget)",
+  "statement": "The CMAC machine clock plus description length is bounded by the stated composition of parser, subkey, CBC and truncation costs."
+}

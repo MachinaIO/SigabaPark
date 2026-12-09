@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CramerShoup.ccaSecure_spec_polyE",
+  "proof_type": "prove",
+  "explanation": "A sketch using machines_exist, reductions_exist and PKE.hybridReductions_exist_polyE. Normalize the hybrid adversary cost degree to e at least one. For costs below the security threshold, c^e is at most 2^(lambda*(e-1)) times c. This yields the original hardness and group-order conditions at e = 1."
+}

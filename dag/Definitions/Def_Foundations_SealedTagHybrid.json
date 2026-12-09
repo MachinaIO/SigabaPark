@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagHybrid",
+  "title": "Replace unselected encrypted tags by zeroes",
+  "description": "The ideal-pad MAC-then-encrypt oracle preserves its full adaptive law when all unselected tags are replaced by zero strings of the specified tag width.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

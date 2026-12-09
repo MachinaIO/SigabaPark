@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDLocalJournalCost",
+  "title": "MACChallenge IDLocal Journal Cost",
+  "description": "Bound the serialized session and signing journal and the two compiled journal operations.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

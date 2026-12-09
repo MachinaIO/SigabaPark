@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationSigningGate",
+  "title": "Verification Signing Gate signing gate",
+  "description": "The gate checks the signing request length and the captured or live selector state.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

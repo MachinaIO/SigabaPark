@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCPACost",
+  "title": "Uniform polynomial CPA wrapper cost",
+  "description": "Bound every parser, history scan and relay phase from its program size. Combine the fixed tape count, host-query clock and inliner description bound into an explicit polynomial.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BlockModeBudget.ansi_budget",
+  "title": "Concrete time and description budgets for the standard-mode evaluators (ansi budget)",
+  "statement": "The padded ECBC evaluator clock plus description length is bounded by the stated costs of preparation, chaining, final encryption and truncation."
+}

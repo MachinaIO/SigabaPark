@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinNativePorts",
+  "title": "Boneh Franklin Native Ports",
+  "description": "Forgetting the abort marker in the completed simulator recovers the native adaptive privacy experiment.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

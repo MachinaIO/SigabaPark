@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayParallelMAC",
+  "title": "Single-key Gray-code PMAC with full and padded final blocks",
+  "description": "Single-key Gray-code PMAC with full and padded final blocks.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

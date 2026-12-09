@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateRouter.forwarding",
+  "title": "Four-channel forwarding decisions with private verifier registers",
+  "statement": "The router reads only the phase and the selected public label. Its forwarding decision is independent of every saved local verifier register."
+}

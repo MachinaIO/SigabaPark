@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaQueueShadow",
+  "title": "Project the single-clock physical retry queue onto occupied jobs",
+  "description": "Project the single-clock physical retry queue onto occupied jobs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

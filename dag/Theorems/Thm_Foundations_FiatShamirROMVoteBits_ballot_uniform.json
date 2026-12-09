@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FiatShamirROMVoteBits.ballot_uniform",
+  "title": "False-ballot error for an n-bit XOR challenge",
+  "statement": "Every n-bit ROM reply encodes an XOR-group challenge, with injective little-endian scalar interpretation. The encrypted-bit OR verifier then accepts a ciphertext with no bit opening with probability at most (time+1)/2^n."
+}

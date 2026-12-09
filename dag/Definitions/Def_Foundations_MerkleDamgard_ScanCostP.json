@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleDamgard_ScanCostP", "title": "Uniform clock for Merkle\u2013Damg\u00e5rd backward comparison", "description": "An additive tape budget during the scan and one final framing operation give absolute polynomial clock and output-length coefficients.", "tags": ["foundations", "hash", "cost"]}

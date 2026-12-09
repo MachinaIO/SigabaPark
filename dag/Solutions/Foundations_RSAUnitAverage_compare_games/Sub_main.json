@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAUnitAverage.compare_games",
+  "proof_type": "prove",
+  "explanation": "Compare the conditional failure probabilities at each modulus, then average over the prime-pair distribution."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake5_oracle_input_agreement",
+  "proof_type": "prove",
+  "explanation": "Ake5 oracle input agreement using the underlying AKEROMInputs theorem."
+}

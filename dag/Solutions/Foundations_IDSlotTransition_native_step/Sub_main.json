@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSlotTransition.native_step",
+  "proof_type": "prove",
+  "explanation": "Normalized verifier slot update on delivered challenge or verdict, including malformed finishes and reused slots."
+}

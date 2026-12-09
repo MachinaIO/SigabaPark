@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctDigest.birthday_probability",
+  "proof_type": "prove",
+  "explanation": "Push the independent input law through the hash and bound the chance of any digest collision. Subtract the probability of repeated input messages using the finite uniform birthday bound. Prove the numerical estimates on the rounded sample count."
+}

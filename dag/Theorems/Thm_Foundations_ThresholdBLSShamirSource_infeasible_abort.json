@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdBLSShamirSource.infeasible_abort", "title": "The source returns the losing transcript whenever d \u2265 n or n \u2265 q. The book\u2019s Shamir parameters always satisfy d < n < q.", "statement": "The source returns the losing transcript whenever d \u2265 n or n \u2265 q. The book\u2019s Shamir parameters always satisfy d < n < q."}

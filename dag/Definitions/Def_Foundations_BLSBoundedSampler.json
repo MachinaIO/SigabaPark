@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSBoundedSampler","title":"Clocked BLS residue and marking-index sampling","description":"A bounded fair-bit machine samples a residue below a runtime modulus, with a uniform polynomial cost bound and an explicit bound on timeout probability.","tags":["foundations","signature","pairing","machine"]}

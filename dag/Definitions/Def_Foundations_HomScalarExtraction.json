@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarExtraction",
+  "title": "HomScalarExtraction",
+  "description": "Compute a group preimage using an explicit signed modular inverse.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

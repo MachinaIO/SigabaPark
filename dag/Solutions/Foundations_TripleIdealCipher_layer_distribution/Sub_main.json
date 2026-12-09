@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.layer_distribution",
+  "proof_type": "prove",
+  "explanation": "Change variables bijectively from independent layer labels to the first two edge permutations and a spare label permutation."
+}

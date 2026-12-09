@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEUniformPartner",
+  "title": "One uniform partner function for all attacker clocks",
+  "description": "The book places its partner function before the universal adversary quantifier. A concrete machine has a fixed clock, so a family must realize one and the same classifier on all logs fitting its public input budget, with a uniform polynomial cost. The selected budget depends only on the public transcript.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

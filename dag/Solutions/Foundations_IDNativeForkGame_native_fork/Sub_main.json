@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNativeForkGame.native_fork",
+  "proof_type": "prove",
+  "explanation": "The acceptance advantage of the clocked native verifier game satisfies the tight fork bound."
+}

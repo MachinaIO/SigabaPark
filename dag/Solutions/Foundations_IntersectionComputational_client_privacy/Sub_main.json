@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IntersectionComputational.client_privacy",
+  "proof_type": "prove",
+  "explanation": "Fix the key and condition on all other independent sessions. The one-session reduction inserts its transcript into the bounded auxiliary words. The compiled oracle machine handles the distinct tag schedule, observer and supplied simulated-view implementation."
+}

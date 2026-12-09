@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecSessions","title":"Fixed-key threshold CCA sessions","description":"The normalized session handles setup, encryption and decryption with the actual indexed server keys and gives the complete key-averaged law, also at hybrid zero.","tags":["threshold","encryption","security"]}

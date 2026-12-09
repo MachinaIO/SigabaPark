@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyChallenge.one_challenge_reduction",
+  "title": "Exact multi-key to one-shot semantic security query reduction",
+  "statement": "For Q=N+1 submissions the adversary selecting a uniform challenge position makes at most one external left-right call. Its signed hybrid difference telescopes, giving exactly Q times its single-challenge advantage. Local encryptions run the actual supplied cipher on fresh independent keys."
+}

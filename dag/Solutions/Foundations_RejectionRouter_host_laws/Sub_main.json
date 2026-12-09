@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionRouter.host_laws",
+  "proof_type": "prove",
+  "explanation": "Use the machine query budget to remove the cap, identify both host transitions, and project away the flag in the rejection experiment."
+}

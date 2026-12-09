@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NextBitTransfer",
+  "title": "NextBitTransfer",
+  "description": "Computational security of unpredictable generators via a concrete hybrid bound.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

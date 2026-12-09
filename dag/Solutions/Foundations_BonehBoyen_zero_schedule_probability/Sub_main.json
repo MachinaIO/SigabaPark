@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.zero_schedule_probability",
+  "proof_type": "prove",
+  "explanation": "For any fixed root schedule, an independently uniform exponent zeros the commitment with probability at most the schedule length divided by the field order."
+}

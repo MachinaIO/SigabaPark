@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectorReduction.selected_output",
+  "proof_type": "prove",
+  "explanation": "The signing-only machine returns the selected candidate with the same genuine signing history."
+}

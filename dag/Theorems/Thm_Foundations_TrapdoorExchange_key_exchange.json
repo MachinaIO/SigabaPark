@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TrapdoorExchange.key_exchange",
+  "title": "Anonymous key exchange from a one-way trapdoor function",
+  "statement": "The compiled exchange agrees perfectly. It has s-bit security against eavesdroppers if the trapdoor function has k-bit one-way security and two to the s times the explicit transcript conversion cost factor is at most two to the k."
+}

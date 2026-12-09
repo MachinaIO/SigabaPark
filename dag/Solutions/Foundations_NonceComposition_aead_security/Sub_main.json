@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceComposition.aead_security",
+  "proof_type": "prove",
+  "explanation": "Combine the end-to-end privacy and integrity bit bounds for the actual one-channel simulators with correctness and cost of the authenticated cipher. Split large adversary costs from the smaller costs that require paying the reduction overhead."
+}

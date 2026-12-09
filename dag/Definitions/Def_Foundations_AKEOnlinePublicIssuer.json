@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlinePublicIssuer",
+  "title": "Identifying OnlineTTP ticket issuances in the public log",
+  "description": "Each public TTP transcript entry exposes the request and both tickets. A recipient lookup binds the complete MAC payload and tag to an issuance index, including when the same user occupies both roles. Repeated requests are indexed separately.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

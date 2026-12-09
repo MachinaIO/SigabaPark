@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelRuntimeSession.adaptive_sampling",
+  "title": "Adaptive PMAC with sampled binary mask",
+  "statement": "The sampled native mask and message-independent runtime evaluator reproduce the ideal adaptive transcript up to p/2^t for the entire session."
+}

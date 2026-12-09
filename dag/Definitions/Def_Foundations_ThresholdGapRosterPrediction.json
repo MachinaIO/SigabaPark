@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdGapRosterPrediction",
+  "title": "Gap Roster Prediction",
+  "description": "A randomized roster predictor may precommit to several candidates. A fresh uniform proper coalition hits its list with probability at most the list length divided by the exact number of full-threshold coalitions.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

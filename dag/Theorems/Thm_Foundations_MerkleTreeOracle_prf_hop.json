@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleTreeOracle.prf_hop", "title": "Prf hop", "statement": "Adaptive signing through a key-derivation oracle, its exact transcript law and per-path query count."}

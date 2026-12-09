@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSCalls.span_query_budget", "proof_type": "prove", "explanation": "The span-program reduction preserves the forgery transcript and uses at most two external calls per adversarial query."}

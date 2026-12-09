@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDTranscriptError",
+  "title": "IDTranscriptError",
+  "description": "Accumulation of transcript sampling error in an adaptive identification experiment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

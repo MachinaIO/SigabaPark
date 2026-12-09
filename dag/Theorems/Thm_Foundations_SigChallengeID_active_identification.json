@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.active_identification",
+  "title": "Active identification",
+  "statement": "Concrete security of MAC and signature challenge-response identification."
+}

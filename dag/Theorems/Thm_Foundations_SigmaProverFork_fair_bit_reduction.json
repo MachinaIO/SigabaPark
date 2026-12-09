@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaProverFork.fair_bit_reduction",
+  "title": "Fair bit reduction",
+  "statement": "An actual two-stage prover gives a special-soundness inverter with loss determined by its fair challenge bits."
+}

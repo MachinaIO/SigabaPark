@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.native_host_execution",
+  "proof_type": "prove",
+  "explanation": "The native host game law with the bootstrap and all eight port invariants discharged."
+}

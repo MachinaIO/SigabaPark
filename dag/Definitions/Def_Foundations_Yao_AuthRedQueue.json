@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedQueue","title":"The Yao authenticity terminal queue compiler","description":"Collects the normalized token stream, routed records, eligibility flags and host reference in the batch evaluator input.","tags":["foundations","garbling","reductions"]}

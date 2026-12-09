@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisBlockIntegrity.prp_integrity",
+  "title": "Fixed-nonce-length GCM integrity under a real block cipher",
+  "statement": "For q=Q(L+2)+2 block evaluations, the full-tag integrity probability is bounded by the keyed-versus-permutation distinguishing advantage, choose(q,2)/2^128 and (B+1)/2^128."
+}

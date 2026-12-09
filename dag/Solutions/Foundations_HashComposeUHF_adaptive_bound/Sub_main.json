@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashComposeUHF.adaptive_bound",
+  "proof_type": "prove",
+  "explanation": "A native clocked hash implementation supplies the digest, with fixed-pair reductions bounded by the explicit pair-printer budget."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACPackagedBound",
+  "title": "Single-key complete-block CMAC forgery against the underlying block function",
+  "description": "Single-key complete-block CMAC forgery against the underlying block function.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.parity_bias",
+  "proof_type": "prove",
+  "explanation": "Exact signed prediction bias from randomized intersection-count masking (Section 3.7.2)."
+}

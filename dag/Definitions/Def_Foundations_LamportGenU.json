@@ -1,0 +1,1 @@
+{"name":"Foundations_LamportGenU","title":"Uniform Lamport key generation","description":"The tape sampler retains the secret frames, evaluates the one-way function on each entry via one shared loop, and emits the public and secret keys in order. Proves the exact joint key law and polynomial glue costs.","tags":["foundations","signatures","machines"]}

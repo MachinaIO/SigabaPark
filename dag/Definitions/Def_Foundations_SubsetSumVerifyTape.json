@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumVerifyTape",
+  "title": "SubsetSumVerifyTape",
+  "description": "Tape verification of candidate subset sums with runtime weights.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

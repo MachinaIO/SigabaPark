@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceChallenge",
+  "title": "Adaptive random-nonce challenger with an external PRF",
+  "description": "Adaptive random-nonce challenger with an external PRF.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSigKeyAverage","title":"The target-key average in the threshold signature reduction","description":"The recorded component success bit has the law obtained by sampling the auxiliary keys before the ordinary challenger key and running the adaptive signing handler with the target secret erased.","tags":["threshold","signature","security"]}

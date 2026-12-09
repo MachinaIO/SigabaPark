@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumBallots",
+  "title": "SubsetSumBallots",
+  "description": "A tape program unlisting all majority candidates from shared predictor replies.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

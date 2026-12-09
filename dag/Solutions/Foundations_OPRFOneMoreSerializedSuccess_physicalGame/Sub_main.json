@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreSerializedSuccess.physicalGame", "proof_type": "prove", "explanation": "The single serialized two-channel target has exactly the winning probability of the three-channel receiver under the identity digest codec and public width bounds."}

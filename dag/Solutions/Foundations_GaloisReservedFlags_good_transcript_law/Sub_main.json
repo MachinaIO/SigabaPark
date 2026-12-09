@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisReservedFlags.good_transcript_law",
+  "proof_type": "prove",
+  "explanation": "Retain the verifier key alongside the full successful transcript, and return failure on a domain collision."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisNonceTranscript",
+  "title": "Galois Nonce Transcript",
+  "description": "Maintain the nonce mask cache for adaptive encryption and prove the eager and lazy transcript laws including the final submission.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

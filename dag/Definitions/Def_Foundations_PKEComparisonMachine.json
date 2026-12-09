@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEComparisonMachine",
+  "title": "Public reference computation before the comparison query",
+  "description": "Load the public input, compute the reference word locally, issue one fixed query and compare. Every stage runs within its prescribed clock.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

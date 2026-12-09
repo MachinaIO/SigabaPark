@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDFirstWitnessTape",
+  "title": "Sig Challenge IDFirst Witness Tape",
+  "description": "Persist the first accepted attempt as a two-field candidate, including empty field values.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

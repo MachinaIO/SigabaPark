@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACSeededCBC.seeded_smoothing",
+  "title": "CMACSeeded CBC seeded smoothing",
+  "statement": "An adaptive seed query followed by disjoint injectively encoded prefix-free CBC requests costs at most (Q+1)^2 L^2 / (2\u00b72^n) in advantage."
+}

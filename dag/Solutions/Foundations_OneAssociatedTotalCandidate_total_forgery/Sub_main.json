@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedTotalCandidate.total_forgery",
+  "proof_type": "prove",
+  "explanation": "All inputs within the adversary clock are covered, including malformed nested frames. Reframe a valid associated-data request as its MAC candidate and prove the concrete polynomial bound with its constant quantified before the clock."
+}

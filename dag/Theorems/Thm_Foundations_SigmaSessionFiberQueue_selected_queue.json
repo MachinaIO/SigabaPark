@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaSessionFiberQueue.selected_queue",
+  "title": "Selected queue",
+  "statement": "Timeout bound for the initialized queue over arbitrary correlated selections on a uniform challenge tape."
+}

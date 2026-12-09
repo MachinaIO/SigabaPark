@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBETapeBirthday",
+  "title": "Birthday bound on the presampled identity tape",
+  "description": "The exact uniform-table collision mass used by selective replay is at most choose(t,2)/n for every positive range size.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

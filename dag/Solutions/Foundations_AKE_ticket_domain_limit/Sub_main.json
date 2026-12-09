@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ticket_domain_limit",
+  "proof_type": "prove",
+  "explanation": "Ticket domain limit using the underlying AKEMessageDomains theorem."
+}

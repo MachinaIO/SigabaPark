@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECBSecurity.native_reduction",
+  "proof_type": "prove",
+  "explanation": "The full one-challenge game reduces to a native block cipher distinguisher with factor two in advantage and explicit tape cost."
+}

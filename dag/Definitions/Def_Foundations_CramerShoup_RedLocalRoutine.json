@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedLocalRoutine","title":"A private-state routine on the common query layout","description":"The bounded query prefix and private state are presented to an explicit local machine, and the resulting answer and updated state are returned on the designated tapes.","tags":["foundations","cramer-shoup","reductions"]}

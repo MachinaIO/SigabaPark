@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSNormalize","title":"Wire-level BLS extraction on every signature word","description":"A fixed tape writer truncates or zero-pads coordinates before subtraction and scalar evaluation. Its run agrees with the original extractor even for short, overlong or malformed signatures.","tags":["foundations","signature","machine"]}

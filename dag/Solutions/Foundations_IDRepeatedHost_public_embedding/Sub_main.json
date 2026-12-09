@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRepeatedHost.public_embedding",
+  "proof_type": "prove",
+  "explanation": "The local bank and one external verifier exactly preserve every concurrent trace and output."
+}

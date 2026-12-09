@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSClosedSingle.machine_security",
+  "title": "Ordinary BLS security for the closed co-CDH machine",
+  "statement": "For signing quota Q, the ordinary BLS forgery probability is at most 2.721·(Q+1) times the certified co-CDH challenger acceptance probability of a single closed tape machine."
+}

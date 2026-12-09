@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSTotalVerifier.arbitrary_proof_verification",
+  "proof_type": "prove",
+  "explanation": "On arbitrary proof bytes within the packet clock, the verifier produces exactly the public decision and random-oracle state, including for malformed envelopes and oversized requests."
+}

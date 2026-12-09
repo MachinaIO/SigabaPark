@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdGSStrongPhysical.acceptedReports", "title": "Accepted ciphertexts execute the report tape using their original base and rejected ciphertexts emit an empty response.", "statement": "Accepted ciphertexts execute the report tape using their original base and rejected ciphertexts emit an empty response."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.native_cipher_challenge",
+  "proof_type": "prove",
+  "explanation": "The final Boneh–Franklin hybrid answers its legal privacy query through the native one-shot cipher oracle."
+}

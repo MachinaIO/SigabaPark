@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ShannonSecrecy.additive_pad",
+  "title": "Perfect secrecy of the additive one-time pad (Example 2.7)",
+  "statement": "(G : Type) [AddGroup G] [Fintype G] :\n    (∀ k m : G, -k + (k + m) = m) ∧ Perfect (encryptLaw (fun k m : G => k + m))"
+}

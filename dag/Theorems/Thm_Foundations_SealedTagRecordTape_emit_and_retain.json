@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagRecordTape.emit_and_retain",
+  "title": "Emit the masked ciphertext and retain the selected row",
+  "statement": "The word machine accepts the actual runtime message, signature, IV and complete pad. It computes XOR, returns the public packet, and serializes precisely the retained data for the first-IV MAC trial."
+}

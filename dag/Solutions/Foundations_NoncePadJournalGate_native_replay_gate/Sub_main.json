@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NoncePadJournalGate.native_replay_gate",
+  "proof_type": "prove",
+  "explanation": "A single fixed-clock machine scans a serialized history and suppresses matching requests while prepending only admitted updates."
+}

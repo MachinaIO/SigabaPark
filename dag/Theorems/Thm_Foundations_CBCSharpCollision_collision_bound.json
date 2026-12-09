@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCSharpCollision.collision_bound",
+  "title": "CBC hashing with a common fresh last block and the half-square term (collision bound)",
+  "statement": "When LQ < 2\u207f, CBC collision probability is at most the common-suffix distinguisher gap plus Q\u00b2(L+1)\u00b2/(2\u00b72\u207f) and choose(Q,2)/2\u207f."
+}

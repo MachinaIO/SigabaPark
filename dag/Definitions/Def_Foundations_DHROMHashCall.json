@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMHashCall",
+  "title": "DHROMHashCall",
+  "description": "A state-preserving native private ROM call on a computed coordinate.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

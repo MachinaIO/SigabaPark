@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEIncomingCertificates",
+  "title": "The CA candidate on the actual AKE1 delivery port",
+  "description": "The candidate is recovered from the session role and nested wire frames before processing the delivery. Every field of its certified payload fits inside the adversary query. Consequently certBound g A.time covers the CA terminal submission as well as registrations, even for attacker-selected public keys.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

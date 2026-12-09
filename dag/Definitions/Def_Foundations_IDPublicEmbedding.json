@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPublicEmbedding",
+  "title": "Public marked-verifier relay",
+  "description": "The local verifier bank is independent of the secret key and connects to the ordinary four-channel oracle.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPTDFPublicSearch","title":"Public search with the supplied trapdoor implementation","description":"Derives the exact exposed public-search equations for guarded OAEP and OAEP+ from the actual TDF correctness and sampler hypotheses.","tags":["foundations","rom","encryption"]}

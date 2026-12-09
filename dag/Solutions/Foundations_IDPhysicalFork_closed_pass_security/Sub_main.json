@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPhysicalFork.closed_pass_security",
+  "proof_type": "prove",
+  "explanation": "Tight named-verifier security by running the same closed pass machine twice on spliced banks."
+}

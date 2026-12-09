@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSVectorCost.batch_cost", "proof_type": "prove", "explanation": "The row batch machine has polynomial overhead in dimension, word widths and row worker cost."}

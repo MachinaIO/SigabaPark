@@ -1,0 +1,1 @@
+{"name": "Foundations.LinearSigma.odd_order_sampling_obstruction", "title": "Exact order-three scalar sampling is impossible with a clocked fair-coin machine", "statement": "No decoding of a fixed-clock machine output has the uniform law on three scalars. This rules out the exact uniform randomizer in the generic linear Sigma protocol already at order three."}

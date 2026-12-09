@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHRuntimeImage",
+  "title": "FDHRuntimeImage",
+  "description": "The native forward evaluator takes the public key from the runtime register packet while carrying the same hidden simulator store through evaluation.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelCachedSession.message_session",
+  "proof_type": "prove",
+  "explanation": "Whole-message port execution computes the adaptive PMAC transcript with inner block calls and one outer call per message."
+}

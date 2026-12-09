@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderSetup",
+  "title": "Setup forwarding routine for authenticated headers",
+  "description": "The header relay setup channel. The initial encoded replay index begins with a fixed delimiter, so the existing clocked public-key parser produces the exact empty-log state on every raw setup input.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

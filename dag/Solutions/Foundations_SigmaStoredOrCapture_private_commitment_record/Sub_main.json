@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaStoredOrCapture.private_commitment_record",
+  "proof_type": "prove",
+  "explanation": "Preserve a successful verifier-opening commitment across later requests and empty replies."
+}

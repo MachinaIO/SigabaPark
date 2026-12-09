@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSEmbedding", "title": "The unchanged secret coordinate in the span-program reduction.", "description": "The unchanged secret coordinate in the span-program reduction. The same random vector serves setup and every subsequent signing request.", "tags": ["threshold", "signatures", "pairings"]}

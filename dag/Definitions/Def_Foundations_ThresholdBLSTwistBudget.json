@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSTwistBudget", "title": "The full twist point addition machine has a uniform polynomial budget in the base-field bit width.", "description": "Charge the complete G2 addition circuit, including curve-dependent literals and exceptional point cases, in the prime's bit width.", "tags": ["threshold", "signatures", "pairings"]}

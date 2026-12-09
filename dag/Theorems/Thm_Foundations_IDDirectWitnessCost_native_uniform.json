@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDDirectWitnessCost.native_uniform",
+  "title": "Uniform direct identification inverter",
+  "statement": "The physical rewind inverter has uniform polynomial cost including both the adversary and the witness extractor."
+}

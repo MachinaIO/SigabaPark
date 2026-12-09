@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SubsetSumGenerator.list_machine_inversion_probability",
+  "proof_type": "prove",
+  "explanation": "Finite-coin success bound for execution of the tape list decoder on shared predictor replies (Section 3.7.2)."
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignPublicStop", "title": "Public stopping test for encrypt-then-sign confidentiality", "description": "The public stopping event gives a freshly verified strong signature, with success exactly equal to its probability.", "tags": ["foundations", "cryptography", "signatures"]}

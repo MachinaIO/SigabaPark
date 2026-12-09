@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.Okamoto.commit_machine",
+  "title": "Okamoto commitment machine",
+  "statement": "One uniform quartic cost bound covers the explicit first prover machine at every valid parameter choice. Its transcript and state have the specified dyadic sampler law."
+}

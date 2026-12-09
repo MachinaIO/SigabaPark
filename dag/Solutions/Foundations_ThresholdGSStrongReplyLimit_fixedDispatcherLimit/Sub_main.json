@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSStrongReplyLimit.fixedDispatcherLimit", "proof_type": "prove", "explanation": "Every fixed physical strong dispatcher has an admissible suite for which its full LR answer differs from the ordinary challenger on the empty-message query."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_SAEPInstancePredictor", "title": "Blind and predict from an RSA challenge", "description": "A single native machine draws both blinders and evaluates its predictor twice from the actual RSA instance encoding, with a uniform total cost and per-branch law.", "tags": ["foundations", "rsa", "machines"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepLoad","title":"Successful Yao challenge and clear-wire loader","description":"Selects the declared challenge input, runs the clear-wire machine and preserves the circuit, seed and cached replies.","tags":["foundations","garbling","machines"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSDealerExperiment.public_verifier_extraction",
+  "proof_type": "prove",
+  "explanation": "An adaptive malicious dealer wins the actual public verification experiment with an unexplained board with probability at most (Q+1) divided by the challenge space size."
+}

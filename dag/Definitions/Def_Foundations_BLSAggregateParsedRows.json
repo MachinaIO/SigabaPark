@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateParsedRows",
+  "title": "Raw vector witnesses for accepted aggregate rows",
+  "description": "Every parsed aggregate output has aligned raw vectors of bounded length and individually accepted machine rows.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

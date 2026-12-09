@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.runtime_power_dot_product",
+  "title": "Runtime power dot product",
+  "statement": "The clocked accumulator evaluates a scalar and point dot product using a single reused loop."
+}

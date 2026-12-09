@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPFreshChallenge.challenge_law", "title": "Guarded OAEP challenge ciphertext law", "statement": "For a valid formatted message the honest initial ciphertext marginal is public evaluation on a uniform padded input."}

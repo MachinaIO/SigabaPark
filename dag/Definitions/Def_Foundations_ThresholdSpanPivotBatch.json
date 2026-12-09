@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPivotBatch",
+  "title": "Span Pivot Batch",
+  "description": "One clocked map loop updates the coefficients and the augmented right-hand sides of arbitrarily many rows using a common pivot and prepared work items.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

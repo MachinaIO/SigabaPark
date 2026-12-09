@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CommonSuffixBound.single_test",
+  "title": "Multi-query UHF with one common-suffix test",
+  "statement": "Each of Q distinct admissible inputs receives the same fresh suffix. The prefix-free oracle program makes Q queries and the inner distinguishing gap appears once, with birthday term choose(Q,2)/2^outLen."
+}

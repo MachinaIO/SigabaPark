@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportMask",
+  "title": "A deterministic costed encoder for nonempty, containment-free set encodings and a tape selector for their ordered word tuples",
+  "description": "A deterministic costed encoder for nonempty, containment-free set encodings and a tape selector for their ordered word tuples.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

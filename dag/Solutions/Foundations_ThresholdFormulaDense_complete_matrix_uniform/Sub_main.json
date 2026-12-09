@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdFormulaDense.complete_matrix_uniform", "proof_type": "prove", "explanation": "A shape-independent tape machine compiles all secret and randomness columns in row-major order from serialized leaf and gate addresses, at uniform polynomial cost."}

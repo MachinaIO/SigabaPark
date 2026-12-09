@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMInteractiveReader",
+  "title": "DHROMInteractiveReader",
+  "description": "The native mixed-port ROM implementation preserves the joint law of arbitrary stateful decision replies and terminal log reads.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrSessionWriteCost",
+  "title": "Both packed OR private-session update machines have a uniform polynomial bound",
+  "description": "Both packed OR private-session update machines have a uniform polynomial bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

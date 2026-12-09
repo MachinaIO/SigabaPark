@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenJournalPort",
+  "title": "Boneh Boyen Journal Port",
+  "description": "The stateful tape implements the fixed-width native signing oracle, preserving rejected requests, signed messages and its remaining quota.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

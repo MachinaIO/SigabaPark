@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedCCA",
+  "title": "One-time CCA reduction with associated data",
+  "description": "Bound the real CCA gap by a one-challenge cipher observer and two finite sums of stopped one-signature MAC forgery probabilities, averaged over the independent keys. The source adversary is a clocked two-channel machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.MACChallengeID.honest_correct",
+  "proof_type": "prove",
+  "explanation": "For any correct MAC admitting n-bit messages, all honest runs of the concrete identification machines accept."
+}

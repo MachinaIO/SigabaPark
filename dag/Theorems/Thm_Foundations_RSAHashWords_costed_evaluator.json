@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAHashWords.costed_evaluator",
+  "title": "Joint clock and description bound for RSA hashing",
+  "statement": "One coefficient works for every modulus width, exponent, message width, and target security level."
+}

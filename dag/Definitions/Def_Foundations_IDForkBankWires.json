@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDForkBankWires",
+  "title": "IDForkBankWires",
+  "description": "Adaptive splicing of two ordinary challenge-bank inputs at the nominated unary position.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

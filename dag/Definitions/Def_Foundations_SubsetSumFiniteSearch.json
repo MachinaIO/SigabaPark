@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumFiniteSearch",
+  "title": "SubsetSumFiniteSearch",
+  "description": "Finite sampling in the bounded distinguisher reduction.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

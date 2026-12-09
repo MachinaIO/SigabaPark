@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagHiddenTags",
+  "title": "Hide unselected tags while retaining the selected pad",
+  "description": "Keeping a whole row for the selected encryption and only the ciphertexts for other encryptions preserves the signed-candidate probability, including when the submitted payload length differs.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

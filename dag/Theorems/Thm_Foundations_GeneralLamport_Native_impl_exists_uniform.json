@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GeneralLamport.Native.impl_exists_uniform",
+  "title": "Uniform native construction of compressed general Lamport signatures",
+  "statement": "One polynomial bounds the concrete signature machines for every admissible encoder and primitive implementation. Their exact key, signing and verification laws imply native correctness."
+}

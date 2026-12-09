@@ -1,0 +1,1 @@
+{"name":"Foundations_ConversationBatch","title":"Compiled real and simulated transcript blocks","description":"Two reusable bounded loops generate independent transcript blocks around a saved challenge, with exact ordering and key preservation.","tags":["foundations","identification","machines"]}

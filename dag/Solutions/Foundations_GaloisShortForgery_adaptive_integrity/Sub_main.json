@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisShortForgery.adaptive_integrity",
+  "proof_type": "prove",
+  "explanation": "In the independent-mask transcript game, shortened-tag forgery success is at most (B+1)/2^t, including an adaptively chosen nonce, altered ciphertext and associated data."
+}

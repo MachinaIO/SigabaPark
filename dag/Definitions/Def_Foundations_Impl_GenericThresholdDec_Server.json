@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_Server", "title": "Route a threshold decryption to the server's indexed ciphertext component", "description": "Route a threshold decryption to the server's indexed ciphertext component. Includes shape, prep_run, machine_run.", "tags": ["foundations", "threshold", "machine"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagWidePort.wide_pad",
+  "title": "Realize every counter-width configuration",
+  "statement": "The compiled port realizes the wide PRF on zero-width IVs and counters as well as positive widths."
+}

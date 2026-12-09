@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDSlotTransition.native_step",
+  "title": "Normalized verifier slot update on delivered challenge or verdict, including malformed finishes and reused slots.",
+  "statement": "Normalized verifier slot update on delivered challenge or verdict, including malformed finishes and reused slots."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialDriver.online_trial",
+  "proof_type": "prove",
+  "explanation": "One machine runs the original adaptive adversary against the selected signing host and returns its candidate with the exact external signing state."
+}

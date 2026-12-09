@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleIndexedGame.cached_indexed_security", "title": "Cached indexed security", "statement": "The independent-slot Merkle forgery probability on distinct-message leaf assignments is bounded by Qd times success of the actual indexed-signature adversary."}

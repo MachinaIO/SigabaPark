@@ -1,0 +1,1 @@
+{"name": "Foundations.IdealCipherWhitening.security", "title": "Security of EX whitening (Theorem 4.14)", "statement": "With k independent ideal permutations, each pad marginal of maximum atom mass 1/m, qs standard calls and qi public ideal calls, the distinguishing advantage is at most 2 qs qi/(k m)."}

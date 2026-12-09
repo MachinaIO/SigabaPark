@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_RSAFDHThreeModuli",
+  "title": "A five-bit RSA modulus law unattainable by any clocked fair-bit generator",
+  "description": "With five-bit primes and exponent three, the ideal RSA law gives each of the three distinct moduli probability one third. No decoding of any fixed-clock fair-bit machine produces that law.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "signature",
+    "rsa"
+  ]
+}

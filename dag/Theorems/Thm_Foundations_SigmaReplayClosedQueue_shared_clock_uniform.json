@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayClosedQueue.shared_clock_uniform",
+  "title": "Uniform shared clock with native single-slot replay",
+  "statement": "One polynomial bounds the combined queue, replay splicer and supplied backend. The machine realizes the finite iteration on every correctly shaped queue state."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.primitive_journal_security",
+  "proof_type": "prove",
+  "explanation": "Runs public verification and actual signing-oracle queries across the entire adaptive identification execution."
+}

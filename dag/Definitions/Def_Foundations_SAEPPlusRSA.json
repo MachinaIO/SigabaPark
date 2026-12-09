@@ -1,0 +1,1 @@
+{"name": "Foundations_SAEPPlusRSA", "title": "RSA-SAEP+ in the random-oracle model", "description": "Canonical RSA-SAEP+ experiment with shared random oracle, low-order random seed and an explicit modulus-width condition.", "tags": ["foundations", "rom", "rsa"]}

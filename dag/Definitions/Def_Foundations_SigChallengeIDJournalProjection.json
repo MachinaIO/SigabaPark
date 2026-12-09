@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDJournalProjection",
+  "title": "Adaptive identification journal projection",
+  "description": "Erases the replay instrumentation throughout the full adaptive machine execution.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

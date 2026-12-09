@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSOracleSynchronization.ordinaryStrongSynchronization", "proof_type": "prove", "explanation": "Pointwise fidelity on reachable hash states transfers the complete adaptive shared strong session to the ordinary fixed-oracle strong game."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagPadSigner.seal_cost",
+  "title": "Charge local signing and ciphertext formation",
+  "statement": "Local signing, routing, masking and serialization have an explicit bit cost."
+}

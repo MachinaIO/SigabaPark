@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisRoundPacket.saved_arguments",
+  "title": "Prepare a runtime batch and its private continuation",
+  "statement": "Parse an arbitrary bounded raw request, compute its primitive addresses, and preserve the key, associated data and plaintext across the lookup."
+}

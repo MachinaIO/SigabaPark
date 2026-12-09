@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_ClearWires","title":"Clear NAND circuit evaluation on the Yao handler tapes","description":"Computes the active wire bank with explicit bounded gate routing, including forward-index fallback to the constant wire, and proves its execution and polynomial count.","tags":["foundations","garbling","machines"]}

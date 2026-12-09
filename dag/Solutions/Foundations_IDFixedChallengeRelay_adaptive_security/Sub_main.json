@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDFixedChallengeRelay.adaptive_security",
+  "proof_type": "prove",
+  "explanation": "The fixed-challenge public simulator receives the challenge, parameter header and public key. Its per-challenge error is charged once for each possible adaptive transcript query."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagWideCanonical.guarded_pad",
+  "proof_type": "prove",
+  "explanation": "Canonical runtime IVs yield the typed wide pad for every width, including zero-length counters and empty IVs."
+}

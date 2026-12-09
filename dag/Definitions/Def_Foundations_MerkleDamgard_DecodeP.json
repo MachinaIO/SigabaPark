@@ -1,0 +1,1 @@
+{"name":"Foundations_MerkleDamgard_DecodeP","title":"Tape decoder and padding for Merkle–Damgård collision extraction","description":"Checks both candidate message lengths and exact reconstruction of the input, then writes the two padded messages or the rejection pair. Handles malformed adversary words.","tags":["foundations","hash","machines"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateBoot.whole_run",
+  "title": "Initializing the four-channel private bank before key generation",
+  "statement": "The marked client reads its public key from the challenger's input. Every local verifier starts with an unused slot and impersonation initially disabled."
+}

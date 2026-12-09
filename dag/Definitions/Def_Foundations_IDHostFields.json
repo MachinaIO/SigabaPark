@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostFields",
+  "title": "IDHostFields",
+  "description": "Tuple assembly, variable-index framed lookup and inline result decoding.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

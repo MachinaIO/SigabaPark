@@ -1,0 +1,1 @@
+{"name": "Foundations.MatrixKDF.shared_seed_machine_uniform", "title": "Shared public matrix hashing with uniform tape cost", "statement": "A five-tape binary matrix evaluator achieves the product leftover-hash bound for independent arbitrary sources and has a uniform explicit polynomial cost."}

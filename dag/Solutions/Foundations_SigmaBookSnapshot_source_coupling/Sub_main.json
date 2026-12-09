@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaBookSnapshot.source_coupling",
+  "proof_type": "prove",
+  "explanation": "Both continuations resume the same stopped source configuration."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHMachineGame",
+  "title": "RSAFDHMachineGame",
+  "description": "Word-machine forgery events and bounded RSA inversion for the eager full-domain hash game.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

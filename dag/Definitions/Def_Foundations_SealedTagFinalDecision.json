@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagFinalDecision",
+  "title": "Open a fresh candidate and verify its MAC",
+  "description": "Scan the entire public log, test the candidate grammar, unmask the payload and check its tag.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

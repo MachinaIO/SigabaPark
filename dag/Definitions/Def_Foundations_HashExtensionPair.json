@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashExtensionPair",
+  "title": "Real and ideal laws for the two-query machine",
+  "description": "Computes the equality event under the native prefix-free oracle; its exact ideal win probability is one over the output alphabet size.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

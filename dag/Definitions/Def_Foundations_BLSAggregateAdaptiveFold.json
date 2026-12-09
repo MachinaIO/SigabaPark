@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateAdaptiveFold",
+  "title": "Adaptive aggregate correction and count fold",
+  "description": "An interleaved fold updates the shared dictionary, the correction word, and the selected-row multiplicity and preserves the full output distribution of the original deferred extraction.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.sized_stopped_lookup",
+  "proof_type": "prove",
+  "explanation": "Runtime capacities from serialized registers suffice for the stopped hash and extraction ports."
+}

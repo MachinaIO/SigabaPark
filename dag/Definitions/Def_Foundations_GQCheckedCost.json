@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQCheckedCost",
+  "title": "GQCheckedCost",
+  "description": "Uniform cost of total GQ verification in the binary operand width.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

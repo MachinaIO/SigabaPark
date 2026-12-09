@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQCheckedFork",
+  "title": "GQCheckedFork",
+  "description": "Compiled extraction from two arbitrary packets accepted by the checked GQ machine with shared key and commitment and distinct challenges.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

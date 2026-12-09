@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSGroupCost.roster_additions", "proof_type": "prove", "explanation": "The public embedding uses at most four scalar bit lengths plus one twist addition per row."}

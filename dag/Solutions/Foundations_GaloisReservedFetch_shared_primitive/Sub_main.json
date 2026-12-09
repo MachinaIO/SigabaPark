@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisReservedFetch.shared_primitive",
+  "proof_type": "prove",
+  "explanation": "The reserved zero-block lookup and every runtime IV-based counter lookup use one and the same physical primitive."
+}

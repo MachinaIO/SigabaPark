@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECB.compiled_fixed_bits",
+  "title": "Fixed-message bit security for compiled ECB",
+  "statement": "Boneh\u2013Shoup 4.1 for two fixed ordered messages whose blocks are distinct within each message. The actual ECB tape implementation has the claimed distinguishing bit budget when the concrete PRP margin covers four times the public scheduling overhead."
+}

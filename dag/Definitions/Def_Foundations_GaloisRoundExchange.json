@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisRoundExchange",
+  "title": "Compile the adaptive GCM encryption transaction",
+  "description": "A native word routine forwards runtime counter addresses, encrypts and authenticates the payload, and retains the private hash key.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepRow","title":"Yao hybrid queue row-job serializer","description":"Reads routed fixed-stride wire records and clipped host answers and emits the two PRF requests, variable-width mask overrides and conditional output token with their canonical nested framing.","tags":["foundations","garbling","machines"]}

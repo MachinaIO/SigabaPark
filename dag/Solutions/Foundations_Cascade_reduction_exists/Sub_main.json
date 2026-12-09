@@ -1,0 +1,1 @@
+{"theorem":"Foundations.Cascade.reduction_exists","proof_type":"prove","explanation":"Run the explicit two-pass packet machine, apply its preparation and resumption laws on the reachable serialized states, and use the uniform public cost bound for the complete reduction."}

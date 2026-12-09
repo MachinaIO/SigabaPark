@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake1_faithful_delivery",
+  "proof_type": "prove",
+  "explanation": "Ake1 faithful delivery using the underlying AKEOneDelivery theorem."
+}

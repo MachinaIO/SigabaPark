@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineTerminalView",
+  "title": "Public phase recovery in the double-dummy OnlineTTP game",
+  "description": "The full waiting and corrupt-roster invariant survives all seven channels of every guarded ciphertext hybrid and gives the public classifier on a reachable completion.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

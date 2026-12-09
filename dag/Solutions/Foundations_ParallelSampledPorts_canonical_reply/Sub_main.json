@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelSampledPorts.canonical_reply",
+  "proof_type": "prove",
+  "explanation": "The compiled message oracle evaluates the exact prime-field indexed hash on each canonical packet sequence, then applies the persistent outer function at the XOR of all replies."
+}

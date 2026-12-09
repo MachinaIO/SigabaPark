@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagIdealAssembly.fresh_bit_bound",
+  "proof_type": "prove",
+  "explanation": "An invalid output contributes zero. Every admitted length yields a costed one-time MAC forger and one uniform bit bound across candidate lengths."
+}

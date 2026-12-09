@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSATDF.anonymous_exchange_uniform", "proof_type": "prove", "explanation": "The caller exchanges an RSA public key and its trapdoor image. The parties agree perfectly and the eavesdropper reduces to RSA inversion with explicit uniform costs and the bounded RSA generation defect."}

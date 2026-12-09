@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionCI.cca_bits",
+  "proof_type": "prove",
+  "explanation": "Apply the preserved encryption budgets to both security assumptions, use the cost certificates, and take the square root of the CPA squared-advantage bound."
+}

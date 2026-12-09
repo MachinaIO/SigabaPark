@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayFrozenCost.paired_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform cost for paired selected-session recording and native extraction."
+}

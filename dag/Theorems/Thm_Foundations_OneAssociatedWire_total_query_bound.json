@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedWire.total_query_bound",
+  "title": "Arbitrary-word MAC forgery comparison",
+  "statement": "A malformed request has zero decryption success. For canonical requests the only extra term beyond MAC forgery success is verifier acceptance outside the MAC message domain."
+}

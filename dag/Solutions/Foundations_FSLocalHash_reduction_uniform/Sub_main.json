@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSLocalHash.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "In-domain calls execute the persistent table machine. The caller takes the reply and next table from its serialized output. An overlength input records the submission and returns the empty reply. The capacity is chosen once from the public query budget and ROM parameters."
+}

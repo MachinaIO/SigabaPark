@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSExactBarrier.ternary_honest_prover_obstruction",
+  "proof_type": "prove",
+  "explanation": "A bounded fair-bit machine cannot realize the exact ideal salted prover over the ternary field when one aggregate encryption opening is zero and the hash address fits."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHNativeGeneratedGame",
+  "title": "FDHNativeGeneratedGame",
+  "description": "The actual generated-key ROM signature forgery advantage is at most the native machine clock plus one times the success of a single image-only adaptive FDH pivot experiment, under the primitive method laws.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

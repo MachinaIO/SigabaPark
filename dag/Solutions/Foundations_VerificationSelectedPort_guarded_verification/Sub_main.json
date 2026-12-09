@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectedPort.guarded_verification",
+  "proof_type": "prove",
+  "explanation": "The verification port advances the selection cursor with the signed-pair history under a concrete packet budget."
+}

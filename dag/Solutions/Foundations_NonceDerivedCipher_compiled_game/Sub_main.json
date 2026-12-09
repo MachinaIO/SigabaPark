@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceDerivedCipher.compiled_game",
+  "proof_type": "prove",
+  "explanation": "Compose a routed PRF call with the base cipher. Transfer the native experiment by an injective state map and use deferred independent sampling in the ideal hybrid."
+}

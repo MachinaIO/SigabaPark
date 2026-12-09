@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelNativeSecurity.secure_full",
+  "title": "Uniform bit security for three-round Luby\u2013Rackoff",
+  "statement": "A finite public bound on the overhead for each admissible clock and auxiliary key, together with a birthday inequality, suffices for every native block cipher adversary."
+}

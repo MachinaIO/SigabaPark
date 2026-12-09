@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelMessageTag.whole_message_tag",
+  "title": "Whole-message PMAC evaluation for a public message and offset key",
+  "statement": "For each public message and mask the emitted oracle machine queries all occupied positions, XORs every reply and runs the outer evaluator."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoCollisionCost.collision_uniform",
+  "proof_type": "prove",
+  "explanation": "Okamoto collision postprocessing has uniform polynomial cost in the binary public parameter width."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHVerifyPost.evaluateDigest",
+  "proof_type": "prove",
+  "explanation": "The bounded verifier postprocessor executes public TDP evaluation, checks the input and signature lengths, and compares its decoded image with the received digest."
+}

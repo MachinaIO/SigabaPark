@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHSignatureImplementation.nativeVerification",
+  "proof_type": "prove",
+  "explanation": "For every admissible message and generated key, the verifier returns exactly the ROM digest equality bit and rejects all malformed signature widths."
+}

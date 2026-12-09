@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashPublicSampler",
+  "title": "Public RSA hash parameters by bounded rejection",
+  "description": "Samples two good distinct primes and a residue coprime to their product. The fallback contributes at most twice the prime rejection rate to the T plus (15/16)^T.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance"
+  ]
+}

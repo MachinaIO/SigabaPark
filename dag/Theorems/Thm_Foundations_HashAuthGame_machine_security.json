@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.HashAuthGame.machine_security",
+  "title": "One-time MAC from a prediction-universal function (Theorem 7.12)",
+  "statement": "The explicit signer and verifier are perfectly correct. Every one-time machine forger succeeds with probability at most epsilon. The implementation cost includes both clocks and descriptions."
+}

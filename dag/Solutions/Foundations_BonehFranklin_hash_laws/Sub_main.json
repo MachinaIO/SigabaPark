@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.hash_laws",
+  "proof_type": "prove",
+  "explanation": "A repeated identity query returns the cached group element. Its first query samples an encoded G1 value using the pairing assumption scalar law, with the same table for public and scheme calls."
+}

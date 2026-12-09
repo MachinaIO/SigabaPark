@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisIVScheduleTape",
+  "title": "Dispatch the GCM IV schedule on the wire",
+  "description": "A single program selects the 96-bit path or computes the hashed IV for any nonempty bounded input.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

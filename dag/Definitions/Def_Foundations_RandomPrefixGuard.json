@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomPrefixGuard",
+  "title": "Guarded prefix-compatible adaptive oracle programs",
+  "description": "Before a conflicting query the program stops and selects its fallback bit. The transcript remains conflict-free, and the guard never increases the number of queries.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

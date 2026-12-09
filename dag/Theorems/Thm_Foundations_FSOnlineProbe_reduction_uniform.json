@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSOnlineProbe.reduction_uniform",
+  "title": "Online verifier call selection on the lazy ROM table",
+  "statement": "The tape checks the input cap and scans the serialized table before a verifier challenge is requested. Its single output bit decides whether the external challenge belongs at this address, including oversized and repeated queries."
+}

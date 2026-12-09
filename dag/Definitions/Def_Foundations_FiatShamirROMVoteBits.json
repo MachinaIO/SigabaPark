@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FiatShamirROMVoteBits",
+  "title": "XOR shares and challenge encodings for encrypted-bit ballots",
+  "description": "The product of copies of ZMod 2 gives the book’s XOR challenge group. Its word encoding covers every hash output of the prescribed length and the scalar encoding is injective for 2^n at most q.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

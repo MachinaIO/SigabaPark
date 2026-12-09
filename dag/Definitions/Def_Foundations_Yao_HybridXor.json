@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridXor","title":"Truncating XOR for arbitrary-length Yao masks","description":"Computes zipWith XOR until either tape is exhausted, preserves unrelated tapes, and has a linear explicit instruction count.","tags":["foundations","garbling","machines"]}

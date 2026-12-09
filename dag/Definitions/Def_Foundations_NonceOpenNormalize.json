@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceOpenNormalize",
+  "title": "Bounded canonical ciphertext parser and rejection flag",
+  "description": "Bounded canonical ciphertext parser and rejection flag.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

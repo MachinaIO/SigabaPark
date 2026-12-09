@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SealedTagSelection",
+  "title": "First-occurrence IV selection for MAC-then-encrypt",
+  "description": "First-occurrence IV selection for MAC-then-encrypt.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

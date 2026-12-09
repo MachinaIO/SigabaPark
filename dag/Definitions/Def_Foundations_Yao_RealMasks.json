@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_RealMasks","title":"Normalized PRF responses for the one-shot Yao reduction","description":"Compiles a bounded decoder, prefix selection and framing after the supplied PRF machine. The law requires only PRFComputes and covers every raw output encoding.","tags":["foundations","garbling","reduction","machines"]}

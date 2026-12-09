@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPackedRows",
+  "title": "Span Packed Rows",
+  "description": "Fixed-width augmented matrix representation. Routing separates the first equation from the remaining equations and passes them through native pivot elimination, including the right-hand side column.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

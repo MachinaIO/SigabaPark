@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.closed_signing_driver_cost",
+  "proof_type": "prove",
+  "explanation": "Uniform constants bound the total description and clock of the compiled journal driver in its local machine costs and capacities."
+}

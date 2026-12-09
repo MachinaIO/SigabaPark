@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderResources",
+  "title": "Time and state counts of the header routines",
+  "description": "Explicit uniform state and time bounds for each of the four forwarding routines.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

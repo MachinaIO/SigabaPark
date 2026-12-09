@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ActiveIdentification",
+  "title": "Active OR and Okamoto identification",
+  "description": "Instantiates both active inverters with real legal concurrent probing of honest prover sessions.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

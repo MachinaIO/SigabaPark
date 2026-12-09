@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPTerminalUnblind.terminal_cost", "title": "Uniform clock and description cost of terminal RSA unblinding", "statement": "Fixed constants bound the clock plus description length of the conditional remainder and unblinding stage polynomially in the modulus and numerator widths."}

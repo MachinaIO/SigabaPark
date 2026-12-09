@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.root_schedule_coefficients",
+  "proof_type": "prove",
+  "explanation": "The public coefficient list evaluates to the product of all scheduled linear factors."
+}

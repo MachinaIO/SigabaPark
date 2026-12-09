@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashWordCollision",
+  "title": "RSA root extraction on the full binary encoding",
+  "description": "A nonunit message base yields a proper modulus factor, while two unit bases give a Bézout extraction. Both branches give the originally sampled RSA preimage.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance"
+  ]
+}

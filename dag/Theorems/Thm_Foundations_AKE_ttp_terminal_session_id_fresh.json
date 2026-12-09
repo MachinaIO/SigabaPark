@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_terminal_session_id_fresh",
+  "title": "Fresh session identifiers at guarded OnlineTTP completion",
+  "statement": "In either terminal experiment, every private record names a closed session, roles agree with the waiting phase, and each new completion has a previously unrecorded session identifier."
+}

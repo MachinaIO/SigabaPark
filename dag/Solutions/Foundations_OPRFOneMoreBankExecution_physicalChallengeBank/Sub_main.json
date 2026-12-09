@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreBankExecution.physicalChallengeBank", "proof_type": "prove", "explanation": "The two-channel prefetch tape emits the same chronological tickets that were recorded in the actual challenger ledger."}

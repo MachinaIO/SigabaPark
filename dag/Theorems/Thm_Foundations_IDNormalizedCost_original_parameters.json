@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDNormalizedCost.original_parameters",
+  "title": "Original-parameter cost of the normalized machine",
+  "statement": "The bound charges the public parameter encoding, both verification algorithms, the original machine, the supplied transcript capacity and the slot count."
+}

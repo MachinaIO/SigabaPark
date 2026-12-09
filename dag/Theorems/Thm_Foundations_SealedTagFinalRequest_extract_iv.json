@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagFinalRequest.extract_iv",
+  "title": "Extract the final IV and the encryption log",
+  "statement": "A bounded program prepares the final native pad query and the exact replay-search arguments."
+}

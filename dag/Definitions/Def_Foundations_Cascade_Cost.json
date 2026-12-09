@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_Cost","title":"Uniform cost of the PRF cascade","description":"The compiler and the re-entrant loop have uniform polynomial cost in the input lengths and base PRF cost. Includes the zero-bit chaining case.","tags":["foundations","prf","cascade","cost"]}

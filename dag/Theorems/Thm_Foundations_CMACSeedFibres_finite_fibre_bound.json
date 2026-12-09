@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACSeedFibres.finite_fibre_bound",
+  "title": "Single-key hidden-seed security for a possibly many-to-one address mask",
+  "statement": "For a seed mask with at most D preimages per point, the ideal-function loss is at most QD/2\u207f."
+}

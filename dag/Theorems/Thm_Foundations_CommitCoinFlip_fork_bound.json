@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CommitCoinFlip.fork_bound",
+  "title": "§3.12 — A sender forcing its preferred completed outcome against a fresh fair challenge yields two accepting openings with probability at least twice its excess over one half",
+  "statement": "A sender forcing its preferred completed outcome against a fresh fair challenge yields two accepting openings with probability at least twice its excess over one half."
+}

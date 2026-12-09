@@ -1,0 +1,1 @@
+{"name": "Foundations.SAEPEuclideanDivision.tape_division", "title": "Exact division subroutine on bounded tapes", "statement": "A restoring loop on initialized registers computes the quotient and remainder of any two bounded unsigned inputs with positive divisor."}

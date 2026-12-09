@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherTwisted",
+  "title": "Adaptive three-chain bounds with transformed intermediate values",
+  "description": "Adaptive three-chain bounds with transformed intermediate values.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

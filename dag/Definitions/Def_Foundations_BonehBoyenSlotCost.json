@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSlotCost",
+  "title": "Boneh Boyen Slot Cost",
+  "description": "The full public schedule generator has uniform polynomial cost in its row count, encoded capacities and installed source scalar evaluator bound.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

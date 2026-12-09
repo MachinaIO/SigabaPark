@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBEClockedTape",
+  "title": "Exact presampling of the actual clocked IBE random oracle",
+  "description": "An iid tape of A.time fixed-width outputs supplies public and internal hashing in the native challenger with exact joint law for every clocked adversary, including malformed and absent challenge queries.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

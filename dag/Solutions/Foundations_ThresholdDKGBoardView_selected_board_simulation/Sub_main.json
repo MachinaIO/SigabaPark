@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGBoardView.selected_board_simulation", "proof_type": "prove", "explanation": "All selected honest transcripts, the public aggregate commitments and corrupted shares have the ideal simulated joint distribution after the encrypted-zero hybrid."}

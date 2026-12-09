@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_PKE_HybridRoutineFamily",
+  "title": "The four common-layout PKE forwarding routines",
+  "description": "An explicit family assembles encryption, decryption, idle and initialization on one tape layout. It supplies the four joint laws, a common clock and a raw resource estimate.",
+  "tags": [
+    "foundations",
+    "public-key-encryption",
+    "machines",
+    "hybrid"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.strong_native_signing_relay",
+  "title": "Strong native signing relay",
+  "statement": "With the installed PRF-based signer the closed relay exactly preserves every native forgery and signed entry."
+}

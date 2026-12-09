@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSKernelLayout.packed_solver_input", "proof_type": "prove", "explanation": "The grouped compiler emits a single framed row-major augmented matrix at the fixed public solver dimensions."}

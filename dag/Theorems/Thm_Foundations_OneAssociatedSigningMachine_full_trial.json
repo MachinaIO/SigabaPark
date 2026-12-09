@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSigningMachine.full_trial",
+  "title": "Complete machine realization of one selected MAC trial",
+  "statement": "Clocked capture, replay denial, request routing, input binding and total candidate parsing produce the original stopped experiment."
+}

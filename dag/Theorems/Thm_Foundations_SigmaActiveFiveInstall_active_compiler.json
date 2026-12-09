@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActiveFiveInstall.active_compiler",
+  "title": "Active compiler",
+  "statement": "Install a bounded reachable representation of the active prover bank and preserve the output and win bit of the native ID experiment."
+}

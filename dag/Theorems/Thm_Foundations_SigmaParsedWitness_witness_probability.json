@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaParsedWitness.witness_probability",
+  "title": "Charge a saved continuation by the probability of returning a valid encoded witness",
+  "statement": "Charge a saved continuation by the probability of returning a valid encoded witness."
+}

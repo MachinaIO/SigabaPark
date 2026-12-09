@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPBoundedEager","title":"Exact eager semantics for all tagged bounded ROM calls","description":"One finite eager table represents every valid length, both public and private queries, malformed overlength queries, and arbitrary adaptive probabilistic clients.","tags":["foundations","rom","encryption"]}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSSharedRoutes",
+  "title": "Packet routing for a mixed proof and hash dispatcher",
+  "description": "Packet routing for a mixed proof and hash dispatcher.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

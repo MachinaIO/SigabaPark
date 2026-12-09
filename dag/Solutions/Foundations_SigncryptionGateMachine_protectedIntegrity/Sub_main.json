@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigncryptionGateMachine.protectedIntegrity",
+  "proof_type": "prove",
+  "explanation": "The compiled AE integrity adversary forwards target encryption only after an observed successful identity selection and applies genuine AE final decryption."
+}

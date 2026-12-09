@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAExtraction",
+  "title": "Certificate-origin reduction for both full AKE1 experiments",
+  "description": "From the CA public input the one-channel client runs the AKE adversary and returns one candidate signature. With actual CA key generation, signing, terminal verification and ordinary EUF-CMA freshness, its winning probability equals the probability of a fresh verified incoming certificate in the full monitored AKE execution. The domain premise covers unrestricted registration and incoming payloads through the adversary's clock.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

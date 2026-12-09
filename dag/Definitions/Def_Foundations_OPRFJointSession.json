@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OPRFJointSession",
+  "title": "Joint sender view and output key",
+  "description": "Correct-or-random games observe the malicious sender's final message and private state together with the receiver's output key. The full encoded packet is available only to the delivery algorithm and to the single-session test.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

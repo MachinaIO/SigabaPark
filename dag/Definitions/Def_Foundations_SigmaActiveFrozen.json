@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaActiveFrozen",
+  "title": "One-challenge fixed-tape evaluation of the impersonation suffix",
+  "description": "The original verifier challenge is used at most once. The state records the raw commitment, challenge and first well-formed finishing response.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

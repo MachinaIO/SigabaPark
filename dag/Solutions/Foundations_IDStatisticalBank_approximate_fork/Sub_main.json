@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDStatisticalBank.approximate_fork",
+  "proof_type": "prove",
+  "explanation": "The one-sided statistical loss is measured before the fork. The challenge bank, private coins and honest key distribution remain common to both games."
+}

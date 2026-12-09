@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedMarkedCost",
+  "title": "Uniform polynomial loss for a single marked-slot attacker",
+  "description": "The generated key and the selection index occur only in the game. Constructing the family uses explicit slot indices; all indices share one cost bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

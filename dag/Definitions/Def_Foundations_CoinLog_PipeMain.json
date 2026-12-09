@@ -1,0 +1,1 @@
+{"name": "Foundations_CoinLog_PipeMain", "title": "Two-pass pipeline machine: output law", "description": "run_pipeM and run_pipeM_twoPassC: the output law of pipeM N stop T is encodeTuple [o1, o2] for (c1, c2) drawn from CoinLog.twoPassC N stop T (N.initialConfig x).", "tags": ["machine-kit", "foundations", "rewinding"]}

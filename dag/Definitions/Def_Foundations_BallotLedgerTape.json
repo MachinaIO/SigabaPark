@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BallotLedgerTape",
+  "title": "Persistent tape implementation of the encrypted-ballot challenge cache",
+  "description": "Persistent tape implementation of the encrypted-ballot challenge cache.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

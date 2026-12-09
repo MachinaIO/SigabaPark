@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHIntervalCheck.canonicalVerification",
+  "proof_type": "prove",
+  "explanation": "On bounded canonical fields the compiled verifier accepts exactly a residue below the public modulus whose public power equals the one-based digest."
+}

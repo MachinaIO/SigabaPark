@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CMACTruncatedGame.mixed_length_security",
+  "title": "Single-key mixed-length CMAC with tag truncation",
+  "statement": "The implemented single-key tags on all raw messages of at most T bits reduce to a bounded-query block test plus an explicit mask and CBC collision loss, for every truncation width."
+}

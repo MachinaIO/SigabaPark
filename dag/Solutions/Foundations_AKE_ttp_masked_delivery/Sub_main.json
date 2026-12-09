@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_masked_delivery",
+  "proof_type": "prove",
+  "explanation": "The complete guarded delivery port runs without a scheme on a roster, session list and journal that omit the selected credential. The result is the projection of the original port."
+}

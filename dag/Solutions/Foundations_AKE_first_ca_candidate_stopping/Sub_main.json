@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.first_ca_candidate_stopping",
+  "proof_type": "prove",
+  "explanation": "First ca candidate stopping using the underlying AKECertificateStop theorem."
+}

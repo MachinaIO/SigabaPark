@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHSignatureExperiment",
+  "title": "FDHSignatureExperiment",
+  "description": "The complete adaptive ROM signature forgery experiment equals eager execution on a single finite table, including generated keys, signing limits, freshness, and final verification.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

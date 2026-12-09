@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQCost",
+  "title": "GQCost",
+  "description": "Uniform polynomial cost of the GQ protocol algorithms in binary widths and sampling precision.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

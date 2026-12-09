@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnlineJournalInsert",
+  "title": "Clocked insertion of both issued OnlineTTP tickets",
+  "description": "The native router prefixes both redacted response tickets in issuance order to the existing serialized journal with uniform polynomial cost.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

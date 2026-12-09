@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GGM.pre_exists_uniform", "proof_type": "prove", "explanation": "Proved in Def_Foundations_Impl_GGM_Uniform (pre_uniform): GGMPre.preSpec with preC = 400 alphaP^2 + 39366 betaP (betaP + 36), where alphaP and betaP are linear in inLenP <= 4 size, t1 <= 2^t1 <= size and outLen <= size (unary parameter word); pb_* closure gives preC <= K size^D; degree 2."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleOnlineLeaves", "title": "Online leaf sampling for stateless Merkle signatures", "description": "An adaptive signer drawing each leaf online has the same joint transcript as consuming an independent pre-sampled schedule.", "tags": ["foundations", "cryptography", "signatures"]}

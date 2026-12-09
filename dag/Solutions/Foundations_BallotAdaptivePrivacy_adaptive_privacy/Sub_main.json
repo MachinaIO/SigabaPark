@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotAdaptivePrivacy.adaptive_privacy",
+  "proof_type": "prove",
+  "explanation": "Apply the verified adaptive lemma to the specified inputs."
+}

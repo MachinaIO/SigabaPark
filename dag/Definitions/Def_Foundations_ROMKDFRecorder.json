@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFRecorder","title":"Oracle-free recorder for the KDF guessing reduction","description":"Explicitly composes a prefix sampler, a clocked two-channel adversary, the lazy ROM handler, and a terminal history reader. Proves the complete recorder distribution for every leakage word.","tags":["foundations","random-oracle","machines"]}

@@ -1,0 +1,1 @@
+{"name": "Foundations_CTR_RedFinal", "title": "Randomized counter mode: reduction law and cost", "description": "ReductionLaw and the explicit cost bound R * cost A of the counter-mode reduction (closes Foundations.CTR.reduction_exists).", "tags": ["implementation", "foundations", "symmetric-encryption"]}

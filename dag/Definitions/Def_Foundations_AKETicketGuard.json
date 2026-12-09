@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketGuard",
+  "title": "Adaptive OnlineTTP hybrid aborting on a successful fresh ticket",
+  "description": "The challenger monitors every delivery in both experiments. The guarded experiment replaces a completed unissued ticket by the normal abort before partner evaluation. The distinguishing gap is at most the probability that such a ticket completes in the original execution.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

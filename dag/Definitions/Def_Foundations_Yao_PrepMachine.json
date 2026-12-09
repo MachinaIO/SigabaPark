@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepMachine","title":"Complete successful-query Yao job-queue preparer","description":"Loads the parsed challenge, computes clear values and seeded records, visits all gates, consumes cached host replies and writes the exact queue required by the one-shot reduction.","tags":["foundations","garbling","reduction","machines"]}

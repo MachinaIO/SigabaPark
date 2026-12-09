@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedHandler","title":"Yao forwarding handler with a retained private word","description":"The compiled forwarding routine appends bounded oracle replies to a private state of arbitrary bounded length, invokes a closed continuation and installs its response and next state.","tags":["foundations","garbling","machines"]}

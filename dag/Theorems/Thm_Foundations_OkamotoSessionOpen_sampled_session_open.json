@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OkamotoSessionOpen.sampled_session_open",
+  "title": "Open Okamoto sessions with an external group base and keep the sampled scalar pair private",
+  "statement": "Open Okamoto sessions with an external group base and keep the sampled scalar pair private."
+}

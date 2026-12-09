@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGEncryptionHybrid.ciphertext_hybrid", "proof_type": "prove", "explanation": "Public-board distinguishing loss from zeroing honest recipient encryptions is bounded by the sum budget for single ciphertext challenge embeddings."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.shared_prover_open_cost",
+  "proof_type": "prove",
+  "explanation": "Refines the actual active handler on the same twelve tapes and serialized game state, selecting both parsing and write limits from the incoming size and challenge width."
+}

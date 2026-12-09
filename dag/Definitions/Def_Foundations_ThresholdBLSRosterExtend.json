@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSRosterExtend", "title": "Extending the roster by zero scalar keys and the signer mask by false bits preserves accountability and the hidden correction.", "description": "Extending the roster by zero scalar keys and the signer mask by false bits preserves accountability and the hidden correction.", "tags": ["threshold", "signatures", "pairings"]}

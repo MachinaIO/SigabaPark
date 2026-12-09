@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IntersectionBatch",
+  "title": "Preparing the private-set-intersection simulator batch",
+  "description": "A tape program reads the fixed-schedule PRF tag vector, prepares the identifier/tag pair for each client session, and retains the full vector as the input to the public tag-view encoder.",
+  "tags": [
+    "foundations",
+    "oblivious-prf"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHIntervalVerify.sharedOracleVerification",
+  "title": "Deterministic native RSA-FDH verification in the shared ROM",
+  "statement": "On any runtime modulus, the deterministic native verifier returns the interval game decision for every message and signature under each decomposition of the shared random oracle."
+}

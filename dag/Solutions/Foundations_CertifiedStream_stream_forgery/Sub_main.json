@@ -1,0 +1,1 @@
+{"theorem": "Foundations.CertifiedStream.stream_forgery", "proof_type": "prove", "explanation": "The first altered message or successor key in an accepted equal-length stream carries a valid signature on changed data under the original verification key."}

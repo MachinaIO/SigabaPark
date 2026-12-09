@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RainbowTableMultiplicity",
+  "title": "Rainbow-chain coverage and collisions",
+  "description": "Second-moment counting of retained positions in finite rainbow chains, including cross-row and cross-column repetitions.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

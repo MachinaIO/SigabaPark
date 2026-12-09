@@ -1,0 +1,1 @@
+{"name":"Foundations_ROMKDFLogPort","title":"Clocked KDF terminal log query","description":"Extract the adversary query history through a terminal channel, including on timeout. Its length and the wrapper cost are polynomial in the adversary clock and cost.","tags":["foundations","random-oracle","machines"]}

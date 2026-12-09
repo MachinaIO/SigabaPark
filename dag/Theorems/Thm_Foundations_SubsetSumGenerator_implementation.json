@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SubsetSumGenerator.implementation",
+  "title": "Section 3.7.2 — The public-weight generator computes the modular subset sum in the Foundations interface with a uniform cost budget",
+  "statement": "The public-weight generator computes the modular subset sum in the Foundations interface with a uniform cost budget."
+}

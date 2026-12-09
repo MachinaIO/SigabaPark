@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderMachines",
+  "title": "Word machines for fixed-width associated-data PKE",
+  "description": "Tape algorithms for §12.7. Input fields are source parameter word, key, fixed-width header, payload (message or ciphertext). The decryption wrapper carries the supplied header across the source decryption call. Its returned word has the PKE success/rejection tag; decoding enforces target message lengths.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSFuel","title":"Finite external query budget for a shared state","description":"A bounded forger with a finite counter has exactly the same output and projected private state when private random calls are free.","tags":["foundations","signature","random-oracle","machine"]}

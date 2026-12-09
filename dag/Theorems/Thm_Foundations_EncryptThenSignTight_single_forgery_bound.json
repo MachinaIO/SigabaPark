@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptThenSignTight.single_forgery_bound", "title": "Single forgery bound", "statement": "The unhalved encrypt-then-sign confidentiality advantage is bounded by one PKE advantage plus one private-bit strong-signature forgery probability."}

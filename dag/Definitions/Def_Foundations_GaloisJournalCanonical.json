@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisJournalCanonical",
+  "title": "Recognize the entire transmitted GCM record",
+  "description": "A canonical forgery query returns the underlying verification result only if the complete nonce, AD, ciphertext and transmitted tag record is absent.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

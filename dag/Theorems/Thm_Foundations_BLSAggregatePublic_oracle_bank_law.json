@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregatePublic.oracle_bank_law",
+  "title": "Exact aggregate BLS public oracle bank",
+  "statement": "On every bounded raw query, the selected tape machine returns the reference answer and updated encoded shared state for either aggregate variant."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPBlinderMachine.native_draws", "proof_type": "prove", "explanation": "The native coin sampler implements both blinder draws in the finite RSA inversion experiment after modulus-width projection."}

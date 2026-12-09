@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceComposition.aead_security",
+  "title": "Boneh\u2013Shoup Theorem 9.4 with explicit bit-machine losses",
+  "statement": "The compiled nonce-based encrypt-then-MAC construction is correct, has the stated implementation cost, and satisfies both the concrete privacy and integrity inequalities. The displayed component budgets suffice for the specified AEAD security level."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridFinish","title":"Yao hybrid table and one-shot reply serialization","description":"Compiles and costs the final machine receiving circuit, active tokens and framed variable-width masked rows and emitting the complete nested response and consumed state.","tags":["foundations","garbling","reduction","machines"]}

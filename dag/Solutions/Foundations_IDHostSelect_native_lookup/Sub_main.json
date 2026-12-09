@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDHostSelect.native_lookup",
+  "proof_type": "prove",
+  "explanation": "Variable-width session lookup with an unrolled selector scan."
+}

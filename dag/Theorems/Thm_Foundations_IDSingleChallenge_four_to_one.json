@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDSingleChallenge.four_to_one",
+  "title": "For every four-channel attacker, fixed private bits and transcript samples yield a pure client with one commitment-query channel.",
+  "statement": "For every four-channel attacker, fixed private bits and transcript samples yield a pure client with one commitment-query channel."
+}

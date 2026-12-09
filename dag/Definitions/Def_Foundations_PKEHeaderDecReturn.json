@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderDecReturn",
+  "title": "Verification of forwarded decryption replies",
+  "description": "Decode the ordinary decryption result returned by the host. Verify its success tag, header prefix and admissible remaining plaintext length before releasing a message.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

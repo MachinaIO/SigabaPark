@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisPrivateStrategy.private_privacy",
+  "proof_type": "prove",
+  "explanation": "One private strategy controls all adaptive queries and the terminal decision. The real privacy gap is bounded by two explicit PRP observer gaps and two switching terms."
+}

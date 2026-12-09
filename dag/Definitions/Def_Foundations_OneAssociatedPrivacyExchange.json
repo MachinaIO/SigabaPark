@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedPrivacyExchange",
+  "title": "Physical cipher challenge with local signing",
+  "description": "Run the prepared challenge and postprocessing on a common tape bank with a stateful external host.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

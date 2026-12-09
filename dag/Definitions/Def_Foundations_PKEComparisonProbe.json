@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEComparisonProbe",
+  "title": "Single challenge and reference comparison on tapes",
+  "description": "A one-query comparison on tapes. The private reference is copied from the closed machine's output. The oracle answer is truncated at the declared capacity before comparison; the PKE instantiation bounds every ciphertext.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

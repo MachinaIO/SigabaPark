@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelInnerRuntime",
+  "title": "Parallel Inner Runtime occupied positions",
+  "description": "On the canonical encoding the adaptive vector contains exactly one inner function value at each occupied masked address.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RevocationTree.System.broadcast_machines",
+  "proof_type": "prove",
+  "explanation": "The setup samples the full node-key table. The provisioner copies the device path slots. The sender samples one body key, evaluates both ciphers, and rotates frames through a re-entrant wrapping loop. The receiver parses the transmitted ciphertext and path credential, checks the selected header, and opens both cipher layers. Compose the kernel laws and cost inequalities."
+}

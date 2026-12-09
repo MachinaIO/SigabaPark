@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreTargetTransactions.initializeTickets", "proof_type": "prove", "explanation": "Every prefetched external ticket is recorded exactly once in both the private store and the ordinary challenge ledger."}

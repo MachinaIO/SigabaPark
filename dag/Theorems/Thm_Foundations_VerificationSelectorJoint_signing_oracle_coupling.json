@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.VerificationSelectorJoint.signing_oracle_coupling",
+  "title": "Verification Selector Joint signing oracle coupling",
+  "statement": "The physical signing log and the selector history agree under the joint experiment."
+}

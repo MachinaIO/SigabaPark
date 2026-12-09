@@ -1,0 +1,1 @@
+{"name": "Foundations.OPRFDHClock.oddOrder_exactClock", "title": "Finite fair-coin clock obstruction to exact odd-order OPRF2 blinding", "statement": "For every odd prime q and fixed first hash response, no decoded closed clocked fair-coin machine has the exact law of the observable first OPRF2 message."}

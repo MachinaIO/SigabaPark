@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IntersectionTagView",
+  "title": "Simulation of the honest PSI tag view",
+  "description": "The complete final tag multiset and the tags known to Alice in the ideal-PRF hybrid of §12.9, and their leakage-only simulator.",
+  "tags": [
+    "foundations",
+    "private-set-intersection"
+  ]
+}

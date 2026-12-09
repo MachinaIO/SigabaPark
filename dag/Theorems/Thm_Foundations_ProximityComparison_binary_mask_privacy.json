@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ProximityComparison.binary_mask_privacy",
+  "title": "Fresh binary masks for proximity testing",
+  "statement": "Independent width-bit masks reduced modulo p squared give server simulation error at most t times the modulo remainder divided by two to the width. The corresponding Alice comparison costs twice this amount."
+}

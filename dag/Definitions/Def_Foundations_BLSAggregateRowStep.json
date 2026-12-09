@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRowStep",
+  "title": "Native adaptive aggregate row step",
+  "description": "One machine loads all three private entries, updates the correction and multiplicity, and passes the new dictionary and continuation to the next row.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

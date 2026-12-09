@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDNativeInstances.direct_game",
+  "proof_type": "prove",
+  "explanation": "The single-slot native identification experiment admits the direct extraction bound."
+}

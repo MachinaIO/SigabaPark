@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HomScalarCost.computed_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform compiler cost accounting for group machines and the public order bit width."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaReplayClosedSplice.trial_uniform",
+  "proof_type": "prove",
+  "explanation": "One uniform polynomial bounds the full clock of the trial, including the supplied backend. Its two tapes share every challenge outside the replaced slot."
+}

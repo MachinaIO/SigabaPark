@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NestedCipher.fixed_width_security",
+  "proof_type": "prove",
+  "explanation": "Computational security for every fixed nesting depth of a width-preserving cipher (Theorem 2.12)."
+}

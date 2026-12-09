@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDHostFuel",
+  "title": "Sig Challenge IDHost Fuel",
+  "description": "Prove native forwarding inlining under invariants indexed by remaining clock ticks.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

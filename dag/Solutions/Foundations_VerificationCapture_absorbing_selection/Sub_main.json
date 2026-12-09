@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationCapture.absorbing_selection",
+  "proof_type": "prove",
+  "explanation": "The captured candidate survives every later signing and verification call."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaShares.or_verifier",
+  "title": "Or verifier",
+  "statement": "Shared-challenge AND and XOR-share OR machines that route the original packets to the component machines and combine their verdicts."
+}

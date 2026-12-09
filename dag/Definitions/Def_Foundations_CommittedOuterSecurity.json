@@ -1,0 +1,1 @@
+{"name": "Foundations_CommittedOuterSecurity", "title": "Adaptive DDH security of compiled committed-circuit transcripts", "description": "Bounds the actual transcript decision gap including both endpoint errors and the per-gate native DDH reduction.", "tags": ["foundations", "sigma-protocol", "machines"]}

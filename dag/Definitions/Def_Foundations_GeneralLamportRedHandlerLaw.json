@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedHandlerLaw",
+  "title": "Exact state-transition law for the compiled signing handler under native message admission and encoder correctness",
+  "description": "Exact state-transition law for the compiled signing handler under native message admission and encoder correctness.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

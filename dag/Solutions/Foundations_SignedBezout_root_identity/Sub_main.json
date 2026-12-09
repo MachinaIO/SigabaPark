@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SignedBezout.root_identity",
+  "proof_type": "prove",
+  "explanation": "Use the power equation for w and the signed extended Euclidean identity."
+}

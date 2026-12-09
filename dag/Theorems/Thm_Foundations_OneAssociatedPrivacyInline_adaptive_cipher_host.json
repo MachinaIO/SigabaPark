@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedPrivacyInline.adaptive_cipher_host",
+  "title": "Compile the two-port CCA privacy challenger",
+  "statement": "The physical one-channel cipher observer simulates admission, local signing, replay checking and the original clock against any bounded neutral host."
+}

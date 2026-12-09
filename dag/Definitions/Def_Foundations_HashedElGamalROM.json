@@ -1,0 +1,1 @@
+{"name":"Foundations_HashedElGamalROM","title":"Hashed ElGamal CDH query extraction","description":"The adaptive ROM challenge advantage is bounded by the independent-key advantage plus twice the public query budget times the success probability of a public-input CDH query-list solver.","tags":["foundations","rom","encryption"]}

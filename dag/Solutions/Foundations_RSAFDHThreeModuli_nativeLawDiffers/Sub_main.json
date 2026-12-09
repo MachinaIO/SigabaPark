@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHThreeModuli.nativeLawDiffers",
+  "proof_type": "prove",
+  "explanation": "With five-bit primes and exponent three, the ideal RSA law gives each of the three distinct moduli probability one third. No decoding of any fixed-clock fair-bit machine produces that law."
+}

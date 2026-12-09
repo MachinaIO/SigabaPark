@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashComposePolynomialMachine.machine_security",
+  "proof_type": "prove",
+  "explanation": "The Mersenne hash has its explicit collision loss choose(A.time,2)(\u2113+1)/2^K; the outer machine reduction charges the keyed encoder certificate."
+}

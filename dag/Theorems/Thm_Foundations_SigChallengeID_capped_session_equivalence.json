@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.capped_session_equivalence",
+  "title": "A closed bounded invariant for the native host",
+  "statement": "Freezing a saturated host leaves the entire clocked adversary execution unchanged and establishes uniform output and workspace bounds for all its operations."
+}

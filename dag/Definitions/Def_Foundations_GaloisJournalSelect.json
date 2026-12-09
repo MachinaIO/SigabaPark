@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisJournalSelect",
+  "title": "Check a variable-width journal replay key",
+  "description": "On a hit the physical gate preserves the journal and returns an empty reply. On a miss it returns the actual reply and appends the encoded records.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

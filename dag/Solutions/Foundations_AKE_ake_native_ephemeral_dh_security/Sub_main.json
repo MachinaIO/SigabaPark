@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_native_ephemeral_dh_security",
+  "proof_type": "prove",
+  "explanation": "Ake native ephemeral dh security using the underlying AKENativeEphemeralDH theorem."
+}

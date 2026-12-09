@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenExceptionalForgery",
+  "title": "Boneh Boyen Exceptional Forgery",
+  "description": "Two distinct subgroup signatures accepted by the native verifier at colliding second-orientation tags give an accepted clocked q-SDH answer. A fresh second-orientation tag with nonzero nonce yields an inverse-DH answer after normalizing the forged point. A message disclosing the shifted master exponent yields an accepted answer using only its field encoding.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

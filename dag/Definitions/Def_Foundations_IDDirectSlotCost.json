@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectSlotCost",
+  "title": "Uniform cost of the direct attacker's three-channel slot adapter",
+  "description": "The only extra inputs to the polynomial are the original clocked machine and the verifier reply cap. The three request routines share one carrier.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

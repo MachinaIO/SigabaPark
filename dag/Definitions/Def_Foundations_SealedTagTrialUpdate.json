@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagTrialUpdate",
+  "title": "Sample and commit the admitted MAC trial row",
+  "description": "A single bit machine samples the IV and pad, returns the ciphertext, and commits the complete private pad only at the runtime-selected position.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

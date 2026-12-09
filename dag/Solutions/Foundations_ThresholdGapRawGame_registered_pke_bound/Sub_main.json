@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGapRawGame.registered_pke_bound", "proof_type": "prove", "explanation": "For a fixed public coalition the suspended raw threshold game is bounded by the concrete ordinary-PKE component advantages."}

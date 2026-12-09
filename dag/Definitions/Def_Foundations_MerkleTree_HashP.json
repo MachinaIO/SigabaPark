@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_HashP", "title": "Merkle tree root extraction by tape projection", "description": "Replaces the final lookup of the tree-hash machine with a polynomial bounded parser and proves the complete tree-hash output law.", "tags": ["foundations", "hash", "machines"]}

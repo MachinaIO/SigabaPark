@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePairReduction",
+  "title": "Simulating an adaptive nonce query through a left-or-right oracle",
+  "description": "Simulating an adaptive nonce query through a left-or-right oracle.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoClockedFork.inverter_clock",
+  "proof_type": "prove",
+  "explanation": "The composed key generation, active fork, extraction and collision inverter has a uniform clock."
+}

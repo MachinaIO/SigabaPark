@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateArrayLaw",
+  "title": "Point updates simulate the full bank of private verifiers",
+  "description": "A step on one slot changes its own row and preserves all other sessions. Both the raw reply and the updated serialized bank have the native joint law.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

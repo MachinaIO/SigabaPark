@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPLazyPublic.original_rsa_to_lazy", "proof_type": "prove", "explanation": "For actual generated RSA moduli satisfying the security margin, public transcript search simulates decryption with one inverse-checksum-space loss per step."}

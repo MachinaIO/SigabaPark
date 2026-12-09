@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedGame",
+  "title": "One-challenge EtM with associated data and the rejection hybrid",
+  "description": "Formalize nonce-free EtM with independent cipher and MAC keys, at most one admitted encryption and replay exclusion on ciphertext plus associated data. Bound the effect of forcing fresh decryptions to reject.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityTransition",
+  "title": "Total integrity oracle transaction",
+  "description": "Refine the signing exchange to the integrity router on inputs of every shape, including the dummy query on rejection.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

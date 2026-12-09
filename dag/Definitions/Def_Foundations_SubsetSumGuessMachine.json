@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumGuessMachine",
+  "title": "SubsetSumGuessMachine",
+  "description": "Costed signed acceptance adapter for replayed observer words.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

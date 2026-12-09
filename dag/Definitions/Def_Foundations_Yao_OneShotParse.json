@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_OneShotParse","title":"Executable validation of untrusted one-shot Yao queries","description":"A total canonical decoder checks tuple and circuit encodings, gate and output indices, and both input lengths. The parse result agrees with the one-shot law on every query and state.","tags":["foundations","garbling","reduction","encoding"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDDirectBridge.physical_reduction",
+  "title": "Physical reduction",
+  "statement": "The probability of two real accepting responses to distinct challenges bounds the physical extractor success from below."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQIDVerifier.malformed_responses",
+  "proof_type": "prove",
+  "explanation": "The checked decision machine implements the exact GQ relation for every raw response."
+}

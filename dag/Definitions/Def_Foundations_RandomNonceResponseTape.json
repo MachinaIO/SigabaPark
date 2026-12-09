@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceResponseTape",
+  "title": "Clocked local encryption and nonce publication after a PRF query",
+  "description": "Clocked local encryption and nonce publication after a PRF query.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

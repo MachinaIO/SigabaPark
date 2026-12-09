@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACShiftFibre.at_most_two",
+  "proof_type": "prove",
+  "explanation": "Each effective mask for CMAC after a full zero prefix has at most two seed preimages."
+}

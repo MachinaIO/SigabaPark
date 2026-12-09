@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisIVLookup.stateful_lookup",
+  "proof_type": "prove",
+  "explanation": "The compiled runtime IV and offset computation makes a single stateful primitive lookup and preserves its entire joint answer."
+}

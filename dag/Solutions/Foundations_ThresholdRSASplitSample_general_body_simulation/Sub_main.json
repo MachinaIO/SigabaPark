@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdRSASplitSample.general_body_simulation",
+  "proof_type": "prove",
+  "explanation": "The auxiliary port runs the arbitrary randomized body machine under its own RSA preimage and delivers both honest RSA shares on all residues."
+}

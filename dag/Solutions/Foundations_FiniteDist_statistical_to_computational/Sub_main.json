@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiniteDist.statistical_to_computational",
+  "proof_type": "prove",
+  "explanation": "A statistical distance of at most two to minus b yields twice b bits in the squared-advantage game (Corollary 3.12)."
+}

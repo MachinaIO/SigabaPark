@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSGroupROM","title":"Adaptive BLS hash-to-group oracle and hidden challenge masks","description":"Exact uniform G1 outputs under a shared memoized group-valued random oracle, with the private challenge shifts erased from arbitrary clocked clients' outputs and table.","tags":["foundations","signature","pairing","random-oracle"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.indexed_real_experiment",
+  "proof_type": "prove",
+  "explanation": "On a real DBDH ticket the master-free simulator has exactly the full adaptive output law of honest scalar extraction and pairing with the same index and abort rule."
+}

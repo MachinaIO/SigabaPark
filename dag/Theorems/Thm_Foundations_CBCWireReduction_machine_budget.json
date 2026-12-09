@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.CBCWireReduction.machine_budget",
+  "title": "Native block-oracle compiler for the complete variable-length CBC domain",
+  "statement": "Composed tape machine clock and description-size multiplier."
+}

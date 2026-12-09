@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PasswordProtocol.concrete_direct_game", "proof_type": "prove", "explanation": "Use the concrete cost and reachable-input implementation laws. The direct adversary has one verifier attempt, and all answers before this attempt are empty."}

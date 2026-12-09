@@ -1,0 +1,1 @@
+{"name":"Foundations_CommittedNativeReduction","title":"Native one-DDH tests for adaptive committed circuits","description":"Supplies both pad blocks by polynomial tape machines given one public DDH base and pair; derives the adaptive advantage bound with one- and two-draw sampling losses.","tags":["foundations","sigma-protocol","machines"]}

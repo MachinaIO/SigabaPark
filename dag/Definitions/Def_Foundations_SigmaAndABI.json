@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndABI",
+  "title": "SigmaAndABI",
+  "description": "A five-algorithm AND implementation with separate component parameter words, shared challenges and deterministic verification and extraction.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

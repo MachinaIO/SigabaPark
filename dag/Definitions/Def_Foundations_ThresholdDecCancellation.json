@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecCancellation","title":"Cancellation of corrupted CCA branches","description":"For arbitrary adaptive adversaries, every surviving output and state on corrupted-target or uninitialized branches has exactly the same law in adjacent threshold CCA hybrids.","tags":["threshold","encryption","security"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_ticket_agreement",
+  "proof_type": "prove",
+  "explanation": "Online ttp ticket agreement using the underlying AKEOnlineTickets theorem."
+}

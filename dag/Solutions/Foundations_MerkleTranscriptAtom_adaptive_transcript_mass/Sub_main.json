@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleTranscriptAtom.adaptive_transcript_mass", "proof_type": "prove", "explanation": "Adaptive signing transcripts have equal atomic probabilities when both trees agree on the visited prefixes."}

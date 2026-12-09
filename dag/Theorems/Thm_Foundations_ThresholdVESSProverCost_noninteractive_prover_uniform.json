@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSProverCost.noninteractive_prover_uniform",
+  "title": "Noninteractive prover uniform",
+  "statement": "One polynomial uniformly bounds the full bounded-precision dealer prover, including the witness construction, random oracle and oversized-request branch."
+}

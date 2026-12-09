@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanScheduledTape",
+  "title": "Countdown-controlled row transition",
+  "description": "A countdown selects the forward or reverse physical transition without changing the width of the state.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

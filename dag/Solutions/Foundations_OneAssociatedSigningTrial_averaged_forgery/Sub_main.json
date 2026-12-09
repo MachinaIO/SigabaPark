@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSigningTrial.averaged_forgery",
+  "proof_type": "prove",
+  "explanation": "The averaged physical signing adversary and the selected CCA trial have equal success probability, including the one-use quota check."
+}

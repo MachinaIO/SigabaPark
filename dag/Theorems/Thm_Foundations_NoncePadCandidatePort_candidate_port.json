@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadCandidatePort.candidate_port",
+  "title": "Native nonce-MAC candidate port",
+  "statement": "The compiled forwarding port decides admissibility on a hostile word."
+}

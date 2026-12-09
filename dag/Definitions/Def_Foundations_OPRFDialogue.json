@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OPRFDialogue",
+  "title": "Tape format for alternating OPRF parties",
+  "description": "The alternating-message OPRF execution. Each local machine sees its own state and the incoming message only. Its peer's private register is carried across the call and is reinstated when that peer next runs.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

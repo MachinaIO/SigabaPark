@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.adaptive_ideal_fairness",
+  "proof_type": "prove",
+  "explanation": "Exact ideal prediction probability for adaptive index selection (Theorem 3.4)."
+}

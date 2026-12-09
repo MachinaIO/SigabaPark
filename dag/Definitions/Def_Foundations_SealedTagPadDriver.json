@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagPadDriver",
+  "title": "Adaptive native encryption with a real external pad",
+  "description": "Run every raw source query through a fresh IV, external pad and the concrete local MAC, retaining the correct private log and the true external state.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

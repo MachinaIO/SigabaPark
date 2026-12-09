@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.pfs_compromise_session_preservation",
+  "proof_type": "prove",
+  "explanation": "Pfs compromise session preservation using the underlying AKETwoSessions theorem."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ticket_schedule_repetition",
+  "proof_type": "prove",
+  "explanation": "Ticket schedule repetition using the underlying AKETicketSchedule theorem."
+}

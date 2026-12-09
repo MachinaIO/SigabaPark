@@ -1,0 +1,1 @@
+{"name": "Foundations.HashHistory.reconstruct", "title": "Bit-machine reconstruction of an S/key transcript", "statement": "For every fixed-width hash implementation the explicit machine computes the public history exactly from the current verification key. The cost has fixed degree six in hash-machine cost and an explicit overhead in width and round count."}

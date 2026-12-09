@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IntersectionComputational.server_privacy",
+  "title": "Computational PSI privacy for the honest server",
+  "statement": "The observer advantage is at most u times its costed single-session bound. The simulator draws u transcripts using the server input and public length."
+}

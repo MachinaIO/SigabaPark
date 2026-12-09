@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_dcdh_ticket_signing",
+  "proof_type": "prove",
+  "explanation": "Public twist comparison and clocked quotient evaluation on the native d-CDH ticket preserve the adaptive polynomial signing transcript through the final verifier."
+}

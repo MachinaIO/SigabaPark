@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSDealerExtract",
+  "title": "VESSDealer Extract",
+  "description": "Interpolation of an adaptively chosen malicious dealer board. The extractor uses k private recipient shares and the public evaluation points. Its conditional failure event is charged to the sampled oracle challenge.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

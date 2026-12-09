@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_Machine", "title": "Implementation of generic threshold signatures with uniform polynomial cost", "description": "Implementation of generic threshold signatures with uniform polynomial cost. Includes setup_law, implementation_laws, implementation_cost.", "tags": ["foundations", "threshold", "machine"]}

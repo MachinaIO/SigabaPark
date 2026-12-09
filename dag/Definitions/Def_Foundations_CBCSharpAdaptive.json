@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCSharpAdaptive",
+  "title": "Adaptive prefix-free CBC with the Boneh\u2013Shoup constant",
+  "description": "Adaptive prefix-free CBC with the Boneh\u2013Shoup constant.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

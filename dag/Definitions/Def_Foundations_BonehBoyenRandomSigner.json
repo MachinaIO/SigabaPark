@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenRandomSigner","title":"Clocked randomized Boneh–Boyen signing","description":"Assembly of fixed-width signature inputs, the bounded denominator sampler, and elliptic-curve signing stages.","tags":["foundations","pairing","signature","machine"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdVESSDistributed.honest_proof_substitution", "proof_type": "prove", "explanation": "Substitution of public common-challenge proof simulation preserves the honest distributed dealer transcript."}

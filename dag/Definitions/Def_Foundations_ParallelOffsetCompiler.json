@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelOffsetCompiler",
+  "title": "Full native query translation for the PMAC0 position-mask layer",
+  "description": "Full native query translation for the PMAC0 position-mask layer.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

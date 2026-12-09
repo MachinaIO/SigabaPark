@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoSessionReply",
+  "title": "Guard scalar responses by the received challenge width",
+  "description": "Guard scalar responses by the received challenge width.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

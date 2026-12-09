@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDNativeSemantics",
+  "title": "Sig Challenge IDNative Semantics",
+  "description": "Relating the physical host transitions to the primitive challenge-response calls.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

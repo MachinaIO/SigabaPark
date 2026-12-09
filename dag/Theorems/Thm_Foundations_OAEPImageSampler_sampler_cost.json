@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPImageSampler.sampler_cost", "title": "Uniform native ciphertext sampling cost", "statement": "The sampler costs a fixed polynomial in the security parameter and the component implementation cost."}

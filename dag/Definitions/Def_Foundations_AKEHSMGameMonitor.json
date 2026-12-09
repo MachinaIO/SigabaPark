@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMGameMonitor",
+  "title": "Ciphertext prequery bound in the full AKE3 and AKE4 experiments",
+  "description": "The monitor follows the actual users, compromises, arbitrary HSM inputs, encrypted authenticators and effective-key computations. Each registered HSM call contributes at most one prediction and each responder encryption adds its ciphertext. Removing the monitor preserves the full execution law.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

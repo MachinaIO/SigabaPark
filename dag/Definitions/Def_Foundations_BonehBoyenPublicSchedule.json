@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPublicSchedule",
+  "title": "BB root schedule from the public source powers",
+  "description": "For both orientations, computing each quotient point from the public q-SDH powers reproduces the full adaptive reference transcript.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

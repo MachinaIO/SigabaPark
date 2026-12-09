@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RainbowTableVerificationBudget",
+  "title": "Retained storage and native candidate verification budget",
+  "description": "Counts each endpoint-matching row, the complete serialized table, one native verifier description, and the time for verifying all supplied candidates.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportCost",
+  "title": "Uniform polynomial clock and description bounds for the native key generator and signer",
+  "description": "Uniform polynomial clock and description bounds for the native key generator and signer.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

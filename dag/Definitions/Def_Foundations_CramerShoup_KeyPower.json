@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_KeyPower","title":"Affine-exponent public-key stage for Cramer–Shoup","description":"An explicit tape stage reads three exponent fields, computes the affine exponent modulo q, and appends the corresponding group word. Its time and description length have a uniform quartic bound.","tags":["foundations","cramer-shoup","machines"]}

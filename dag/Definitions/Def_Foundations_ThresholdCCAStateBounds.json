@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAStateBounds","title":"CCA driver invariant and supported-state budgets","description":"Bounds all private sessions, corruption responses and supported component transactions with one allocation and proves that every initialization, including malformed requests, starts with a canonical public key vector.","tags":["threshold","decryption","cost"]}

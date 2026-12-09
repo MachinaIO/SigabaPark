@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleIndexedGame", "title": "Indexed-signature security of the independent-slot Merkle experiment", "description": "The independent-slot Merkle forgery probability on distinct-message leaf assignments is bounded by Qd times success of the actual indexed-signature adversary.", "tags": ["foundations", "cryptography", "signatures"]}

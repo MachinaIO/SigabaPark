@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PairingTwistLinear",
+  "title": "Certified twist linear combinations",
+  "description": "The raw source-group operations satisfy the public linear-combination law for every admitted bilinear parameter.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

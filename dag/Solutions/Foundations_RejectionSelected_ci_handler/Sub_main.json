@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RejectionSelected.ci_handler",
+  "proof_type": "prove",
+  "explanation": "Read one or two frames according to the challenge bit and use the common host-query and transcript-update routines."
+}

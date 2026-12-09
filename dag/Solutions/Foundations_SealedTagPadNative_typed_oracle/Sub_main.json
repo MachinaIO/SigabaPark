@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagPadNative.typed_oracle",
+  "proof_type": "prove",
+  "explanation": "A single primitive-channel machine implements the typed encryption oracle on arbitrary adaptive requests for every keyed or ideal counter function."
+}

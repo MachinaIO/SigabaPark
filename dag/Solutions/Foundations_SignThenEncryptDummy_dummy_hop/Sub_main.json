@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SignThenEncryptDummy.dummy_hop", "proof_type": "prove", "explanation": "Exact PKE CCA simulation of the two ciphertext-integrity games using real or dummy protected signatures."}

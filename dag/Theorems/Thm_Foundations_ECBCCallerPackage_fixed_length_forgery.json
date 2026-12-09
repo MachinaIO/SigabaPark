@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCCallerPackage.fixed_length_forgery",
+  "title": "Packaged two-key ECBC signing, verification and a fixed-message-length forgery bound",
+  "statement": "Packaged two-key ECBC signing, verification and a fixed-message-length forgery bound."
+}

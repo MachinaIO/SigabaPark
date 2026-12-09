@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAProgram",
+  "title": "AKE1 session processing as a program with one external signing channel",
+  "description": "The program generates its own encryption and user-signature keys and relays only the certified payload on the CA channel. It maintains a local copy of the signed pairs from the messages it sent and the replies it received. The simulation theorem identifies this copy with the outer challenger's journal.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDResumeCircuit",
+  "title": "Uniform compiled register transition",
+  "description": "The input contains the request, saved registers, the delivered challenge and the validated verdict bit. The output contains the answer and the complete register word to install before resuming the adversary.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

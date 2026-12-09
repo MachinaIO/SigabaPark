@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHNativeRelay",
+  "title": "FDHNativeRelay",
+  "description": "Clocked two-channel forger for the adaptive full-domain hash preimage game.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

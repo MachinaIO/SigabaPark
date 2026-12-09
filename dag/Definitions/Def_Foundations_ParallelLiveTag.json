@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelLiveTag",
+  "title": "Parallel Live Tag",
+  "description": "Adaptive full-message PMAC evaluation by one mask-sampling inner-oracle machine.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

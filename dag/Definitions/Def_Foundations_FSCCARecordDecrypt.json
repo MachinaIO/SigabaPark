@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSCCARecordDecrypt",
+  "title": "Decrypting a signed ElGamal ciphertext from a retained ROM replay record",
+  "description": "The original response is obtained from the first batch parser, and the second from the actual retry distribution at its saved prefix. The committed Schnorr extractor then recovers the plaintext for the ciphertext named by this address.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

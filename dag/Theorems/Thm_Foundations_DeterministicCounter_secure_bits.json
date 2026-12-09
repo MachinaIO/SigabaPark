@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DeterministicCounter.secure_bits",
+  "title": "Deterministic counter mode from a secure block cipher",
+  "statement": "The constructed cipher is semantically secure under explicit bounds for the PRP-to-PRF, PRF-to-PRG and stream-cipher reductions."
+}

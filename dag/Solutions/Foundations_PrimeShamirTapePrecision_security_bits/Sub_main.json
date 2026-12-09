@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeShamirTapePrecision.security_bits", "proof_type": "prove", "explanation": "Sampling each of k residues with size(q)+size(k)+s bits bounds the joint sharing and simulator error by 2^(\u2212s)."}

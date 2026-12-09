@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_Decrypt", "title": "Cramer\u2013Shoup decryption machine", "description": "Explicit deterministic machine realizing the decryption law on every ciphertext with a uniform polynomial cost.", "tags": ["foundations", "cramer-shoup", "machines"]}

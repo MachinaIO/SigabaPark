@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSBatchHashTrace.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The shared lazy oracle processes all parsed ciphertexts in order and skips malformed entries. Reading one coordinate after any prefix has exactly its original marginal, even when an earlier ciphertext in the batch used that coordinate. The chance of accepting any nonidentity ciphertext at an originally fresh in-domain address is at most the full batch size divided by the challenge-space size."
+}

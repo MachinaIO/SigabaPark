@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaCircuit",
+  "title": "Sigma proof for arithmetic circuits",
+  "description": "Transforms encrypted-input multiplication gates into explicit public group-linear equations, extends honest witnesses and projects extracted witnesses.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

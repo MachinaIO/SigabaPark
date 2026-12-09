@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaActivePhase.probing_decomposition",
+  "title": "Capturing the original active game's probing phase",
+  "statement": "Opening the impersonation phase erases the private prover bank. The original five-channel configuration and all unused private bits resume unchanged."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSPhysicalFork.reduction_uniform",
+  "title": "Exact uniform ROM forking tape for a serialized named replay pass",
+  "statement": "A single compiled machine samples the two challenge vectors, executes the same supplied guest twice with the same saved state, and checks the index and challenge. Its output has exactly the Bellare–Neven fork distribution for every guest satisfying the deterministic one-pass interface."
+}

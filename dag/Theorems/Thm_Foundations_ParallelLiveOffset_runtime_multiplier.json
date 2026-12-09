@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelLiveOffset.runtime_multiplier",
+  "title": "Parallel Live Offset runtime multiplier",
+  "statement": "Evaluate the masked inner address with the binary multiplier supplied on the input tape."
+}

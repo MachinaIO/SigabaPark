@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceCBCSharpSecurity.equation_5_33",
+  "proof_type": "prove",
+  "explanation": "Equation (5.33) for native machines with an independently certified query cap Q and at most L blocks per message."
+}

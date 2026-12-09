@@ -1,0 +1,1 @@
+{"name": "Foundations_TokenPrediction", "title": "HOTP prediction after observed counter values", "description": "A closed tape reduction from fresh-token prediction to standard PRF security, using distinct little-endian counter encodings and fixed-register prefix splitting.", "tags": ["foundations", "identification"]}

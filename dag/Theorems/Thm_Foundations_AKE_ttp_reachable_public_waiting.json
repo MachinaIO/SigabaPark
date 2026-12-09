@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_reachable_public_waiting",
+  "title": "Public transcript synchronization for the OnlineTTP driver",
+  "statement": "Every reachable public log parses canonically and recovers the current corrupt roster and the nonce and peer state of every live waiting session."
+}

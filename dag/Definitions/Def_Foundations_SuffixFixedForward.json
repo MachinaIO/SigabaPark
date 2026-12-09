@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SuffixFixedForward",
+  "title": "Cascade forwarder with a supplied initial private tape",
+  "description": "Cascade forwarder with a supplied initial private tape.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

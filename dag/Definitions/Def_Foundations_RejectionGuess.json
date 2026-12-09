@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionGuess",
+  "title": "Stopped ciphertext-integrity oracle programs",
+  "description": "Define the fixed-branch, fixed-index CI host program. It stops before responding to the chosen decryption request and checks its candidate against the real CI host history. Identify its per-index success score.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

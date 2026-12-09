@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceCounterWire",
+  "title": "Nonce counter-mode input adapter for power-of-two stride",
+  "description": "Nonce counter-mode input adapter for power-of-two stride.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

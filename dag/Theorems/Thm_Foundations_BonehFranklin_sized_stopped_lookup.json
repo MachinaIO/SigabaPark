@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.sized_stopped_lookup",
+  "title": "Sized stopped lookup",
+  "statement": "Runtime capacities from serialized registers suffice for the stopped hash and extraction ports."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPPlantedReplay","title":"Eliminating planted checksums under challenge replay exclusion","description":"In both plus padding schemes, private checksum witnesses from all issued challenges can be discarded from any replay-eligible decryption.","tags":["foundations","rom","encryption"]}

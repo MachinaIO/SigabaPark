@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedAdmission.bounded_run",
+  "title": "Total associated-data challenge admission",
+  "statement": "A six-tape grammar decides admission on all bitstrings, including malformed triples, disallowed lengths and previously used challenge slots."
+}

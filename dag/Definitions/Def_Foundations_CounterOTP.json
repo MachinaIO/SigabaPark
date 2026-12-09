@@ -1,0 +1,1 @@
+{"name": "Foundations_CounterOTP", "title": "Counter-based one-time passwords", "description": "Sequential adaptive transcript and verification experiment, random-function guessing probability, and keyed reduction with a worst-case oracle query count.", "tags": ["foundations", "identification"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSPrivateCost.uniform_private_relay", "proof_type": "prove", "explanation": "Private view projection and adaptive forwarding have a uniform polynomial resource bound."}

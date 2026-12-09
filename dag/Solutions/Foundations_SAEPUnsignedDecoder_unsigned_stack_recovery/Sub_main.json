@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SAEPUnsignedDecoder.unsigned_stack_recovery", "proof_type": "prove", "explanation": "Two iterations of modulus bit length implement unsigned descent and ascent with the same answer as the signed affine short-witness solver."}

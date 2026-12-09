@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeSystem",
+  "title": "End-to-end typed broadcast machine experiment",
+  "description": "One setup run supplies both the provisioner and sender. The device consumes the actual sender ciphertext and recovers exactly the authorization-dependent output.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations.ROMKDF.guesserMachines_uniform", "title": "Uniform oracle-free guessing machines for the ROM KDF reduction", "statement": "Compile the leakage-only lazy simulation and fixed-slot selector to explicit clocked oracle-free machines, with cost constants independent of every length and of the distinguisher."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FeistelHybridExperiment.native_observation",
+  "title": "Native adaptive observation of three round-function channels",
+  "statement": "The native tape challenger realizes the typed Feistel experiment for every triple of round tables with one explicit cost factor."
+}

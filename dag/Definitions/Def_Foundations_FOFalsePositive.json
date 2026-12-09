@@ -1,0 +1,1 @@
+{"name":"Foundations_FOFalsePositive","title":"Adaptive FO image-test false positives","description":"Completing the lazy public-query cache bounds the accumulated validity-test error by the image-query count times the ciphertext point-mass bound.","tags":["foundations","rom","encryption"]}

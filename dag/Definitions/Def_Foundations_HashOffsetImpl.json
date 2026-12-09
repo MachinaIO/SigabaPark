@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashOffsetImpl",
+  "title": "Compiled additive-mask UHF implementation",
+  "description": "A deterministic hash machine splits the concatenated key, carries the mask through the source hash, and returns a canonical framed digest.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

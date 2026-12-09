@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_PairingFEFunctionality",
+  "title": "FE interfaces for public-index ABE and quadratic polynomials",
+  "description": "The null ABE key reveals the public attributes. Polynomial function queries against challenge vectors are admissible exactly when their evaluations agree.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

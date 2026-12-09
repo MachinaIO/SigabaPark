@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEROMCompletionLoss",
+  "title": "Separating the public DH query from an unmatched confirmation",
+  "description": "A successful equality check on a fixed target yields either a public target query from the actual adaptive execution or an event of mass at most T/2^n. Choosing a public index before the run converts the first alternative to a solver with an explicit T+1 loss. The solver receives just its indexed word.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

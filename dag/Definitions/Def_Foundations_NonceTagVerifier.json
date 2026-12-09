@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NonceTagVerifier",
+  "title": "Compile a deterministic nonce signer into a signer/verifier pair",
+  "description": "The verifier handles arbitrarily long candidate tags using a bounded parser and an impossible comparison word one bit longer than the signer's clock.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

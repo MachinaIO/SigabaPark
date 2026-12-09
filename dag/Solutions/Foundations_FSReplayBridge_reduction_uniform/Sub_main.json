@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSReplayBridge.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "For every adaptive native machine the word-valued experiment and the replay interpreter agree jointly on the final output, lazy cache, and the signed messages. The transcript source may be the actual honest Sigma conversation."
+}

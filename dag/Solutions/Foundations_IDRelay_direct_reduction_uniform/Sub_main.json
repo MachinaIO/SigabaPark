@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDRelay.direct_reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Theorem 19.3. For every public transcript simulator, a uniformly bounded direct adversary reproduces the simulated experiment and incurs at most the eavesdropper clock times the per-transcript statistical defect."
+}

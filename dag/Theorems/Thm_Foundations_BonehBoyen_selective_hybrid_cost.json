@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.selective_hybrid_cost",
+  "title": "Selective hybrid cost",
+  "statement": "The signed five-gap selective hybrid sum is bounded using actual DBDH, KDF and cipher machine costs."
+}

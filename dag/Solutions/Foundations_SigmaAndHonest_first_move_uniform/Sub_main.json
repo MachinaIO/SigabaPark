@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaAndHonest.first_move_uniform",
+  "proof_type": "prove",
+  "explanation": "The cost of the compiled AND first move is polynomial in widths and component costs."
+}

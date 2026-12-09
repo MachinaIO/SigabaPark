@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BezoutInverseMachine.shamir_coefficient",
+  "title": "Shamir coefficient on a deterministic 47-tape machine",
+  "statement": "Given positive modulus exponent e greater than one and coprime W-bit f, the machine outputs t in W bits. The complementary exponent q is less than 2^(2W), satisfies ft = 1 + eq and makes the displayed group element an e-th root."
+}

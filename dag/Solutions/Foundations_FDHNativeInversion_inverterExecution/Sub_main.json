@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHNativeInversion.inverterExecution",
+  "proof_type": "prove",
+  "explanation": "The constructed inversion machine reads the TDP challenge, installs the bounded native host, runs the original forger and returns the actual candidate signature."
+}

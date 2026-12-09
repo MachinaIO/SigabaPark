@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPivotBatch.forward_row_batch",
+  "proof_type": "prove",
+  "explanation": "A single clocked loop updates every prepared coefficient and augmented right-hand side from the chosen pivot."
+}

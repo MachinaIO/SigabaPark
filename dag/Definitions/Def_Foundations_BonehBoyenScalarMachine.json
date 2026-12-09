@@ -1,0 +1,1 @@
+{"name":"Foundations_BonehBoyenScalarMachine","title":"Clocked sampler for pairing scalars","description":"An explicit modular reduction tape program emits a framed scalar after a fixed number of fair coins, with an exact finite-coin law and uniform polynomial cost bound.","tags":["foundations","pairing","machine","sampling"]}

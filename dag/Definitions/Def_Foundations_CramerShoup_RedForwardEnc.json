@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedForwardEnc","title":"Preparing the external AE encryption query","description":"The actual tape machine saves the original ciphertext request, tests admission without the hidden bit and emits the external request with its private return continuation.","tags":["foundations","cramer-shoup","reductions"]}

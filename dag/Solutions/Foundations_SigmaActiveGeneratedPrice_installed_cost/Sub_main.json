@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveGeneratedPrice.installed_cost",
+  "proof_type": "prove",
+  "explanation": "The polynomial separately charges both installed prover ports, their storage and reply budgets, the five-channel adversary and the underlying algorithms."
+}

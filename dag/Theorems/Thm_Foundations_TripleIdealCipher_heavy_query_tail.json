@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.heavy_query_tail",
+  "title": "Tail probability for probes to random secret key labels",
+  "statement": "Given an arbitrary fixed ideal oracle family, the probability that a uniform secret triple accounts for at least h of the transcript queries, counting multiplicity, is at most 3q/(hk) for h > 0."
+}

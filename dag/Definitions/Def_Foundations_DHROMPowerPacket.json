@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMPowerPacket",
+  "title": "DHROMPowerPacket",
+  "description": "Compiled DH power and word insertion for static and ephemeral KDF coordinates.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

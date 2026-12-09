@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CipherLeak",
+  "title": "CipherLeak",
+  "description": "Explicit bounded tape machines observing ciphertext lengths and repeated symbols.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

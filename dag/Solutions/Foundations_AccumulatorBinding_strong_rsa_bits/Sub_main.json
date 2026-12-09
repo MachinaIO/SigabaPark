@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AccumulatorBinding.strong_rsa_bits",
+  "proof_type": "prove",
+  "explanation": "Carry the claimed prime around the signed root extractor, serialize the canonical root and exponent, and compose with the opening adversary. The pointwise success inequality averages over the public-parameter distribution and gives the stated bit bound."
+}

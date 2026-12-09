@@ -1,0 +1,1 @@
+{"name": "Foundations_SAEPTerminalNumerator", "title": "Clocked reconstruction of the RSA terminal numerator", "description": "Normalize the wide sum of the predictor reply and the shifted Euclidean candidate, then unblind it as the RSA terminal decoder specifies.", "tags": ["foundations", "rsa"]}

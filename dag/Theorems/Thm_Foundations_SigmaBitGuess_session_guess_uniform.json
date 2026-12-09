@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaBitGuess.session_guess_uniform",
+  "title": "Finite-bit verifier guess",
+  "statement": "Lemma 19.6 session guessing. The smallest sufficient binary width incurs a loss of at most twice the number of sessions and admits a uniform quadratic sampler."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSigningRoute","title":"Adaptive threshold signing query dispatch","description":"The compiled signing route checks the active session and message length, invokes the authorized engine or returns empty, and restores its scratch space.","tags":["threshold","signature","machines"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaOrSessionWrite",
+  "title": "Native packed private OR-session writes",
+  "description": "Native packed private OR-session writes.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelHybridDriver",
+  "title": "Native Feistel packet admission and response",
+  "description": "Native Feistel packet admission and response.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

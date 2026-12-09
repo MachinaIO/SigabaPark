@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeBatch",
+  "title": "Re-entrant batched cipher calls",
+  "description": "A queue rotation tape program and machine loop map an arbitrary randomized submachine over a framed list of inputs, with independent calls and explicit cost.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

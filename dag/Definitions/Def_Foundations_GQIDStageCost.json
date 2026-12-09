@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQIDStageCost",
+  "title": "GQIDStageCost",
+  "description": "All five honest identification algorithms and the full public simulator have uniformly polynomial machine cost.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

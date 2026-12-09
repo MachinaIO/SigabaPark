@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.uniform_native_reduction_cost",
+  "proof_type": "prove",
+  "explanation": "Polynomial costs in public input lengths, primitive cost, and attacker cost."
+}

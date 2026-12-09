@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaIndexedNativeWitness.physical_witness_queue",
+  "proof_type": "prove",
+  "explanation": "Replace every occupied physical job by its conditional probability of returning a valid native witness given the record preparation law."
+}

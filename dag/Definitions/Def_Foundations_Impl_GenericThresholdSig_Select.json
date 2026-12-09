@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdSig_Select", "title": "Select a server's component from a framed tuple by its unary index", "description": "Select a server's component from a framed tuple by its unary index. Includes skip_shape, skip_count, skip_run, select_run.", "tags": ["foundations", "threshold", "machine"]}

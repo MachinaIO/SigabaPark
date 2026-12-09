@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadSigning.signer_composition",
+  "title": "Agreement between the nonce-pad reduction and the packaged nonce signer",
+  "statement": "The native no-reuse router paired with the nonce-pad backend returns the exact packaged signer distribution on canonical signing fields."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigncryptionGatePort.forwardingLaw",
+  "title": "The native protected-AE port suppresses ineligible calls without altering the external state, and updates the private flag on eligible calls",
+  "statement": "The native protected-AE port suppresses ineligible calls without altering the external state, and updates the private flag on eligible calls."
+}

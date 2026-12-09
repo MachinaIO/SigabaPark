@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSoundExactSlot.exact_query_loss",
+  "proof_type": "prove",
+  "explanation": "Apply the verified sharp lemma to the specified inputs."
+}

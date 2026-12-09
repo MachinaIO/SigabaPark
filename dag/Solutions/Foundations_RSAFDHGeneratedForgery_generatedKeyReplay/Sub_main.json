@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHGeneratedForgery.generatedKeyReplay",
+  "proof_type": "prove",
+  "explanation": "For fixed RSA parameters the generated-key ROM forgery indicator is the independent average of the bounded RSA inversion replay over complementary addresses, keys, native coins and FDH hash cells."
+}

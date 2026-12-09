@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MultiKeyProgramHybrid",
+  "title": "Fixed public index for the adaptive independent-key hybrid",
+  "description": "Fixed public index for the adaptive independent-key hybrid.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

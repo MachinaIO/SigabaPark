@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSTripleNormalize.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The tape re-encodes all three fields and compares the result with the original word. Any missing field, truncated frame or trailing bit produces the same three empty fields as the trusted protocol decoder."
+}

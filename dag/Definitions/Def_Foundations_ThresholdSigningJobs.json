@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSigningJobs","title":"Compiled batch of local auxiliary signatures","description":"A concrete bounded tape program prepares per-key signing inputs from one adaptive message and a loop evaluates the base signer independently in their prescribed order.","tags":["threshold","signature","machines"]}

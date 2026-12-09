@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMProgrammingBits",
+  "title": "DHROMProgrammingBits",
+  "description": "Under either interactive DH assumption, reprogramming the ROM at the DH coordinate changes output-one probability by at most the uniform inverter budget times the public-query factor divided by two to the security bits.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

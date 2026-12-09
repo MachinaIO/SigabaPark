@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CurveScalar",
+  "title": "Costed scalar multiplication for certified curves",
+  "description": "Loop on the scalar bits and maintain the power and accumulator coordinates. Prove the loop agrees with smulAux for the public fuel, then prove fuel independence for every sufficient bit width.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}

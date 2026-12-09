@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSPhysicalForkCost",
+  "title": "Uniform compiled cost of both ROM signature fork passes",
+  "description": "The bound charges both invocations of the supplied machine, both fresh challenge vectors, saved state, exact splice, and final acceptance tests. Its constants are independent of the guest machine, public input length, vector size and challenge width.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

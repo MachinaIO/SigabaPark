@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedWire.total_query_bound",
+  "proof_type": "prove",
+  "explanation": "A malformed request has zero decryption success. For canonical requests the only extra term beyond MAC forgery success is verifier acceptance outside the MAC message domain."
+}

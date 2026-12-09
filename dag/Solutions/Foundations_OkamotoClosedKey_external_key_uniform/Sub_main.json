@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoClosedKey.external_key_uniform",
+  "proof_type": "prove",
+  "explanation": "A single finite-clock key generator accepts any challenge element as input. Two scalar draws induce the displayed statistical loss after any randomized finite-output observation."
+}

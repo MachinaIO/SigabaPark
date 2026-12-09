@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHCompiledCache.uniformTransition",
+  "proof_type": "prove",
+  "explanation": "Uniform cost of full-domain hash lookup, native TDP evaluation and phase control."
+}

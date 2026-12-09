@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GeneralLamport.Native.forgeExp_table_exact",
+  "title": "Native forgery game for single-seed general Lamport signatures",
+  "statement": "For every native oracle machine, the entire Boolean outcome law of the one-time experiment equals the table game driven by one uniform PRF key."
+}

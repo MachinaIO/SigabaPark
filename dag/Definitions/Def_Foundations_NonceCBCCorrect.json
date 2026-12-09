@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCCorrect",
+  "title": "Correctness of native nonce CBC encryption and decryption",
+  "description": "Correctness of native nonce CBC encryption and decryption.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

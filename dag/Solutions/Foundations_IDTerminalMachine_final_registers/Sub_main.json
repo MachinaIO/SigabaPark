@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDTerminalMachine.final_registers",
+  "proof_type": "prove",
+  "explanation": "The returned word contains the final phase, all slots, the rest of the transcript stream and the chronological commitment/challenge list."
+}

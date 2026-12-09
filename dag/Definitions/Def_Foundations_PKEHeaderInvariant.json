@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderInvariant",
+  "title": "State and answer bounds on every header relay channel",
+  "description": "Private-state and answer bounds for all four forwarding channels. These hold for every bounded raw request, including malformed setup requests and otherwise unreachable sequences of setup and fetching calls.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

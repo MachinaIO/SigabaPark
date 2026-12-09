@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPGuardedGame","title":"Positive image-checked formulation of OAEP ROM CCA security","description":"Defines canonical OAEP padding, guarded decryption and the adaptive shared-ROM game, with the partial-inversion target, uniform domain, polynomial costs and seed-entropy hypothesis explicit.","tags":["foundations","rom","encryption"]}

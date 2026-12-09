@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.hidden_pair_query_bound",
+  "title": "Adaptive query bound in the hidden-pair game",
+  "statement": "At most Q of the L times K equiprobable hidden targets are found with Q adaptive equality queries. This restricted oracle models the search step and excludes ideal-cipher transcript leakage."
+}

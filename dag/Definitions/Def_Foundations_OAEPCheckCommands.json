@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPCheckCommands","title":"Stateful adaptive checksum validation with private random coins","description":"Cache completion couples read-or-test commands to an eager checksum table for a whole clocked client with a mutable replay journal and randomized challenge service.","tags":["foundations","rom","encryption"]}

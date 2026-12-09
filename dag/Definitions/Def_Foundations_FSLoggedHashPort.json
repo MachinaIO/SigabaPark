@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSLoggedHashPort",
+  "title": "One closed lazy hash tape with public and private logs and oversized requests",
+  "description": "One closed lazy hash tape with public and private logs and oversized requests.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

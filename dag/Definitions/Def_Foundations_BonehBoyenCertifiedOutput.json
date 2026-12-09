@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenCertifiedOutput",
+  "title": "d-CDH extraction in the certified pairing target",
+  "description": "Pairing the corrected source points with the two unchanged twist inputs and multiplying the results yields the encoded d-CDH target. A disclosed master exponent as the forged message yields the same d-CDH target directly.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

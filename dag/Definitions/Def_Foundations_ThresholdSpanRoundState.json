@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanRoundState",
+  "title": "Fixed-width elimination and substitution schedule",
+  "description": "The forward countdown and padded buffers have fixed capacity. Two microsteps per iteration perform exactly one complete elimination sweep and one complete reverse substitution sweep.",
+  "tags": [
+    "threshold",
+    "linear algebra",
+    "machine complexity"
+  ]
+}

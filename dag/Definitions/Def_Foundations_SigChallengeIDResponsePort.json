@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDResponsePort",
+  "title": "Sig Challenge IDResponse Port",
+  "description": "Dispatch complete prover requests through the primitive challenger and return to the ordinary host layout.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

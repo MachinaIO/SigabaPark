@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACOneBlockSecurity",
+  "title": "Single-key CMAC for arbitrary adaptive queries of one complete block",
+  "description": "Single-key CMAC for arbitrary adaptive queries of one complete block.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

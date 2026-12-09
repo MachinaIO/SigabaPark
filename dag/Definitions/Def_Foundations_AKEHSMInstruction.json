@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMInstruction",
+  "title": "One HSM or encryption operation with a private continuation",
+  "description": "The prelude may sample session keys and check certificates. The encryption continuation retains those keys and the ciphertext for the next protocol state. Instrumentation changes only the private prediction set and flag.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

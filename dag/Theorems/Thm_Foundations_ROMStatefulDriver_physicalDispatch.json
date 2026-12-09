@@ -1,0 +1,1 @@
+{"name": "Foundations.ROMStatefulDriver.physicalDispatch", "title": "Local and remote tape operations share an inlined private register against any stateful host.", "statement": "Local and remote tape operations share an inlined private register against any stateful host."}

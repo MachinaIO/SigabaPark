@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_Impl_RSAHashUnitBranch",
+  "title": "Recovering RSA roots from ordered unit collisions",
+  "description": "The program subtracts the smaller exponent, computes a quotient of units, and evaluates Shamir’s modular inverse and quotient formula with signed powers.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance",
+    "machines"
+  ]
+}

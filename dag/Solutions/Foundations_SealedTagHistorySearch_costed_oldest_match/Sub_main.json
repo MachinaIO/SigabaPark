@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagHistorySearch.costed_oldest_match",
+  "proof_type": "prove",
+  "explanation": "The explicit bit machine searches the runtime history newest to oldest, returns the earliest matching private row including its pad, and handles duplicate IVs."
+}

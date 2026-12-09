@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedSignatureTape.signing_machine_cost", "proof_type": "prove", "explanation": "A costed tape signer for randomized TCR and enhanced TCR compression; the salt is sampled privately and carried through the hash and signature calls."}

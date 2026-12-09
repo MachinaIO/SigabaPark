@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSCoins.exact_sampling_obstruction", "proof_type": "prove", "explanation": "No deterministic map from a fixed number of fair bits samples a certified BLS scalar exactly uniformly."}

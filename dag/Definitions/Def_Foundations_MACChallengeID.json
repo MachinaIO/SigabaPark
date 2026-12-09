@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_MACChallengeID",
+  "title": "MAC challenge-response tape machines",
+  "description": "Uniform key and challenge duplication with a bounded clock on all verifier inputs.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCIPublicCost",
+  "title": "Public-parameter cost of the AE to CCA reduction",
+  "description": "Monotone composition of four polynomial resource bounds eliminates intermediate clocks and query selection indices from Theorem 9.1.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

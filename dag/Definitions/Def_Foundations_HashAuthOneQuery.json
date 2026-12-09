@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashAuthOneQuery",
+  "title": "Factorization of one-query machines",
+  "description": "Exact probability law for a signing slot against an arbitrary probabilistic oracle program.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

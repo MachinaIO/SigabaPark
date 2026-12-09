@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GenericLogLazy.real_lazy_cache", "proof_type": "prove", "explanation": "Postcomposition with a uniform permutation makes an injection uniform. Interpret each group call in that permutation, apply exact lazy permutation simulation and accumulate the one-entry cache growth per permutation call."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceSealPrivacy.oracle_law",
+  "title": "Adaptive privacy host law of the compiled nonce AEAD",
+  "statement": "For each experiment bit and valid split key, every adaptive machine has exactly the same joint output and nonce history against the compiled AEAD oracle and the routed nonce-cipher host."
+}

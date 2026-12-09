@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHSigningCall.ordinarySignature",
+  "title": "Ordinary RSA-FDH signing on one native ROM channel",
+  "statement": "Ordinary RSA-FDH signing on one native ROM channel. At a fixed key every admitted request returns the modular root of its one-based hash representative with the exact original table and logs."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMorePreload.preallocatedGame", "proof_type": "prove", "explanation": "Preallocating all challenge tickets before receiver execution exactly preserves the one-more winning distribution."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisCounterSchedule.counter_list_cost",
+  "proof_type": "prove",
+  "explanation": "The complete schedule, including variable-IV dispatch, costs at most a public constant times (B+1)^4(L+1)^2."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_HashComposeSecurity",
+  "title": "Pairwise collision composition bound",
+  "description": "An adaptive tree making at most Q queries loses at most choose(Q,2) times the fixed-pair hash collision bound.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

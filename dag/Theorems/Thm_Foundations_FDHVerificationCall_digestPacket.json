@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHVerificationCall.digestPacket",
+  "title": "Bounded native verification with one private hash call",
+  "statement": "The one-port native verifier passes the bounded digest and request prefix to the compiled public check."
+}

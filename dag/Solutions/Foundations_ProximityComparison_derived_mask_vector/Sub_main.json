@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ProximityComparison.derived_mask_vector",
+  "proof_type": "prove",
+  "explanation": "Compose the observing machine with the explicit vector conversion, apply fixed-schedule PRF security, identify the ideal conversion as independent reductions, and use total variation for the remaining gap."
+}

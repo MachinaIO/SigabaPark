@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ttp_shared_mac_signing_port",
+  "proof_type": "prove",
+  "explanation": "Both signatures in a self-session update the same actual MAC challenger in order. Removing the primitive history gives the two genuine tickets and their session key."
+}

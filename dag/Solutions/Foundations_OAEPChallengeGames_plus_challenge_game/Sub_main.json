@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPChallengeGames.plus_challenge_game", "proof_type": "prove", "explanation": "Reprogramming the three tagged challenge calls across the full adaptive CCA game incurs a quadratic clock loss times the inverse relevant spaces."}

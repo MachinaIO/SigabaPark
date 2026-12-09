@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEClockDomains",
+  "title": "Uniform message-domain envelopes for clocked Chapter 21 experiments",
+  "description": "For an adversary with clock T the certificate, signed transcript and plaintext domains must include every length up to their respective bounds below. Generated keys and ciphertexts are charged to their primitive machine clocks. An input supplied on the wire can be as long as T. No bound is enforced at registration; these conditions are hypotheses on the primitive instances.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

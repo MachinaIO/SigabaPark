@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MerklePuzzle.honest_agreement",
+  "title": "Agreement and abort in Merkle puzzles",
+  "statement": "Bob returns the private label and secret exactly when his zero-marker check identifies a unique key."
+}

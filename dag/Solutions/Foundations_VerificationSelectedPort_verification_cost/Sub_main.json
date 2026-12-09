@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationSelectedPort.verification_cost",
+  "proof_type": "prove",
+  "explanation": "The selector has an explicit instruction-count clock and finite control bound."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisOnlineRound.gcm_round",
+  "title": "Adaptive GCM wire semantics",
+  "statement": "For valid length bounds, every canonical request returns exactly the variable-IV GCM ciphertext and its truncated tag."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.LeftoverKDF.squared_advantage",
+  "title": "Squared KDF advantage from a public two-universal family",
+  "statement": "Four times the squared advantage times the cardinality of the uniform secret space is at most the digest space size."
+}

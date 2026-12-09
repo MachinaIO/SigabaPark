@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCSharp.query_bound",
+  "title": "The ECBC oracle-program reduction (Theorem 6.6) (query bound)",
+  "statement": "For independent inner and outer keys, ECBC has the outer distinguishing gap plus the bounded inner gap, sharp CBC loss, and birthday loss."
+}

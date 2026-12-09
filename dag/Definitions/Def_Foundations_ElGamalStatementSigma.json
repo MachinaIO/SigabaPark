@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ElGamalStatementSigma",
+  "title": "Sigma proofs of equal and bit plaintexts",
+  "description": "Concrete public-group linear and OR strategies for two-key equality, rerandomization and encrypted bits, including extraction and perfect special simulation.",
+  "tags": [
+    "foundations",
+    "zero-knowledge"
+  ]
+}

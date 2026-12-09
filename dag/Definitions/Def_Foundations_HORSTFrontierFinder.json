@@ -1,0 +1,1 @@
+{"name": "Foundations_HORSTFrontierFinder", "title": "Extracting compression inputs from a forged compact HORST proof", "description": "A recursive compact frontier proof extractor returns colliding pairs at the first inconsistent parent.", "tags": ["foundations", "cryptography", "signatures"]}

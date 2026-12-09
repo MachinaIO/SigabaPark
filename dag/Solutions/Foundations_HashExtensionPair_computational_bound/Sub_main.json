@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.HashExtensionPair.computational_bound",
+  "proof_type": "prove",
+  "explanation": "Every key-independent pair distribution has collision probability bounded by the square root of the explicitly costed two-query reduction divided by the security factor, plus 2 to the negative output length."
+}

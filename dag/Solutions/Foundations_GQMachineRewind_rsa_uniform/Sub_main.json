@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQMachineRewind.rsa_uniform",
+  "proof_type": "prove",
+  "explanation": "Actual replay on a binary RSA challenge followed by checked two-packet GQ extraction."
+}

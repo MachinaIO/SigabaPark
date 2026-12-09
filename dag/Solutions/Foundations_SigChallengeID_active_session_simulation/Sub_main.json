@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.active_session_simulation",
+  "proof_type": "prove",
+  "explanation": "For every adaptive adversary the simulated and real experiments have equal joint laws of machine output and final session state at fixed keys."
+}

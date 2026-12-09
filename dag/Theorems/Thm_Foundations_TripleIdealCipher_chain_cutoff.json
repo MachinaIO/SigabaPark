@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.chain_cutoff",
+  "title": "Quadratic three-chain probability at an explicit occupancy cutoff",
+  "statement": "For independent public ideal-cipher queries, the three-chain event has probability at most 17 max(k/n,log\u2082 n) q\u00b2/k\u00b3 + 1/k."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostDraw",
+  "title": "IDHostDraw",
+  "description": "Exact sampling of the private attacker coins and both independent challenge banks on work tapes.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

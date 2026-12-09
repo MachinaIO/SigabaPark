@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDBankInstall",
+  "title": "IDBankInstall",
+  "description": "The attacker and the challenge bank run on one closed machine with variable input.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

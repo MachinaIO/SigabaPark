@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedPrivacyExchange.stateful_challenge",
+  "title": "Physical cipher challenge with local signing",
+  "statement": "Run the prepared challenge and postprocessing on a common tape bank with a stateful external host."
+}

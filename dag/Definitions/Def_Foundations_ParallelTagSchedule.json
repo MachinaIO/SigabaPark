@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelTagSchedule",
+  "title": "Native parallel block query schedules allowing repeated masked addresses",
+  "description": "Native parallel block query schedules allowing repeated masked addresses.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

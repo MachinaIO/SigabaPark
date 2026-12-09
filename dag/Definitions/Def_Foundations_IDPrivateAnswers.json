@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDPrivateAnswers",
+  "title": "Replies from four-channel marked requests after external delivery",
+  "description": "The stored bank uses the actual verifier states. Transcript queries, phase changes and marked slots resume with the external challenger's sampled reply.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

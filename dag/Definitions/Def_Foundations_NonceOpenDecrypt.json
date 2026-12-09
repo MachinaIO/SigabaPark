@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceOpenDecrypt",
+  "title": "Compiled nonce EtM decryption and guarded output law",
+  "description": "Compiled nonce EtM decryption and guarded output law.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "nonce"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BernoulliSamples.machine_gap",
+  "proof_type": "prove",
+  "explanation": "A bounded counting machine distinguishes the independent Bernoulli samples with advantage above one half (Theorem B.3)."
+}

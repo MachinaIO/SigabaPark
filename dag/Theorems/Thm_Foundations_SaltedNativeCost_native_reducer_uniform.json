@@ -1,0 +1,1 @@
+{"name": "Foundations.SaltedNativeCost.native_reducer_uniform", "title": "Native reducer uniform", "statement": "The native salted signature reducer has uniform polynomial machine cost including the hash evaluator and both signing ports."}

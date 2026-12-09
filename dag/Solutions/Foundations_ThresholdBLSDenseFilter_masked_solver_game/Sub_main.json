@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSDenseFilter.masked_solver_game", "proof_type": "prove", "explanation": "The compiled filter and solver exactly solve the system selected by the runtime row bitmap."}

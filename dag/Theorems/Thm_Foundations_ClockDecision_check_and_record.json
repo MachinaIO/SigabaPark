@@ -1,0 +1,1 @@
+{"name": "Foundations.ClockDecision.check_and_record", "title": "TOTP membership, replay suppression and output of the next state", "statement": "For every in-capacity retained state, compute the decision and updated replay records with one bounded tape machine."}

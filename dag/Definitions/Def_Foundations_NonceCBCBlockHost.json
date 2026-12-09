@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceCBCBlockHost",
+  "title": "Native block cipher challenger for nonce CBC",
+  "description": "Native block cipher challenger for nonce CBC.",
+  "tags": [
+    "foundations",
+    "nonce-based-encryption",
+    "reductions"
+  ]
+}

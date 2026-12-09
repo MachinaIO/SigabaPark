@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisVariableTranscript",
+  "title": "Adaptive variable-IV and shortened-tag real primitive switch",
+  "description": "For arbitrary adaptive packet choices, the real GCM transcript changes by at most one keyed PRP observer gap plus choose(Q(L+2),2)/2^128 when switched to a single shared uniform primitive table.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

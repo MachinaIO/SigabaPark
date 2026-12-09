@@ -1,0 +1,1 @@
+{"name": "Foundations_HORSTFrontierSize", "title": "The HORST shared-path size bound at every positive subset size", "description": "The exact k log₂(2^d/k) bound on transmitted shared-node hash words for every nonempty selected subset.", "tags": ["foundations", "cryptography", "signatures"]}

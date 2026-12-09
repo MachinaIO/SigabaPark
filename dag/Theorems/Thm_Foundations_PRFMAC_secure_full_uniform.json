@@ -1,0 +1,1 @@
+{"name": "Foundations.PRFMAC.secure_full_uniform", "title": "PRF MAC security with uniform reduction overhead", "statement": "The existing MAC implementation is correct and secure under the stated PRF security and tag-length conditions with an explicit degree-six bound on the security loss factor. The implementation cost uses the existing macC factor."}

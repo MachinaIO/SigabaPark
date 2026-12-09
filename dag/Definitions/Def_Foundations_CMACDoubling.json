@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CMACDoubling",
+  "title": "Binary CMAC subkey schedule, Boneh\u2013Shoup Table 6.1",
+  "description": "Words are transmitted most significant bit first. A set leading bit adds the reduction mask after shifting left. The AES-128 mask ends in 10000111.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

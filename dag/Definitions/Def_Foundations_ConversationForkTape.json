@@ -1,0 +1,1 @@
+{"name":"Foundations_ConversationForkTape","title":"Native public-state repeated impersonation rewind","description":"Runs the same adversary twice around the prefix splice, saves its state, checks the extracted pair, and bounds the error from the two challenge vectors.","tags":["foundations","forking","machines"]}

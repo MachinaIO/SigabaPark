@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.TripleIdealCipher.freeze_standard",
+  "proof_type": "prove",
+  "explanation": "An involution exchanges the standard permutation with the three-key product while keeping the first two public permutations fixed."
+}

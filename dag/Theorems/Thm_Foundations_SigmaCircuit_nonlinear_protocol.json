@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaCircuit.nonlinear_protocol",
+  "title": "Sigma proof for nonlinear circuits",
+  "statement": "Section 20.2.1. The constructed protocol for any finite system of encrypted-input multiplication gates has completeness, special soundness and special HVZK in the actual public group."
+}

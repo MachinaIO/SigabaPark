@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoCollisionCost",
+  "title": "OkamotoCollisionCost",
+  "description": "Okamoto collision postprocessing has uniform polynomial cost in the binary public parameter width.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

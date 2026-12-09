@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedHandler",
+  "title": "Explicit bounded tape programs for handling signing queries with an optional withheld coordinate and a one-query log",
+  "description": "Explicit bounded tape programs for handling signing queries with an optional withheld coordinate and a one-query log.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

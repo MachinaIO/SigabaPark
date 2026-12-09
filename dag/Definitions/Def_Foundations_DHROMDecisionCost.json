@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_DHROMDecisionCost",
+  "title": "DHROMDecisionCost",
+  "description": "Receiver-interactive DH hardness lifts to any two-port machine with a genuine public ROM and the receiver decision test with zero probability loss and uniform time-plus-description overhead.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

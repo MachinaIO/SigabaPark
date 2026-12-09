@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportNativeBound",
+  "title": "The native one-time forgery probability is bounded by the PRF distinguishing advantage and the sum of one-way inversion probabilities",
+  "description": "The native one-time forgery probability is bounded by the PRF distinguishing advantage and the sum of one-way inversion probabilities.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

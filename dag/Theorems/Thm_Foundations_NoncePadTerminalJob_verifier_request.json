@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadTerminalJob.verifier_request",
+  "title": "Packaged nonce verifier request",
+  "statement": "A native program serializes a verifier request exactly when the raw candidate is fresh."
+}

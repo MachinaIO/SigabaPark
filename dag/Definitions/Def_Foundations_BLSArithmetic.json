@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSArithmetic","title":"Costed BLS signing arithmetic and extraction identities","description":"Concrete scalar machine on a public hash point, an encoded G2-to-G1 transfer-machine contract for aggregate BLS, and the ordinary, proof-of-possession and multiplicity extraction identities.","tags":["foundations","signature","pairing","machine"]}

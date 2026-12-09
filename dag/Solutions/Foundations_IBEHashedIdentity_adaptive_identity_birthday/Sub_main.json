@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IBEHashedIdentity.adaptive_identity_birthday",
+  "proof_type": "prove",
+  "explanation": "Apply the verified IBEHashedIdentity.birthday law to the parameters of the statement."
+}

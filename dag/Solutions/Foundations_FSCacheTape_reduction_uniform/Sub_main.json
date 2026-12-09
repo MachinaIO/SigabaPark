@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSCacheTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "A single invocation scans a framed list for the first matching key. On a hit the original table is returned byte for byte. On a miss the machine prepends a freshly sampled entry and returns its challenge. The clock includes the scan and the serialization of both the challenge and the updated table."
+}

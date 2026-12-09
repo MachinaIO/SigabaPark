@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake5_public_dh_confirmation_loss",
+  "proof_type": "prove",
+  "explanation": "Ake5 public dh confirmation loss using the underlying AKEROMDHBound theorem."
+}

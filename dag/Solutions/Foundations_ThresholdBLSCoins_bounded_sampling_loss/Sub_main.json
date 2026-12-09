@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSCoins.bounded_sampling_loss", "proof_type": "prove", "explanation": "For span-program BLS, bounded fair-coin mask sampling retains at least the product of the per-coordinate survival factors."}

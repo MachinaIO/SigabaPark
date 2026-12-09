@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdRSASplitHeader",
+  "title": "RSASplit Header",
+  "description": "The two-server RSA header for arbitrary symmetric payloads. The local algorithm knows one signed corrupted exponent and its own encryption coins. The first and second responses are the honest single-exponent responses on all residues, including zero divisors.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

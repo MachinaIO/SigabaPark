@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedPhysical","title":"Physical semantics of every normalized channel","description":"Proves local and external transaction semantics and bounded-state preservation on arbitrary channel inputs, including off-path states required by the forwarding inliner.","tags":["foundations","cramer-shoup","reductions"]}

@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSTableReplyCost","title":"Uniform complete table-and-curve response cost","description":"The machine performing private lookup and group evaluation has one uniform polynomial cost bound over parameters, table capacity, scalar and mark widths, precision and the curve-machine bound.","tags":["foundations","signature","machine","complexity"]}

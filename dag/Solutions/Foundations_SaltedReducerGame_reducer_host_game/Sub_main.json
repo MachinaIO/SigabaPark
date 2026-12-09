@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltedReducerGame.reducer_host_game", "proof_type": "prove", "explanation": "Running the single-channel reducer against the base signer realizes salted signing and final extraction."}

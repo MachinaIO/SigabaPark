@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaIndexedClock.indexed_retry_clock",
+  "title": "Uniform polynomial cost of identifying each session in the adaptive replay queue",
+  "statement": "Uniform polynomial cost of identifying each session in the adaptive replay queue."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_VerificationQueryLoss",
+  "title": "Verification-query success loss",
+  "description": "A uniform epsilon bound on the signing-only selector games yields native verification success at most A.time times epsilon.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdDecHonestGap","title":"Key-averaged honest-target CCA gap","description":"The difference of the original adjacent acceptance probabilities equals the difference on initialized honest-target branches after averaging over all independently generated keys.","tags":["threshold","encryption","security"]}

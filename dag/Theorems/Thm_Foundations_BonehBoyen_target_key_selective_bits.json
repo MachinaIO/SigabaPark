@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.target_key_selective_bits",
+  "title": "Target key selective bits",
+  "statement": "Product-domain security for header-independent derivation bounds graph distinguishing without an order-of-group loss."
+}

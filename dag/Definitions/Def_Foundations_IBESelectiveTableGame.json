@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IBESelectiveTableGame",
+  "title": "Finite-coin adaptive IBE slot-guess bound with birthday loss",
+  "description": "Adaptive clients with a legal challenge have a signed-score gap bounded by choose(q,2)/N after summing the q selective guesses; all base and client coins are independent of the uniform tape.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

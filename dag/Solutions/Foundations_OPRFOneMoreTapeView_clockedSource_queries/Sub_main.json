@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreTapeView.clockedSource_queries", "proof_type": "prove", "explanation": "The source game executes an actual three-channel tape adversary. The semantic one-more client has exactly the same success and issues at most the source tape clock many external calls."}

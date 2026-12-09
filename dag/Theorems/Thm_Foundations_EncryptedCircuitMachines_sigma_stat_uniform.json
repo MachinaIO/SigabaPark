@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptedCircuitMachines.sigma_stat_uniform", "title": "Tape Sigma proofs for encrypted circuits", "statement": "The five compiled Sigma phases satisfy correctness, special soundness and statistical HVZK for represented encrypted multiplication circuits at uniform polynomial cost."}

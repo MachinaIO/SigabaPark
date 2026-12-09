@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GraySeedSwitch.adaptive_prefix_bound",
+  "title": "Adaptive switching for the hidden Gray-mask seed",
+  "statement": "A single ideal primitive supplies its own mask seed at zero and answers Q adaptive indexed-block requests with a distinguishing loss at most choose(Q+1,2)/2^n."
+}

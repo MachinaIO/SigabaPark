@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_GarbleBank","title":"Yao wire-label bank from the garbler coin tape","description":"Proves the coordinate layout of the uniform coin sampler and compiles conversion to a framed bank of semantic wire-token pairs. The circuit is retained for gate preparation and final serialization.","tags":["foundations","garbling","machines"]}

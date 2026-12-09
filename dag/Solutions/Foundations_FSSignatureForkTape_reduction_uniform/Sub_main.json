@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSSignatureForkTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The assembled tape returns the named index and both transcripts of the stable fork game for every supplied guest satisfying the fixed-coin single-pass law."
+}

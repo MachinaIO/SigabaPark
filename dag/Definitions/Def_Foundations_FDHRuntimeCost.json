@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHRuntimeCost",
+  "title": "FDHRuntimeCost",
+  "description": "A single polynomial charges the dynamic TDF driver, all compiled port descriptions, input initialization and the candidate decoder across all parameter choices.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

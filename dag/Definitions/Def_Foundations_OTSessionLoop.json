@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OTSessionLoop",
+  "title": "Clocked adaptive session loop",
+  "description": "Repeated, randomized state transitions for adaptive OPRF sessions. A single copy of the transition machine handles every round, including fresh coin draws.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

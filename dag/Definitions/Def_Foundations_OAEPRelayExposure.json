@@ -1,0 +1,1 @@
+{"name": "Foundations_OAEPRelayExposure", "title": "Retained risk from the public relay log", "description": "Make every raw read of the compiled continuation visible in the public relay log, preserving the output, table and complete set of queried addresses.", "tags": ["foundations", "random-oracle-model"]}

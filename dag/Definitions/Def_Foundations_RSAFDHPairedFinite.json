@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RSAFDHPairedFinite",
+  "title": "Finite RSA inverter for randomized full-domain hash",
+  "description": "Bounded blinding scans on the two branch coordinates per message, including nonunit challenges and the expected finite sampler defect.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "rsa"
+  ]
+}

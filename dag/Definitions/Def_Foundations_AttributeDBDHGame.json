@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributeDBDHGame",
+  "title": "Selective attribute confidentiality with adaptive policy keys",
+  "description": "Two-phase randomized clients may extract arbitrary many unsatisfied keys before and after choosing challenge messages; the DBDH real world is exact and the uniform target hides the challenge bit.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

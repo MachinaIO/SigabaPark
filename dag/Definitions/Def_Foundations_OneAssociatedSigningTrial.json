@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedSigningTrial",
+  "title": "Identify a stopped trial with physical one-use forgery",
+  "description": "The averaged physical signing adversary and the selected CCA trial have equal success probability, including the one-use quota check.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

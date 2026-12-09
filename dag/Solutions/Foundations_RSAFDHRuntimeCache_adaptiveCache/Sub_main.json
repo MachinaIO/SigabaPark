@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHRuntimeCache.adaptiveCache",
+  "proof_type": "prove",
+  "explanation": "A native RSA cache call returns and remembers the first correlated challenge row, preserving earlier rows and empty timeout entries on repeated queries."
+}

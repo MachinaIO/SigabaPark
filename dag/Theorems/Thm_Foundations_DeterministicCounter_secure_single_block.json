@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DeterministicCounter.secure_single_block",
+  "title": "Semantic security of single-block deterministic counter mode",
+  "statement": "One-time semantic security holds for every message up to one PRF block under two explicit bit-loss inequalities."
+}

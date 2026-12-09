@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadDuplexMachine.packaged_commands",
+  "title": "Nonce Pad Duplex Machine packaged commands",
+  "statement": "A common pad-only machine for adaptive signing and verification commands under the same sampled hash key."
+}

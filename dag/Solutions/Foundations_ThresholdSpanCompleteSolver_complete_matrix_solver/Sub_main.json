@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanCompleteSolver.complete_matrix_solver",
+  "proof_type": "prove",
+  "explanation": "The tape reads an arbitrary packed augmented matrix over a prime field and returns the solution selected by pivot elimination and back substitution, or the inconsistent status."
+}

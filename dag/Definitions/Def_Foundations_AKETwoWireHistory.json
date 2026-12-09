@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETwoWireHistory",
+  "title": "AKE2 signature history from the published wire log",
+  "description": "Running first flights and successful responder outputs append signature origin records. A left completion has no outgoing signed packet. The parser recovers the actual typed messages from the canonical transcript, in order.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

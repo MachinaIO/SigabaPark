@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehFranklin.stopped_path_experiment",
+  "title": "Stopped path experiment",
+  "statement": "Completing aborted paths preserves every live terminal atom in the simulated experiment."
+}

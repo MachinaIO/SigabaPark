@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisTagDispatch.variable_payload_tag",
+  "proof_type": "prove",
+  "explanation": "One program selects both lengths on the input tape, computes concrete GHASH, applies the supplied mask and returns the configured tag prefix."
+}

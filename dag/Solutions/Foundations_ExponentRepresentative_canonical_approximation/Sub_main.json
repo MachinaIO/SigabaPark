@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ExponentRepresentative.canonical_approximation", "proof_type": "prove", "explanation": "The canonical exponent bounds the quotient by d. Balance and the fourth-power bound imply 2d\u00b2(p+q)<pq. Clear positive denominators and bound the signed error using the inverse relation."}

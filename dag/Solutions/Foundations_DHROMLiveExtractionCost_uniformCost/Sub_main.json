@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMLiveExtractionCost.uniformCost",
+  "proof_type": "prove",
+  "explanation": "At each fixed decision arity one polynomial bounds the compiled ROM extraction cost across all clients, hash parameters and terminal decoders."
+}

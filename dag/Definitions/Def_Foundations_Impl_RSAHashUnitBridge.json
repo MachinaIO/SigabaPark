@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_RSAHashUnitBridge",
+  "title": "RSA inversion on unit challenges",
+  "description": "Bounds inversion success under uniform units by four times success under the all-residue RSA instance law, with the identical machine.",
+  "tags": [
+    "foundations",
+    "rsa",
+    "collision-resistance"
+  ]
+}

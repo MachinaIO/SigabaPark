@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSHVZKPivotTape.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The head reads the public label, forwards the untouched request and saves the label and serialized table. The reply gate classifies an empty external response before invoking the total transcript decoder and programming the recovered table."
+}

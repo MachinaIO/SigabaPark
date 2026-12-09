@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadNativeTerminal.compiled_verdict",
+  "title": "Compiled nonce-MAC terminal verifier",
+  "statement": "A single machine parses the raw candidate, checks signed triples, invokes the packaged verifier and masks rejected outputs, with the exact strong-forgery verdict."
+}

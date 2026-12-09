@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenCollisionAnswer",
+  "title": "Boneh Boyen Collision Answer",
+  "description": "A clocked field calculation turns either collision orientation into an accepted q-SDH answer.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

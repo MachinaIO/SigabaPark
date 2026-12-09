@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelTagSchedule.machine_budget",
+  "proof_type": "prove",
+  "explanation": "The public query schedule permits repeated masked addresses and charges its complete description."
+}

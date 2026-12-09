@@ -1,0 +1,1 @@
+{"name": "Foundations.HashBid.salted_commitment", "title": "Binding and hiding reductions for hash commitments", "statement": "Section 8.12. The published commitment has exactly the input-hiding game distribution. Two different validly opened bids immediately give an explicit collision of the same hash."}

@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPGuard","title":"Image-checked ROM decryption for OAEP and OAEP+","description":"Re-encryption checks image membership before unpadding, preserving the ROM state for invalid ciphertexts. It has no effect for trapdoor permutations.","tags":["foundations","rom","encryption"]}

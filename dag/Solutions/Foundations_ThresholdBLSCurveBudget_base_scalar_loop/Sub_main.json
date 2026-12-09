@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSCurveBudget.base_scalar_loop", "proof_type": "prove", "explanation": "The concrete G1 scalar multiplication budget is polynomial whenever the point size, scalar width and addition budget are polynomial."}

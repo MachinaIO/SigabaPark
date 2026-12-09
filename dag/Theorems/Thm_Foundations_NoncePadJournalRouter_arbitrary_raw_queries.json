@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NoncePadJournalRouter.arbitrary_raw_queries",
+  "title": "Native nonce job parser",
+  "statement": "Every raw word up to the caller clock produces exactly the specified signing or terminal job, including malformed input."
+}

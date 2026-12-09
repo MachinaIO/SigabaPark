@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelLiveSampling",
+  "title": "Parallel Live Sampling",
+  "description": "The actual mask-sampling machine incurs one residue-sampling penalty for an entire adaptive session of canonical PMAC messages.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

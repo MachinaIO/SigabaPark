@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNoncePRFMachine",
+  "title": "Adaptive PRF challenger and uniform cost for derived-key encryption",
+  "description": "Adaptive PRF challenger and uniform cost for derived-key encryption.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

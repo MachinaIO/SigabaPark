@@ -1,0 +1,1 @@
+{"name": "Foundations_TripleIdealCipher", "title": "Triple encryption in the ideal-cipher experiment", "description": "Three independent keys index the three EEE stages of the standard permutation. The experiment supports forward and inverse standard and public queries and samples complete finite permutation families.", "tags": ["foundations", "block-cipher", "ideal-cipher"]}

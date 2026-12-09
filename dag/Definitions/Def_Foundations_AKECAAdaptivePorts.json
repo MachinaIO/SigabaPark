@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAAdaptivePorts",
+  "title": "End-to-end CA-event extraction through the native signing and verification ports",
+  "description": "The AKE source client forwards registrations on the signing port and checks incoming candidates on the public-verifier port throughout the adaptive run. Its terminal forgery distribution agrees with the original one-channel reduction for both real and effective-key experiments.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.located_abort_index",
+  "proof_type": "prove",
+  "explanation": "A legal challenge survives exactly when the chosen index locates its identity in the cache."
+}

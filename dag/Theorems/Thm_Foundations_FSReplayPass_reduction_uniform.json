@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSReplayPass.reduction_uniform",
+  "title": "Serialized fixed-coin signature replay with adaptive challenge and signing banks",
+  "statement": "The source is a native two-port tape machine. A pass loads its saved coins and public input from two frames. The stateful answering service tracks signing samples, programmed coordinates, remaining challenges and the chronological list of fresh addresses, including the final verifier lookup."
+}

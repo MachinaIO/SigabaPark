@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedDistinguish",
+  "title": "A clocked table processor exactly reproduces the scored native forgery experiment, including malformed adversarial queries and outputs",
+  "description": "A clocked table processor exactly reproduces the scored native forgery experiment, including malformed adversarial queries and outputs.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

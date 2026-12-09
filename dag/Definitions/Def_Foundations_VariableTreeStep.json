@@ -1,0 +1,1 @@
+{"name": "Foundations_VariableTreeStep", "title": "Compiled left/right GGM edge", "description": "A fixed pair of bounded tape routes calls the supplied PRG and returns the selected half with a uniform polynomial cost expression.", "tags": ["foundations", "prg", "prf", "machine"]}

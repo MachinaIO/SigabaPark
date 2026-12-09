@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GQIDImpl.three_channel_rsa",
+  "title": "Three-channel RSA identification",
+  "statement": "The GQ identification experiment with the concrete finite-bit key generator and arbitrary three-channel impersonator is bounded by success of the compiled uniform-unit RSA inverter."
+}

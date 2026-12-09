@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDJournalAllocate",
+  "title": "Random allocation in the complete register bank",
+  "description": "Allocates verifier rows while preserving the surrounding packet registers.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

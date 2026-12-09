@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaProbe",
+  "title": "Concurrent one-response probing",
+  "description": "Preallocates independent sessions and proves joint witness independence against an interleaved verifier that reads one response per commitment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

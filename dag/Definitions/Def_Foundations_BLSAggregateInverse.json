@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateInverse",
+  "title": "Aggregate BLS multiplicity inversion circuit",
+  "description": "An explicit exponentiation machine computes field inversion for every canonical count, including zero in characteristic two.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

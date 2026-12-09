@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaBookRecordWord",
+  "title": "Reading a nomination bitmap on one complete verifier tape",
+  "description": "Reading a nomination bitmap on one complete verifier tape.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

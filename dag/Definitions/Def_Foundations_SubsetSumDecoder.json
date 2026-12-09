@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumDecoder",
+  "title": "SubsetSumDecoder",
+  "description": "Goldreich–Levin inversion of random modular subset sums using a common random tape for each parity predictor.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

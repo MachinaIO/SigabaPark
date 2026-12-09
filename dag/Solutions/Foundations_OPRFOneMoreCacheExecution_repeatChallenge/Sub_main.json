@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OPRFOneMoreCacheExecution.repeatChallenge", "proof_type": "prove", "explanation": "An actual first-cache probe serves a repeated hash query without changing the one-more ledger."}

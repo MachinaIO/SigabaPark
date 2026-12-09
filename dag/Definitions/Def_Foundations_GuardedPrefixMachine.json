@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GuardedPrefixMachine",
+  "title": "Bounded native detector for distinct requests with prefix-comparable encodings",
+  "description": "Bounded native detector for distinct requests with prefix-comparable encodings.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

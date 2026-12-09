@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_AuthRedMachine","title":"The Yao authenticity reduction machine","description":"Implements the authenticity reduction with one host oracle and proves its law for every stateful adversary.","tags":["foundations","garbling","reductions"]}

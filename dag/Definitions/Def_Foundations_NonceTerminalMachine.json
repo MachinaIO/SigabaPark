@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceTerminalMachine",
+  "title": "Postprocessing for a one-channel adversary",
+  "description": "Force termination at the base clock, apply the local postprocessor at timeout or halt, and preserve the overall host state and reply law.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

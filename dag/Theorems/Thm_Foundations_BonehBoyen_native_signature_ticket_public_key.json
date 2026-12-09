@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_signature_ticket_public_key",
+  "title": "Native signature ticket public key",
+  "statement": "One bounded program computes the public verification key from the source ticket and one charged pairing call."
+}

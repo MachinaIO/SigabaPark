@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadTestPacket",
+  "title": "Nonce Pad Test Packet",
+  "description": "Native request and reply programs for checking a runtime nonce, message and candidate tag against a tag backend.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

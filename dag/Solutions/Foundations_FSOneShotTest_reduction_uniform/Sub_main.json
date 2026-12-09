@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOneShotTest.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The actual challenger flag is carried through the adaptive run. The ROM advantage is bounded by the commitment-programming term and the dyadic hybrid factor times this stateful test advantage."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.GeneralLamport.compressed_oneTime_advantage", "proof_type": "prove", "explanation": "Boneh–Shoup Theorem 14.2, equation (14.1), for finite keyed and random-function experiments. The signer can answer one adaptive request. The explicit planted-index inverter and PRF distinguisher incur the factor n and unit PRF loss."}

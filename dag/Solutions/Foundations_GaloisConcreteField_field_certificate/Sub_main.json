@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisConcreteField.field_certificate",
+  "proof_type": "prove",
+  "explanation": "Prove irreducibility of the binary GHASH pentanomial and construct the field and its 128-bit coordinate bijection."
+}

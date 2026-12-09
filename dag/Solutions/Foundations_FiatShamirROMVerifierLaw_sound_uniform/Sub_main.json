@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FiatShamirROMVerifierLaw.sound_uniform",
+  "proof_type": "prove",
+  "explanation": "Under special soundness a verifier realizing the local Fiat–Shamir decision law is ROMNIProof.Sound at the full challenge bit length."
+}

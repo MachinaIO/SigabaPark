@@ -1,0 +1,1 @@
+{"name": "Foundations.CarterWegman.secure_full_uniform", "title": "Uniform Carter-Wegman MAC security", "statement": "The coefficient and degree of the reduction overhead precede all length and security parameters. A secure PRF and epsilon-differentially-universal hash give a correct and secure MAC under the stated security inequalities."}

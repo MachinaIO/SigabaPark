@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHSigningCost.both",
+  "proof_type": "prove",
+  "explanation": "Uniform cost of the signing machines for both RSA-FDH ROM constructions. One polynomial charges the modulus and exponent widths, PRF implementation, message and hash lengths, before any parameters are selected."
+}

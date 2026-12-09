@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGAggregate.independent_mask_precision", "proof_type": "prove", "explanation": "A bounded fair-bit contribution from one independent DKG dealer makes every downstream experiment close to the ideal aggregate experiment."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisMultiplyTape.modular_product",
+  "title": "Bit-machine multiplication modulo the GCM polynomial",
+  "statement": "The fixed 128-round bit machine returns the 128-bit product in the concrete quotient by X^128+X^7+X^2+X+1 with the stated explicit cost."
+}

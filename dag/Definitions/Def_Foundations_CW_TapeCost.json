@@ -1,0 +1,1 @@
+{"name": "Foundations_CW_TapeCost", "title": "Uniform cost of the Carter-Wegman tape reduction", "description": "Proves the complete reduction overhead is at most polyFactor(1) times (inputSize + 1)^86 times (UHF.cost + 1)^6, including the signing and fetching programs, both forwarding layers, and freshness scanning.", "tags": ["foundations", "machines", "reduction"]}

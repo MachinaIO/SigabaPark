@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceSealOpening.wire_law",
+  "proof_type": "prove",
+  "explanation": "Use the parser and verdict laws, then project both output fields of the concrete machine."
+}

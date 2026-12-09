@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadPairJournal",
+  "title": "Nonce Pad Pair Journal pair freshness",
+  "description": "For a deterministic correct nonce authenticator the terminal game can use a journal containing just the signed message and nonce pairs.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NonceCBCCorrect.correct_cipher",
+  "title": "Native nonce CBC correctness",
+  "statement": "Decryption recovers each legal whole-block plaintext for every key and nonce."
+}

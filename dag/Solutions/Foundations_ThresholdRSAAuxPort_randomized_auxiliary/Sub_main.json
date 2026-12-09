@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAAuxPort.randomized_auxiliary", "proof_type": "prove", "explanation": "The concrete one-bit auxiliary port samples an RSA preimage, constructs the ciphertext and masked body and outputs all partial decryption responses."}

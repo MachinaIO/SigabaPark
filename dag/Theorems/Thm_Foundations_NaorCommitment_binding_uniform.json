@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.NaorCommitment.binding_uniform",
+  "title": "Naor commitment has unconditional binding when the public mask is long enough",
+  "statement": "Given the stated construction laws, opening is correct and the probability of double opening is at most 2^(2k)/2^n, giving sec-bit binding when sec+2k is at most n. This node does not assert hiding or the existence of all three machines."
+}

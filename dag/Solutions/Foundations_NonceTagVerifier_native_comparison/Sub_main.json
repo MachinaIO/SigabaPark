@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NonceTagVerifier.native_comparison",
+  "proof_type": "prove",
+  "explanation": "For any deterministic signer, the compiled nonce verifier implements equality with the signed tag on valid keys, messages and nonces."
+}

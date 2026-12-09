@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedQueryBound","title":"Bounded query inspection and replay history","description":"Queries can be clipped at a parameter-only length in the DDH, KDF and AE games. The replay bound covers encryption replies larger than the decryption acceptance limit.","tags":["foundations","cramer-shoup","reductions"]}

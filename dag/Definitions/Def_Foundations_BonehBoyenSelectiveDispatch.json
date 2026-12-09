@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSelectiveDispatch",
+  "title": "Boneh Boyen Selective Dispatch",
+  "description": "The adaptive selective client with bounded setup and extraction draws preserves a pointwise fraction of the native transcript law.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

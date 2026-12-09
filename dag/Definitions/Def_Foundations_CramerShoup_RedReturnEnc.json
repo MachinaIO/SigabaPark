@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedReturnEnc","title":"Returning and recording encryption results","description":"The same tape program processes local and externally supplied symmetric ciphertexts, wrapping and recording an admitted challenge and preserving the packed state on rejected calls.","tags":["foundations","cramer-shoup","reductions"]}

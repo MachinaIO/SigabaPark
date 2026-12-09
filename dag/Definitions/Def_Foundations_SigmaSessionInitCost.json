@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSessionInitCost",
+  "title": "Uniform machine cost and execution of the initialized shared replay queue",
+  "description": "Uniform machine cost and execution of the initialized shared replay queue.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

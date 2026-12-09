@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSAdaptiveHybrid.reduction_uniform",
+  "title": "Adaptive computational-HVZK hybrid in the ROM",
+  "statement": "The adaptive ROM advantage is at most the commitment programming error plus a dyadic factor times the advantage of a semantic test making at most one valid transcript request."
+}

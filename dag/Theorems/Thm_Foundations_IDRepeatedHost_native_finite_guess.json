@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDRepeatedHost.native_finite_guess",
+  "title": "Bounded-bit verifier guessing",
+  "statement": "Each successful execution contributes the dyadic probability of its first accepting slot."
+}

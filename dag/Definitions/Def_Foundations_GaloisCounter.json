@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GaloisCounter",
+  "title": "Fixed-nonce GCM encryption, verification and counter schedule",
+  "description": "Evaluate a block primitive at the reserved address, the nonce tag mask, and successive payload counters. Implement byte-level encryption and tag verification, prove decryption correctness and count all primitive calls.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "counter-mode"
+  ]
+}

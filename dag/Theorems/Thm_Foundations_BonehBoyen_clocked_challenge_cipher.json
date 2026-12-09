@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.clocked_challenge_cipher",
+  "title": "Clocked challenge cipher",
+  "statement": "The ticket challenge tape runs the native KDF and cipher, then frames the ciphertext and public header."
+}

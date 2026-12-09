@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKECAPortMark",
+  "title": "Calling the native CA verifier when the adaptive AKE1 monitor sees a candidate",
+  "description": "A canonical peer certificate and a fresh legal payload trigger port one. The reply updates the stopped host exactly as the original local CA check does; every path preserves the signing journal, including malformed deliveries.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

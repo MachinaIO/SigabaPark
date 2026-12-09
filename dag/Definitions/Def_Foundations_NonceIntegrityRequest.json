@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceIntegrityRequest",
+  "title": "Costed one-channel signing request",
+  "description": "Combine the private admission plan, local nonce encryption and the dummy-request selector into a total integrity request machine.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

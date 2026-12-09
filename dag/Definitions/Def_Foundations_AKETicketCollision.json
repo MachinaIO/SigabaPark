@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketCollision",
+  "title": "Concrete CPA cost of repeated dummy-ticket ciphertexts",
+  "description": "The two-query native comparison machine runs directly against Game 5.2. Perfect decryption correctness separates the supports for distinct plaintexts, so the distinguishing gap is the exact honest-key repetition probability.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

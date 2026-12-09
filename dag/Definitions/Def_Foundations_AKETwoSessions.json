@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETwoSessions",
+  "title": "Seven-channel forward-secrecy experiment for AKE2",
+  "description": "Compromise releases the long-term signing secret. A waiting instance retains its private ephemeral decryption state. Honest users can open new sessions or continue existing ones after compromise. The network log contains only the role, public flows, status, and corrupt enrollment.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

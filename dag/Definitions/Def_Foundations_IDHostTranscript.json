@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDHostTranscript",
+  "title": "IDHostTranscript",
+  "description": "Canonical physical extraction packets on matching nominations for the spliced replay.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

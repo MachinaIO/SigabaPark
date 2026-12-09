@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaSessionFiberQueue.selected_queue",
+  "proof_type": "prove",
+  "explanation": "Timeout bound for the initialized queue over arbitrary correlated selections on a uniform challenge tape."
+}

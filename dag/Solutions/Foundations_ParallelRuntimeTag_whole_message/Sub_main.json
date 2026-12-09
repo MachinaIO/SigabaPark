@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelRuntimeTag.whole_message",
+  "proof_type": "prove",
+  "explanation": "A message-independent tape machine reads occupied indexed field elements, computes the masked addresses and tag, and handles empty and full payloads."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSampledSecurity.tight_native",
+  "proof_type": "prove",
+  "explanation": "The closed, internally sampled named-verifier inverter attains the tight repeated-identification security bound."
+}

@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCASetupRound","title":"Threshold CCA setup on the complete adversary","description":"Handles malformed, repeated, honest and corrupting setup calls, proves the physical state transition and response bound, and preserves the clocked private-session invariant.","tags":["threshold","decryption","games"]}

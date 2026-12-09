@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelMaskDraw.machine_sampler",
+  "title": "PMAC mask sampling machine",
+  "statement": "A bounded native tape program draws the session residue and its continuation agrees exactly with finite-bit sampling."
+}

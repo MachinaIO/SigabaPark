@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSDealerExtract.adaptive_dealer_extraction",
+  "title": "Adaptive dealer extraction",
+  "statement": "Interpolation from distinct recipient points explains all coefficient commitments and decryptions of accepted boards except with the stated random-oracle probability."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateCharges",
+  "title": "Arithmetic and machine charges for aggregate BLS",
+  "description": "Defines the aggregate primitive resource expression and accounts for up to three public ports.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

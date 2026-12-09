@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.Yao.Standalone.security_of_authReduction",
+  "title": "Security of authreduction",
+  "statement": "The explicit four-machine garbling implementation has uniform cost and satisfies the standalone security properties given the remaining authenticity reduction."
+}

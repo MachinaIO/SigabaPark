@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCIMachine",
+  "title": "One-channel ciphertext integrity machine and success theorem",
+  "description": "One-channel ciphertext integrity machine and success theorem for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

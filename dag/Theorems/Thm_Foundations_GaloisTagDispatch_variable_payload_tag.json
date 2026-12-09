@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisTagDispatch.variable_payload_tag",
+  "title": "Compile a variable-length authentication operation",
+  "statement": "One program selects both lengths on the input tape, computes concrete GHASH, applies the supplied mask and returns the configured tag prefix."
+}

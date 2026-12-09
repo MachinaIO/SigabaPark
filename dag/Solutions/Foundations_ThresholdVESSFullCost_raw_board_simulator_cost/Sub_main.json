@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSFullCost.raw_board_simulator_cost",
+  "proof_type": "prove",
+  "explanation": "The whole proof simulator has uniform polynomial cost in the board dimensions, group and field widths and sampling precision, including the normalization of public proof statements."
+}

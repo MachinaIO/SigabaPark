@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdGSGroupPayload",
+  "title": "Threshold group masking under tagged DH",
+  "description": "A permutation KDF on the shared group element and a multiplicative payload mask give threshold advantage at most twice the ordinary tagged-DH bound for the two reduction tests.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

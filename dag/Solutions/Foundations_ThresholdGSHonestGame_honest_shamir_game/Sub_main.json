@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSHonestGame.honest_shamir_game", "proof_type": "prove", "explanation": "The physical GS reduction approximates the actual honest verification keys and partial decryptions, averaged over the ordinary secret."}

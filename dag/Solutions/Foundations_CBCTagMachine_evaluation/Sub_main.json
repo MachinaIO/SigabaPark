@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CBCTagMachine.evaluation",
+  "proof_type": "prove",
+  "explanation": "On every bounded list of fixed-width blocks the explicit clocked machine returns the frame of the zero-IV CBC tag."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSStatementSimulator.compiled_cost",
+  "proof_type": "prove",
+  "explanation": "Apply the verified host_cost lemma to the specified inputs."
+}

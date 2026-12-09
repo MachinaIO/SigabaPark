@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FiniteDist",
+  "title": "FiniteDist",
+  "description": "Finite statistical distance in the bounded-machine distinguishing experiment.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

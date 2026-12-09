@@ -1,0 +1,11 @@
+{
+  "name": "Foundations_RSAFDHRangeROM",
+  "title": "ROM encoding of the restricted RSA-FDH interval",
+  "description": "Explicit integer-plus-one encoding and a table equivalence from restricted RSA roots to the bit-string random oracle.",
+  "tags": [
+    "foundations",
+    "signature",
+    "random-oracle",
+    "RSA"
+  ]
+}

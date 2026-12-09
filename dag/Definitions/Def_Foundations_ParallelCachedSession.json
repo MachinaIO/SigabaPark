@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ParallelCachedSession",
+  "title": "Whole PMAC message evaluation using the two active cache ports",
+  "description": "Whole PMAC message evaluation using the two active cache ports.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

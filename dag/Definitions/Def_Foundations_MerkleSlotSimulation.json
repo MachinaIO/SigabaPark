@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleSlotSimulation", "title": "Adaptive signing at a planted indexed-signature slot", "description": "An adaptive indexed-signature oracle simulator keyed by chronological first visits, with exact returned signatures and final visit log.", "tags": ["foundations", "cryptography", "signatures"]}

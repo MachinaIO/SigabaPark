@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_OkamotoCheckedClock",
+  "title": "One polynomial clocks key generation, public-only execution, verification and protected return",
+  "description": "One polynomial clocks key generation, public-only execution, verification and protected return.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

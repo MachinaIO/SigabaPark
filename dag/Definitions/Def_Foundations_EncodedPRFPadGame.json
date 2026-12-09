@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_EncodedPRFPadGame",
+  "title": "Bounded word and block query parsing",
+  "description": "A total handler rejects overlength words by submitting the empty sequence and forwards every valid padded query.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

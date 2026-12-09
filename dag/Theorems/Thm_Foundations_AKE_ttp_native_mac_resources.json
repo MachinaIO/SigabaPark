@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_native_mac_resources",
+  "title": "State-preserving native OnlineTTP MAC challenger ports",
+  "statement": "Both forward routines preserve the caller continuation and use the actual Game 6.2 history and win bit. The clock and state count together obey one uniform polynomial."
+}

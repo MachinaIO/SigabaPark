@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQSigmaVerify",
+  "title": "GQSigmaVerify",
+  "description": "Validation and acceptance for adversarial RSA transcript words.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

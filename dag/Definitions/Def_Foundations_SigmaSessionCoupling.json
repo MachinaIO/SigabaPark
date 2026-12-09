@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSessionCoupling",
+  "title": "SigmaSessionCoupling",
+  "description": "Bound the timeout probability of a shared global clock under correlated original session selections.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

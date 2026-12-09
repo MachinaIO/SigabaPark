@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaGate",
+  "title": "SigmaGate",
+  "description": "Tape compilation of a one-bit guard around a probabilistic continuation.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

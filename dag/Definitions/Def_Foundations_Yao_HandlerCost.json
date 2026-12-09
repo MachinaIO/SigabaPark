@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HandlerCost","title":"Uniform polynomial cost of Yao forwarding and inlining","description":"Bounds the complete reduction by a polynomial in the circuit parameters, simulated adversary cost, and residual kernel cost, accounting for state counts, work tapes, and clock.","tags":["foundations","garbling","reduction","cost"]}

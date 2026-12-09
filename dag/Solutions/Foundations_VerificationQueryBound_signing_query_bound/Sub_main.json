@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.VerificationQueryBound.signing_query_bound",
+  "proof_type": "prove",
+  "explanation": "Bounds the actual native verification-game success by the sum over signing-only selectors for the first A.time external query slots. Selector j uses at most j signing queries."
+}

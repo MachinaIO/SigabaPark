@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_ChaumPedersen_Sim",
+  "title": "ChaumPedersen Sim implementation",
+  "description": "A common sampled scalar and negated challenge produce both commitment components, with a proved quartic worst-case cost.",
+  "tags": [
+    "implementation",
+    "foundations",
+    "sigma-protocol"
+  ]
+}

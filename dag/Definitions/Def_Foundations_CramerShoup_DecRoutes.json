@@ -1,0 +1,1 @@
+{"name": "Foundations_CramerShoup_DecRoutes", "title": "Cramer\u2013Shoup decryption routing", "description": "Parse ciphertext candidates, reconstruct the verified ciphertext, and pass accepted data through the hash, KDF, and authenticated decryption interfaces.", "tags": ["foundations", "cramer-shoup", "machines"]}

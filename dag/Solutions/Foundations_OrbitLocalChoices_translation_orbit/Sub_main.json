@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OrbitLocalChoices.translation_orbit",
+  "proof_type": "prove",
+  "explanation": "Apply the verified cycle lemma to the specified inputs."
+}

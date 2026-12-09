@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPackedAffine.packed_affine_update",
+  "proof_type": "prove",
+  "explanation": "A single physical tape updates the entire packed field vector by coordinatewise multiply-add with all three operands supplied at runtime."
+}

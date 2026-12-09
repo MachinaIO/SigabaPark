@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdUniquePrivacy.private_scheme", "proof_type": "prove", "explanation": "One ordinary scheme witnesses public threshold privacy across all allowed parameters from shared unique verification, correctness and equal public key marginals."}

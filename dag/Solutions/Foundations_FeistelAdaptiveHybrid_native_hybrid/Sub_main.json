@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelAdaptiveHybrid.native_hybrid",
+  "proof_type": "prove",
+  "explanation": "Each earlier round reads an independent lazy random function, the selected round queries the single external PRF, and later rounds use fixed auxiliary keys justified by averaging."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateFoldMachine",
+  "title": "Shared machine for the adaptive aggregate row fold",
+  "description": "Runs one physical row program for a bounded number of rounds, preserving raw vector suffixes, counter, correction and evolving shared table.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

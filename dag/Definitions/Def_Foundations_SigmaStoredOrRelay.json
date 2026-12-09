@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrRelay",
+  "title": "The installed three-channel relay tags the finish request with its saved commitment and preserves the replies of the original source",
+  "description": "The installed three-channel relay tags the finish request with its saved commitment and preserves the replies of the original source.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

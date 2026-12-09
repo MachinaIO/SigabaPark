@@ -1,0 +1,1 @@
+{"name":"Foundations_PKE_HybridDriverCost","title":"Uniform polynomial cost of the clocked PKE input driver","description":"Bounds the input submission and forwarding clock factors independently of all scheme or adversary parameters, using the concrete state counts and time budgets of the clock routines.","tags":["foundations","public-key-encryption","cost"]}

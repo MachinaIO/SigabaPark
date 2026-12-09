@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAdaptiveBatch",
+  "title": "Clocked whole batch conversion and retry driver",
+  "description": "Clocked whole batch conversion and retry driver.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

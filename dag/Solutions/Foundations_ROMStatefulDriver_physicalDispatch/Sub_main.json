@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ROMStatefulDriver.physicalDispatch", "proof_type": "prove", "explanation": "Local and remote tape operations share an inlined private register against any stateful host."}

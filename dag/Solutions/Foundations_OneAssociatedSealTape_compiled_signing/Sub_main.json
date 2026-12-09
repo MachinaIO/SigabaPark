@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OneAssociatedSealTape.compiled_signing",
+  "proof_type": "prove",
+  "explanation": "The concrete bit machine runs the local algorithms on canonical tape inputs and returns both the public ciphertext and its replay record. Its bound includes all compilation and local algorithm costs."
+}

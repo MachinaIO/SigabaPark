@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSInteractiveSound.bits_uniform",
+  "title": "Stable ROM proof soundness from statistical interactive soundness",
+  "statement": "An interactive soundness error of at most two to the negative security parameter implies the stable clock/forgery bit bound under the local verifier law."
+}

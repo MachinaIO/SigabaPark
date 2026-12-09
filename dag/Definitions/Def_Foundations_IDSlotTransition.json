@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDSlotTransition",
+  "title": "IDSlotTransition",
+  "description": "Normalized verifier slot update on delivered challenge or verdict, including malformed finishes and reused slots.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

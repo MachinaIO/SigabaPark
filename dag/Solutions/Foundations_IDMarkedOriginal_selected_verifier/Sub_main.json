@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDMarkedOriginal.selected_verifier",
+  "proof_type": "prove",
+  "explanation": "The limit is computed from the three honest transcript algorithm clocks. The coupling projects the selected slot's complete verifier state."
+}

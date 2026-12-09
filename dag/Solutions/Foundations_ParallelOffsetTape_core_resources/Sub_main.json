@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelOffsetTape.core_resources",
+  "proof_type": "prove",
+  "explanation": "Native modular multiply-add for PMAC0 position masks."
+}

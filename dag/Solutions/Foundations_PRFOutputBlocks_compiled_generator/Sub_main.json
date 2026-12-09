@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PRFOutputBlocks.compiled_generator",
+  "proof_type": "prove",
+  "explanation": "Use the compiled queue, well-formedness, and the exact real and ideal experiment laws."
+}

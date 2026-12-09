@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPMaskRisk.challenge_programming", "title": "Adaptive guarded OAEP challenge programming", "statement": "Couples the whole padded challenge and future observation to two fresh programmed entries with the sum of the two prior-cache collision bounds."}

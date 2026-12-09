@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigChallengeIDFinishCost",
+  "title": "Sig Challenge IDFinish Cost",
+  "description": "Bound the clock and state count of the verifier completion port including witness storage.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDReplayController",
+  "title": "IDReplayController",
+  "description": "Deterministic replay with a prepared private coin tape and the named-verifier fork bound.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NestedCipherExample",
+  "title": "NestedCipherExample",
+  "description": "A correct variable-length cipher separating one-round and nested secrecy.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

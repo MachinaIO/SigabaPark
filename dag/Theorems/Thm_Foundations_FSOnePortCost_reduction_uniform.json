@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSOnePortCost.reduction_uniform",
+  "title": "Uniform cost of the adaptive one-port ROM tape assembly",
+  "statement": "The explicit cost charges the two prepare machines, resume machine, capped working word, guest clock, and all control states and tape transition rows."
+}

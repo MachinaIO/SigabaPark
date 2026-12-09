@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDHostSchedule.two_pass_uniform",
+  "title": "Two-pass machine cost",
+  "statement": "Two native invocations with shared private coins and data-dependent splicing of the second challenge bank."
+}

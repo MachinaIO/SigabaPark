@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CurveShift",
+  "title": "Compiled randomization of a certified elliptic-curve discrete logarithm",
+  "description": "Draw and retain the random tape, invoke the re-entrant elliptic-curve scalar machine with the public generator and input accumulator, then use the certified group law to identify the shifted element.",
+  "tags": [
+    "foundations",
+    "security-reduction"
+  ]
+}

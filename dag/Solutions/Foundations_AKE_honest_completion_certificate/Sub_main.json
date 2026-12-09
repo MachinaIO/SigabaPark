@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.honest_completion_certificate",
+  "proof_type": "prove",
+  "explanation": "Honest completion certificate using the underlying AKECompletionOrigin theorem."
+}

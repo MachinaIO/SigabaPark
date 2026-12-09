@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDGeneratedReduction",
+  "title": "Single-verifier reduction in the generated-key game",
+  "description": "Boneh\u2013Shoup, Lemma 19.6 in the uniform public-challenge verifier interface. The same attacker achieves both the guessing bound and the uniform cost bound. Its index is fixed before the key generator is run.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

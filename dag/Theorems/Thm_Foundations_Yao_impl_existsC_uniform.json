@@ -1,0 +1,1 @@
+{"name":"Foundations.Yao.impl_existsC_uniform","title":"Uniform polynomial-cost implementation of Yao garbling on honest data","statement":"A single coefficient and degree bound the cost of all five machines satisfying LawsC polynomially in the circuit and PRF parameters and the cost of any well-formed PRF implementation computing the given function."}

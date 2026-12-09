@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDOneWayExperiment.attack_game",
+  "proof_type": "prove",
+  "explanation": "The honest identification generator supplies both relation words. A tape adapter reads the public key from the standard one-way challenge packet."
+}

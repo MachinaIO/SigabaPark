@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_IndexedParityTape",
+  "title": "Compiled parity test tapes",
+  "description": "A tape program consumes fixed-width oracle replies and tests their bitwise parity.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSShamirInstall.coalition_install", "proof_type": "prove", "explanation": "One physical installation handles every unauthorized runtime coalition and arbitrary auxiliary state at the given public Shamir dimensions."}

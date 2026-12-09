@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceOnline",
+  "title": "Adaptive presampling and finite nonce collision loss",
+  "description": "Adaptive presampling and finite nonce collision loss.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

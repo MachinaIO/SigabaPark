@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSCCACoupledOutput",
+  "title": "Joint parallel-CCA output and saved-replay failures in the ROM",
+  "description": "The real key generation, complete adversary output and per-position failure bits share one original execution. The output marginal is exactly the stable CCA game, and the probability of any failed eligible retry is bounded even after averaging over the correlated key, initial oracle and stopped prefix.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

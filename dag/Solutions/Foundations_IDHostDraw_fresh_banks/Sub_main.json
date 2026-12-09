@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDHostDraw.fresh_banks",
+  "proof_type": "prove",
+  "explanation": "Exact sampling of the private attacker coins and both independent challenge banks on work tapes."
+}

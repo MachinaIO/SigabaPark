@@ -1,0 +1,1 @@
+{"name": "Foundations.GenericThresholdSig.honest_component", "title": "Every valid threshold signature contains an honest signature", "statement": "Any static corruption set of size t-1 misses at least one valid matched index in the ordered signature."}

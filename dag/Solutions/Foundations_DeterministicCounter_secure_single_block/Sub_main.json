@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DeterministicCounter.secure_single_block",
+  "proof_type": "prove",
+  "explanation": "Compose the one-query PRF reduction with the stream cipher reduction for the compiled counter generator."
+}

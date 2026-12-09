@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EnhancedDigestSignature.enhanced_collision_or_forgery", "proof_type": "prove", "explanation": "A new-message forgery against enhanced-TCR digest compression yields a fresh base-signature digest or a collision between distinct salted messages."}

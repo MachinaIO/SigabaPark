@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_NoncePadJournalGate",
+  "title": "Bounded native nonce journal gate",
+  "description": "A single fixed-clock machine scans a serialized history and suppresses matching requests while prepending only admitted updates.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

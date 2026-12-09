@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSInline","title":"Shared-state native BLS port inlining","description":"An explicit machine with no oracle ports installs a variable input state and executes each local machine on a shared tape with the exact joint output law.","tags":["foundations","signature","machine"]}

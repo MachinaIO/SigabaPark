@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDLiveProvenance",
+  "title": "Slot acceptance and chronological provenance",
+  "description": "Every accepting response has a matching pair in the actual chronological log. Consequently an empty nomination is equivalent to an unsuccessful run.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

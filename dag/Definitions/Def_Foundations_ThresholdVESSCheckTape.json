@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSCheckTape",
+  "title": "VESSCheck Tape",
+  "description": "A deterministic verifier for the response to the public hash query. It projects the dealer's scalar slots, replays all group equations, and compares the entire submitted transcript, including the two public bases.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

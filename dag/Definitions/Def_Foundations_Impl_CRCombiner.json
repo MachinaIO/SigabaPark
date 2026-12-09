@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_Impl_CRCombiner",
+  "title": "Concatenating two collision-resistant hash components",
+  "description": "Explicitly composed deterministic tape routines, uniform public setup, parameter-rewriting reduction, projected collision probabilities and uniform costs for Exercise 8.2(a).",
+  "tags": [
+    "foundations",
+    "collision-resistance",
+    "robust-combiner"
+  ]
+}

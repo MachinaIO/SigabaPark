@@ -1,0 +1,1 @@
+{"name": "Foundations.StreamSessions.persistent_bridge", "title": "Persistent two-channel HOTP transcript simulation", "statement": "For every two-channel bit machine, the compiled closed machine has the same joint output and encoded final state as the full adaptive interaction. Its bit cost includes the oracle handlers and adversary."}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.complete_verifier_cost",
+  "proof_type": "prove",
+  "explanation": "Bound the clock and state count of the verifier completion port including witness storage."
+}

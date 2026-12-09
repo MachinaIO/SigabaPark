@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AuthenticatedRejection",
+  "title": "Rejection hybrid for authenticated encryption",
+  "description": "Instrument the existing one-time and many-time CCA oracles with a persistent flag for the first allowed decryption returning an accepted message. Compare the real and always-reject games.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "game-hopping"
+  ]
+}

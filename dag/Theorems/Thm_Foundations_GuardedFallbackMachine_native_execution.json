@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedFallbackMachine.native_execution",
+  "title": "Guarded Fallback Machine native execution",
+  "statement": "A single one-oracle machine guards an arbitrary caller, including its terminal fallback verdict."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOrRawSide.external_witness",
+  "proof_type": "prove",
+  "explanation": "The input is an independent public challenge. Only the other branch's key pair is sampled locally. The output is the payload of the native OR extractor; validity is tested by the one-way challenger after the inverter returns."
+}

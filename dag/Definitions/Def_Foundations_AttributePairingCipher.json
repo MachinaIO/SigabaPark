@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AttributePairingCipher",
+  "title": "Public-key attribute encryption with formula keys",
+  "description": "Recover the original target subgroup message exactly when the presented attributes satisfy the key policy.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

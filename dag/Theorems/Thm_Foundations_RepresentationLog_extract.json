@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RepresentationLog.extract",
+  "title": "Extracting a discrete logarithm from two representations",
+  "statement": "For any element of prime order and two distinct representations of the same element, the fixed tape program returns the canonical logarithm with probability one and explicit cost."
+}

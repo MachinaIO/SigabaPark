@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSCCASaved.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Record the first legal batch before invoking the decryption handler. Each position may resume only at a fresh public hash before that batch, using the saved shared ROM, challenge-ciphertext log, machine continuation and fresh post-query coins. An overlength, cached or challenge-programmed point cannot be selected as fresh."
+}

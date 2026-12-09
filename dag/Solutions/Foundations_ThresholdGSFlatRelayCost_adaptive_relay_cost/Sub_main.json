@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSFlatRelayCost.adaptive_relay_cost", "proof_type": "prove", "explanation": "The adaptive two-port relay has polynomial total machine cost in its adversary, processor and reply budgets."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisJournalJob.commit_fresh",
+  "title": "Commit fresh GCM encryption records",
+  "statement": "The native decision checks either the nonce or the complete ciphertext record and updates the bounded journal."
+}

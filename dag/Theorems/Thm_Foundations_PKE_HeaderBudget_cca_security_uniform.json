@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.HeaderBudget.cca_security_uniform",
+  "title": "Authenticated-header CCA security with uniform loss",
+  "statement": "Ordinary or single-challenge source CCA security transfers to the corresponding authenticated-header game with one polynomial bound independent of the parameters and adversary."
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_DistinctECBCheck",
+  "title": "Exact tape acceptance of the one-challenge game domain",
+  "description": "Exact tape acceptance of the one-challenge game domain.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

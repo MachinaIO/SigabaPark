@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ThresholdVESSReplayTape.group_replay_execution",
+  "title": "Group replay execution",
+  "statement": "On a prepared board and fixed-width response vector, the replay tape computes the canonical Fiat–Shamir transcript for the supplied field challenge."
+}

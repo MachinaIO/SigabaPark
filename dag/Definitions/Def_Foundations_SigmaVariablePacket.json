@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaVariablePacket",
+  "title": "SigmaVariablePacket",
+  "description": "Decode and canonically reassemble arbitrarily sized serialized Sigma simulator outputs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

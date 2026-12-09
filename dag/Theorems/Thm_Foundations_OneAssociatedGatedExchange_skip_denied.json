@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedGatedExchange.skip_denied",
+  "title": "Skip the signing port for denied requests",
+  "statement": "A refused challenge leaves the external signing state unchanged and returns an empty reply."
+}

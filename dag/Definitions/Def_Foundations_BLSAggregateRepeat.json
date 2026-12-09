@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BLSAggregateRepeat",
+  "title": "Bounded probabilistic iteration for aggregate row extraction",
+  "description": "One shared round program updates a variably sized framed state. A support invariant proves its exact joint output distribution and a uniform polynomial bounds total machine cost.",
+  "tags": [
+    "foundations",
+    "signature",
+    "machine"
+  ]
+}

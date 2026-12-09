@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RSAFDHRootMachine.rangeLaw",
+  "title": "RSA-FDH interval conversion and root calculation",
+  "statement": "RSA-FDH interval conversion and root calculation. A native tape machine computes the book\u2019s one-based RSA hash representative from each ROM word and outputs its modular power for all residues."
+}

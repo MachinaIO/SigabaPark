@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_BirthdayJobs",
+  "title": "Randomized generation of independently sampled hash inputs",
+  "description": "Use fresh coins to draw each message, append it to the encoded public parameters, and preserve its original bits beside the framed hash input.",
+  "tags": [
+    "foundations",
+    "collision-resistance"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialPorts.shared_bank",
+  "proof_type": "prove",
+  "explanation": "The two native handlers share their private journal and preserve the joint law of the result and external oracle state."
+}

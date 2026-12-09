@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_shared_mac_signing_port",
+  "title": "Shared OnlineTTP MAC challenger for both issued tickets",
+  "statement": "Both signatures in a self-session update the same actual MAC challenger in order. Removing the primitive history gives the two genuine tickets and their session key."
+}

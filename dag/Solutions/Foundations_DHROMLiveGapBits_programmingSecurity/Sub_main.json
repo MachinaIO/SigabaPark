@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DHROMLiveGapBits.programmingSecurity",
+  "proof_type": "prove",
+  "explanation": "The fully averaged interactive-DH ROM programming gap has an explicit query-guess factor and uniform polynomial machine cost for either decision-arity assumption."
+}

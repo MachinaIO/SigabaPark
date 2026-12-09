@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FeistelHybridSecurity",
+  "title": "Native three-key reduction for the compiled Feistel block cipher",
+  "description": "Native three-key reduction for the compiled Feistel block cipher.",
+  "tags": [
+    "foundations",
+    "block-ciphers",
+    "reductions"
+  ]
+}

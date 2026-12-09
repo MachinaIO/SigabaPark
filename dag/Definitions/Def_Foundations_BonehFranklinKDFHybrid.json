@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinKDFHybrid",
+  "title": "Native KDF challenge and cipher hybrids for Boneh–Franklin",
+  "description": "The explicit KDF ticket adapter transfers indistinguishability bits to fixed-width twist headers and keys. A native KDF challenge supplies both the public header and the real or random key to the eager-ROM adaptive IBE hybrid. The final Boneh–Franklin hybrid answers its legal privacy query through the native one-shot cipher oracle.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.PRFOutputBlocks.secure_single_block",
+  "proof_type": "prove",
+  "explanation": "The fetched reply becomes the input to the challenge encoder and the distinguisher. Both acceptance probabilities agree, and the oracle machine cost is bounded linearly in the distinguisher cost."
+}

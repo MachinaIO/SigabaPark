@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceRouteHandler",
+  "title": "Compiled privacy oracle transaction",
+  "description": "Run the complete request machine, one external nonce-cipher query and the local signing machine with bounded replies.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

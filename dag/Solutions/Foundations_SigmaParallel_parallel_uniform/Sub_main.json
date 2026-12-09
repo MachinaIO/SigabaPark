@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaParallel.parallel_uniform",
+  "proof_type": "prove",
+  "explanation": "A single polynomial in the four interface widths and both input machine costs bounds the compiled parallel machine."
+}

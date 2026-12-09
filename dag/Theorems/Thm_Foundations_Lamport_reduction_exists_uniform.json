@@ -1,0 +1,1 @@
+{"name": "Foundations.Lamport.reduction_exists_uniform", "title": "Lamport reduction with uniform polynomial overhead", "statement": "A single parameter polynomial bounds the multiplier on cost(g)^6 times cost(A) for canonical Lamport reductions, for all positive message lengths and admissible sampling widths."}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerklePRFCertifier.native_prf_certification", "proof_type": "prove", "explanation": "Signing a random Merkle path from the PRF oracle's actual replies"}

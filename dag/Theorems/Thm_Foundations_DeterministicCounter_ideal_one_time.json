@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DeterministicCounter.ideal_one_time",
+  "title": "Deterministic counter mode: ideal ciphertext law and decryption identity",
+  "statement": "Boneh-Shoup Section 4.4.4.1. The first t binary counter values are distinct below the input-domain size. A message fitting the keystream is uniformly masked in the ideal-function game. Applying the same keystream twice recovers the original message."
+}

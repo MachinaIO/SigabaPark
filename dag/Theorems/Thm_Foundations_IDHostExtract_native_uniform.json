@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDHostExtract.native_uniform",
+  "title": "Uniform scheduler and extraction cost",
+  "statement": "A single closed tape machine for both replays and the extraction postprocessor, with an ordinary public input."
+}

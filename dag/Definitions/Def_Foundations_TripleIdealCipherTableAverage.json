@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_TripleIdealCipherTableAverage",
+  "title": "Averaging selected ideal-cipher permutations",
+  "description": "Averaging selected ideal-cipher permutations.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

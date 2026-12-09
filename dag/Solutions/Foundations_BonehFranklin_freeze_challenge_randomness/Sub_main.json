@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.freeze_challenge_randomness",
+  "proof_type": "prove",
+  "explanation": "Presampling the single marked challenge header leaves the full adaptive three-port law unchanged."
+}

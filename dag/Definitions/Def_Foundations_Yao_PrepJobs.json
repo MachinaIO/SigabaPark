@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_PrepJobs","title":"Four physical Yao jobs with cached host reads","description":"Consumes successive bounded host frame pairs and appends the exact physical row jobs on routed inputs, preserving the source wire records and staging tapes.","tags":["foundations","garbling","machines"]}

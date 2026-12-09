@@ -1,0 +1,1 @@
+{"name": "Foundations_SaltedChosenSigner", "title": "Signing with the challenger's salt in either collision reduction", "description": "A costed tape machine signs using an externally prescribed salt in either salt mode.", "tags": ["foundations", "cryptography", "signatures"]}

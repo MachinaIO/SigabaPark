@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEPrivateCoins",
+  "title": "Private random sampling for the external-CA reduction",
+  "description": "Every local sampler on the AKE1 session path is realized using ordinary probabilistic programs. This includes all primitive machine runs, honest nonces, session keys, and the effective-key delivery. Only CA signing will be passed to the outer oracle.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

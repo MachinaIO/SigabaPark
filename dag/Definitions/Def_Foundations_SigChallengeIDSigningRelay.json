@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSigningRelay",
+  "title": "Compiled challenge signing relay",
+  "description": "The native relay returns the entire sampled tag and updates the real primitive history.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

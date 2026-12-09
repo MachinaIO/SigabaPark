@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OneAssociatedSigningInline.adaptive_host",
+  "title": "Compile the adaptive two-port signing host",
+  "statement": "The compiled one-channel adversary realizes the full joint experiment for arbitrary bounded signing responses."
+}

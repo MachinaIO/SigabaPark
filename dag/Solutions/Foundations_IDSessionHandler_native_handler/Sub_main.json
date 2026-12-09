@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDSessionHandler.native_handler",
+  "proof_type": "prove",
+  "explanation": "Input is the original query and persistent state. Both directions use the native tape frame encoding, with an explicit limit on external answer bits."
+}

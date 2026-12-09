@@ -1,0 +1,1 @@
+{"name":"Foundations_HMAC_RedPrefixes","title":"The HMAC key challenge and second nest hybrid prefixes","description":"Explicit machines project the PRG challenge or query the IV and prepend a uniform inner key. Their composition with a raw-key simulator satisfies KdRed and TopRed2, with polynomial cost bounds.","tags":["foundations","hmac","machines","reduction"]}

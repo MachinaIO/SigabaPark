@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCAOpenAssembly","title":"Joint opening law on the assembled adversary","description":"Handles fresh and repeated associated data, malformed vectors and ordinary target-ciphertext replays, using only the supported auxiliary keys and the live ordinary oracle.","tags":["threshold","decryption","games"]}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisReservedRisk.adaptive_domain_loss",
+  "proof_type": "prove",
+  "explanation": "Bound every terminal predicate of the private verifier key and adaptive public transcript by choose(q+1,2)(B+1)/2^96."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPSelectedImageTape.accepted_challenge", "proof_type": "prove", "explanation": "Under a generated key the native accepted-challenge handler emits the supplied target at countdown zero and a fresh TDF image at every other countdown, advances the counter and journals its actual reply."}

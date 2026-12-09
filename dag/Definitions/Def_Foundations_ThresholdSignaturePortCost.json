@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignaturePortCost","title":"Costs of guarded and assembled signature ports","description":"Accounts for the physical branch, restored workspace and the signing engine control states on the common layout.","tags":["threshold","signature","machines"]}

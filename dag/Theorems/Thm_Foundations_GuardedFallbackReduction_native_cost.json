@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GuardedFallbackReduction.native_cost",
+  "title": "Guarded Fallback Reduction native cost",
+  "statement": "The total time and description length of the wrapped machine satisfy the explicit composition of the component compiler bounds."
+}

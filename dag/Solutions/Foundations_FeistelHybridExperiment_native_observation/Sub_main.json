@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelHybridExperiment.native_observation",
+  "proof_type": "prove",
+  "explanation": "The native tape challenger realizes the typed Feistel experiment for every triple of round tables with one explicit cost factor."
+}

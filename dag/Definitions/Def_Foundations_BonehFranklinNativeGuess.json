@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehFranklinNativeGuess",
+  "title": "Boneh Franklin Native Guess",
+  "description": "Uniform online guessing preserves a reciprocal clock-budget fraction of every eligible native terminal event.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

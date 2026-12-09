@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_MACChallengeIDLocalJournalTape",
+  "title": "MACChallenge IDLocal Journal Tape",
+  "description": "Insert and look up framed challenge and tag pairs while preserving the session packet.",
+  "tags": [
+    "foundations",
+    "identification",
+    "machines"
+  ]
+}

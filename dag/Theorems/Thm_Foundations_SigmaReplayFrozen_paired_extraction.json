@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaReplayFrozen.paired_extraction",
+  "title": "Paired extraction",
+  "statement": "Native paired recorder executions with frozen coins and shared transcript-prefix checking."
+}

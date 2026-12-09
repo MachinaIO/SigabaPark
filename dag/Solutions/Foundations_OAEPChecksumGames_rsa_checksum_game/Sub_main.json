@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPChecksumGames.rsa_checksum_game", "proof_type": "prove", "explanation": "Bounds the joint adaptive CCA game distance for rejecting new checksum validations by one inverse checksum space per clock step."}

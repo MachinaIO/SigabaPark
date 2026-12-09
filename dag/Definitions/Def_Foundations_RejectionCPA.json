@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCPA",
+  "title": "Complete CPA encryption handler",
+  "description": "Handle valid, malformed, repeated and over-budget requests against a CPA host. Preserve the original query, relay the answer, and maintain the private history.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

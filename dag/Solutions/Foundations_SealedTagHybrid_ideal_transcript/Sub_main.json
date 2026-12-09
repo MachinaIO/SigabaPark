@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagHybrid.ideal_transcript",
+  "proof_type": "prove",
+  "explanation": "Use the variable-length one-time pad law for each tag in the support and condition on the selected encryption index. The two stateful oracles coincide on every query."
+}

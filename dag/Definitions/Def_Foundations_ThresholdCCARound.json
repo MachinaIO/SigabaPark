@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdCCARound","title":"Adaptive initial and rejected CCA rounds","description":"Relates the compiled setup and denial paths for both ordinary channels to the full adaptive handler, preserving the private-session invariant and reply bound on every rejected call.","tags":["threshold","decryption","games"]}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdRSAThree.unit_cpa_reduction", "proof_type": "prove", "explanation": "Any two RSA servers on the unit domain recover the preimage, and a one-server adversary has left-right advantage within twice d over n squared of its ordinary simulation."}

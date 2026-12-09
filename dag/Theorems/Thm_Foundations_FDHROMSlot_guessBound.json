@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHROMSlot.guessBound",
+  "title": "Exact Q+1 slot loss in the ROM signature forgery experiment",
+  "statement": "For every Q-query ROM signature forger one fixed slot captures at least a 1/(Q+1) fraction of its ordinary forgery probability, counting final verification as the extra slot. This identifies the probability loss before compiling the FDH inverter."
+}

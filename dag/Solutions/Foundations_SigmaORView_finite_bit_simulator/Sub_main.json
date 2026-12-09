@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaORView.finite_bit_simulator",
+  "proof_type": "prove",
+  "explanation": "A fair-bit OR transcript simulator with separate public commitments and response shares."
+}

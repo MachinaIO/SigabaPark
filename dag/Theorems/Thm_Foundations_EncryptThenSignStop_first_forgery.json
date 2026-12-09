@@ -1,0 +1,1 @@
+{"name": "Foundations.EncryptThenSignStop.first_forgery", "title": "First forgery", "statement": "The stopping strong-signature attacker simulates all four signcryption channels and returns a fresh signature at the first decryption discrepancy."}

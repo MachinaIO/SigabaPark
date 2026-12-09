@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ConversationNativeForkBound.repeated_native", "proof_type": "prove", "explanation": "The bound uses a public-key tape extractor running the two challenge vectors, simulated histories and actual single-conversation tape testers."}

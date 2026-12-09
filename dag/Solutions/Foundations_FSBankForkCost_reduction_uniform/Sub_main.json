@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSBankForkCost.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The constants absorb serialization of the whole sampled signing bank, fresh private coins, both challenge vectors and both copies of the guest program. The cost of the supplied simulator and replay guest is explicit."
+}

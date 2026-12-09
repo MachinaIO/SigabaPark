@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_VerifyFinish", "title": "Comparing Merkle verifier roots", "description": "Decodes the final interpreter stack and compares its single root to the carried claim, with an explicit rejection case.", "tags": ["foundations", "merkle-tree"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RevocationTree.cover_keys",
+  "title": "Subset-cover key selection",
+  "statement": "Boneh-Shoup v0.6, Section 5.6. A nonrevoked device holds exactly one of the header keys; a revoked device holds none. Keys are identified by tree node addresses."
+}

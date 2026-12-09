@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_rom_public_trace_clock",
+  "proof_type": "prove",
+  "explanation": "Ake rom public trace clock using the underlying AKEROMPublicTrace theorem."
+}

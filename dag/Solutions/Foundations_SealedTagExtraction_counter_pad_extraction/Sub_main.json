@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagExtraction.counter_pad_extraction",
+  "proof_type": "prove",
+  "explanation": "The tape program decrypts a variable-length payload under the retained pad, extracts the fixed-width tag from the end and emits a canonical MAC candidate, at an explicit uniform bit cost."
+}

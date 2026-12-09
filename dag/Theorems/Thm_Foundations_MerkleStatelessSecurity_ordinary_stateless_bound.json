@@ -1,0 +1,1 @@
+{"name": "Foundations.MerkleStatelessSecurity.ordinary_stateless_bound", "title": "Ordinary stateless bound", "statement": "The standard stateless signature oracle has the birthday bound for every structurally query-bounded adaptive caller."}

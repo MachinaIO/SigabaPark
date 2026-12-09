@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.IDPrivateCall.step_cost",
+  "proof_type": "prove",
+  "explanation": "The snapshot preserves the original request and bank while the native verifier runs. The install phase consumes a single sample from that run."
+}

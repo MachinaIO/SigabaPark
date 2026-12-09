@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.MultiKeyLocalTape.local_challenger",
+  "title": "Fresh-key local challenger on arbitrary adaptive queries",
+  "statement": "Theorem 5.1 local hybrid step. The tape machine rejects malformed requests and encrypts the selected message with an independent uniform key for every valid request, with a uniform cost bound."
+}

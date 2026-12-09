@@ -1,0 +1,1 @@
+{"name":"Foundations_NMAC_ReplyClock","title":"Clock-bounded observation of prefix-free PRF replies","description":"Truncating both fresh deterministic answers and cached responses to the adversary clock preserves its output law.","tags":["foundations","nmac","reduction","oracle"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdGapExposureBound",
+  "title": "Gap Exposure Bound",
+  "description": "A roster estimate for the raw game which depends on additional possible openings after corruption. When this number is fixed, the guessing loss is polynomial even if the corruption threshold grows with the server population.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

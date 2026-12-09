@@ -1,0 +1,1 @@
+{"name":"Foundations_OPRFDHSenderTape","title":"Bounded sender response machine for the DH OPRFs","description":"Uniform fourth-degree bound on the modular-subgroup response machine for both protocols, with exact tape law for all validated inputs and all valid sender keys.","tags":["foundations","oprf","machine"]}

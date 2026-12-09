@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSClockDispatch.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "A single compiled machine selects a pivot covering all guest calls and the final verifier. Its description length and clock together satisfy an explicit quartic overhead, uniformly in the number of oracle ports."
+}

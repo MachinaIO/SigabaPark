@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardRequest", "title": "The closed keyed request transformer for the NMAC outer PRF hop", "description": "Constructs the full closed request transformer and proves its output law for all well-formed reachable key states.", "tags": ["foundations", "prf", "nmac", "machine"]}

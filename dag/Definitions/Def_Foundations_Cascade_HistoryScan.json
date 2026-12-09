@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_HistoryScan","title":"Prefix-free cascade query-history tape scan","description":"Checks a bounded history of framed queries for strict prefixes in either direction, with a uniform polynomial machine cost.","tags":["foundations","cascade","machines"]}

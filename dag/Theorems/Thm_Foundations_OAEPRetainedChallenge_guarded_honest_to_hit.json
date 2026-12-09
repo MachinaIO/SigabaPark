@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPRetainedChallenge.guarded_honest_to_hit", "title": "Honest guarded OAEP challenge versus seed-hit continuation", "statement": "From any adaptive cache, compare the honest guarded OAEP pad to a message-independent challenge keeping its right-mask binding and charge prior collisions and subsequent seed-mask reads."}

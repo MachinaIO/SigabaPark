@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.incoming_ca_submission_domain",
+  "proof_type": "prove",
+  "explanation": "Incoming ca submission domain using the underlying AKEIncomingCertificates theorem."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OPRFDialogue.receiver_computational_uniform",
+  "title": "Adaptive computational receiver simulation for multiround OPRF",
+  "statement": "The adaptive malicious receiver view is computationally simulated with a uniform polynomial suffix-test cost, and the simulator makes at most one ideal query per session."
+}

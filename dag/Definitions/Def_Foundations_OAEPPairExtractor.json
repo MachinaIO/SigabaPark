@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPPairExtractor","title":"Native two-index transcript extraction for both OAEP wire formats","description":"Selects a seed and an address-answer row from the same serialized transcript, builds the padded representative, and bounds the complete clocked machine uniformly in the snapshot size and indices.","tags":["foundations","encryption","rom"]}

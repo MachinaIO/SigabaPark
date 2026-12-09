@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.DistinctECB.interactive_query_reduction",
+  "proof_type": "prove",
+  "explanation": "Use parser completeness, a pathwise query-cost induction, the interpreter law and the equality of the ideal left and right games."
+}

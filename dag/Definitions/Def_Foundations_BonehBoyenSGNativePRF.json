@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSGNativePRF",
+  "title": "Boneh Boyen SGNative PRF",
+  "description": "The native strong forgery experiment uses the installed PRF signing client.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDMarkedPortLaw.public_state",
+  "title": "External state coupling for a marked step",
+  "statement": "On all four source channels the external state induced by the marked forwarding phase agrees with the public host, including locally answered requests."
+}

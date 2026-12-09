@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BallotTallyScan.group_operations",
+  "proof_type": "prove",
+  "explanation": "Apply the verified costed_tally lemma to the specified inputs."
+}

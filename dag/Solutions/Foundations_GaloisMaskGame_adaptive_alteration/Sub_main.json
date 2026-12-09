@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisMaskGame.adaptive_alteration",
+  "proof_type": "prove",
+  "explanation": "Translate the independent uniform mask on each signing query. Move the hash-key draw after the transcript and the attacker submission, then average the polynomial difference bound."
+}

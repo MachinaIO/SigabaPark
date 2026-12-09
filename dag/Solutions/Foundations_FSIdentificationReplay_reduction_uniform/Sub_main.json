@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSIdentificationReplay.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "The stable signature forgery probability is bounded by the actual named-session identification probability plus the honest-transcript programming loss. The attacker uses its original clock, with one further verifier session allowed for the final candidate."
+}

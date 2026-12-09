@@ -1,0 +1,1 @@
+{"name":"Foundations_CramerShoup_RedDecFinish","title":"Finishing the dispatched decryption request","description":"Connects the selected raw request either to a local symmetric-key argument or an external continuation, and installs the selected or fallback answer on the common layout.","tags":["foundations","cramer-shoup","reductions"]}

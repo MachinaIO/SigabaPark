@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaPassiveGame.native_passive",
+  "proof_type": "prove",
+  "explanation": "Statistical special HVZK supplies every adaptive callback with error at most two to the negative security precision."
+}

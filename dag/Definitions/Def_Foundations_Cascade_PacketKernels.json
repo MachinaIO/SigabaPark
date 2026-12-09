@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_PacketKernels","title":"Cascade preparation machine and bounded resumption kernels","description":"A closed machine prepares the host request and saved context. The preparation and resumption kernels implement the hybrid step and preserve reachable bounds.","tags":["foundations","cascade","machines"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_HomScalarProtocol",
+  "title": "HomScalarProtocol",
+  "description": "Homomorphism Sigma protocol and its scalar-computing extractor.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

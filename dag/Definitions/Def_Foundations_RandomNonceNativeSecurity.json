@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_RandomNonceNativeSecurity",
+  "title": "Native security reductions for randomized encryption under PRF-derived keys",
+  "description": "Native security reductions for randomized encryption under PRF-derived keys.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

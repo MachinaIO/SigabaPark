@@ -1,0 +1,1 @@
+{"name": "Foundations.ThresholdGSROMCCA.publicOracle_hybrid", "title": "Threshold GS simulated-share CCA hybrid in a shared public oracle", "statement": "The strong-CCA client and simulated-share threshold GS challenger have exactly the same output and final AD blacklist over one shared bounded random function for each LR bit."}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FDHPortSpace.storeBound",
+  "title": "Polynomial space of the TDP inversion store",
+  "statement": "The encoded private store is bounded using the client-clock cache capacity, the digest width and the permitted query lengths."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdGapRosterBarrier.enumeration_obstruction",
+  "proof_type": "prove",
+  "explanation": "For every coefficient and every fixed degree there is a population whose full-threshold roster count exceeds that polynomial."
+}

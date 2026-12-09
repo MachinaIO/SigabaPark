@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenSlotLayout",
+  "title": "Boneh Boyen Slot Layout",
+  "description": "On each nonvanishing schedule, every physical row evaluation has the prescribed point and nonce in the original order.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagBlockReduction.bounded_block_bound",
+  "title": "CTR MAC-then-encrypt integrity trial assembly",
+  "statement": "One keyed block observer covers the online ciphertexts and the terminal opening in (T+1)L queries. The bound includes its real versus random function gap, the IV collision term, T one-signature trials and the compiled fresh forgery."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagRecordSampler.sample_and_record",
+  "title": "Costed joint IV and pad sampling for a MAC trial",
+  "statement": "Generate independent uniform IV and pad words and emit the public ciphertext alongside the private row, with a complete bit cost on arbitrary admissible inputs."
+}

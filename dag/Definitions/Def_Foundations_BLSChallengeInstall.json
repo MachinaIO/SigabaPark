@@ -1,0 +1,1 @@
+{"name":"Foundations_BLSChallengeInstall","title":"Native co-CDH challenge installation for BLS","description":"A fixed tape program reads the two source points and public key directly from the raw challenger word and initializes the quota and private table with uniform quadratic cost.","tags":["foundations","signature","machine"]}

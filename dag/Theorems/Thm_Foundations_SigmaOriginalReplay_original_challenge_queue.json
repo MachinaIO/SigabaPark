@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaOriginalReplay.original_challenge_queue",
+  "title": "Each selected retry receives the original verifier challenge and original response from its matching position",
+  "statement": "Each selected retry receives the original verifier challenge and original response from its matching position."
+}

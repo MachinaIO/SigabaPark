@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectTape.selection_law", "proof_type": "prove", "explanation": "The first-stage machine samples exactly the source selection law and retains the ordinary challenge key."}

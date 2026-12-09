@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPTrackedChecks.sparse_eager", "proof_type": "prove", "explanation": "All responses and the replay journal have the same law under eager completion with exposure tracking."}

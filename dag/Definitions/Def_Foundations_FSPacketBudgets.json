@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FSPacketBudgets",
+  "title": "Uniform compiled-tape costs of the ROM fork and transcript controllers",
+  "description": "The certificate includes the carried tape, input parsers, nested reply writers, and the total malformed-transcript decoder. Intermediate packet widths are the actual certified stage bounds. All polynomial constants precede the parameters.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "fiat-shamir"
+  ]
+}

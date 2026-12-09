@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdVESSSaltedROM.salted_board_proof_simulation",
+  "proof_type": "prove",
+  "explanation": "Salted programming of a common random oracle simulates a dealer proof together with the updated oracle table."
+}

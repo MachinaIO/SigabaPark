@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.RevocationTree.Receiver.header_machine",
+  "title": "Broadcast receiver header machine and uniform cost",
+  "statement": "Boneh-Shoup v0.6 Section 5.6. An explicit deterministic tape machine selects the same wrapped key as the decryption law on every supported broadcast header. Its time plus description length is bounded by the displayed polynomial costBound, uniformly in height, header length and cipher clock."
+}

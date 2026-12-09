@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaOriginalReplay.original_challenge_queue",
+  "proof_type": "prove",
+  "explanation": "Each selected retry receives the original verifier challenge and original response from its matching position."
+}

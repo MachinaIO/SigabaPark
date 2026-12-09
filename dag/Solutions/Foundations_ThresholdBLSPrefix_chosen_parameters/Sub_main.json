@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSPrefix.chosen_parameters", "proof_type": "prove", "explanation": "Threshold BLS preserves the forgery transcript when the adversary chooses the roster size and threshold."}

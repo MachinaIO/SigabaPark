@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMDecisionAdversary.liveDecisionGame",
+  "title": "The compiled interactive DH adversary passes the runtime public challenge to its native client and sends adaptive requests to the challenger decision ports while preserving local state",
+  "statement": "The compiled interactive DH adversary passes the runtime public challenge to its native client and sends adaptive requests to the challenger decision ports while preserving local state."
+}

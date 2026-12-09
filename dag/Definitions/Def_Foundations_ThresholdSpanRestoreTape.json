@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanRestoreTape",
+  "title": "Span Restore Tape",
+  "description": "One reverse pivot step reads the entire pivot equation and the current solution vector. The tape computes the residual, divides by the pivot, and replaces the selected solution coordinate.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

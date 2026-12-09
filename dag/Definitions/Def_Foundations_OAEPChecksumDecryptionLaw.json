@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChecksumDecryptionLaw","title":"Concrete checksum game public decryption law","description":"Proves the adaptive cache-only decryption routine agrees exactly with public search when its reads consist of public and issued challenge checksums.","tags":["foundations","rom","encryption"]}

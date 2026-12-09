@@ -1,0 +1,1 @@
+{"theorem": "Foundations.RSARevealSampling.restricted_rsa_advantage", "proof_type": "prove", "explanation": "The public rejection scan on blinders, its uniform accepted mass, finite timeout and the all-residue single-challenge advantage."}

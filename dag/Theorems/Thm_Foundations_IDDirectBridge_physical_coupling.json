@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDDirectBridge.physical_coupling",
+  "title": "Physical coupling",
+  "statement": "The actual direct-game adversary and stopped tape machine have a joint prefix distribution dominating every successful serialized response."
+}

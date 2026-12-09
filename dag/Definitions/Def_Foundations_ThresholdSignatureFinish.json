@@ -1,0 +1,1 @@
+{"name":"Foundations_ThresholdSignatureFinish","title":"Compiled threshold forgery extraction","description":"The bounded tape program parses a threshold forgery, selects the first matching server row and emits the ordinary message and signature while preserving the private and oracle state.","tags":["threshold","signature","machines"]}

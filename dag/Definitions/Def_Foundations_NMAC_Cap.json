@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_Cap", "title": "Bounding the fresh-answer simulation table by the adversary clock", "description": "A fresh-answer oracle with an explicit table capacity agrees with the original game when the capacity exceeds the adversary clock.", "tags": ["foundations", "prf", "nmac", "machine"]}

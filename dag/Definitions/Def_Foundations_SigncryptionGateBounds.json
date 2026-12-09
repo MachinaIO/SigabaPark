@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigncryptionGateBounds",
+  "title": "SigncryptionGateBounds",
+  "description": "The actual chosen-identity ROM game preserves the complete output and final challenger state when the native protected admission wrapper is installed with its uniform reply capacity.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

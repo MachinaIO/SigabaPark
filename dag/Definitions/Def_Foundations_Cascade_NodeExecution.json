@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_NodeExecution","title":"Execution of the cascade node-selection and update path","description":"Proves the physical short and long paths implement the node dispatch, including lookup, ordinal sampling, cell evaluation and insertion-ordered upsert.","tags":["foundations","cascade","machines"]}

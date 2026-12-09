@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_key_erasure_session_dispatch",
+  "proof_type": "prove",
+  "explanation": "Ca key erasure session dispatch using the underlying AKECAPublicSteps theorem."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSScheduledReply.runtime_dispatch", "proof_type": "prove", "explanation": "Route the current ordinary signature and hash through the cap-sized row processor and the original owner schedule."}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RevocationTreeSender",
+  "title": "Compiled subset-cover broadcast sender",
+  "description": "A tape sender realizes (5.35) from the raw setup tape and message; the repeated randomized calls reuse a single cipher submachine with a fixed exponent in its cost.",
+  "tags": [
+    "foundations",
+    "broadcast-encryption",
+    "tape-machine"
+  ]
+}

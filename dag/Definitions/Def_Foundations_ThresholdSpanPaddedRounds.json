@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdSpanPaddedRounds",
+  "title": "Padded Rounds",
+  "description": "A pair of padded row buffers implements forward elimination and reverse substitution by two fixed-count iterations. The history stores original augmented rows, so each inverse step can recover its pivot directly from that row.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "linear algebra"
+  ]
+}

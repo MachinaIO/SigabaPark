@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenPuncturedPoints",
+  "title": "Punctured off-target private keys on the certified base curve",
+  "description": "Using only the two DBDH source points, punctured off-target extraction has exactly the honest key distribution.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDMarkedPortLaw",
+  "title": "Marked oracle state marginal",
+  "description": "On all four source channels the external state induced by the marked forwarding phase agrees with the public host, including locally answered requests.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

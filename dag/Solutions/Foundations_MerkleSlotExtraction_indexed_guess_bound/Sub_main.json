@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleSlotExtraction.indexed_guess_bound", "proof_type": "prove", "explanation": "The quantitative Qd target-guess bound, including empty signing transcripts, from an explicit public-slot and signed-transcript extractor."}

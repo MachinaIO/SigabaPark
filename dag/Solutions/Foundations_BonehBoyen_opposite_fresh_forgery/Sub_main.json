@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.opposite_fresh_forgery",
+  "proof_type": "prove",
+  "explanation": "A fresh second-orientation tag with nonzero nonce yields an inverse-DH answer after normalizing the forged point."
+}

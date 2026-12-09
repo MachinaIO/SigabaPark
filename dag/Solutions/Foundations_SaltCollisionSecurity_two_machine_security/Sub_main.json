@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SaltCollisionSecurity.two_machine_security", "proof_type": "prove", "explanation": "Ordinary salted forgery security against a raw signature adversary and raw TCR adversary"}

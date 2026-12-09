@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehFranklin.admitted_stopped_challenge_tape",
+  "proof_type": "prove",
+  "explanation": "The bounded challenge tape uses the indexed cache to select encryption or the stopped result."
+}

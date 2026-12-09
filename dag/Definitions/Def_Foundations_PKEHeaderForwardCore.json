@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_PKEHeaderForwardCore",
+  "title": "Bounded single-call forwarding compiler",
+  "description": "Shared compiler for both CCA forwarding channels. An empty request port returns the prepared local answer. A nonempty port sends one framed request, bounds the host reply and executes the postprocessing program.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

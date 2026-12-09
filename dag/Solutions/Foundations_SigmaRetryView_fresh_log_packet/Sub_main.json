@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaRetryView.fresh_log_packet",
+  "proof_type": "prove",
+  "explanation": "Recover the exact raw prover output and chronological query log while retaining the fresh challenges and the marked retry row."
+}

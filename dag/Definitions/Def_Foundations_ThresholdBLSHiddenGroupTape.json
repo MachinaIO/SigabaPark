@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSHiddenGroupTape", "title": "Consume fixed-width row frames and emit the correct empty share for every hidden row.", "description": "Copy an owner-grouped share only when its runtime row mask permits disclosure. Each masked row contributes the encoding of an empty word inside its owner block.", "tags": ["threshold", "signatures", "pairings"]}

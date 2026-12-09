@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FeistelNativeSecurity.book_reduction",
+  "proof_type": "prove",
+  "explanation": "Theorem 4.9 for the compiled block cipher with one ordinary native PRF challenger, factor three in advantage, an independently certified query limit and the two printed collision coefficients."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaQueueNativeSplice.native_witness_comparison",
+  "proof_type": "prove",
+  "explanation": "Relate the normalized native backend hit to witness validity for every fresh continuation and prepared record."
+}

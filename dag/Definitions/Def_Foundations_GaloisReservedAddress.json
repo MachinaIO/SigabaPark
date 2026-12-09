@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisReservedAddress",
+  "title": "Complete separation for 96-bit nonces",
+  "description": "Every short-IV mask and nonwrapping payload address avoids the zero block, including the all-zero nonce.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

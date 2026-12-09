@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeShamir.interpolation_laws", "proof_type": "prove", "explanation": "The same explicit Lagrange weights interpolate every low-degree polynomial and its group exponent at any evaluation point."}

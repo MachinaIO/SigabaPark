@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigChallengeID.primitive_journal_security",
+  "title": "Signature identification primitive experiment",
+  "statement": "Runs public verification and actual signing-oracle queries across the entire adaptive identification execution."
+}

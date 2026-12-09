@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SealedTagIdealAssembly.fresh_and_reused",
+  "title": "Ideal-pad integrity trial assembly",
+  "statement": "The online ideal probability is exactly the sum of the MAC trials plus a fresh-pad experiment on a key-independent public transcript, for arbitrary machine outputs and early halting."
+}

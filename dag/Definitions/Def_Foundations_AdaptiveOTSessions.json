@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_AdaptiveOTSessions",
+  "title": "Adaptive lookup from an OPRF and authenticated encryption",
+  "description": "Boneh–Shoup §11.6.4, pp. 456–457. Encrypt the database once with independent encryption coins under the PRF-derived item keys. A receiver may reuse an index or choose it from the ciphertexts and earlier decrypted replies. The session replacement bound permits a history-dependent kernel at every round.",
+  "tags": [
+    "foundations",
+    "public-key-cryptography",
+    "construction"
+  ]
+}

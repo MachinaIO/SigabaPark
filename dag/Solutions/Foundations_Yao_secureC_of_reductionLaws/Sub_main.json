@@ -1,0 +1,1 @@
+{"theorem": "Foundations.Yao.secureC_of_reductionLaws", "proof_type": "prove", "explanation": "Apply the verified machine laws and the corrected polynomial hybrid bounds separately for obliviousness and authenticity."}

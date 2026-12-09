@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaSelection",
+  "title": "SigmaSelection",
+  "description": "Uniform selection of an impersonation index, active witness separation and Okamoto representation collisions.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

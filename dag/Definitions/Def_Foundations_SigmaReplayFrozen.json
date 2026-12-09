@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayFrozen",
+  "title": "Native paired recorder executions with frozen coins and shared transcript-prefix checking",
+  "description": "Native paired recorder executions with frozen coins and shared transcript-prefix checking.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

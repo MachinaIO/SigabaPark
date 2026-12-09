@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ParallelMessageTag.whole_message_tag",
+  "proof_type": "prove",
+  "explanation": "For each public message and mask the emitted oracle machine queries all occupied positions, XORs every reply and runs the outer evaluator."
+}

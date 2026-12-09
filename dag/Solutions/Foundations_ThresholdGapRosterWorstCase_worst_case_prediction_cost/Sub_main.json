@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdGapRosterWorstCase.worst_case_prediction_cost",
+  "proof_type": "prove",
+  "explanation": "A randomized precommitment attaining probability p on each fixed proper coalition needs at least p times the exact exponential roster count in list capacity."
+}

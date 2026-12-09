@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedForgery",
+  "title": "One Associated Forgery",
+  "description": "Compare a fresh, domain-admitted decryption query with the MAC verification experiment on the same message and tag.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_NMAC_ForwardTail", "title": "Forwarding a prepared request and installing the bounded host reply", "description": "Proves the exact forwarding phase that queries the host, installs its truncated reply and retains private state.", "tags": ["foundations", "prf", "nmac", "machine"]}

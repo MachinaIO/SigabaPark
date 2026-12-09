@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdGSWordMachine.gs_word_game_uniform", "proof_type": "prove", "explanation": "Both GS channels preserve the ordinary host state while randomized tape programs transform replies and install the view; the complete adaptive machine has an explicit cost."}

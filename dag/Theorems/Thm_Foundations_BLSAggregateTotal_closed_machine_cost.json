@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BLSAggregateTotal.closed_machine_cost",
+  "title": "End-to-end uniform cost of aggregate BLS extraction",
+  "statement": "A single pair of polynomial constants bounds clock and description cost of the closed reduction using the forger, group arithmetic, transfer and recognizers, sampling bounds and tape capacities."
+}

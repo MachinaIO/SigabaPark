@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHROM.preimageSimulation",
+  "proof_type": "prove",
+  "explanation": "In the random-oracle model, the public images of the simulated preimage table and both query histories have precisely the real joint law for any adaptive signing and hash adversary. This fixed-key simulation has zero statistical loss."
+}

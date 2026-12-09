@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisReservedRisk",
+  "title": "Adaptive mixed-IV comparison with zero short nonce",
+  "description": "Bound every terminal predicate of the private verifier key and adaptive public transcript by choose(q+1,2)(B+1)/2^96.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

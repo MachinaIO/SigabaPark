@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.FSElGamalUnqueried.reduction_uniform",
+  "title": "Schnorr challenge uniqueness for nonidentity signed ElGamal components",
+  "statement": "At a fixed batch request the proofs are already fixed. For a nonidentity first ciphertext component a fixed commitment and response accept at most one challenge. Even when several ciphertexts share an address, the chance of any such acceptance at a fresh coordinate is at most the batch size divided by the challenge-space size. The identity component decrypts publicly."
+}

@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSFlatRosterHost.adaptive_flat_channels", "proof_type": "prove", "explanation": "Simulate both adaptive Shamir oracle channels at the roster size chosen by the original selector."}

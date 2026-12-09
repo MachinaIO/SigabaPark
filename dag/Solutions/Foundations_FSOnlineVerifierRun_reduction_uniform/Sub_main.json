@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSOnlineVerifierRun.reduction_uniform",
+  "proof_type": "prove",
+  "explanation": "Both ports of the randomized guest machine use the physical cache probes, installations and terminal packet tapes. A single capacity, fixed to the guest clock before execution, bounds both services. The equality preserves the entire joint output and the winning probability with its dyadic position loss."
+}

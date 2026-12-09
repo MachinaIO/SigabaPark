@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPPlusROM","title":"OAEP+ and SAEP+ masking in the shared ROM","description":"Distinct OAEP+ and SAEP+ masking and unmasking equations, functional round trips, and the guarded OAEP+ CCA experiment.","tags":["foundations","rom","encryption"]}

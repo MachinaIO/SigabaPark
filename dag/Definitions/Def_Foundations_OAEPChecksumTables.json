@@ -1,0 +1,1 @@
+{"name":"Foundations_OAEPChecksumTables","title":"Shared-table OAEP checksum coupling","description":"Recombines checksum and mask randomness into one bounded eager random oracle for adaptive three-port games.","tags":["foundations","rom","encryption"]}

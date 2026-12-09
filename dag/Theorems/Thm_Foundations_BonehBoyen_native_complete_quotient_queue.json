@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.native_complete_quotient_queue",
+  "title": "Native complete quotient queue",
+  "statement": "A bounded map loop constructs the entire chronological quotient queue from the same raw hardness instance, including repeated tags."
+}

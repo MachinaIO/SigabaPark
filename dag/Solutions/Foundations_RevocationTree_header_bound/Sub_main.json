@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RevocationTree.header_bound",
+  "proof_type": "prove",
+  "explanation": "Induct on the height. A clean child costs one block. When both children contain revoked leaves, the logarithm tangent bound applied to their relative counts bounds the sum of the two induction estimates."
+}

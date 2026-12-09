@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.AKE.ttp_recipient_presampling",
+  "title": "Adaptive presampling of either registered OnlineTTP secret",
+  "statement": "An arbitrary adaptive seven-channel run, including its store and partner records, has the same law when one honest enrollment consumes its selected key from an independent presample."
+}

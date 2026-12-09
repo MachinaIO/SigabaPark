@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTree_VerifyPrep", "title": "Preparing the Merkle verifier climb", "description": "Parses a bounded verifier word into a climb and a retained root or a rejection marker.", "tags": ["foundations", "merkle-tree"]}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.SigmaCompose.or_transcripts",
+  "title": "OR composition",
+  "statement": "Theorem 19.19. The two commitment strategies use additive challenge shares and give completeness, special HVZK and a special-sound extractor."
+}

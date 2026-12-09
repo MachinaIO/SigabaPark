@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaIndexedConditional",
+  "title": "Project the indexed physical queue to the joint distribution of outstanding sessions",
+  "description": "Project the indexed physical queue to the joint distribution of outstanding sessions.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

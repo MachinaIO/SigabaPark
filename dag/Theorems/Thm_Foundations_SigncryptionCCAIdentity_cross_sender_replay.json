@@ -1,0 +1,1 @@
+{"name": "Foundations.SigncryptionCCAIdentity.cross_sender_replay", "title": "Cross sender replay", "statement": "Cross-sender decryption against an ordinary PKE CCA challenger"}

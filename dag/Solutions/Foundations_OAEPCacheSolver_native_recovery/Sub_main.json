@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPCacheSolver.native_recovery", "proof_type": "prove", "explanation": "A fixed pair of clock-bounded indices recovers the target at the represented-hit probability divided by the square of the number of slots, using an actual single-port oracle execution."}

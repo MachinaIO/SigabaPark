@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SealedTagCounterRows",
+  "title": "Underlying counter-block PRF observer",
+  "description": "Expand each IV row into L counter-block queries. The real oracle law and ideal uniform-row law hold for a randomized terminal IV test with at most (T+1)L primitive calls.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSConversationPhysical.compiled_challenge_reply",
+  "proof_type": "prove",
+  "explanation": "Apply the verified selected lemma to the specified inputs."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.online_ttp_serialized_completion",
+  "proof_type": "prove",
+  "explanation": "Online ttp serialized completion using the underlying AKEOnlineClassifier theorem."
+}

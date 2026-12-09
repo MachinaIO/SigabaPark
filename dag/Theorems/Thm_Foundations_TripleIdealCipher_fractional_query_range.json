@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.TripleIdealCipher.fractional_query_range",
+  "title": "Fractional-power full-game bound for a limited query budget",
+  "statement": "For q\u2077 n \u2264 k\u2077 the full adaptive 3E advantage is at most q^(2/3)/(k^(2/3)n^(1/3)) + 3/k."
+}

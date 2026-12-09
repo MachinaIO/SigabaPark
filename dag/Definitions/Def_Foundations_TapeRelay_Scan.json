@@ -1,0 +1,1 @@
+{"name": "Foundations_TapeRelay_Scan", "title": "Membership scan over the recorded queries", "description": "Proves the scan detects exactly the completed entries equal to the candidate and gives its time bound.", "tags": ["machines", "foundations", "reduction"]}

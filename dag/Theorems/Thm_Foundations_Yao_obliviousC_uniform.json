@@ -1,0 +1,1 @@
+{"name": "Foundations.Yao.obliviousC_uniform", "title": "Uniform obliviousness of the compiled Yao garbling machines", "statement": "The concrete machine implementation is oblivious under PRF security and the displayed quantitative security inequality, with reduction constants independent of all parameters."}

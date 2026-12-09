@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOnlineCanonical.valid_verification",
+  "proof_type": "prove",
+  "explanation": "Every canonical attempt returns the equality bit with the truncated tag of the submitted associated data and ciphertext."
+}

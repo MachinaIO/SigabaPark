@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPCandidateTape.candidate_cost", "proof_type": "prove", "explanation": "The transcript pair candidate machine costs at most a fixed polynomial in the input frame bound for either guarded OAEP or OAEP+."}

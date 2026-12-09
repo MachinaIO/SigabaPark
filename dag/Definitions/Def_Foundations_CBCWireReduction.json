@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_CBCWireReduction",
+  "title": "Native block-oracle compiler for the complete variable-length CBC domain",
+  "description": "Native block-oracle compiler for the complete variable-length CBC domain.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

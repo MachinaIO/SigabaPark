@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaReplayPaid",
+  "title": "Global replay timeout",
+  "description": "A reciprocal lower bound on the success of a live replay gives an explicit timeout bound in terms of initially pending jobs.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

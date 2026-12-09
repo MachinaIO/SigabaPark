@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GaloisLengths",
+  "title": "GHASH length encoding and concrete differential probability",
+  "description": "Pad byte strings to 16-byte blocks, append the two bounded 64-bit lengths, and prove the differential probability bound over a field of cardinality 2^128.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "hashing"
+  ]
+}

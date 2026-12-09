@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPImageValidity.tagged_decryption", "proof_type": "prove", "explanation": "For any honest ROM unpadding law, changing the ignored tag preserves the decrypted bit."}

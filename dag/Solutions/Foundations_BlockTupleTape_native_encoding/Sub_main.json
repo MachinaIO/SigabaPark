@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BlockTupleTape.native_encoding",
+  "proof_type": "prove",
+  "explanation": "On valid fixed-width block lists, the native tape converter emits the tuple encoding of the original consecutive blocks."
+}

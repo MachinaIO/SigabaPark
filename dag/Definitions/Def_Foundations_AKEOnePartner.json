@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEOnePartner",
+  "title": "AKE1 partnering from the two public flows",
+  "description": "Boneh\u2013Shoup, Theorem 21.1, pp. 890\u2013891. The partner function compares nonces, certificate identities, and ciphertexts. Certificate signatures and the responder's signature are omitted from the comparison as prescribed.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "Foundations_MerkleTranscriptAtom", "title": "Fixed-transcript masses in adaptive Merkle signing", "description": "Adaptive signing transcripts have equal atomic probabilities when both trees agree on the visited prefixes.", "tags": ["foundations", "cryptography", "signatures"]}

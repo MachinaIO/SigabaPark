@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_ProximitySubkeys",
+  "title": "Local mask derivation at each distinct counter label",
+  "description": "Local mask derivation at each distinct counter label.",
+  "tags": [
+    "foundations",
+    "block-ciphers"
+  ]
+}

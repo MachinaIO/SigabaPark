@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.OTProtocolSessions.malicious_sender",
+  "title": "Adaptive two-message OPRF composition against the sender",
+  "statement": "A joint correct-or-random guarantee on the machine transcript and receiver key and ciphertext integrity give an adaptive simulation bound for the decrypted sessions."
+}

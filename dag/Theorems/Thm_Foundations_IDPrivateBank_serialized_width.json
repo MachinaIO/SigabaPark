@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.IDPrivateBank.serialized_width",
+  "title": "Variable-width private verifier registers",
+  "statement": "The unused, live and retired encodings distinguish an empty private state from a vacant slot. A table update preserves every other slot."
+}

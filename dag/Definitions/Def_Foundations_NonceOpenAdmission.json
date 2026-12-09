@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceOpenAdmission",
+  "title": "Bounded tape program checking the authenticated-message length domain",
+  "description": "Bounded tape program checking the authenticated-message length domain.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

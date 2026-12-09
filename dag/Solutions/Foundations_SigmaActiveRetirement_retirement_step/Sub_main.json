@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigmaActiveRetirement.retirement_step",
+  "proof_type": "prove",
+  "explanation": "Private ID session retirement and the Sigma response oracle agree under the reply laws."
+}

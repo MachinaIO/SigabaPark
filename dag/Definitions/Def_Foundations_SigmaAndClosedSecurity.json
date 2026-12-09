@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaAndClosedSecurity",
+  "title": "Native security of concurrent AND composition",
+  "description": "The native product implementation inherits completeness, special soundness and special HVZK from its component machines.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

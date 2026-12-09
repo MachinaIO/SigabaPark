@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDFullFork",
+  "title": "IDFullFork",
+  "description": "The full native four-channel experiment satisfies the tight repeated-verifier extraction bound for fixed keys.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

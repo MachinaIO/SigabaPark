@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GaloisPRFObserver",
+  "title": "Galois PRFObserver",
+  "description": "Construct a bounded-query observer for the real and random GCM block-primitive experiments and prove the distinguishing bound.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

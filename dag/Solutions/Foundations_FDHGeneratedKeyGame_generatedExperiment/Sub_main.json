@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHGeneratedKeyGame.generatedExperiment",
+  "proof_type": "prove",
+  "explanation": "The full ROM forgery game is the table average of the native key generator, adaptive signing and public queries, and verification under the generated key."
+}

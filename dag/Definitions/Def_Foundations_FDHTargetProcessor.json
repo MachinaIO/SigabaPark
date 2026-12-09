@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_FDHTargetProcessor",
+  "title": "FDHTargetProcessor",
+  "description": "The native selective FDH processor bypasses forward evaluation on the planted ROM coordinate and delegates unchanged replies elsewhere.",
+  "tags": [
+    "foundations",
+    "random-oracle",
+    "tape-machine"
+  ]
+}

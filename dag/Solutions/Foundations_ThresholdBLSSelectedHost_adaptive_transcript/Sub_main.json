@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSSelectedHost.adaptive_transcript", "proof_type": "prove", "explanation": "Run the original adaptive adversary on the selected public view and simulate its entire transcript."}

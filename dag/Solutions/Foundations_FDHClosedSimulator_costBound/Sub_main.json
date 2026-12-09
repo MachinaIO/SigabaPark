@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHClosedSimulator.costBound",
+  "proof_type": "prove",
+  "explanation": "Uniform polynomial cost of the closed fixed-key FDH simulator in the ROM. It includes both simulated channels, the lazy cache and the public permutation evaluator, with constants fixed before all keys, bounds and adversaries."
+}

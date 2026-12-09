@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CMACQuadraticFibre.quadratic_seed_bound",
+  "proof_type": "prove",
+  "explanation": "For every positive block width, each value of any monic quadratic combination of the doubling schedule has at most four seed preimages."
+}

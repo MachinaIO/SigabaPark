@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdGapAdaptivePrediction",
+  "title": "Gap Adaptive Prediction",
+  "description": "Adaptive exact-roster tests have the same barrier as advance lists. Fixing private randomness fixes the entire path before the first match. This includes randomized adaptive stopping rules and repeated queries.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

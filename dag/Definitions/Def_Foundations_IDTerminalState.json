@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDTerminalState",
+  "title": "Final register read after timeout",
+  "description": "The fifth request is issued even if the original adversary consumes its clock. The public response bound uses only the original clock and transcript budget.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.GaloisAdaptiveStream.observer_cost",
+  "title": "Cost of inlining the adaptive GCM counter stream",
+  "statement": "Charge both compiled handlers including the description lengths, copying, clocks and expanded replies."
+}

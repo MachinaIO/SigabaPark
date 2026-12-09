@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoHostKeys.sampled_host_clock",
+  "proof_type": "prove",
+  "explanation": "One polynomial bounds external-base key generation and the five-channel initialized source."
+}

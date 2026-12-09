@@ -1,0 +1,1 @@
+{"name": "Foundations_OPRFDHClock", "title": "Odd-order OPRF2 blinding with a finite fair-coin clock", "description": "A recorded OPRF2 message is uniform even for a fixed hash response. No closed finite-clock fair-coin machine realizes that exact conditional law at any odd prime order.", "tags": ["foundations", "oprf", "machines"]}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GQProverGame",
+  "title": "Uniform RSA inversion game",
+  "description": "Average the two-stage prover reduction over honestly generated identification keys and invert a uniform RSA unit.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

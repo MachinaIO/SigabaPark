@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.RSAFDHBranch.exactHalf",
+  "proof_type": "prove",
+  "explanation": "In the random-function hybrid of ROM RSA-FDH, exactly half of accepted fresh forgeries use the hidden branch. This factor of two holds for every fixed root table and bounded adaptive signing strategy, independently of the signing and hash query counts."
+}

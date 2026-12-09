@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKEHSMCharges",
+  "title": "Charging vulnerable Chapter 21 sessions to HSM queries",
+  "description": "For an honest uncompromised peer, each previous vulnerable instance requires one distinct HSM input. A newly needed input seen during the current instance therefore leaves room under the book's per-user HSM quota. Repeated HSM queries and accesses by other users are allowed.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

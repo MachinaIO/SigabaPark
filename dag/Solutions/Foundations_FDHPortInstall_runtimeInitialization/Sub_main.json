@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHPortInstall.runtimeInitialization",
+  "proof_type": "prove",
+  "explanation": "The native TDF challenge input initializes the full inversion state, including the public key, challenge image, guessed pivot and unary free-slot count."
+}

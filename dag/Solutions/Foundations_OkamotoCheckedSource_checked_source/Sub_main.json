@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.OkamotoCheckedSource.checked_source",
+  "proof_type": "prove",
+  "explanation": "Check the public-only source transcript with the external-base verifier."
+}

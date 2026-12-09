@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCICost",
+  "title": "Uniform polynomial bounds on clocks and description lengths",
+  "description": "Uniform polynomial bounds on clocks and description lengths for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

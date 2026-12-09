@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.ThresholdSpanPivotSearch.pivot_search_cost",
+  "proof_type": "prove",
+  "explanation": "The field-bit scan selecting a pivot has a concrete polynomial machine cost in row width and column count."
+}

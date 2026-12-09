@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BonehBoyen.signature_equations",
+  "title": "Verification equations for both signature schemes",
+  "statement": "The deterministic PRF-nonce signing equation holds also at the exceptional message, and an admissible Boneh-Boyen signing nonce satisfies its verification equation."
+}

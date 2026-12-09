@@ -1,0 +1,1 @@
+{"theorem": "Foundations.EtM.one_time_uniform", "proof_type": "prove", "explanation": "The explicit EtM implementation has one-query confidentiality under semantic security and one-time ciphertext integrity under one-time MAC security, with globally quantified polynomial costs."}

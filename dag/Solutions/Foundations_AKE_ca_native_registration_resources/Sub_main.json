@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ca_native_registration_resources",
+  "proof_type": "prove",
+  "explanation": "Ca native registration resources using the underlying AKECertRelayBounds theorem."
+}

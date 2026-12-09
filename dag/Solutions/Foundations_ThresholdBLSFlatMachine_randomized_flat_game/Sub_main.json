@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdBLSFlatMachine.randomized_flat_game", "proof_type": "prove", "explanation": "The common flat signing host realizes the adaptive oracle game when directions, offsets and auxiliary states are sampled jointly."}

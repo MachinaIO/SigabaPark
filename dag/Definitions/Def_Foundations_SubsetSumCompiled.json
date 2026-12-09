@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SubsetSumCompiled",
+  "title": "SubsetSumCompiled",
+  "description": "Average performance of uniformly cost-bounded inverting machines under finite sampling.",
+  "tags": [
+    "foundations",
+    "security-proof"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSlotClosing",
+  "title": "Retire a native session slot",
+  "description": "Clears exactly one live slot and rejects arbitrary malformed indices, out-of-bounds indices and second closes.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

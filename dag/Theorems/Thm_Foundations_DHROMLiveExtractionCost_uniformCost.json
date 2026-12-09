@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DHROMLiveExtractionCost.uniformCost",
+  "title": "At each fixed decision arity one polynomial bounds the compiled ROM extraction cost across all clients, hash parameters and terminal decoders",
+  "statement": "At each fixed decision arity one polynomial bounds the compiled ROM extraction cost across all clients, hash parameters and terminal decoders."
+}

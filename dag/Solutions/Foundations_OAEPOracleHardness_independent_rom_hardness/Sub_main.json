@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPOracleHardness.independent_rom_hardness", "proof_type": "prove", "explanation": "Preserves the exact partial-inversion probability via a polynomial-cost native family."}

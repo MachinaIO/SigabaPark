@@ -1,0 +1,1 @@
+{"name": "Foundations.OAEPSelectedImageTape.accepted_challenge", "title": "Tape implementation of the selected accepted challenge", "statement": "Under a generated key the native accepted-challenge handler emits the supplied target at countdown zero and a fresh TDF image at every other countdown, advances the counter and journals its actual reply."}

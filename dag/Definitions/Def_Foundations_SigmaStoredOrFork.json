@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_SigmaStoredOrFork",
+  "title": "Native special-soundness extraction for a stored OR commitment",
+  "description": "Native special-soundness extraction for a stored OR commitment.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "identification"
+  ]
+}

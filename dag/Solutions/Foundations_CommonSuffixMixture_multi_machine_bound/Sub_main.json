@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.CommonSuffixMixture.multi_machine_bound",
+  "proof_type": "prove",
+  "explanation": "A finite maximum of concrete tester costs controls the collision probability of every independent distribution of up to Q distinct admissible inputs."
+}

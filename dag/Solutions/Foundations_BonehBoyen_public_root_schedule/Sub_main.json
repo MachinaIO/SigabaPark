@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.public_root_schedule",
+  "proof_type": "prove",
+  "explanation": "For both orientations, computing each quotient point from the public q-SDH powers reproduces the full adaptive reference transcript."
+}

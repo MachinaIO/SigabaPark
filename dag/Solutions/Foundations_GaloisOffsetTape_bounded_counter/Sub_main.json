@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisOffsetTape.bounded_counter",
+  "proof_type": "prove",
+  "explanation": "The fixed-width addition keeps the high 96 bits unchanged and wraps the low 32 bits."
+}

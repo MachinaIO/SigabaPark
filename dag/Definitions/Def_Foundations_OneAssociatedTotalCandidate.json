@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_OneAssociatedTotalCandidate",
+  "title": "Clock-uniform extraction of a stopped one-time MAC forgery",
+  "description": "All inputs within the adversary clock are covered, including malformed nested frames. Reframe a valid associated-data request as its MAC candidate and prove the concrete polynomial bound with its constant quantified before the clock.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption"
+  ]
+}

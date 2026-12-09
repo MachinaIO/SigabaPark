@@ -1,0 +1,1 @@
+{"theorem": "Foundations.ThresholdDKGPublicSim.public_ideal_simulator", "proof_type": "prove", "explanation": "The zero-encryption hybrid admits a simulator that uses only ideal commitments and corrupt shares to program the distinguished honest dealer."}

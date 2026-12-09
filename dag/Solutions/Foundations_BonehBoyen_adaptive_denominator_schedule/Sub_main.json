@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.adaptive_denominator_schedule",
+  "proof_type": "prove",
+  "explanation": "Pre-sampling translated denominator slots and consuming one per legal signing call gives the full adaptive law of online denominator sampling."
+}

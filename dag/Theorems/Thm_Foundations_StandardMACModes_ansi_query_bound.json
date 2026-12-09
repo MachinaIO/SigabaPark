@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.StandardMACModes.ansi_query_bound",
+  "title": "ANSI padded and truncated ECBC query security",
+  "statement": "The adaptive PRF bound includes the extra 10-star padding block and truncation to any output width at most the block width."
+}

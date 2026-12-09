@@ -1,0 +1,1 @@
+{"name": "Foundations.LiveCache.bounded_update", "title": "Uniformly bounded TOTP state update after any ordered history", "statement": "The cache transition machine can allocate 4c+1 records independently of the elapsed time and number of prior submissions. From any reachable state its output agrees with the reference verifier state."}

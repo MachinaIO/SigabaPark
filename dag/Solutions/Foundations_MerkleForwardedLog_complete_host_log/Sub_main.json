@@ -1,0 +1,1 @@
+{"theorem": "Foundations.MerkleForwardedLog.complete_host_log", "proof_type": "prove", "explanation": "The joint signing-host log for the adaptive Merkle driver records exactly the indexed messages selected by the planted slot."}

@@ -1,0 +1,1 @@
+{"name": "Foundations_Impl_GenericThresholdDec_ReconstructLaw", "title": "Correct routing of threshold reconstruction on honest ciphertexts", "description": "Correct routing of threshold reconstruction on honest ciphertexts. Includes share_bound, combine_law.", "tags": ["foundations", "threshold", "machine"]}

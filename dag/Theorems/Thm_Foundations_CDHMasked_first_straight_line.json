@@ -1,0 +1,1 @@
+{"name": "Foundations.CDHMasked.first_straight_line", "title": "Uniform arithmetic cost of the first CDH reduction", "statement": "Lemmas 21.7 and 21.8. The concrete single-call masked-product wrapper runs a straight-line arithmetic program with at most fifteen group/field operations, including challenge generation and excluding the solver and the stated uniform scalar samples."}

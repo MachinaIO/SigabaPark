@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagTrialExchange.physical_transaction",
+  "proof_type": "prove",
+  "explanation": "The same physical bit routine runs the quota gate, forwards the selected or dummy request to a stateful signer, and samples the encryption reply and the next private state."
+}

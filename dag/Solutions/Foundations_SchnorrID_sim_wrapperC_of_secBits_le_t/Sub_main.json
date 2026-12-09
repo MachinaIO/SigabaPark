@@ -1,0 +1,1 @@
+{"theorem": "Foundations.SchnorrID.sim_wrapperC_of_secBits_le_t", "proof_type": "prove", "explanation": "Retain the explicit direct machine and its pointwise winning law from sim_wrapperL. Bound the enlarged base by twice the original base and absorb 2^e in the leading coefficient."}

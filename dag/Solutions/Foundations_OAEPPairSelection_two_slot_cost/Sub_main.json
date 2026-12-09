@@ -1,0 +1,1 @@
+{"theorem": "Foundations.OAEPPairSelection.two_slot_cost", "proof_type": "prove", "explanation": "The solver includes the entire snapshot recorder, both slot selectors, tuple routing and final masked-block reconstruction."}

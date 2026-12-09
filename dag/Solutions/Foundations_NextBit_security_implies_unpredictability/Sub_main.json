@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.NextBit.security_implies_unpredictability",
+  "proof_type": "prove",
+  "explanation": "Adaptive next-bit prediction under generator security with bounded simulation cost (Theorem 3.4)."
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ParallelInnerRuntime.occupied_positions",
+  "title": "Parallel Inner Runtime occupied positions",
+  "statement": "On the canonical encoding the adaptive vector contains exactly one inner function value at each occupied masked address."
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SigChallengeID.compiled_packet_retirement",
+  "proof_type": "prove",
+  "explanation": "Run decoded retirement from the ordinary machine layout."
+}

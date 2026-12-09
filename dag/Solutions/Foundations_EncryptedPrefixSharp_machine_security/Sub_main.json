@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.EncryptedPrefixSharp.machine_security",
+  "proof_type": "prove",
+  "explanation": "A compiled outer reduction and one inner common-suffix test give an explicit machine bound for an encrypted extendable prefix-free function with a certified encoder."
+}

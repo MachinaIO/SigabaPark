@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GuardedSilentGame.guarded_transcript",
+  "proof_type": "prove",
+  "explanation": "For either fallback bit, the word-level guard induces the prescribed prefix-guarded query transcript."
+}

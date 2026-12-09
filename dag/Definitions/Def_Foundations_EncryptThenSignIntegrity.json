@@ -1,0 +1,1 @@
+{"name": "Foundations_EncryptThenSignIntegrity", "title": "Encrypt-then-sign ciphertext integrity (Boneh\u2013Shoup Theorem 13.8)", "description": "A signature-oracle wrapper for encrypt-then-sign integrity, including cross-user encryption and decryption after identity selection.", "tags": ["foundations", "signatures", "cryptography"]}

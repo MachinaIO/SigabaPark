@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDDirectSlotGame",
+  "title": "One repeated verifier implements the three-channel direct game",
+  "description": "The embedded machine never obtains a prover transcript. Initialization, return of each ordinary verifier response and the final honest key distribution agree with the unrestricted original direct impersonator.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_AKETicketMAC",
+  "title": "OnlineTTP issuance and fresh ticket verification in the MAC game",
+  "description": "Each issuer ciphertext is authenticated through the challenger's signing oracle under the recipient key. The signer's journal records the peer, both nonces, and ciphertext inside the authenticated word together with the actual tag. If a submitted pair is fresh, successful ticket decoding has probability at most that of the terminal MAC check on that same pair. The MAC domain must cover every length through macBound g A.time n.",
+  "tags": [
+    "foundations",
+    "authenticated-key-exchange"
+  ]
+}

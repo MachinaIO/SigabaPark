@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdRSASplitAdaptive",
+  "title": "RSASplit Adaptive",
+  "description": "Adaptive two-server RSA simulation with a single signed corrupted key, an arbitrary symmetric body machine and an independently stateful ordinary left/right port. Auxiliary messages occupy L bits with zero padding.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_SigChallengeIDSigningHistory",
+  "title": "Captured forgery with the full active signing history",
+  "description": "The recorded signing transcript is consistent for every reachable native adversary execution. Integrating over exact keys bounds impersonation by the primitive terminal forgery predicate plus replay loss.",
+  "tags": [
+    "foundations",
+    "construction"
+  ]
+}

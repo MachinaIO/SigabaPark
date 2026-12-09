@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.opposite_collision_forgery",
+  "proof_type": "prove",
+  "explanation": "Two distinct subgroup signatures accepted by the native verifier at colliding second-orientation tags give an accepted clocked q-SDH answer."
+}

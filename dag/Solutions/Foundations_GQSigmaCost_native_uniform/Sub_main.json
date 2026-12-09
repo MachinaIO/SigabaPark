@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQSigmaCost.native_uniform",
+  "proof_type": "prove",
+  "explanation": "Uniform cost of all five RSA Sigma tape entries."
+}

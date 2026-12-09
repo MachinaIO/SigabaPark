@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GaloisIVLookup.uniform_cost",
+  "proof_type": "prove",
+  "explanation": "The representation and clock costs are bounded by an explicit constant times (B+1)^12, uniformly in the public offset."
+}

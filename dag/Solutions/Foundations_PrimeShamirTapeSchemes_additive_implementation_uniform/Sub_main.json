@@ -1,0 +1,1 @@
+{"theorem": "Foundations.PrimeShamirTapeSchemes.additive_implementation_uniform", "proof_type": "prove", "explanation": "Additive sharing uses bounded independent fair-bit pads, reconstructs from all k+1 parties, and has uniform polynomial cost and unauthorized joint-view error at most kq/2^b."}

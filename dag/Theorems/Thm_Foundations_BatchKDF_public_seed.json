@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.BatchKDF.public_seed",
+  "title": "Multiple independent weak sources can share one public hash seed",
+  "statement": "Theorem 8.11 for an epsilon-universal family. A randomized test of the seed and all outputs has advantage at most t/2 times sqrt(N(gamma+epsilon)-1)."
+}

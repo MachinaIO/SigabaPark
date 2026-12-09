@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.PKE.HybridRelay.routines_exist_polyE",
+  "title": "Polynomial forwarding routines for the PKE hybrid driver",
+  "statement": "Four forwarding routines implement the capped joint oracle on bounded tapes. Their state counts, clock, exponential tape factor, initial state length and answer capacity have a uniform polynomial bound. The cost of the full inliner and the variable-length input driver is derived independently."
+}

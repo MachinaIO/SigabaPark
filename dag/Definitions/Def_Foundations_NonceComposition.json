@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_NonceComposition",
+  "title": "Complete nonce-based encrypt-then-MAC security",
+  "description": "Combine the two compiled reductions to obtain the concrete privacy and integrity bounds and derive the requested AEAD security levels under the stated budget inequalities.",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

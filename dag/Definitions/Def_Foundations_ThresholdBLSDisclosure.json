@@ -1,0 +1,1 @@
+{"name": "Foundations_ThresholdBLSDisclosure", "title": "A bounded tape discloses exactly the selected fixed-width scalar words and emits an empty frame at every unselected position.", "description": "A bounded tape discloses exactly the selected fixed-width scalar words and emits an empty frame at every unselected position.", "tags": ["threshold", "signatures", "pairings"]}

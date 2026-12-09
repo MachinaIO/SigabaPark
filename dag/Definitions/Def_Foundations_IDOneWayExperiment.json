@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_IDOneWayExperiment",
+  "title": "Generated-key extraction in Attack Game 19.2",
+  "description": "The honest identification generator supplies both relation words. A tape adapter reads the public key from the standard one-way challenge packet.",
+  "tags": [
+    "foundations",
+    "sigma",
+    "zero-knowledge"
+  ]
+}

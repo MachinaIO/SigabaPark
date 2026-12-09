@@ -1,0 +1,1 @@
+{"name":"Foundations_Cascade_CellExecution","title":"Execution of random, planted and keyed cascade cells","description":"The closed node evaluation stage realizes the selected-cell kernel through one bounded keyed cascade call and a serialized node update.","tags":["foundations","cascade","machines"]}

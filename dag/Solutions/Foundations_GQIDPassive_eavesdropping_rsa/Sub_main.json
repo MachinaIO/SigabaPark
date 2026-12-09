@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.GQIDPassive.eavesdropping_rsa",
+  "proof_type": "prove",
+  "explanation": "The four-channel GQ identification experiment reduces to the explicit uniform-unit RSA inverter, charging two unit sampler errors for each transcript query and one error for the key."
+}

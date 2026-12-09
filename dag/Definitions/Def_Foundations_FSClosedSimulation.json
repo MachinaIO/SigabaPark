@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_FSClosedSimulation",
+  "title": "Theorem 20.3 on the native simulator with a supplied relation checker",
+  "description": "Theorem 20.3 on the native simulator with a supplied relation checker.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

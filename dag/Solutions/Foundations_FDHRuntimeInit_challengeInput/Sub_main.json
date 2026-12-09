@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FDHRuntimeInit.challengeInput",
+  "proof_type": "prove",
+  "explanation": "The native initializer builds the forger input, runtime image, pivot countdown and empty private cache from the actual one-wayness challenge."
+}

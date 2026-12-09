@@ -1,0 +1,1 @@
+{"theorem": "Foundations.HashHistory.reconstruct", "proof_type": "prove", "explanation": "Initialize two copies of the framed target, advance the first frame through the hash submachine, and append each result to the transcript. An indexed invariant gives the bit length and contents after every round."}

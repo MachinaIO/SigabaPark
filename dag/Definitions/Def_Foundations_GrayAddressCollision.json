@@ -1,0 +1,9 @@
+{
+  "name": "Foundations_GrayAddressCollision",
+  "title": "Collision bound for Gray-masked PMAC prefix addresses",
+  "description": "Collision bound for Gray-masked PMAC prefix addresses.",
+  "tags": [
+    "foundations",
+    "cryptography"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.BonehBoyen.certified_real_ticket_mass",
+  "proof_type": "prove",
+  "explanation": "Certified twist arithmetic discharges the group-action hypothesis in the real stopped DBDH simulation."
+}

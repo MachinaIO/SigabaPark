@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.SealedTagWidePort.canonical_pad",
+  "proof_type": "prove",
+  "explanation": "On a canonical IV with positive primitive input width, the real online response is the typed wide PRF value."
+}

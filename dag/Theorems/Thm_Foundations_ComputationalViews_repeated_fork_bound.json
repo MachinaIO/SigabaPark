@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ComputationalViews.repeated_fork_bound",
+  "title": "Repeated fork bound",
+  "statement": "The real repeated-impersonation success is at most the public-key extraction bound plus Q times the signed advantage of one randomized single-conversation test."
+}

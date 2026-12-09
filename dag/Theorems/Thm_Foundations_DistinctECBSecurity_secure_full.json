@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.DistinctECBSecurity.secure_full",
+  "title": "Bit security of distinct-block ECB",
+  "statement": "Theorem 4.1 under the explicit source bit budget for the adaptive tape challenger."
+}

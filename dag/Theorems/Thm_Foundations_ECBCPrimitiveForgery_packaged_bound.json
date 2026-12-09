@@ -1,0 +1,5 @@
+{
+  "name": "Foundations.ECBCPrimitiveForgery.packaged_bound",
+  "title": "Strong forgery of the actual padded and truncated two-key ECBC package",
+  "statement": "The padded, truncated native ECBC package has fixed-length strong-forgery probability bounded by the two primitive advantages, plus CBC collisions and one truncated-tag guess."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_ThresholdVESSMalformedRoutes",
+  "title": "VESSMalformed Routes",
+  "description": "Total proof decoding preserves the supplied bytes alongside all decoded fields for the shape test and the malformed-proof hash request.",
+  "tags": [
+    "foundations",
+    "threshold",
+    "cryptography"
+  ]
+}

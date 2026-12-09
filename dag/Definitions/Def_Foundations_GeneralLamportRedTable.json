@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_GeneralLamportRedTable",
+  "title": "A bounded machine prepares the public and private simulation state from a concatenated PRF output table",
+  "description": "A bounded machine prepares the public and private simulation state from a concatenated PRF output table.",
+  "tags": [
+    "foundations",
+    "signatures",
+    "cryptography"
+  ]
+}

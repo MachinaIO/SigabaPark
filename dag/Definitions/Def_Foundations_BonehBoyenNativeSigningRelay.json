@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_BonehBoyenNativeSigningRelay",
+  "title": "Boneh Boyen Native Signing Relay",
+  "description": "With the installed PRF-based signer the closed relay exactly preserves every native forgery and signed entry. With the installed randomized BB signer the closed relay exactly preserves the correlated forgery and signed journal.",
+  "tags": [
+    "foundations",
+    "pairing",
+    "reduction"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Foundations_RejectionCIPhase",
+  "title": "Six-tape unary countdown, freeze and extraction",
+  "description": "Six-tape unary countdown, freeze and extraction for Boneh\u2013Shoup Theorem 9.1 (pp. 363\u2013365).",
+  "tags": [
+    "foundations",
+    "authenticated-encryption",
+    "reductions"
+  ]
+}

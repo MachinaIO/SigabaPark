@@ -1,0 +1,1 @@
+{"name":"Foundations_Yao_HybridRowSpec","title":"Execution of a routed Yao hybrid row","description":"Derives the row machine's exact Yao row output for every gate position, either physical input bit, every mask source and arbitrary host response lengths.","tags":["foundations","garbling","reduction","machines"]}

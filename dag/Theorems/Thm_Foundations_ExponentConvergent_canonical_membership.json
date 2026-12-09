@@ -1,0 +1,1 @@
+{"name": "Foundations.ExponentConvergent.canonical_membership", "title": "Canonical RSA exponent fraction occurs among the convergents", "statement": "Corrected number-theoretic form of Theorem 16.5. For ordered balanced RSA factors, e below the totient and (3d)^4<pq, a continued-fraction convergent of e/(pq) equals k/d with reduced denominator exactly d."}

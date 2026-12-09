@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.FSPhysicalProgramming.physical_programming_bound",
+  "proof_type": "prove",
+  "explanation": "Apply the verified local_bound lemma to the specified inputs."
+}

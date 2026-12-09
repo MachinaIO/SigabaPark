@@ -1,0 +1,5 @@
+{
+  "theorem": "Foundations.AKE.ake_rom_exposure_has_public_query",
+  "proof_type": "prove",
+  "explanation": "Ake rom exposure has public query using the underlying AKEROMPublicTrace theorem."
+}
