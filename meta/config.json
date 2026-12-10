@@ -5,11 +5,11 @@
     "lean": "leanprover/lean4:v4.36.0-rc2",
     "mathlib": "69552756cd8a2d2d48763cf7279fd814d6a1224d",
     "cslib_frontier": "d25e68fd262c7aef49179602e784804fb790ced6",
-    "core": "4a909298b1f2a443a3165b15b54a66f82529fbcd",
+    "core": "v0.7.0",
     "core_url": "https://github.com/MachinaIO/SigabaNeo",
-    "image": "ghcr.io/machinaio/sigaba-neo-env@sha256:6aa005ec25025d7a26b8f0ddb39f8c544d4ec8c219162c8b48482c004a71d26a",
-    "fingerprint": "0b9efd36eb3921c04eeee7c13b411dcfc4842998d8c3c0e9e998bd9427dbe7d3",
-    "std": "v0.5.0",
+    "image": "ghcr.io/machinaio/sigaba-neo-env@sha256:68f5210c4b4eeedd045b807d17569a8ff1edd3ef53fcafe7bac58fa46c53a016",
+    "fingerprint": "c88ce0216039c293b038354848b592b6146ad6bbb16a7966c8c30ba5992387b5",
+    "std": "v0.7.0",
     "state": "default"
   }
 }
